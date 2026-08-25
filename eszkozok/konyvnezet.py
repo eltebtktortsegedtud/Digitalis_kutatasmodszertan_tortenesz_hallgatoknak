@@ -71,16 +71,22 @@ def resz_e(darab):
 
 CSS = """
 :root{
-  --sav: 268px;
+  /* rem-ben, hogy a gyökér-betűmérettel együtt skálázódjon */
+  --sav: 15rem;
   /* a szedéstükör: szélesebb hasáb, és a bal oldali üres sáv legfeljebb
      ekkora legyen – így a szöveg nem sodródik el az oldalsávtól */
-  --hasab: 52rem;
+  --hasab: 46rem;
   --bal-max: 3.5rem;
   --papir:#fffdfa; --tinta:#22282f; --halk:#6b7683;
   --vonal:#e4e0d8; --kiemel:#2b6cb0;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+/* A teljes elrendezés rem-ben van megadva, ezért a gyökér-betűméret egyetlen
+   értékével arányosan nagyítható minden: a szöveg, a címek, az oldalsáv és a
+   szedéstükör szélessége is. Szűkebb ablakon visszaveszünk belőle. */
+html{scroll-behavior:smooth;font-size:19px}
+@media (max-width:1250px){html{font-size:17.5px}}
+@media (max-width:1000px){html{font-size:16px}}
 /* a pandoc alapstílusa szűk hasábra állítja a <body>-t – ezt visszavesszük,
    mert az elrendezést itt az oldalsáv és a szedéstükör adja */
 body{
@@ -151,14 +157,10 @@ section.level1.mutat{display:block;animation:be .18s ease-out}
 .lap a{color:#1a5fa8}
 .lap img{max-width:100%;height:auto;display:block;margin:0 auto}
 .lap figure{margin:1.8rem 0}
-/* az ábrák kilóghatnak a szedéstükörből jobbra: a sematikus rajzokon így
-   olvashatóbb méretű a felirat, mint ha a hasáb szélességére szorulnának */
-.lap figure{
-  width:min(calc(100vw - var(--sav) - var(--bal-max) - 4rem),
-            calc(var(--hasab) + 14rem));
-  max-width:none;
-}
-.lap figure figcaption{max-width:var(--hasab)}
+/* Az ábrák a szedéstükör szélességét követik – így a képernyőképek és a
+   rajzok mérete arányban marad a törzsszöveggel. A felirataik olvashatóságáról
+   a nagyobb gyökér-betűméret és az ábrákon megnövelt betűk gondoskodnak. */
+.lap figure{width:100%}
 /* a vektoros ábrák kitöltik a rendelkezésre álló szélességet – a raszteres
    képernyőképek nem, mert a natív méretük fölé nagyítva elmosódnának */
 .lap figure img[src$=".svg"],
@@ -217,8 +219,6 @@ section.level1.mutat{display:block;animation:be .18s ease-out}
   #sav.nyit{transform:none;box-shadow:0 0 40px rgba(0,0,0,.18)}
   #torzs{margin-left:0;padding-left:0;padding-right:0}
   .lap{padding:4.2rem 1.1rem 1rem;max-width:none}
-  .lap figure{width:100%}
-  .lap figure figcaption{max-width:none}
   #lapozo{padding:1.5rem 1.1rem 3rem;flex-direction:column}
   #menugomb{
     display:block;position:fixed;top:.7rem;left:.7rem;z-index:40;

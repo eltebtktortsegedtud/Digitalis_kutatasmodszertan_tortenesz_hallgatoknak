@@ -1,3 +1,9 @@
+/* A gyökér-betűméret: az egyhasábos előnézet is rem-alapú, így ezzel
+   arányosan nagyítható az egész. */
+html { font-size: 19px; }
+@media (max-width: 1250px) { html { font-size: 17.5px; } }
+@media (max-width: 1000px) { html { font-size: 16px; } }
+
 /* ------------------------------------------------------------------
    Előnézeti elrendezés – csak az egyfájlos HTML-hez.
    A bookdown gitbook kimenetét közelíti: rögzített oldalsó
@@ -118,11 +124,9 @@ table:not(:has(thead th:not(:empty))) td:first-child { background: #f7f9fb; font
 /* ---------- képek ---------- */
 
 img { max-width: 100%; height: auto; border: 1px solid #d7dee5; border-radius: 3px; }
-/* a vektoros ábrák kilóghatnak a szedéstükörből, és ki is töltik a helyet –
-   így a rajzokon a felirat olvasható méretű marad */
-figure { width: min(calc(100vw - 340px - 4rem), 62rem); max-width: none; }
+/* az ábrák a szedéstükör szélességét követik, hogy arányban maradjanak a
+   törzsszöveggel; a vektoros rajzok ki is töltik azt */
 figure img[src$=".svg"], figure img[src^="data:image/svg"] { width: 100%; height: auto; }
-figure figcaption, figure p.caption { max-width: 46rem; }
 video { max-width: 100%; }
 
 /* ---------- lábjegyzet ---------- */
@@ -148,8 +152,6 @@ code { background: #f2f5f8; padding: 0.12em 0.35em; border-radius: 3px; font-siz
 @media print {
   #TOC { display: none; }
   body > *:not(#TOC) { margin-left: auto; max-width: none; }
-  figure { width: 100%; }
-  figure figcaption, figure p.caption { max-width: none; }
 }
 
 /* ---------- összecsukható tartalomjegyzék ---------- */

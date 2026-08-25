@@ -1324,6 +1324,23 @@ veszi a fájlt, abszolút útvonalra oldja, `pathToFileURL`-lel nyitja meg, és
 azonnal, érthető hibaüzenettel leáll, ha a fájl nem létezik. Ellenőrizve: nem
 létező fájlra hibát ad, a `_site/index.html`-t pedig ténylegesen az vizsgálja.
 
+## Betűméret és arányok az élő oldalon (2026. 08. 25.)
+
+Az első élő változatban a törzsszöveg túl kicsi volt, a jobb oldali margóban
+viszont bőven maradt hely. Mivel a könyvnézet teljes elrendezése `rem`-ben van
+megadva, elég volt a **gyökér-betűméretet** megemelni 16-ról **19 képpontra**:
+ettől arányosan nőtt a szöveg, a címek, az oldalsáv és a szedéstükör
+szélessége is. Szűkebb ablakon két töréspont vesz vissza belőle (1250 képpont
+alatt 17,5, 1000 alatt 16 képpont). Az oldalsáv és a hasáb szélessége is
+`rem`-re állt át, hogy együtt skálázódjon a többivel.
+
+Ezzel együtt **visszavontuk az ábrák szedéstükörből való kilógását.** Azt
+korábban azért vezettük be, hogy a sematikus rajzok feliratai olvashatóbbak
+legyenek, de a képernyőképeket is szélesebbre húzta: azok így nagyobbnak
+látszottak a törzsszövegnél, vagyis éppen az arány borult fel. Az ábrák
+mostantól a hasáb szélességét követik; az olvashatóságról a nagyobb
+gyökér-betűméret és az ábrákon korábban megnövelt feliratok gondoskodnak.
+
 ## Mi hiányzik a v0.1-ből?
 
 **Teljes fejezetek:** AdatbázisokOnline, Arcanum Digitális Tudománytár,
