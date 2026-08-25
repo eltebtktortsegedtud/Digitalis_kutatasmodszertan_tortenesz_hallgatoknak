@@ -72,7 +72,7 @@ def resz_e(darab):
 CSS = """
 :root{
   /* rem-ben, hogy a gyökér-betűmérettel együtt skálázódjon */
-  --sav: 15rem;
+  --sav: 16.5rem;
   /* a szedéstükör: szélesebb hasáb, és a bal oldali üres sáv legfeljebb
      ekkora legyen – így a szöveg nem sodródik el az oldalsávtól */
   --hasab: 46rem;
@@ -103,22 +103,22 @@ body{
   display:flex; flex-direction:column; z-index:30;
 }
 #sav .fejlec{padding:1.25rem 1.1rem .8rem;border-bottom:1px solid var(--vonal)}
-#sav .fejlec .konyvcim{font-size:.95rem;font-weight:700;line-height:1.3}
-#sav .fejlec .alcim{font-size:.76rem;color:var(--halk);margin-top:.3rem;
+#sav .fejlec .konyvcim{font-size:1.05rem;font-weight:700;line-height:1.3}
+#sav .fejlec .alcim{font-size:.85rem;color:var(--halk);margin-top:.3rem;
   font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 #kereso{
-  width:100%;margin-top:.7rem;padding:.4rem .55rem;font-size:.8rem;
+  width:100%;margin-top:.7rem;padding:.45rem .6rem;font-size:.9rem;
   font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
   border:1px solid var(--vonal);border-radius:4px;background:#fff;color:var(--tinta);
 }
 #kereso:focus{outline:2px solid #c9d8ea;outline-offset:-1px}
 #tj{
   flex:1;overflow-y:auto;overscroll-behavior:contain;
-  padding:.7rem .6rem 3rem;font-size:.83rem;line-height:1.4;
+  padding:.7rem .6rem 3rem;font-size:.95rem;line-height:1.45;
   font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 #tj .resz{
-  margin:1.1rem .5rem .35rem;font-size:.7rem;font-weight:700;
+  margin:1.1rem .5rem .35rem;font-size:.78rem;font-weight:700;
   letter-spacing:.09em;text-transform:uppercase;color:#9aa4b0;
 }
 #tj a.fej{
@@ -132,10 +132,10 @@ body{
   border-left:1px solid var(--vonal);padding-left:.5rem}
 #tj a.fej.aktiv + .alszint{display:block}
 #tj .alszint a{display:block;padding:.2rem .4rem;color:#6b7683;
-  text-decoration:none;font-size:.79rem;border-radius:3px}
+  text-decoration:none;font-size:.88rem;border-radius:3px}
 #tj .alszint a:hover{background:#ece8e0;color:#1a365d}
 #tj .lablec{margin:1.6rem .6rem 0;padding-top:.8rem;border-top:1px solid var(--vonal);
-  font-size:.72rem;color:#9aa4b0}
+  font-size:.8rem;color:#9aa4b0}
 
 /* ---------------- törzs ---------------- */
 #torzs{margin-left:var(--sav);min-width:0;min-height:100vh;

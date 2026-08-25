@@ -1326,6 +1326,13 @@ létező fájlra hibát ad, a `_site/index.html`-t pedig ténylegesen az vizsgá
 
 ## Betűméret és arányok az élő oldalon (2026. 08. 25.)
 
+**Utólagos kiegészítés: az oldalsáv.** A gyökér-betűméret emelése az oldalsávot
+is nagyobbra vette, de a tartalomjegyzék saját, `rem`-ben megadott méretei
+(0,7–0,83) így is elmaradtak a törzsszövegtől. Ezeket külön feljebb vettük
+(a fejezetcímek 0,95, az alszintek 0,88, a rész-feliratok 0,78 rem), és a sáv
+szélessége 15-ről 16,5 rem-re nőtt, hogy a hosszabb fejezetcímek ne törjenek
+szét.
+
 Az első élő változatban a törzsszöveg túl kicsi volt, a jobb oldali margóban
 viszont bőven maradt hely. Mivel a könyvnézet teljes elrendezése `rem`-ben van
 megadva, elég volt a **gyökér-betűméretet** megemelni 16-ról **19 képpontra**:
