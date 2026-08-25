@@ -1,0 +1,505 @@
+# Digitalizálás és optikai karakterfelismerés (OCR) {#ocr}
+
+| | |
+|---|---|
+| **Szerző(k)** | Selmeczi Péter |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet Selmeczi Péter kéziratára épül, kiegészítve a Canvas-tananyag `06_05`
+(Digitalizálás) és `06_06` (OCR) oldalainak anyagával.
+
+Két tisztázandó pont: (1) az „Egy OCR-es PDF felépítése” ábra forrása a
+kéziratban egy Gemini-beszélgetés URL-je, azaz **MI-vel generált ábra** –
+tankönyvi közlés előtt tisztázandó a jogi státusza és a szakmai pontossága, vagy
+saját ábrával kell helyettesíteni; (2) a fejezet végén álló „Linkek és eszközök”
+szekció a kéziratban kitöltetlen volt, ezt a szövegben említett eszközök alapján
+egészítettük ki.
+:::
+
+## Az eszköz alapadatai
+
+Ez a fejezet fogalmi: az optikai karakterfelismerés működéséről és korlátairól
+szól. Egyetlen konkrét eszközt említ többször – ennek adatai:
+
+| | |
+|---|---|
+| **Eszköz neve** | Transkribus |
+| **URL** | <https://www.transkribus.org/> |
+| **Üzemeltető** | READ-COOP SCE (európai szövetkezet) |
+| **Hozzáférés** | Havonta 50 ingyenes kredit bankkártya nélkül; azon felül kreditalapú, illetve előfizetéses |
+| **Regisztráció** | Szükséges |
+| **Tartalomtípus** | Kézírásos és nyomtatott történeti szövegek gépi olvasása (**HTR** és OCR), elrendezés- és táblázatfelismerés, közös szerkesztés, exportálás |
+| **Nyelvek** | 100-nál több nyelv, több történeti írásrendszer (kurrent, Sütterlin, francia kurzív) |
+| **Fontos korlát** | A kézírásfelismerés eredménye **nem biztos átirat, hanem valószínűségi becslés** – a szöveget ellenőrizni kell |
+
+*A felület saját ismertetője alapján, elérve: 2026. 08. 22.*
+
+
+## Miről szól ez a fejezet?
+
+A fejezetben bemutatjuk, hogy a digitalizáció milyen perspektívákat nyit meg a
+történészek előtt. Megismerheti, hogy mit jelent az optikai karakterfelismerés
+(OCR) technológiája, és hogy ez mennyiben hat ki a források feldolgozására és
+értelmezésére. Külön figyelmet fordítunk arra, hol hibázik az OCR – mert ezt kell
+tudnia ahhoz, hogy kritikusan használja a digitalizált szöveget.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti a digitalizált és a born-digital forrást, és példát hoz
+   mindkettőre a saját szakterületéről;
+2. saját szavaival elmagyarázza az OCR-folyamat három fő lépését;
+3. felismeri egy digitalizált oldalon azokat a tulajdonságokat, amelyek OCR-hibát
+   valószínűsítenek (bélyegző, rossz kontraszt, képbe ágyazott szöveg, kézírás);
+4. kiválasztja a megfelelő digitalizálási beállításokat (felbontás, szín,
+   fájlformátum) egy adott forrástípushoz;
+5. helyesen jár el, ha egy digitalizált forrásból szó szerint idéz.
+:::
+
+## Bevezetés
+
+A digitalizáció korunk egyik legátfogóbb társadalmi és technológiai folyamata,
+amely alapvetően formálja át a valósághoz és az információhoz való viszonyunkat,
+valamint a történészek által használt forrástípusok jellegét. A 20. század
+közepétől megkezdődő számítástechnikai forradalommal lehetővé vált az analóg
+jelek gépek által feldolgozható, bináris kódokká való átalakítása; a
+mikroprocesszorok fejlődése és az internet globális elterjedése pedig példátlan
+sebességgel gyorsította fel az adatok rögzítését, továbbítását és megosztását.
+
+A történettudomány számára ez a paradigmaváltás egyszerre jelent komoly kihívást
+és soha nem látott lehetőségeket. Egyrészt maguk a források keletkezési módja és
+anyaghordozói változnak meg. Egészen a közelmúltig döntően papíralapú
+dokumentumok (levéltári iratok, személyes naplók, levelek, kéziratok) őrizték,
+hordozták magukban az emberi emlékezet nyomait – ezek azonban sérülékenyek,
+tartós megőrzésük különös figyelmet kíván. Ma már azonban az adatok jórészt
+**„born-digital”** (más néven *e-born*), vagyis eleve digitálisan létrejött
+formátumban keletkeznek. E-mailek, közösségimédia-interakciók, SMS-ek és hatalmas
+kormányzati adatbázisok válnak a közeljövő kutatásainak elsődleges
+forrásbázisává. Ezek értelmezéséhez új kutatási eszközökre, elméleti keretekre és
+kutatási módszertanokra is szükség van.
+
+Emellett hatalmas lehetőséget hordoz magában az, hogy az analóg dokumentumokat –
+kéziratokat, nyomtatott szövegeket, statisztikákat – ma már képesek vagyunk
+digitális kódokká alakítani. Ezt nevezzük általánosságban **optikai
+karakterfelismerésnek (OCR)**. Ez nem csak azt teszi lehetővé, hogy például
+egy-egy nyomtatott könyv tartalmát digitalizáljuk, és ezáltal kíméljük
+az eredeti, fizikai példányt. Ennél többről van szó: a bennük lévő adatok
+feldolgozása is soha nem látott méretekben valósítható meg.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Az analóg elődök**
+
+Fontos megjegyezni, hogy a papíralapú iratok megóvása és tartalmuk tartós
+megőrzése érdekében korábban is kidolgoztak már eljárásokat a különböző
+iratőrzők, levéltárak és közgyűjtemények, hogy ezekről úgynevezett biztonsági
+másolatokat készítsenek. A 20. század első felében a fényképezés mellett
+hasonlóan analóg technológiát jelentett a **mikrofilmezés**.
+:::
+
+Az OCR-technológia lehetővé teszi, hogy évszázados vámnaplókból, népszámlálási
+ívekből vagy hajónaplókból is kinyerjék a történészek az adatokat, és
+táblázatokba rendezve statisztikai elemzéseket, gazdaságtörténeti modelleket
+készítsenek belőlük. Ehhez régen manuálisan, a forrásokat szóról szóra elolvasva
+volt csak lehetőség, de ennek időigénye és az emberi tényező behatárolta a
+feldolgozható iratok mennyiségét. Ma azonban azáltal, hogy gépi kereséseket (akár
+konkrét kulcsszavakra) tudunk végezni a digitalizált, olvashatóvá tett iratokon,
+millió oldalnyi szöveget tudunk átfésülni másodpercek alatt. Ezáltal olyan
+adattömegeket tudunk létrehozni és kezelni, ami a korábbiaknál szélesebb körű
+feltárást, váratlan összefüggések és találatok felfedezését is magával hozhatja. A
+forrásokra immár mint egy nagy adathalmazra (**big data**) tekinthetünk.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A Velencei Időgép**
+
+Az ilyen big data-kutatások egyik szemléletes példája a *Venice Time Machine*
+(Velencei Időgép) projekt, amely az École Polytechnique Fédérale de Lausanne
+(EPFL) vezetésével indult. Célja, hogy fejlett OCR- és HTR-algoritmusok
+segítségével digitalizálja és feldolgozza a Velencei Állami Levéltár (Archivio di
+Stato di Venezia) több mint ezer évnyi adminisztratív iratanyagát. Így
+rekonstruálhatóvá válhat a város társadalmi és gazdasági hálózatának alakulása
+több évszázados időintervallumban.
+
+Bemutató videó a projektről:
+<https://www.youtube.com/watch?v=7wJ8frgSn44> (elérve: 2026. 08. 06.)
+:::
+
+## 1. Mi az optikai karakterfelismerés (OCR)?
+
+Az OCR az angol *Optical Character Recognition* kifejezés rövidítése, ami
+magyarul optikai karakterfelismerést jelent. Ez olyan technológia, amely a
+különböző típusú dokumentumokat – például beszkennelt papírokat, PDF-fájlokat
+vagy digitális fényképezőgéppel készített képeket – szerkeszthető és kereshető
+szöveges adatokká alakít át.
+
+Amikor például lefotóz egy kinyomtatott levelet, a telefonja vagy a számítógépe
+csak egy képpontokból álló fotót lát. Az OCR-szoftver feladata, hogy ezt a képet
+elemezze, felismerje rajta a betűket, számokat és szimbólumokat, végül pedig
+ezeket olyan kódsorokká alakítsa, amelyek a különböző szövegszerkesztő programok
+számára olvasható, szerkeszthető szöveget adnak.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: optikai karakterfelismerés (OCR)**
+
+Technológia, amely a különböző típusú dokumentumokat – beszkennelt papírokat,
+PDF-fájlokat, digitális fényképeket – szerkeszthető és kereshető szöveges
+adatokká alakít át.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: PDF**
+
+A *Portable Document Format* (PDF) az Adobe Systems által kifejlesztett,
+dokumentumok tárolására alkalmas fájlformátum. A PDF alkalmas szöveget, ábrát és
+képeket tartalmazó dokumentum leírására eszköz- és felbontásfüggetlen formában.
+:::
+
+Amikor egy szkennelt oldalt OCR-rel dolgoznak fel, és az eredményt PDF-be
+mentik, **kétrétegű** (más néven kereshető) PDF keletkezik. A két réteg nem
+ugyanaz, és nem is mindig egyezik – ennek a különbségnek a felismerése az egész
+fejezet legfontosabb gyakorlati tanulsága.
+
+![**1. ábra.** A kétrétegű (kereshető) PDF felépítése: amit lát, és amit a gép olvas.](images/ocr/02-ketretegu-pdf.svg)
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Az itt korábban álló ábra a leadott kézirat szerint **MI-vel generált** volt,
+és a rajta szereplő feliratok részben értelmetlen szöveget tartalmaztak (a
+szövegréteget például `image_1.png`-ként jelölte). Tankönyvi ábraként nem volt
+tartható, ezért **saját ábrával kiváltottuk**; a régi kép a
+`images/ocr/ocr_abra01_ketretegu_pdf.png` fájlban megmaradt, de a könyv nem
+hivatkozik rá. Az új ábra állításai a fejezet szövegéből és a *Mi a forrás?*
+fejezet autopszia-elvéből következnek.
+:::
+
+### 1.1 Az OCR-folyamat lépései
+
+A folyamat – habár a modern rendszerek ma már gyakran mesterséges intelligenciát
+használnak – alapvetően három lépésből áll:
+
+1. **Kép-előfeldolgozás.** A szoftver megtisztítja a képet (például kiegyenesíti
+   az elferdült szöveget, vagy eltávolítja a szöveget érintő fizikai
+   szennyeződést), hogy a betűk minél élesebbek legyenek.
+2. **Karakterek azonosítása.** A program megvizsgálja a formákat és a vonalakat.
+   A régebbi rendszerek a betűk formáját hasonlították össze egy meglévő
+   adatbázissal (mintaillesztés); a mai fejlettebb szoftverek a betűk jellemző
+   vonásait elemzik (például, hogy az „A” betű két ferde és egy vízszintes
+   vonalból áll).
+3. **Szöveggé alakítás.** A felismert formákat a számítógép számára is érthető,
+   szerkeszthető karakterkódokká (pl. Unicode) alakítja. Ekkor jön létre az a
+   szöveg, amelyet már másolni vagy módosítani lehet.
+
+Az OCR-technológia segítségével egy beszkennelt, papíralapú szerződés is
+szerkeszthetővé válik (pl. Microsoft Wordben), és a PDF-dokumentumok is
+kereshetővé válnak szövegként. Emellett más területeken is mindennapi használatú
+technológiáról beszélhetünk: a közúti kamerákban ma már sok helyen
+rendszámtábla-felismerő szoftverek működnek, de ide sorolhatók a modern képi
+fordítóprogramok is.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: kétrétegű PDF**
+
+Olyan PDF-fájl, amely tartalmazza a dokumentum grafikai megjelenését (első réteg)
+és a szövegként azonosítható második réteget is. A kettő nem azonos: amit lát, az
+a kép; amit a kereső megtalál, az az OCR-szöveg.
+:::
+
+![**2. ábra.** A papírtól a kereshető szövegig – és a három pont, ahol a hiba belép.](images/ocr/01-ocr-folyamat.svg)
+
+## 2. Digitalizálás: hogyan készül a jó kiindulási kép?
+
+Az OCR eredménye csak annyira jó, amennyire a kiindulási kép. A digitalizálás
+során a dokumentumokat olyan formában rögzítjük, amely lehetővé teszi azok
+további feldolgozását, kereshetőségét és megőrzését.
+
+### 2.1 Felbontás
+
+- Legalább **300 dpi** (pont per inch) szükséges ahhoz, hogy az apró részletek is
+  jól láthatók legyenek.
+- Kéziratos dokumentumok esetén ajánlott a **600 dpi** vagy még nagyobb felbontás.
+- A magas felbontás biztosítja a dokumentum hiteles megjelenítését, és segíti az
+  OCR-folyamatot, különösen ha a szöveg apró vagy elmosódott.
+
+### 2.2 Szín
+
+**Színes szkennelés** akkor indokolt, ha az eredeti dokumentum megjelenésének
+hiteles visszaadása fontos. Különösen lényeges pecsétek, aláírások és kéziratok
+esetében, ahol a szín eltérése információvesztést eredményezhet. Tipikus esetek:
+kézírásos dokumentumok; eredeti pecséteket vagy aláírásokat tartalmazó anyagok;
+képeslapok, festmények, díszes dokumentumok.
+
+**Fekete-fehér szkennelés** egyszerű szöveges dokumentumokhoz alkalmas, ahol a
+szín nem hordoz jelentős információt. Előnye a kisebb fájlméret; hátránya, hogy a
+színinformáció elveszik (például a piros aláhúzások).
+
+### 2.3 Fájlformátum
+
+| Cél | Formátum | Jellemző |
+|---|---|---|
+| Fakszimile, sok képdokumentum | **JPEG** | Tömörített, jó minőségű; veszteséges tömörítés |
+| Fakszimile, minőség elsődleges | **PNG** | Veszteségmentes; nagyobb fájlméret |
+| Archiválás, kereshetőség | **PDF/A** | Archiválásra optimalizált; tartalmazhat OCR-szövegréteget |
+| Levéltári mesterpéldány | **TIFF** | Veszteségmentes, nagy felbontás; nagy fájlméret |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Saját kutatáshoz készített felvételeknél is érdemes ezt a logikát követni:
+készítsen egy **mesterpéldányt** (nagy felbontású, veszteségmentes), és abból
+származtasson munkapéldányt. Ha később kiderül, hogy egy részlet fontos, a
+mesterpéldányhoz visszanyúlhat – egy tömörített JPEG-ből az elveszett részlet nem
+állítható vissza.
+:::
+
+## 3. Az OCR típusai
+
+**Egyszerű OCR** – Nyomtatott könyvek, újságok, tiszta gépelt szövegek. Gyors és
+pontos, ha a szöveg jól olvasható; komplex elrendezéseknél (oszlopok, táblázatok)
+pontatlan.
+
+**Többnyelvű OCR** – Több nyelven íródott dokumentumok, ami történeti forrásoknál
+gyakori. Előnye, hogy egy dokumentumon belül több nyelvet felismer; hátránya,
+hogy az eltérő betűkészletek (pl. cirill és latin) miatt a pontosság csökkenhet.
+
+**Kézírásfelismerő OCR (HTR)** – Régi kéziratok, naplók, levelek. A kézírás
+változatossága miatt a pontosság alacsony; speciális szoftver szükséges (pl.
+Transkribus).
+
+**Strukturált OCR** – Táblázatok, űrlapok pontos adatkinyerése. Megőrzi a szöveg
+szerkezetét és elrendezését, de az összetett formázás problémás lehet (például
+összekeverednek az oszlopok).
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A digitalizált adat és az eredeti forrás sohasem lehet teljesen azonos.**
+
+Az OCR által kinyert, szövegként értelmezett adatállomány másolása és megfelelő
+(de)kódolása függ az eredeti dokumentum fizikai állapotától; a rajta lévő
+szövegek, számok, szimbólumok írásmódjától; az írást rögzítő technológia
+(nyomtató, toll, tinta) típusától és minőségétől.
+
+**Nyers OCR-szöveget soha ne idézzen közvetlenül** – az mindig manuális
+feldolgozást, korrektúrát kíván. Az idézetet mindig ellenőrizze az oldalképen.
+:::
+
+Egy OCR-program mindig előre meghatározott jelkészlettel dolgozik, ez általában
+állítható is (például a *Transkribus* alkalmazásban). Fontos, hogy mindig a
+megfelelő jelkészlet alapján próbáljunk szövegeket beolvasni – ellenkező esetben
+nincs garancia arra, hogy a program megfelelően fogja felismerni és „átírni” a
+jeleket.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Videó a folyamatról**
+
+Az alábbi felvétel egy hordozható szkenner működését és a valós idejű optikai
+karakterfelismerés folyamatát mutatja be.
+
+<video controls width="100%" preload="metadata" style="border:1px solid #d7dee5;border-radius:3px;">
+<source src="media/portable_scanner_ocr.webm" type="video/webm">
+<p>Az Ön böngészője nem tudja lejátszani a videót. <a href="https://commons.wikimedia.org/wiki/File:Portable_scanner_and_OCR_(video).webm">Megtekintés a Wikimedia Commonson</a></p>
+</video>
+
+*1. videó: Hordozható szkenner és valós idejű OCR. Forrás: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portable_scanner_and_OCR_(video).webm), elérve: 2026. 08. 06.*
+:::
+
+## 4. Kihívások és megoldások
+
+**Régi, kopott szövegek.** Az OCR pontossága csökken, ha a betűk elhalványultak
+vagy elmosódtak. Megoldás: előfeldolgozás (kontrasztjavítás, élesítés); speciális
+szoftver, amely képes a régi dokumentumok kezelésére.
+
+**Kézírásos dokumentumok.** Az OCR gyakran hibásan értelmezi a kézírásos
+szövegeket. Megoldás: manuális átirat készítése; kézírásfelismerő szoftver
+alkalmazása (pl. Transkribus); tanítóadatok használata az algoritmus
+fejlesztéséhez.
+
+**Elmosódott szöveg.** A betűk összefolynak, nehezen olvashatók. Megoldás: a
+felbontás növelése (600 dpi); zajszűrés és élesítés képszerkesztő szoftverrel.
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Félreismert karakterek**
+
+Az OCR-programok sokszor hibáznak, amikor analóg jelekből digitálisan
+szerkeszthető szöveget hoznak létre. Ennek oka lehet maga a program mögött
+működő algoritmus (elavultsága); az eredeti dokumentumon lévő hibák, sérülések,
+fizikai szennyeződések; vagy – szkennelt dokumentum esetén – a felvétel minősége.
+De maga a szöveg is számít: milyen betűtípussal írták, milyen a szedése,
+tipográfiája. Egy vers vagy egy grafikán lévő, nem vízszintesen szedett szöveget
+is nehezebben értelmeznek a szövegfelismerők.
+
+A tévesztések oka lehet, hogy a betűk túl közel vannak egymáshoz, és a program
+egyetlen karakternek nézi őket (az „r” és „n” betűkből ilyenkor gyakran „m”
+lesz); de ugyanígy, ha egy betű vonala megszakad (például kopott nyomtatás
+miatt), a szoftver több karakterként ismeri fel azt. Ugyancsak gyakori, hogy az
+OCR-programok eltévesztenek karaktereket („o” helyett `0` számjegy), vagy
+lehagynak ékezeteket.
+
+A nyomtatott szövegek többsége bizonyos elfogadott, szabványos betűtípust
+használ; a kézírásos szövegek felismerése azonban még nehezebb, hiszen az
+íráskép egyénenként változik, és rengeteg tényező befolyásolja.
+
+Az alábbi három példa három különböző hibaforrást mutat be.
+
+![**3. ábra.** A Borsszem Jankó c. magyar élclap egyik karikatúrájának felirata. Az OCR-program nem tudja megfelelően beolvasni, mivel egy tulajdonbélyegzőt nyomtak a szövegre. *(Forrás: [Arcanum – Borsszem Jankó, 1906](https://newspapers.arcanum.com/hu/view/BorsszemJanko_1906_01/?pg=0&layout=s) – elérve: 2026. 08. 06.)*](images/ocr/image5.jpg)
+
+![**4. ábra.** A Képes Krónika egyik, filmmel és színházzal kapcsolatos írása. Az ilyen szövegeket nehezebb beolvasni, mivel a szkennelés minősége nem jó, a szöveg kontúrja nem válik el élesen a háttértől, illetve nyomdahiba is található az egyik mondatban (a „híres” szó végéről lemaradt az „s”). *(Forrás: [Arcanum – Képes Krónika, 1935](https://newspapers.arcanum.com/hu/view/KepesKronika_1935-3/?pg=20&layout=s) – elérve: 2026. 08. 06.)*](images/ocr/image2.jpg)
+
+![**5. ábra.** A Tolnai Világlapja fejléce. Az OCR-programok a képes ábrázolásokban megbúvó szövegeket (pl. hirdetések, fejlécek) nem tudják megfelelően értelmezni, mivel a szöveg nem válik el élesen a képtől. *(Forrás: [Arcanum – Tolnai Világlapja, 1942](https://newspapers.arcanum.com/hu/view/TolnaiVilaglapja_1942_01/?pg=282&layout=s) – elérve: 2026. 08. 06.)*](images/ocr/image4.jpg)
+
+**Mit tanulunk ebből?** Ha egy digitalizált sajtóadatbázisban nem találja meg azt,
+amiről tudja, hogy szerepel a lapban, a hiba jó eséllyel nem az Ön keresésében
+van, hanem a szövegrétegben. Ilyenkor: próbáljon rövidebb, ékezet nélküli
+töredéket keresni; használjon csonkolást; végül pedig **böngésszen**, ne
+keressen – lapozza végig az adott lapszámot.
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – OCR-hibák felderítése**
+
+a) Válasszon ki egy digitalizált magyar hírlapot egy szabadon választott évből
+   (pl. az Arcanum Digitális Tudománytár szabadon elérhető részéből vagy a
+   Hungaricanáról).
+
+b) Keressen rá egy olyan szóra, amelyről biztosan tudja, hogy szerepel a
+   kiválasztott oldalon (mert látja az oldalképen).
+
+c) Ha a keresés nem hozza a találatot, próbálja meg: rövidebb töredékkel;
+   ékezetek nélkül; csonkolással.
+
+d) Írja le, mi lehetett a hiba oka az oldalkép alapján (bélyegző? rossz
+   kontraszt? képbe ágyazott szöveg? töredezett betű?).
+
+e) Írja le, hogyan idézne szó szerint egy mondatot erről az oldalról: honnan
+   veszi a szöveget, és mit ellenőriz?
+
+*Elvárt formátum:* kb. 250 szavas szöveg, egy képernyőképpel az oldalképről.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Digitalizálási terv**
+
+Tegyük fel, hogy egy családi hagyatékot digitalizál: 40 gépelt levél, 12
+kézzel írt napló-oldal és 8 fénykép (pecséttel, aláírásokkal).
+
+Készítsen digitalizálási tervet: mindhárom anyagtípushoz adja meg a felbontást,
+a színbeállítást és a fájlformátumot, és **indokolja** a döntést egy-egy
+mondattal. Jelölje meg, mely anyagoknál számít gyenge OCR-eredményre, és mit tenne
+helyette.
+
+*Elvárt formátum:* háromsoros táblázat + indoklás.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi az OCR-technológia lényege?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Különböző típusú dokumentumokat – beszkennelt papírokat, PDF-fájlokat,
+digitális fényképeket – szerkeszthető és kereshető szöveges adatokká alakít
+át.</p>
+</details>
+
+**2. Milyen részekből áll az OCR folyamata?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Kép-előfeldolgozás; karakterek azonosítása; szöveggé alakítás.</p>
+</details>
+
+**3. Mi befolyásolja az OCR-folyamat eredményét? (Több válasz is lehetséges.)**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az OCR-program mögött működő algoritmus és annak beállításai; az eredeti
+dokumentum fizikai állapota, a rajta lévő hibák, sérülések, szennyeződések; a
+szkennelés minősége; a szöveg betűtípusa, szedése, tipográfiája; kézírás esetén
+az íráskép egyéni jellegzetességei.</p>
+</details>
+
+**4. Milyen fájlformátumban érdemes elmenteni egy történelmi dokumentumot, ha
+könnyen kereshető szövegként szeretnénk használni?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>OCR-szövegréteget tartalmazó PDF-ben (archiválási célra PDF/A-ban). A JPG és a
+PNG csak képet tárol, szövegréteget nem.</p>
+</details>
+
+**5. Mit tesz, ha szó szerint szeretne idézni egy digitalizált forrásból?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az idézetet nem a nyers OCR-szövegből veszi át, hanem az oldalképen
+ellenőrzi és onnan írja át. A hivatkozásban az eredeti forrás adatait adja meg,
+kiegészítve azzal, hogy a digitalizált példányt hol érte el.</p>
+</details>
+
+## Összefoglalás
+
+A digitalizáció korunk egyik legátfogóbb társadalmi és technológiai folyamata,
+amely jelentős kihívásokat és egyben lehetőségeket is teremt a történészek
+számára. A jövő történészeinek forrásai már jórészt *born-digital*, vagyis eleve
+digitálisan létrejött adatok és dokumentumok lesznek; a technológia emellett ma
+már lehetővé teszi, hogy a korábban jórészt papíralapon létrejött iratokat is
+digitalizáljuk, tartalmukat a számítógép számára is olvashatóvá, tömegesen
+feldolgozhatóvá tegyük. Ennek egyik eszköze az OCR-technológia.
+
+A fejezet legfontosabb gyakorlati tanulsága azonban a hibákról szól: az
+OCR-szöveg **nem azonos** a forrás szövegével. Ha ezt tudja, akkor a kereséseit is
+másképp tervezi, és az idézeteit is másképp ellenőrzi – ez a különbség a
+digitális eszközök naiv és kritikus használata között.
+
+## Kulcsfogalmak
+
+**born-digital forrás** – Olyan forrás, amely eleve digitális formában jött
+létre, és nem volt korábbi analóg verziója.
+
+**HTR (kézírásfelismerés)** – Kifejezetten kézírásos szövegek gépi
+felismerésére szolgáló technológia (pl. Transkribus).
+
+**kétrétegű PDF** – Olyan PDF-fájl, amely a dokumentum grafikai megjelenítése
+mellett egy szövegként azonosítható réteget is tartalmaz.
+
+**optikai karakterfelismerés (OCR)** – Technológia, amely a beszkennelt
+papírokat, PDF-fájlokat vagy digitális fényképeket szerkeszthető és kereshető
+szöveges adatokká alakítja át.
+
+**PDF/A** – Archiválási célra optimalizált PDF-formátum, amely a hosszú távú
+olvashatóságot biztosítja, és tartalmazhat OCR-szövegréteget.
+
+**felbontás (dpi)** – A digitalizált kép részletgazdagságának mértéke; szöveghez
+legalább 300 dpi, kézirathoz 600 dpi ajánlott.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Schantz, H. F.: *The History of OCR: Optical Character Recognition.*
+  Recognition Technologies Users Association, 1982.
+- Wang, Junmiao: A Study of The OCR Development History and Directions of
+  Development. *Highlights in Science, Engineering and Technology* 72. 409–415.
+  <https://www.researchgate.net/publication/377803605_A_Study_of_The_OCR_Development_History_and_Directions_of_Development>
+- Ring Orsolya: Történeti források kiadása a digitális világban – lehetőségek és
+  gyakorlat. *Magyar Tudomány* 186. (2025) 10. sz. 2039–2050.
+  <https://www.akjournals.com/view/journals/2065/186/10/article-p2039.xml>
+
+## Linkek és eszközök
+
+- Transkribus (kézírásfelismerés) – <https://www.transkribus.org/> – elérve: 2026. 08. 20.
+- Venice Time Machine – bemutató videó – <https://www.youtube.com/watch?v=7wJ8frgSn44> – elérve: 2026. 08. 06.
+- Hordozható szkenner és OCR (videó, Wikimedia Commons) – <https://commons.wikimedia.org/wiki/File:Portable_scanner_and_OCR_(video).webm> – elérve: 2026. 08. 06.
+- Arcanum Digitális Tudománytár – <https://adt.arcanum.com/hu/> – elérve: 2026. 08. 20.

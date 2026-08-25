@@ -1,0 +1,1361 @@
+# Mesterséges intelligencia a történeti kutatásban {#mi}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 60 perc |
+| **Előfeltétel** | [Adat a történettudományban](#adat), [Digitalizálás és OCR](#ocr) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A Canvas „Mesterséges intelligencia és kutatás” moduljának mindhárom oldala üres
+az exportban, ezért a fejezet törzse a szerkesztő másik online tankönyvéből
+származik:
+
+> Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+> Segédtudományai Tanszék, 2026. 2.6. alfejezet.
+> <https://ringorsolya.github.io/adat_tortenettudomany/>
+
+A tartalomjegyzék szerint a fejezet felelőse Selmeczi Péter és Ring Orsolya,
+azzal a megjegyzéssel, hogy „ez tipikusan olyan fejezet, amit többen érdemes”
+írni.
+
+A fejezet 2.3, 6.1 és 4.6 szakasza a szerkesztő saját, oktatóknak tartott
+előadásából készült:
+
+> Ring Orsolya: *Hatékony segédeszköz vagy a félreértelmezések forrása?
+> AI-eszközök lehetőségei és korlátai a kutatásban.* ELTE BTK Történelem
+> Segédtudományai Tanszék, 2026. 03. 11.
+
+**Kiegészítendő:** (1) egy végigvezetett esettanulmány konkrét magyar forráson;
+(2) a big data fogalmának bővebb kifejtése; (3) a szerzői jog és plágium
+kérdésköre, amely a Canvas-modul harmadik oldalának témája lett volna – az
+előadás érinti (a modellek szerzői jogi „inkonzisztenciáját”: amit szövegként
+megtagadnak, azt képről gyakran leírják), de ez a rész kidolgozásra vár.
+
+**A 4. szakaszról.** A szabályozási szakasz a szerkesztő által 2026. 08. 23-án
+átadott három hivatalos dokumentumból készült (rektori utasítás, dékáni utasítás,
+a Történeti Intézet szabályzata); minden állítása visszavezethető ezek valamelyik
+pontjára. Két dolgot azonban ellenőrizni kell a megjelenés előtt: (a) az átadott
+intézeti szabályzat hatálybalépési rovata kitöltetlen („E szabályzat …………
+napján lép hatályba”), ezért a szövegben szándékosan nincs dátum mellette;
+(b) a szabályozás évente felülvizsgálandó, tehát a fejezetet minden tanév elején
+össze kell vetni a kari honlapon közzétett hatályos változattal.
+:::
+
+## Miről szól ez a fejezet?
+
+A mesterséges intelligencia ma a kutatás minden szakaszába beszivárog: keresésbe,
+fordításba, összefoglalásba, szövegírásba. Ez a fejezet nem azt mondja meg, hogy
+használja-e – hanem azt, hogy **mire jó, mire nem, és milyen feltételekkel**
+felelős a használata egy történeti kutatásban.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. saját szavaival elmagyarázza, mit csinál valójában egy nagy nyelvi modell, és
+   miért félrevezető rá a „gondolkodik” szó;
+2. egy konkrét kutatási feladatról eldönti, hogy az MI-használat ajánlott,
+   feltételes vagy kerülendő kategóriába esik-e, és indokolja a döntést;
+3. felismeri a hallucinációt egy MI által generált bibliográfiai tételen, és
+   ellenőrzi azt a korábban tanult eszközökkel;
+4. alkalmazza az öt etikai alapelvet (transzparencia, validáció, felelősség,
+   torzítástudatosság, kontextus) a saját munkájára;
+5. ismeri az ELTE történelem szakos hallgatóira vonatkozó MI-szabályozást;
+6. besorolja a saját feladatát a tiltott, a feltételesen megengedett és a
+   dokumentálva megengedett használat közé;
+7. kitölti az MI-használati nyilatkozatot, és dokumentálja egy dolgozatban, hol
+   és hogyan használt MI-t;
+8. megnevezi a kutatás azon lépéseit, ahol az MI a leginkább és ahol a
+   legkevésbé megbízható;
+9. megkülönböztet legalább négy promptolási technikát, és tudja, miért kell a
+   promptot dokumentálni.
+:::
+
+## Bevezetés
+
+A [Digitális bölcsészet](#digitalis-bolcseszet) fejezetben azt írtuk: a digitális
+eszközök nem helyettesítik a történészi kritikai gondolkodást. Az
+[Adat a történettudományban](#adat) fejezetben pedig azt, hogy minden algoritmus
+értékeket hordoz. A mesterséges intelligencia ennek a két állításnak a legélesebb
+próbája – mert olyan eszközről van szó, amely *úgy tesz*, mintha gondolkodna.
+
+Ez a fejezet ezért nem eszközismertető. Nem azt sorolja fel, melyik alkalmazás mit
+tud – az úgyis változik hónapról hónapra. Azt mutatja meg, hogyan gondolkodjon
+róla.
+
+## 1. Mi az MI, és mi nem?
+
+A „mesterséges intelligencia” kifejezés félrevezető lehet. Pontosabb leírás:
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: nagy nyelvi modell (MI-alapú szöveggeneráló rendszer)**
+
+Statisztikai mintafelismerő rendszer, amely hatalmas szövegmennyiségen tanult, és
+valószínűségeket számol a következő szó, mondat vagy válasz előrejelzésére. Az
+outputja **mindig valószínűségi becslés**, nem tényleges tudás vagy megértés.
+:::
+
+| Az MI **nem** | Az MI |
+|---|---|
+| nem „gondolkodik” | mintázatokat keres |
+| nem „érti” a szöveget | valószínűségeket számol |
+| nem rendelkezik tudatossággal vagy értékeléssel | statisztikai kapcsolatokat azonosít |
+| nem képes valódi kreativitásra | a tréningadatok alapján „tanul” |
+
+A működése két lépésre bontható. **Tanulás:** milliónyi szöveg feldolgozása, a
+nyelvi minták felismerése. **Válaszadás:** annak kiszámítása, mi a legvalószínűbb
+következő szó. Ezért igaz, hogy az eredmény *mindig* valószínűségi becslés.
+
+Jó hasonlat rá a **szuper könyvtáros**: mindent látott, ami valaha megjelent, de
+nem érti a tartalmát. Tud mondani egy címet és egy összefoglalót – de nem tudja
+megmondani, igaz-e.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A genAI nem Google kereső és nem is Wikipédia.**
+
+Ez a három dolog háromféleképpen működik, és a különbséget érdemes fejben
+tartani:
+
+- a **kereső** dokumentumokat mutat, amelyek léteznek;
+- a **Wikipédia** hivatkozott, közösségileg ellenőrzött szócikket ad;
+- a **generatív MI** szöveget *állít elő*, amely lehet, hogy megfelel a
+  valóságnak, és lehet, hogy nem.
+
+Ugyanaz a modell egyetlen beszélgetésen belül is mondhat egymásnak ellentmondó
+dolgokat. Aki keresőként használja, rossz eszközt választott.
+:::
+
+Ez ugyanaz a logika, amit az [Adat a történettudományban](#adat) fejezet 3.3
+szakaszában a szövegelemző eszközökről mondtunk: matematikai modellek, amelyek
+statisztikai kapcsolatokat keresnek – nem értik a szöveget emberi értelemben.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Az MI nem végzi el a forráskritikát.**
+
+A kurzus ismétlő feladatsora is így teszi fel a kérdést, és a válasz *hamis*: „a
+mesterséges intelligencia képes önállóan történelmi kontextusokat értelmezni
+forráskritika nélkül”.
+
+Ahogy Drucker fogalmaz a digitális eszközökről általában: *„A technológia nem
+gondolkodik helyettünk. Eszközöket biztosít, de az interpretáció felelőssége a
+kutatóé marad.”*
+:::
+
+## 2. Mikor hasznos az MI a történésznek?
+
+![**1. ábra.** Mire jó és mire nem az MI a történeti kutatásban – és hogyan ellenőrizzen egy tőle kapott hivatkozást.](images/mi2/01-mire-jo-mire-nem.svg)
+
+### 2.1 Lehetséges használati területek
+
+- **Ötletgenerálás.** Kutatási kérdések finomítása, kulcsszavak javaslása. Ez jól
+  kiegészíti a [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas)
+  fejezet kérdésélesítő feladatát.
+- **Összefoglalás.** Hosszú szövegek gyors átolvasása – de mindig ellenőrizendő.
+- **Fordítás.** Idegen nyelvű források első áttekintése.
+- **OCR és transzkripció.** Nyomtatott vagy kézírásos dokumentumok gépi olvasása
+  (lásd a [Digitalizálás és OCR](#ocr) fejezetet).
+- **Kategorizálás.** Nagy mennyiségű adat előszűrése – de a validálás kötelező.
+- **Adattisztítás.** Duplikátumok, inkonzisztenciák keresése.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ez a lista arról szól, mire *alkalmas* az MI – nem arról, hogy Ön mit
+használhat.**
+
+A fenti felsorolás a technológia általános képességeit írja le. Hogy ebből egy
+BA-s történelemhallgató mit vehet igénybe egy beadandó dolgozathoz, azt nem ez
+dönti el, hanem a Történeti Intézet szabályzata, amelyet a
+[4. szakasz](#mi-szabalyozas) tárgyal. A kettő nem ugyanaz, és a különbség
+jelentős:
+
+| A 2.1 pontjai | Mi vonatkozik rá BA szinten? |
+|---|---|
+| Ötletgenerálás, kulcsszavak | A „kezdeti tájékozódás” esete: **előzetes írásbeli oktatói engedéllyel** (4.2. pont), és nem helyettesíti a szakirodalmi kutatást |
+| Összefoglalás | Szakirodalomra **tilos**, még ellenőrzéssel is (4.1. pont); elsődleges forrás összefoglalása szintén tilos |
+| Fordítás | **Oktatói engedéllyel** megengedett, szakmai ellenőrzéssel; a pontosságért Ön felel (4.2. pont) |
+| OCR és transzkripció | A szabályzat 4.1. pontja nem tiltja, de a **3.6. pont** miatt nem publikált levéltári forrás nem tölthető fel MI-rendszerbe |
+| Kategorizálás, adattisztítás | Saját kutatási adaton – a 4.1. pont tiltásai a szövegre és a szakirodalomra vonatkoznak, nem erre; a validálás így is kötelező |
+
+Röviden: ebből a hat pontból BA-n **egy sem használható szabadon**. Mielőtt
+bármelyikhez nyúlna, olvassa el a 4. szakaszt, és ha kétsége van, kérdezze meg
+az oktatóját – írásban.
+:::
+
+### 2.2 Problematikus vagy veszélyes használat
+
+- **Bibliográfia generálása.** Az MI **hallucinál**: kitalál nem létező cikkeket
+  és szerzőket, meggyőző formában.
+- **Tényszerű történeti adatok.** Téved évszámokban, személynevekben,
+  eseményekben.
+- **Forráskritika.** Nem érti a kontextust, nem ismeri fel a szarkazmust vagy az
+  iróniát.
+- **A végső szöveg megírása.** Az MI nem helyettesítheti a kutató saját
+  gondolatait.
+
+Ez a szakasz arról szól, hogy **mikor megbízhatatlan** az eredmény. A 4. szakasz
+egy másik kérdésre válaszol: **mit szabad** – és ott kiderül, hogy a fenti lista
+több eleme az ELTE történelem BA-n nem csak kockázatos, hanem kifejezetten
+tilos, akkor is, ha Ön mindent leellenőriz.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: hallucináció**
+
+Az a jelenség, amikor az MI valósnak látszó, de nem létező információt állít elő –
+például pontos formátumú, ám kitalált bibliográfiai tételt, hamis évszámot vagy
+nem létező levéltári jelzetet. Nem üzemzavar: a valószínűségi szövegelőrejelzés
+természetes következménye.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A hallucinált hivatkozás a legveszélyesebb hibatípus**
+
+Miért? Mert *pontosan úgy néz ki*, mint egy valódi hivatkozás: van szerzője,
+címe, folyóirata, évfolyama, oldalszáma. A formátum tökéletes – csak a tétel nem
+létezik.
+
+Szerencsére Ön már ismeri az ellenszert. Minden MI-től kapott hivatkozást
+ellenőrizzen le az [MTMT](#mtmt)-ben, a [REAL](#repozitoriumok)-ban vagy a
+[könyvtári katalógusban](#szakirodalomkereses). Ha egyikben sincs meg, akkor nagy
+valószínűséggel nem létezik. Ez két perc – egy hallucinált tétel egy szemináriumi
+dolgozatban viszont súlyos hiba.
+:::
+
+### 2.3 Végig a kutatás lépésein {#mi-kutatasi-lepesek}
+
+A „mire jó / mire nem” kérdésre pontosabb választ kapunk, ha végigmegyünk azokon
+a lépéseken, amelyeket a [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas)
+fejezet írt le. Minden lépésnél más az előny és más a korlát.
+
+| A kutatás lépése | Amiben segíthet | Ahol elromlik |
+|---|---|---|
+| **Kutatási kérdés, célkitűzés** | Egy téma gyors áttekintése, a főbb események feltérképezése, fogalmak javaslása | Pontos kérdés nélkül felszínes és általános marad; **nem tudja megkülönböztetni a valódi kutatási rést a már feltárt területektől** |
+| **Források és szakirodalom azonosítása** | Nagy szövegmennyiségben kulcsszavak, dátumok, nevek, akár kapcsolati hálók keresése | Nem ismeri fel a kontextust – a szarkazmust, az iróniát, a rejtett politikai utalást –, és nem érti a forrás keletkezési körülményeit |
+| **Historiográfiai áttekintés** | Egy témakör kutatástörténetének gyors áttekintése, időbeli trendek | Csak azt „látja”, ami digitalizálva van; erős az angol nyelvű túlsúly; a legfrissebb kutatásokat nem ismeri. **Kiindulópont, nem végpont.** |
+| **Digitalizálás, OCR, képfelismerés** | Nyomtatott és kézírásos szöveg olvasása; a képen látható öltözködés, építészet, tárgyak alapján datálási javaslat, képaláírás-ötlet | Nem ismeri a helyi viszonyokat, könnyen téved; propagandaképek elemzése felszínes vagy hiányos marad |
+| **Források kritikai értékelése** | Előszűrés: stilisztikai anomáliák, esetleg hamisítványgyanú jelzése | Itt pótolhatatlan a történész. Politikailag érzékeny korszakokban – például az 1950-es évek pereinek iratainál – **nem tudja elválasztani a propagandát a valóságtól**, sem az elhallgatást a valós adattól |
+| **Adatok rendszerezése, elemzése** | Nagy szövegmennyiség kategorizálása, idővonalak, hálózatelemzés | Csak azt látja, amit az adat tartalmaz: a **szándékos elhallgatásokat** és a forrásban rejlő elfogultságot nem tudja azonosítani |
+| **Interpretáció, kontextualizálás** | Párhuzamos források összevetése, mintázatok, alternatív narratívák felvetése | Hajlamos a **narratívák homogenizálására**: elsimítja a disszonáns hangokat és az egyéni tapasztalatot |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A hibák teljes listája – amire számítani kell**
+
+A hallucináció csak az egyik. A többi:
+
+- **tényadatok összekeverése** – két valós dolog összemosása;
+- **anakronizmus** – mai fogalom visszavetítése egy korábbi korszakra;
+- **ideológiai torzítás** – a tréningadatok politikai súlypontjainak átvétele;
+- **a kontextus félreértése**;
+- **nyelvi akadályok** – magyar anyagon gyengébb, mint angolon;
+- **a felületes narratíva megerősítése** – azt mondja vissza, ami a leggyakoribb,
+  nem azt, ami a legpontosabb.
+
+És a legnagyobb kockázat, amely nem a gépé, hanem a használóé: hogy **elvész a
+forráskritika és a kritikai gondolkodás gyakorlása**. Az MI kényelmes, gyors, és
+a válaszai látszólag logikusak és hihetőek. Éppen ez teszi veszélyessé.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**RAG-rendszerek: miért hallucinál kevesebbet némelyik eszköz?**
+
+A **RAG** (*Retrieval-Augmented Generation*, visszakeresés-alapú generálás) két
+lépésben dolgozik. Először **visszakeres**: a kérdésre egy megadott
+dokumentumgyűjteményben – például egy publikációs adatbázisban vagy egy
+kurzusanyagban – megkeresi a releváns részeket. Azután **generál**: a
+megtalált dokumentumokból fogalmazza meg a választ, nem a modell „emlékezetéből”.
+
+Ennek négy előnye van: **pontosság** (nem talál ki tényeket, mert konkrét
+forrásokból dolgozik), **naprakészség** (a legfrissebb betöltött anyaggal
+dolgozik), **ellenőrizhetőség** (hivatkozik a forrásokra) és
+**testreszabhatóság** (saját szövegkorpuszon is működhet).
+
+Ez ugyanaz a logika, amit a 6. szakasz vezérelve mond: *adjon szöveget, ne
+kérjen tényt*. A RAG lényegében beépíti ezt a szabályt az eszközbe.
+
+**De:** ha saját korpuszt tölt be, azzal adatot ad át. Hogy mi lesz a betöltött
+adattal, az a szolgáltató beállításain múlik – és a személyes adatokra a 4.4
+szakasz tilalma akkor is érvényes, ha az eszköz „csak” visszakeres.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Melyik eszközt mire?**
+
+Az eszközök gyorsan változnak, ezért itt nem konkrét termékajánlás következik,
+hanem egy szempont: **feladatfüggő, mit érdemes használni.** A fejezet szerzője
+saját tapasztalata alapján a következőket emeli ki – ezt a saját feladatán
+mindenkinek érdemes újratesztelnie:
+
+- **összefoglalásra** a hosszabb, folyó szöveget adó modellek váltak be;
+- **rövid, tényalapú válaszra** azok, amelyek mindig mellékelnek forrást is –
+  ezek ellenőrizhetőbbek, mert a hivatkozásra rá lehet kattintani;
+- **árnyalt, esszészerű kifejtésre** azok, amelyek hosszabb kontextussal
+  dolgoznak.
+
+A történész szempontjából az a fontos, hogy **melyik ad ellenőrizhető
+kimenetet**. Egy forrásmegjelöléssel érkező, rövid válasz kevesebbet mond, de
+többet ér, mint egy hivatkozás nélküli, magabiztos esszé.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Digitális egyenlőtlenségek**
+
+Érdemes tudni, hogy ez nem tisztán módszertani kérdés. A jobb modellek jellemzően
+előfizetéshez kötöttek, és nem mindenkinek van rá pénze; az egyetemi
+előfizetések köre változik. Ehhez jön a **nyelvi egyenlőtlenség**: ugyanaz a
+modell magyarul rendszerint gyengébben teljesít, mint angolul.
+
+Ebből két dolog következik. Egyrészt méltányossági kérdés, hogy a tehetősebb
+hallgatónak jobb eszköz áll-e rendelkezésére. Másrészt – és ez az Ön szempontjából
+a gyakorlati tanulság – a magyar történeti témában tapasztalt gyengébb teljesítmény
+nem az Ön hibája, hanem a technológia korlátja. Ne próbálja meg jobb kérdésekkel
+kikényszeríteni azt, amit a modell nem tud.
+:::
+
+## 3. Etikai alapelvek
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Öt alapelv az MI felelős használatához**
+
+**Transzparencia** – Mindig dokumentáljuk, mit használtunk MI-ra és hogyan.
+
+**Validáció** – Soha ne fogadjunk el MI-outputot ellenőrzés nélkül.
+
+**Felelősség** – A kutató felel az eredményért, nem az MI.
+
+**Torzítástudatosság** – Az MI tükrözi a tréningadatok torzításait: az
+angolszász, nyugati, mainstream perspektívák túlsúlyát.
+
+**Kontextus** – Az MI nem érti a történeti kontextust és a kulturális
+árnyalatokat.
+:::
+
+A **torzítástudatosság** magyar viszonylatban külön figyelmet érdemel. A modellek
+túlnyomórészt angol nyelvű korpuszokon tanultak; a magyar történelem eseményeiről,
+személyeiről és intézményeiről lényegesen kevesebb és gyakran gyengébb minőségű
+adatot láttak. Ebből következik, hogy magyar történeti témában **gyakoribb és
+magabiztosabb tévedéseket** produkálnak, mint például brit vagy amerikai
+kérdésekben.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Hogyan dokumentáljuk az MI-használatot?**
+
+A transzparencia elve akkor működik, ha konkrét. Egy dolgozat módszertani
+részében vagy lábjegyzetében érdemes megadni:
+
+- **melyik eszközt** használta (megnevezés, verzió, ha ismert);
+- **mikor** (a modellek változnak, a dátum a reprodukálhatóság része);
+- **mire pontosan** (fordítás? összefoglalás? kulcsszójavaslat?);
+- **hogyan ellenőrizte** az eredményt.
+
+Például: *„A 3. fejezet német nyelvű forrásrészleteinek első nyersfordításához
+MI-alapú fordítót használtam (2026. március); a fordításokat a szövegben
+felhasznált minden idézet esetében az eredeti alapján ellenőriztem és
+javítottam.”*
+:::
+
+## 4. Mit szabad? Az ELTE szabályozása {#mi-szabalyozas}
+
+Az MI-használat nem magánügy és nem ízlés kérdése. 2025 őszétől az ELTE-n
+**írott szabály** mondja meg, mit szabad egy beadandó dolgozatban – és a
+megsértése ugyanolyan megítélés alá esik, mint a plágium.
+
+A szabály három szinten épül egymásra, és mindig a **szűkebb** az irányadó.
+
+![**2. ábra.** Az MI-használat három szabályozási szintje az ELTE-n, és ami ebből egy történelem BA-s hallgatóra következik.](images/mi2/02-szabalyozas.svg)
+
+### 4.1 Az első szint: a rektori utasítás {#mi-rektori}
+
+A **4/2025. (X. 28.) rektori utasítás** az egész egyetemre érvényes keret. Fontos
+látni, hogy ez **nem tiltó**, hanem engedő szabály: az Egyetem „a legteljesebb
+mértékben támogatja az MI alapú megoldások és alkalmazások felelős és etikus
+használatát”, méghozzá a hallgatói munka minden szakaszában. Ugyanakkor
+kimondja, hogy az MI-eszközök „kiegészítő, támogató szerepben (pl. kutatási
+asszisztensként, tanulótársként)” alkalmazhatók, és „nem léphetnek az önálló
+hallgatói munka helyébe” (3.1–3.2. pont).
+
+Amit érdemes fejben tartani belőle:
+
+- **Az MI használata nem kötelező** (3.3. pont). Ön dönti el, él-e vele, és azt
+  is, melyik eszközzel. Ez fordítva is igaz: **senkit nem érhet hátrány azért,
+  mert szabályosan használt MI-t** (3.8. pont).
+- **Zárthelyi dolgozaton és vizsgán tilos** – ezek önálló munkavégzés
+  eredményei (6.2. pont).
+- **Tilos az MI-t szerzőként feltüntetni.** Az utasítás indoklása pontos: a
+  szerzőség „a szellemi alkotásért való felelősséget” is jelenti, amit egy
+  MI-rendszer nem tud viselni (4.1. pont).
+- **A hallgató felel** „a szövegben szereplő tévedésekért”, a következtetések
+  megalapozottságáért, valamint „a források és a hivatkozások
+  valóságtartalmáért” (3.12. pont). Vagyis a hallucinált hivatkozás nem az MI
+  hibája lesz, hanem az Öné.
+- Az utasítás **technológiasemleges** (2.4. pont): nem eszközöket sorol fel,
+  hanem használati módokat szabályoz. Attól, hogy egy alkalmazás új, vagy hogy
+  „csak” egy böngészőbe épült segéd, még ugyanúgy MI-eszköz.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Mit tekint az utasítás MI-eszköznek?**
+
+A 2.3. pont szerint MI-eszköz minden
+olyan megoldás, amely „képes tartalmat generálni, átalakítani, kivonatolni,
+fordítani, strukturálni, elemezni, osztályozni, értékelni vagy ezekhez
+segítséget nyújtani a tanulmányi és kutatási feladatok bármely fázisában,
+függetlenül a megoldás szolgáltatójától és hozzáférhetőségétől”.
+
+A **Történeti Intézet szabályzata** ehhez hozzáteszi, mi *nem* MI-eszköz:
+a hagyományos helyesírás-ellenőrző, a szótár alapú egyszerű fordítóprogram,
+valamint a statisztikai szoftverek és adatbázis-kezelők (2.1. pont). Tehát az
+Excel-táblázata vagy a szövegszerkesztő piros aláhúzása miatt nem kell
+nyilatkoznia.
+:::
+
+### 4.2 A második szint: a BTK dékáni utasítása {#mi-dekani}
+
+A **II/2025 (XII. 12.) dékáni utasítás** a Bölcsészettudományi Karra
+vonatkozik, és három dolgot tesz hozzá a rektori kerethez.
+
+**(1) Bevezeti a kötelező nyilatkozatot.** A dékáni utasítás 1. sz. melléklete a
+„Nyilatkozat mesterségesintelligencia-eszköz felhasználásáról”, amely a
+szakdolgozat és a diplomamunka **kötelező eleme**. Más beadandó munkánál akkor
+kell mellékelni, ha a tárgy tematikája előírja – ezért érdemes a tematikát az
+első héten elolvasni.
+
+**(2) Megmondja, mi nem lehet az MI bemenete.** A hallgató „nem alkalmazhat
+bemenetként olyan dokumentumokat és multimédiás tartalmakat, amelyeket szerzői
+jog véd”, sem érzékeny adatokat, sem nem megbízható MI-szolgáltatásból szerzett,
+szerzői jogvédett tartalmakat. Szerzői jogvédett tartalmat csak **megbízható
+MI-szolgáltatás** keretében – az utasítás példái: az egyetemi Teams, a Copilot –
+használhat bemenetként, és akkor is csak a tanulás és a kutatás segítésére, „a
+hallgatói mű szövegének megalkotására nem”.
+
+Ez a gyakorlatban komoly korlát. Egy PDF-ben letöltött, jogvédett tanulmány
+feltöltése egy nyilvános MI-alkalmazásba – hogy foglalja össze – a dékáni
+utasítás szerint nem megengedett bemenet.
+
+**(3) Kimondja a szóbeli védhetőség követelményét.** „A hallgató felelőssége […]
+arra is kiterjed, hogy benyújtott írásművét képes legyen szóban is megvédeni.”
+Ez a legjobb önteszt, amit egy dolgozatra el lehet végezni: ha valamit nem tud
+elmagyarázni a saját szavaival, az a rész nem az Öné.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Az értékelhetetlenség**
+
+A dékáni utasítás nem „pontlevonást” helyez kilátásba. Ha a bírálónak
+tudományetikai vétséget kell megállapítania – plágiumot, vagy az MI-eszköz
+dokumentálatlan, illetve tiltott használatát –, akkor a hallgató tudományos
+munkáját **értékelhetetlennek kell minősítenie**.
+:::
+
+#### Mi az a „megbízható MI-szolgáltatás"? {#mi-megbizhato}
+
+A dékáni utasítás egyetlen zárójeles példát ad rá: **„pl. egyetemi Teams,
+Copilot"**. Érdemes pontosan érteni, mit jelent ez – mert a hallgatók
+rendszerint túl sokat olvasnak ki belőle.
+
+A szabály nem egy *eszközt* engedélyez, hanem egy *környezetet*. A különbség nem
+az, hogy melyik modell okosabb, hanem hogy **hol landol a bemenet**: az egyetem
+szerződéses keretében, egyetemi fiókkal használt szolgáltatásban, vagy egy
+nyilvános felületen, ahová bárki bejelentkezhet.
+
+**Amit felold.** Egy jogvédett tanulmányt nem tölthet fel egy nyilvános
+MI-alkalmazásba, az egyetemi Teamsen belül viszont felhasználhatja – de az
+utasítás ott is hozzáteszi, hogy csak „a tanulási és kutatási folyamat
+segítésére", és „a hallgatói mű szövegének megalkotására nem".
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Amit a megbízható környezet NEM old fel**
+
+Ez a fejezet legkönnyebben félreérthető pontja. A gondolatmenet, amely tévút:
+*„ez az egyetemi Teams, tehát ide mindent bevihetek."*
+
+| Amit be akar vinni | Nyilvános MI | Egyetemi Teams / Copilot |
+|---|---|---|
+| Jogvédett tanulmány, könyvrészlet | tilos | **megengedett** – tanulás és kutatás segítésére |
+| Személyes adat | tilos | **továbbra is tilos** |
+| Nem publikált levéltári forrás, kéziratos dokumentum | tilos | **továbbra is tilos** |
+| Oral history interjú átirata | tilos | **továbbra is tilos** |
+| Publikálatlan kutatási eredmény | tilos | **továbbra is tilos** |
+
+A Történeti Intézet szabályzatának 3.6. pontja ugyanis **nem a szolgáltató
+szerint** tesz kivételt, hanem egyetlen módon: a témavezető vagy kutatásvezető
+kifejezett írásos engedélyével. A rektori utasítás 4.3. pontja pedig a személyes
+adatoknál az egyetemi adatvédelmi és adatkezelési szabályzatnak való
+megfelelést kívánja meg – nem azt, hogy melyik felületet használja.
+
+És ami szintén változatlan: a **4.3 szakasz BA-szintű tiltásai** (szövegírás,
+vázlat, forráselemzés, szakirodalom-összefoglalás, bibliográfia), valamint a
+**nyilatkozattételi kötelezettség**. Attól, hogy egyetemi eszközt használ, a
+használat nem lesz dokumentálatlan.
+:::
+
+Egy mondatban összefoglalva: **a megbízható környezet azt bővíti, amit be
+szabad vinni – nem azt, amit szabad vele csinálni.**
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Honnan tudja, hogy tényleg a védett környezetben van?**
+
+Onnan, hogy **melyik fiókkal van bejelentkezve**. Ugyanaz a Copilot-felület
+egyetemi fiókkal más jogi helyzetben van, mint magánfiókkal – ez utóbbi
+egyszerűen a nyilvános szolgáltatás. Belépés előtt nézze meg a fiók nevét, és ha
+bizonytalan, **kezelje nyilvánosnak**.
+
+Ez a különbségtétel az egyetlen ok, amiért ez az alszakasz egyáltalán a
+tankönyvben van. Az eszközök nevei és felületei félévente változnak; a
+kérdés – *hol landol a bemenet, és ki fér hozzá?* – nem.
+:::
+
+Ugyanez a logika érvényes az [Oral history](#oralhistory) fejezet gépi
+leiratozásra vonatkozó szakaszára is: egy interjúfelvétel személyes adatot
+tartalmaz, ezért a megbízható környezet önmagában azt sem teszi
+feltölthetővé.
+
+### 4.3 A harmadik szint: a Történeti Intézet szabályzata {#mi-tortintezet}
+
+Az **ELTE BTK Történeti Intézete** a történelem szakos képzésekre külön
+szabályzatot adott ki. Ez a fejezet szempontjából a legfontosabb dokumentum,
+mert saját bevallása szerint „a történettudomány sajátosságaira tekintettel
+**szigorúbb** rendelkezéseket tartalmaz” a felette álló két utasításnál.
+
+A szigor indoka egyetlen mondatban áll a szabályzat elején, és pontosan az,
+amiről ez az egész könyv szól:
+
+> „A történeti gondolkodás nem helyettesíthető: A forráskutatás, forráskritika,
+> értelmezés, érvelés és narratívaalkotás alapvető készségek, amelyek fejlesztése
+> nem kerülhető meg mesterséges intelligencia használatával.”
+
+A szabályzat négy alapelve: a történeti gondolkodás nem helyettesíthető –
+átláthatóság – **fokozatosság** (a BA és az MA szintre más szabályok
+vonatkoznak) – felelősség.
+
+A fokozatosság elve azt jelenti, hogy **alapképzésben szigorúbbak a szabályok**,
+mint mesterszakon. Ennek megvan a maga logikája: a BA az a szint, ahol ezeket a
+készségeket meg kell szerezni. Aki az elsajátításuk közben adja ki őket egy
+gépnek, az nem időt spórol, hanem a képzés lényegét hagyja ki.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ami BA és OT szinten kifejezetten TILOS**
+
+A szabályzat 4.1. pontja szerint:
+
+- **bármilyen MI-használat szövegírásra, vázlatkészítésre** – bekezdés, fejezet,
+  mondat, érvelési lánc, sőt a dolgozat struktúrájának generálása is;
+- **forráselemzés, forráskritika MI-készítése** – elsődleges források
+  elemzése, összefoglalása, hitelességük gépi értékelése, a történeti kontextus
+  MI általi rekonstruálása;
+- **történeti értelmezés, érvelés MI-formulázása** – magyarázatok, ok-okozati
+  elemzések, tézisek és ellenérvek generálása;
+- **szakirodalom összefoglalása, kritikai értékelése MI-vel**;
+- **bibliográfia generálása MI-vel – „még ellenőrzéssel sem”**.
+
+Ez az utolsó pont az, ami sokakat meglep. A 2.2 szakaszban azt írtuk: a
+hallucinált hivatkozást ellenőrzéssel ki lehet szűrni. Igaz – de BA szinten a
+szabályzat ennél tovább megy, és magát a generálást tiltja. A szakirodalom
+felkutatása ugyanis nem adminisztratív segédmunka: az a kutatás egyik érdemi
+része, és a 2. rész fejezeteinek épp ez a tárgya.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ami BA szinten oktatói engedéllyel megengedett**
+
+A 4.2. pont három ilyen esetet ismer. Mindhárom **előzetes, írásbeli** oktatói
+engedélyhez és teljes dokumentációhoz kötött:
+
+| Használat | A kötelező feltétel |
+|---|---|
+| Fogalmi tisztázás – egy történeti fogalom első magyarázata | Minimum **2-3 szakirodalmi forrás** keresztellenőrzése; az MI válasza a végleges szövegbe **nem kerülhet bele** |
+| Idegen nyelvű szöveg fordítása | Szakmai ellenőrzés; a pontosságért a hallgató felel |
+| Kezdeti tájékozódás egy témában | Nem helyettesíti a szakirodalmi kutatást |
+
+A „nem kerülhet bele a végleges szövegbe” megkötés a legfontosabb. Az MI ezekben
+az esetekben **belépő** lehet egy témába, nem pedig alapanyag a dolgozathoz.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ami BA szinten dokumentálva megengedett**
+
+A 4.3. pont szerint két dolog:
+
+**a) Nyelvtani és helyesírási ellenőrzés (proofreading).** Megengedett a
+helyesírási és nyelvtani hibák, az írásjelek javítása, sőt az egyszerű
+mondathibáké (például a félreérthető szórendé) is – **de csak akkor, ha a
+jelentés nem változik**. Nem megengedett viszont szavak cseréje, „különösen
+tekintettel a szakkifejezésekre”, ha azok új jelentést adnak, és nem megengedett
+tartalom hozzáadása vagy elvétele.
+
+**b) Technikai formázás.** Táblázatok, grafikonok formázása, hivatkozási stílusok
+formázása.
+
+Ilyenkor egyszerűsített dokumentáció elég: mire használta, milyen eszközzel, plus
+a mondat, hogy *„A tartalom NEM változott, csak nyelvtani és helyesírási hibákat
+javítottam.”*
+:::
+
+#### Gyakorló: tiltott, feltételes vagy megengedett? {#mi-gyakorlo}
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="miGyakorlo">
+<p class="gyakorlo-fejlec">Tíz eset, mindegyik <strong>alapképzésre</strong> (BA, OT) vonatkozik. Sorolja be őket a Történeti Intézet szabályzatának három kategóriájába.</p>
+<div class="gyakorlo-allapot"><span id="mgHaladas">1 / 10</span> · helyes: <span id="mgPont">0</span></div>
+<div class="gyakorlo-kartya">
+<div class="gyakorlo-cimke">MIT CSINÁL A HALLGATÓ?</div>
+<p class="gyakorlo-kerdes" id="mgEset"></p>
+</div>
+<div class="gyakorlo-gombok" id="mgGombok"></div>
+<div class="gyakorlo-valasz" id="mgValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="mgTovabb" hidden>Következő eset &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="mgUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var esetek=[
+{e:"Megíratja az MI-vel a szemináriumi dolgozata bevezetőjét, aztán átfogalmazza a saját szavaival.",h:"tiltott",m:"A 4.1. pont szerint BA-n <em>bármilyen</em> MI-használat tilos szövegírásra. Az utólagos átfogalmazás nem menti meg: a bekezdés szerkezete és gondolatmenete akkor is a gépé."},
+{e:"A kész dolgozatában kijavíttatja a vesszőhibákat és az elgépeléseket. A szöveg tartalma nem változik.",h:"megengedett",m:"Ez a 4.3. pont szerinti proofreading. Egyszerűsített dokumentáció elég: mire használta, milyen eszközzel, és a mondat, hogy a tartalom nem változott."},
+{e:"Bibliográfiát generáltat a témájához, majd minden tételt egyenként leellenőriz az MTMT-ben.",h:"tiltott",m:"Ez a leggyakoribb tévedés. A 4.1. pont BA-n a bibliográfia generálását „<strong>még ellenőrzéssel sem</strong>” engedi. A szakirodalom felkutatása nem segédmunka, hanem a kutatás érdemi része."},
+{e:"Egy német nyelvű forrásrészletet lefordíttat, majd a fordítást szakmailag ellenőrzi.",h:"feltételes",m:"A 4.2. pont ismeri ezt az esetet – de <strong>előzetes, írásbeli oktatói engedélyhez</strong> és teljes dokumentációhoz köti. A pontosságért Ön felel."},
+{e:"Az MI-vel foglaltatja össze a kurzus kötelező szakirodalmát, hogy gyorsabban haladjon.",h:"tiltott",m:"A 4.1. pont kifejezetten tiltja a szakirodalom MI-összefoglalását és kritikai értékelését. Ez az a készség, amelynek a megszerzéséért a BA van."},
+{e:"A dolgozat táblázatait és a hivatkozási stílust formáztatja meg az MI-vel.",h:"megengedett",m:"Technikai formázás, a 4.3. pont b) alpontja. Dokumentálni itt is kell, de a szöveg tartalmához nem nyúlt."},
+{e:"Egy történeti fogalom első magyarázatát kéri, két szakirodalmi forrással keresztellenőrzi, és a kapott választ nem teszi bele a dolgozatba.",h:"feltételes",m:"Pontosan a 4.2. pont fogalmi tisztázása – minden feltétellel együtt: 2–3 forrás keresztellenőrzése, és a válasz nem kerülhet a végleges szövegbe. De ehhez is kell az oktató előzetes írásbeli engedélye."},
+{e:"Vázlatot és fejezetcímeket generáltat, hogy legyen mire felfűzni a dolgozatot.",h:"tiltott",m:"A 4.1. pont a vázlat- és struktúrakészítést külön nevesíti. A dolgozat szerkezete maga is érvelés – az a történészi munka része, nem előkészület hozzá."},
+{e:"Feltölti egy még publikálatlan levéltári irat fotóját, hogy az MI kiolvassa belőle a kézírást.",h:"tiltott",m:"Itt nem is a 4.1. pont a döntő, hanem a <strong>3.6.</strong>: nem publikált levéltári forrás nem kerülhet MI-rendszerbe. Kivétel csak a témavezető kifejezett írásos engedélyével van – és ezt az egyetemi Teams sem oldja fel."},
+{e:"Egy vadonatúj témában kér általános tájékozódást, mielőtt könyvtárba menne.",h:"feltételes",m:"A 4.2. pont „kezdeti tájékozódás” esete: oktatói engedéllyel és dokumentációval lehetséges. A szabályzat hozzáteszi, hogy ez <em>nem helyettesíti</em> a szakirodalmi kutatást."}
+];
+var cimkek={tiltott:"Tiltott",feltételes:"Csak oktatói engedéllyel",megengedett:"Dokumentálva megengedett"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var esetE=el("mgEset"),gombokE=el("mgGombok"),valaszE=el("mgValasz");
+var tovabbE=el("mgTovabb"),ujraE=el("mgUjra"),haladasE=el("mgHaladas"),pontE=el("mgPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+esetE.textContent=e.e;
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.h);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.h]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A válasz: "+cimkek[e.h]+".</strong> "+e.m;
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". Két csapda van a sorban: a <em>bibliográfia ellenőrzéssel</em> és a <em>levéltári irat feltöltése</em>. Az elsőnél az ellenőrzés nem old fel tiltást, a másodiknál pedig nem a képzési szint dönt, hanem az adatvédelem. És bármelyik kategóriába esik: <strong>nyilatkozni mindig kell.</strong></p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Tiltott, feltételes vagy megengedett?**
+
+Sorolja be az alábbi tíz esetet – mindegyik **alapképzésre** vonatkozik.
+
+| Mit csinál a hallgató? | Besorolás |
+|---|---|
+| Megíratja a bevezetőt, aztán átfogalmazza | Tiltott |
+| Kijavíttatja a vesszőhibákat, a tartalom nem változik | Dokumentálva megengedett |
+| Bibliográfiát generáltat, majd minden tételt ellenőriz | Tiltott |
+| Német forrásrészletet fordíttat, majd szakmailag ellenőrzi | Csak oktatói engedéllyel |
+| Összefoglaltatja a kötelező szakirodalmat | Tiltott |
+| Megformáztatja a táblázatokat és a hivatkozási stílust | Dokumentálva megengedett |
+| Fogalmat tisztáztat, két forrással ellenőrzi, a választ nem teszi a szövegbe | Csak oktatói engedéllyel |
+| Vázlatot és fejezetcímeket generáltat | Tiltott |
+| Feltölti egy publikálatlan levéltári irat fotóját kézírás-kiolvasásra | Tiltott |
+| Általános tájékozódást kér egy új témában | Csak oktatói engedéllyel |
+
+Két csapda: a **bibliográfiánál** az ellenőrzés nem old fel tiltást, a
+**levéltári iratnál** pedig nem a képzési szint dönt, hanem a 3.6. pont
+adatvédelmi tilalma. És bármelyik kategóriába esik: **nyilatkozni mindig kell.**
+:::
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**És mesterszakon?**
+
+A szabályzat MA szinten **feltételesen** megengedi azt is, ami BA-n tiltott vagy
+engedélyhez kötött: a szakirodalmi keresések finomítását és kulcsszavak
+generálását (minden eredmény emberi validálásával), a digitalizált források
+kezdeti csoportosítását (témavezetői engedéllyel, módszertani leírással és a
+korlátok tárgyalásával), a fordítást és a technikai segítséget. A tiltás
+ugyanakkor MA-n is áll a történeti narratíva és érvelés generálására, a
+forráskritikára, a szakdolgozati fejezetek megírására, a historiográfiai vita
+szintetizálására és a validálatlan bibliográfiára.
+
+Cserébe MA-n **több a kötelező reflexió**: minden egyéb használati esetnél le
+kell írni az MI korlátait a konkrét feladatban, az észlelt problémákat és
+hallucinációkat, a validálás módját és a hozzáadott érték értékelését.
+
+Ha tehát Ön most BA-s, és később mesterszakra megy, a szabályok nem eltűnnek,
+hanem átalakulnak: a tiltásból dokumentált, kritikailag reflektált használat
+lesz. Ez is a fokozatosság elve.
+:::
+
+### 4.4 Adatvédelem: amit soha nem tehet be egy MI-be {#mi-adatvedelem}
+
+Ez a szakasz akkor is érvényes, ha egyébként minden más szabálynak megfelel – és
+ez a fejezet legkeményebb pontja. A Történeti Intézet szabályzatának 3.6. pontja
+szerint **szigorúan tilos** MI-rendszerbe bevinni:
+
+- **nem publikált levéltári források, kéziratos dokumentumok szövegét**;
+- **személyes adatokat** a GDPR értelmében;
+- **oral history interjúk átirataiban szereplő személyes adatokat**;
+- **még nem publikált kutatási eredményeket**.
+
+Kivétel csak a témavezető vagy a kutatásvezető **kifejezett írásos engedélye**
+esetén van. A szankció itt nem pontlevonás: az adatvédelmi előírások megsértése
+súlyos fegyelmi vétség.
+
+Ugyanezt a tilalmat a rektori utasítás 4.3. és 6.4. pontja is kimondja,
+hozzátéve az indokot: „a legnagyobb platformok az esetek többségében nem kezelik
+bizalmasan a megosztott információkat vagy a személyes adatokat”.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Miért éppen a történészhallgatót érinti ez ennyire?**
+
+Mert a mi forrásaink jellemzően pontosan ilyenek. Egy kutatótermi jegyzet egy
+még nem publikált iratról, egy anyakönyvi bejegyzés fotója, egy családtagról
+készült interjú átirata, egy 1950-es évekbeli személyzeti dosszié – ezek
+mindegyike beletartozik a tiltott bemenetek közé.
+
+„Csak lefordíttattam”, „csak összefoglaltattam”, „csak legépeltettem” – a
+szabályzat szempontjából ezek nem mentségek, mert a tilalom a **bevitelre**
+vonatkozik, nem arra, hogy mit kért a géptől.
+
+Arról, hogy pontosan mi minősül személyes és mi különleges adatnak, és mikor
+szűnik meg az élő személy adatainak védelme, az
+[Adatkezelés és adatvédelem](#adatvedelem) fejezet szól.
+:::
+
+### 4.5 A nyilatkozat {#mi-nyilatkozat}
+
+A dokumentálás nem utólagos formaság, hanem a szabályos használat **feltétele**:
+a rektori utasítás 5.2. pontja szerint „a támogatott használat csak
+dokumentálás mellett jogszerű”.
+
+A BTK nyilatkozata (dékáni utasítás 1. sz. melléklet) így épül fel:
+
+- a hallgató neve, szakja, az írásmű címe;
+- annak igazolása, hogy megismerte a plágium fogalmát, a HKR 74/A–C. §-át, a
+  rektori és a dékáni utasítást;
+- kijelentés, hogy az MI-eszközöket **kizárólag segédeszközként** használta a
+  kutatásához, és „MI által generált szövegrészeket nem vettem át”;
+- egy **táblázat**, amely négy dolgot kér: *milyen céllal? milyen módon? mely
+  MI-eszközt használtam? a dolgozat mely részében?* – ahol a szakos szabályozás
+  előírja, a második oszlopban a **promptolás pontos dokumentálása** is
+  megadandó;
+- annak tudomásulvétele, hogy az MI-tartalom átvétele, a dokumentációs
+  kötelezettség elmulasztása és a **valótlan tartalmú nyilatkozat** egyaránt a
+  plágiummal azonos megítélés alá esik.
+
+A Történeti Intézet ehhez saját, minden beadandó feladathoz kötelező
+nyilatkozatot ír elő (6.1. pont), amelynek van egy fontos rovata:
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Akkor is nyilatkozzon, ha nem használt MI-t.**
+
+Az intézeti nyilatkozat két kipipálható sora közül az egyik így szól: „NEM
+használtam mesterséges intelligencia alapú eszközt.” A nyilatkozat tehát nem a
+bűnösök vallomása, hanem minden dolgozat kísérőlapja. Ha nem használt MI-t, ezt
+kell megjelölnie – nem pedig a nyilatkozatot elhagynia.
+:::
+
+Ha viszont használt, a dokumentációnak négy dologra kell kitérnie: **milyen
+célra**, **milyen eszközzel**, **hogyan ellenőrizte** az eredményt (a validálás
+módja), és **milyen problémákat, korlátokat tapasztalt** – plusz az oktatói
+engedélyre, ha kellett hozzá.
+
+Vegye észre, hogy ez majdnem szó szerint ugyanaz a négy kérdés, amit a 3.
+szakasz *Mélyebben* doboza a transzparenciáról mondott. Nem véletlen: a
+szabályzat itt egy jó kutatási szokást emel kötelező formába.
+
+### 4.6 Ha valaki megsérti {#mi-jogkovetkezmenyek}
+
+A Történeti Intézet szabályzata három súlyossági fokot különböztet meg
+(8.1–8.3. pont):
+
+| Fokozat | Idetartozik |
+|---|---|
+| **Súlyos** – a plágiummal azonos megítélés | MI-szöveg sajátként való benyújtása; forráselemzés, értelmezés, érvelés MI-generálása dokumentáció nélkül; hamis bibliográfiai hivatkozás; hamis nyilatkozat; az adatvédelmi előírások súlyos megsértése |
+| **Közepes** | a dokumentációs kötelezettség elmulasztása; az MI-output nem megfelelő kritikai értékelése; oktatói engedély nélküli, de nem tiltott használat |
+| **Enyhe** | formailag hiányos dokumentáció; a nyilatkozat apróbb formai hibái |
+
+Egyetemi szinten a tiltott használat a HKR 74/A–74/B. § szerinti jogsértő
+magatartással esik egy megítélés alá, és a 74/C–74/D. § szerinti
+jogkövetkezményeket vonja maga után; súlyos esetben fegyelmi eljárást.
+
+
+## 5. Mit mondanak a közgyűjtemények?
+
+Nem csak az egyetem foglal állást. A forrásokat őrző intézmények is
+figyelmeztetnek – éppen arra a hibatípusra, amelyről a 2. szakasz szólt.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A Magyar Nemzeti Levéltár Kutatószolgálatának közleménye**
+
+2026. augusztus 19-én az MNL Kutatószolgálata közleményt adott ki, amelyben
+felhívja a kutatók figyelmét arra, hogy a mesterséges intelligencia „gyakran
+szolgáltat téves vagy valótlan információkat, ezért az általa adott válaszok
+**nem tekinthetőek önmagukban hiteles forrásnak**".
+
+A közlemény kéri a kutatókat, hogy elsődlegesen a **hivatalos levéltári
+nyilvántartásokat és segédleteket** használják – az
+[Elektronikus Levéltári Portált](#elp) és az
+[AdatbázisokOnline](#aol) felületét –, és hogy az MI-eszközöktől kapott
+információkat minden esetben vessék össze ezekkel.
+
+Ez a figyelmeztetés nagyon is konkrét jelenségre válaszol: a nyelvi modellek
+**valósnak látszó, de nem létező levéltári jelzeteket** állítanak elő. Egy jelzet
+formailag mindig helyesnek fog tűnni – ellenőrizni csak a nyilvántartásban lehet.
+
+*Forrás: MNL Kutatószolgálat, „Közlemény a mesterséges intelligencia
+használatáról a kutatás során", 2026. 08. 19.*
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Nézze meg a saját kurzusa szabályait is.** A 4. szakasz három szintje a
+minimum – a kurzus tematikája ennél szigorúbb (vagy egy MI-tárgyú kurzuson
+megengedőbb) lehet, és a rektori utasítás 3.6. pontja szerint ezt a
+tárgyleírásban közölni **kell**.
+
+Ha egy feladatnál nem világos, mi megengedett, kérdezze meg az oktatót, és a
+választ kérje írásban – a feltételes használatokhoz amúgy is **előzetes írásbeli
+engedély** kell. **A hallgatáson múló félreértés a hallgatót terheli.**
+:::
+
+## 6. Gyakorlati fogások, amelyek csökkentik a kockázatot
+
+Az MI-t nem az teszi használhatóvá, hogy okosabb kérdést tesz fel neki, hanem az,
+hogy **olyan feladatot ad neki, amelynek az eredményét ellenőrizni tudja**.
+
+| Kockázatos használat | Biztonságosabb változat |
+|---|---|
+| „Sorolj fel öt tanulmányt a filoxéráról." | „Ez a bekezdés a filoxéráról szól – javasolj **kulcsszavakat**, amelyekkel kereshetek rá a MATARKA-ban." |
+| „Mikor volt a filoxéravész Magyarországon?" | „Ebben a **beillesztett szövegben** mely évszámok szerepelnek a filoxérával kapcsolatban?" |
+| „Foglald össze a szakirodalmat." | „Foglald össze **ezt a tanulmányt**, amelyet beillesztettem." |
+| „Írd meg a bevezetőt." | „Itt a bevezetőm – **hol nem világos** az érvelés?" |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A vezérelv: adjon szöveget, ne kérjen tényt.** Ha a modell a saját „emlékezetéből"
+válaszol, hallucinálhat. Ha viszont Ön adja oda a szöveget, és abból kell
+dolgoznia – összefoglalnia, fordítania, kigyűjtenie –, akkor az eredmény
+**ellenőrizhető**: ott van mellette az eredeti.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A jobb oszlop nem engedély**
+
+A táblázat jobb oldala arra válaszol, hogyan lesz egy MI-válasz
+*ellenőrizhetőbb*. Nem arra, hogy mit **szabad**. A kettő nem ugyanaz, és a
+különbség itt látszik a legjobban:
+
+- a „*Foglald össze ezt a tanulmányt*” kockázatilag jó megoldás – de a
+  szakirodalom MI-összefoglalása BA szinten **tiltott** (4.3 szakasz), és a
+  jogvédett PDF feltöltése egy nyilvános szolgáltatásba a dékáni utasításba is
+  ütközik (4.2 szakasz);
+- a „*hol nem világos az érvelésem?*” a szövegen dolgozik, nem helyette –
+  de ha a válasz nyomán az MI-vel íratja át a bekezdést, az már szövegírás,
+  tehát tiltott;
+- a MATARKA-kulcsszavak kérése önmagában védhető, a **találati listát viszont**
+  a keresőfelületen kell előállítani, nem az MI-vel.
+
+Mindig előbb a 4. szakaszt nézze meg (szabad-e), és csak utána ezt (hogyan
+csináljam jól).
+:::
+
+### 6.1 Hogyan írjunk promptot? {#mi-prompt}
+
+Ez a szakasz nem azért van itt, hogy „jobb válaszokat” kapjon. Két gyakorlati
+oka van. Az egyik, hogy a **rosszul feltett kérdés a félrevezető válasz
+leggyakoribb forrása**. A másik, hogy a BTK nyilatkozata – ahol a szakos
+szabályozás előírja – **a promptolás pontos dokumentálását** kéri: ha nem tudja,
+mit írt be, nem tudja kitölteni a nyilatkozatot sem.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: prompt**
+
+Az a konkrét bemenet vagy lekérdezés, amelyet a modellnek adunk, hogy választ
+generáljon vagy feladatot végezzen el. A **prompt engineering** ennek az
+utasításnak a megszerkesztése: olyan formába öntése, amelyet a modell értelmezni
+és végrehajtani tud.
+:::
+
+Egy jó prompt három tulajdonsága: **világos – specifikus – strukturált.**
+
+A gyakorlatban hét, egyre erősebb technika létezik. Érdemes végigpróbálni őket
+ugyanazon a feladaton, mert a különbség szemmel látható:
+
+| Technika | Mit tesz hozzá |
+|---|---|
+| **Utasítás nélküli prompt** | Csak a téma. A leggyengébb: a modell találgat, mit szeretnénk |
+| **Direkt utasítás** | Megmondja, mit csináljon: *foglald össze*, *fordítsd le*, *sorold fel* |
+| **Kontextus megadása** | Elmondja, kinek és mihez készül. Egy BA-szemináriumra más kell, mint egy előadásra |
+| **Szerepkör (persona) definiálása** | Megadja, kinek a szemszögéből válaszoljon. Ez érezhetően megváltoztatja a szóhasználatot: szakkifejezéseket hoz be a körítés helyett |
+| **Formátum specifikálása** | Táblázat? Öt pont? Kétszáz szó? Enélkül a modell választ helyettünk |
+| **Lépésenkénti gondolkodás** | Kéri, hogy indokolja meg a lépéseit. Így legalább látható, hol téved |
+| **Példák megadása** | Megmutatja, milyen kimenetet várunk. A legerősebb – és a legritkábban használt |
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Ugyanaz a feladat, három megfogalmazásban**
+
+*Feladat:* „Magyarázza el Descartes állításának jelentését: »Gondolkodom, tehát
+vagyok.«”
+
+1. **Persona nélkül** – strukturált válasz, de sok benne a körítés: bevezetés,
+   háttér, összefoglalás.
+2. **Persona prompttal** – például: *„Ön egy 80 éves, tekintélyes
+   filozófiaprofesszor, aki egész életét Descartes tanulmányozásának szentelte.
+   Hangneme világos, türelmes.”* A válasz szűkszavúbb lesz, és **szakkifejezéseket
+   használ**.
+3. **„Gyermeki” prompttal** – *„…nem egyetemi hallgatókhoz beszélsz, hanem egy
+   kíváncsi ötéveshez…”* A válasz hasonlatokra és metaforákra vált.
+
+A tanulság nem az, hogy melyik a legjobb, hanem hogy **ugyanaz a kérdés
+háromféle szöveget hoz** – vagyis a kimenet legalább annyira az Ön
+megfogalmazásáról szól, mint a témáról. Ezért kell dokumentálni.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A jó prompt nem old fel tiltást.**
+
+Attól, hogy jól megfogalmazza a kérdést, a szövegíratás még szövegíratás marad,
+a bibliográfia-generálás pedig bibliográfia-generálás. A promptolás technikája
+azoknál a használatoknál számít, amelyek egyébként megengedettek – és ott a
+nyilatkozat része lesz.
+:::
+
+::: {.szerkesztoi}
+## Esettanulmány
+
+[Szerkesztői megjegyzés]{.cimke}
+A fogalmi sablon szerint ide rövid, reflexiós esettanulmány tartozik. Javasolt
+irány: egy konkrét, MI-vel generált magyar történeti bibliográfia tételenkénti
+ellenőrzése az MTMT-ben és a REAL-ban – annak bemutatásával, hány tétel bizonyult
+valósnak, hány részben hibásnak (létező szerző, nem létező cím), és hány teljesen
+kitaláltnak. Ehhez tényleges lekérdezés kell, ezért a kidolgozás a fejezet
+szerzőire vár.
+:::
+
+## Reflexiós feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Hallucinációvadászat**
+
+a) Kérjen egy MI-eszköztől öttételes bibliográfiát egy szűk magyar történeti
+   témában (például: „a magyarországi kolerajárványok társadalomtörténete”).
+
+b) Ellenőrizze mind az öt tételt az [MTMT](#mtmt)-ben, a REAL-ban és az
+   [ELTE könyvtári katalógusában](#szakirodalomkereses).
+
+c) Készítsen táblázatot: tétel – létezik-e – ha nem, mi volt hibás benne (szerző,
+   cím, folyóirat, évszám, oldalszám).
+
+d) Írjon egy bekezdést arról, mi tűnt fel: **miből lehetett volna gyanút fogni**
+   az ellenőrzés előtt?
+
+*Elvárt formátum:* öt soros táblázat + egy bekezdésnyi (kb. 150 szavas) reflexió.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Besorolás**
+
+Az alábbi hét feladat mindegyikéről döntse el, hogy az MI-használat **ajánlott**,
+**feltételes** (validálással) vagy **kerülendő** – és indokolja egy mondattal.
+
+1. Egy 1900-as német nyelvű újságcikk nyersfordítása.
+2. Egy szemináriumi dolgozat bevezetőjének megírása.
+3. Kétszáz levéltári tétel címének tematikus előszűrése.
+4. Egy kézírásos napló átírása.
+5. Annak eldöntése, hogy egy korabeli cikk ironikus-e.
+6. Egy adatbázis duplikátumainak felderítése.
+7. Egy konkrét levéltári jelzet megadása.
+
+*Elvárt formátum:* hétsoros táblázat (feladat – besorolás – indoklás).
+
+**Kiegészítés (a 4. szakasz elolvasása után):** vegyen fel egy nyolcadik
+oszlopot is – *mit mond erről a Történeti Intézet szabályzata BA szinten:
+tiltott, feltételesen megengedett vagy dokumentálva megengedett?* Hasonlítsa
+össze a két besorolást. Melyik feladatnál tér el a **kockázati** és a
+**szabályozási** ítélet, és miért?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – A nyilatkozat kitöltése**
+
+Vegye elő a legutóbbi szemináriumi dolgozatát (vagy egy most készülőt), és
+töltse ki hozzá a dékáni utasítás 1. sz. melléklete szerinti nyilatkozatot –
+a négyoszlopos táblázattal együtt: *milyen céllal? milyen módon? mely
+MI-eszközt? a dolgozat mely részében?*
+
+a) Ha nem használt MI-t, jelölje meg a „NEM használtam” sort – és írja le egy
+   mondatban, mit ellenőrzött végig, mielőtt ezt aláírta volna. (Használt-e
+   fordítót? Böngészőbe épített segédet? Összefoglaló funkciót?)
+
+b) Ha használt, töltse ki a táblázatot, majd nézze meg a 4.3 szakasz listáit:
+   a leírt használat melyik kategóriába esik? Ha a **tiltott** oszlopba, mit
+   kellett volna másképp csinálnia?
+
+c) Írjon le két mondatot arról, mit tanult a kitöltésből a saját munkamódjáról.
+
+*Elvárt formátum:* kitöltött nyilatkozatminta + kb. 100 szavas reflexió.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**4. feladat – Melyik szabály az erősebb?**
+
+Az alábbi négy helyzetben más-más szabályozási szint mond valamit. Döntse el,
+mit tehet, és nevezze meg, **melyik dokumentum melyik pontjára** hivatkozik.
+
+1. A kurzus tematikája engedi az MI-t a házi dolgozat vázlatához, a Történeti
+   Intézet szabályzata viszont tiltja a vázlatkészítést.
+2. Egy jogvédett angol tanulmányt szeretne feltölteni egy nyilvános
+   MI-alkalmazásba, hogy lefordítsa – az oktató a fordítást engedélyezte.
+3. Egy még nem publikált levéltári irat átiratát szeretné átolvastatni, hogy
+   megtalálja benne a dátumokat.
+4. Az MI kijavította a dolgozata vesszőhibáit, és Ön ezt nem tartotta
+   említésre méltónak a nyilatkozatban.
+
+*Elvárt formátum:* négy rövid bekezdés, mindegyikben legalább egy konkrét
+hivatkozás a szabályozásra.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**5. feladat – Találja meg a hibát**
+
+Válasszon egy magyar történeti témát, amelyről **Ön már tud valamit** – például
+egy tanult korszakot vagy egy forrást, amelyet szemináriumon feldolgoztak.
+
+a) Kérjen róla egy körülbelül háromszáz szavas összefoglalót egy MI-eszköztől.
+   Mentse el a **promptot is**, szó szerint.
+
+b) Olvassa végig, és jelöljön meg minden állítást, amely **téves, pontatlan,
+   anakronisztikus vagy indokolatlanul általánosító**.
+
+c) Minden jelölt helyhez írjon egy mondatot: mi a helyes, és **honnan tudja**
+   (konkrét forrás).
+
+d) Végül fogalmazza meg egy bekezdésben: mi volt az a hibatípus, amelyet a
+   legnehezebb volt észrevenni – és miért?
+
+*Elvárt formátum:* a prompt + a megjelölt szöveg + kb. 150 szavas reflexió.
+
+*Megjegyzés:* ez a feladat kifejezetten az MI kimenetének kritikai elemzéséről
+szól, ezért a 4.3 szakasz tiltásai nem érintik – a keletkező szöveg nem a
+dolgozat része, hanem a vizsgálat tárgya. A nyilatkozatban ezt is fel kell
+tüntetni.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**6. feladat – Ugyanaz a kérdés hétféleképpen**
+
+Válasszon egy fogalmat a könyv [Szószedetéből](#szoszedet), és kérdezzen rá
+egy MI-eszköztől a 6.1 szakasz technikái közül **négy különbözővel**: utasítás
+nélkül, direkt utasítással, kontextus megadásával és szerepkör definiálásával.
+
+a) Mentse el mind a négy promptot és mind a négy választ.
+
+b) Készítsen táblázatot: technika – a válasz hossza – szakkifejezéseket használ-e
+   – tartalmaz-e ellenőrizhető hivatkozást – van-e benne tárgyi hiba.
+
+c) Írja meg egy bekezdésben, melyik változat volt a **legkönnyebben
+   ellenőrizhető** – és hogy ez ugyanaz-e, mint amelyik a legjobban hangzott.
+
+*Elvárt formátum:* négysoros táblázat + kb. 120 szavas reflexió.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mit csinál valójában egy nagy nyelvi modell?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Statisztikai mintafelismerést: hatalmas szövegmennyiségen tanult, és
+valószínűségeket számol a következő szó vagy mondat előrejelzésére. Az outputja
+mindig valószínűségi becslés, nem tudás vagy megértés.</p>
+</details>
+
+**2. Igaz-e, hogy az MI képes önállóan történelmi kontextusokat értelmezni
+forráskritika nélkül?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem, ez hamis. Az MI nem érti a történeti kontextust, nem ismeri fel az
+iróniát vagy a szarkazmust, és nem végzi el a forráskritikát – ez a kutató
+feladata marad.</p>
+</details>
+
+**3. Mi a hallucináció, és hol a legveszélyesebb?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Valósnak látszó, de nem létező információ előállítása. A bibliográfiánál és a
+faktikus adatoknál (évszám, név, jelzet) a legveszélyesebb, mert a hibás tétel
+formailag tökéletesnek látszik.</p>
+</details>
+
+**4. Miért téved az MI gyakrabban magyar történeti kérdésekben?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a tréningadatokban az angolszász, nyugati, mainstream perspektívák vannak
+túlsúlyban; a magyar történelem eseményeiről és személyeiről kevesebb és gyakran
+gyengébb minőségű adatot látott.</p>
+</details>
+
+**5. Mit jelent a transzparencia elve a gyakorlatban?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, hogy a dolgozatban dokumentáljuk: melyik eszközt, mikor, pontosan mire
+használtuk, és hogyan ellenőriztük az eredményt.</p>
+</details>
+
+**6. Melyik három szabályozási szint vonatkozik egy ELTE-s történelem BA-s
+hallgatóra, és melyik az irányadó, ha eltérnek?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>(1) a 4/2025. (X. 28.) rektori utasítás az egész egyetemre, (2) a
+II/2025 (XII. 12.) dékáni utasítás a BTK-ra, (3) az ELTE BTK Történeti Intézet
+MI használati szabályzata a történelem szakos képzésekre. Mindig a szűkebb,
+szigorúbb szabály az irányadó – és a kurzus tematikája ennél is szigorúbb
+lehet.</p>
+</details>
+
+**7. Igaz-e, hogy BA szinten szabad bibliográfiát generáltatni MI-vel, ha utána
+minden tételt leellenőriz?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem. A Történeti Intézet szabályzatának 4.1. pontja BA és OT szinten a
+bibliográfia MI-generálását „még ellenőrzéssel sem” engedi. A szakirodalom
+felkutatása a kutatás érdemi része, nem segédmunka.</p>
+</details>
+
+**8. Mit tilos szigorúan bevinni egy MI-rendszerbe?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem publikált levéltári források és kéziratos dokumentumok szövegét,
+személyes adatokat, oral history interjúk átirataiban szereplő személyes
+adatokat, valamint még nem publikált kutatási eredményeket. Kivétel csak a
+témavezető vagy kutatásvezető kifejezett írásos engedélyével van. A tilalom a
+bevitelre vonatkozik – az sem mentség, ha „csak” fordítást vagy összefoglalást
+kért.</p>
+</details>
+
+**9. Kell-e nyilatkozni annak, aki egyáltalán nem használt MI-t?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Igen. A Történeti Intézet nyilatkozatának van egy „NEM használtam mesterséges
+intelligencia alapú eszközt” rovata; ezt kell megjelölni. A nyilatkozat minden
+beadandó feladat kísérőlapja.</p>
+</details>
+
+**10. Mit old fel a „megbízható MI-szolgáltatás" – például az egyetemi Teams –,
+és mit nem?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Egyetlen dolgot old fel: a <strong>szerzői jogvédett tartalom</strong>
+bemenetként való használatát, azt is csak a tanulás és a kutatás segítésére,
+nem a dolgozat szövegének megalkotására. Nem oldja fel a személyes adatok, a
+nem publikált levéltári források, az interjúátiratok és a publikálatlan
+eredmények bevitelének tilalmát, nem oldja fel a BA-szintű tiltásokat, és nem
+mentesít a nyilatkozattétel alól. Röviden: azt bővíti, <em>mit szabad
+bevinni</em> – nem azt, <em>mit szabad vele csinálni</em>.</p>
+</details>
+
+**11. Elég-e egy MI-detektor találata ahhoz, hogy egy dolgozatot elmarasztaljanak?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem. Az intézeti szabályzat szerint az MI-detektor szoftverek nem
+használhatók kizárólagos bizonyítékként – az értékelés alapja mindig szakmai,
+konkrét példákkal. Ráadásul hallgatói munkát szabadon elérhető online
+AI-detektorba feltölteni tilos, mert az sérti a hallgató szerzői jogát.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben tisztáztuk, mit csinál valójában egy MI-rendszer: statisztikai
+mintafelismerést és valószínűségi előrejelzést – nem gondolkodást és nem
+megértést. Ebből következik, hogy hol hasznos (ötletgenerálás, fordítás,
+összefoglalás, OCR, előszűrés, adattisztítás) és hol veszélyes (bibliográfia,
+faktikus adatok, forráskritika, a végső szöveg megírása). Öt etikai alapelvet
+fogalmaztunk meg, és láttuk, miért érdemes magyar történeti témában különösen
+óvatosnak lenni.
+
+Ezután áttértünk arról, hogy **mi kockázatos**, arra, hogy **mit szabad**. Az
+ELTE-n három egymásra épülő szabály él: a rektori utasítás, a BTK dékáni
+utasítása és a Történeti Intézet szabályzata – ez utóbbi szándékosan a
+legszigorúbb, mert BA szinten éppen azok a készségek épülnek, amelyeket az MI
+kivenne a hallgató kezéből. Ezért BA-n tiltott a szövegírás, a vázlatkészítés, a
+forráselemzés, a történeti értelmezés, a szakirodalom összefoglalása és a
+bibliográfia generálása; oktatói írásbeli engedéllyel lehetséges a fogalmi
+tisztázás, a fordítás és a kezdeti tájékozódás; dokumentálva megengedett a
+helyesírás-ellenőrzés és a technikai formázás. Minden esetben nyilatkozni kell –
+akkor is, ha nem használt MI-t. És soha nem kerülhet MI bemenetére nem publikált
+levéltári forrás, személyes adat, interjúátirat vagy publikálatlan eredmény.
+
+A fejezet legfontosabb mondata ugyanaz, mint a könyv egészéé: **a digitális
+eszközök nem helyettesítik a hagyományos történészi munkát – kiegészítik,
+kiterjesztik és új kérdéseket tesznek lehetővé. De minden digitális döntés
+interpretációs döntés, és minden algoritmus értékeket hordoz. A kritikus
+reflektivitás nem opcionális.**
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**A félév végi csoportmunka MI-feladata**
+
+A kurzus záró csoportos prezentációjának egyik pontja: „Próbálják ki, hogy
+tudják-e alkalmazni a mesterséges intelligenciát a kutatásukban bármely ponton
+(pl. keresés, szövegalkotás, prezentálás), és számoljanak be róla, hogy hasznosnak
+találták-e.”
+
+A beszámolóban térjenek ki arra is, hogy **mit ellenőriztek**, és **mit találtak
+hibásnak**.
+
+*Két megkötés a 4. szakasz alapján:* a kipróbálás nem terjedhet ki a dolgozat
+vagy a prezentáció szövegének megíratására, és nem vihetnek be az MI-be nem
+publikált forrást vagy személyes adatot. A beszámolóhoz nyilatkozat tartozik –
+lásd a 4.5 szakaszt.
+:::
+
+## Kulcsfogalmak
+
+**feltételesen megengedett használat** – Olyan MI-használat, amely csak
+meghatározott feltételek – BA szinten az oktató előzetes írásbeli engedélye,
+teljes dokumentáció és kritikai értékelés – mellett engedélyezett.
+
+**hallucináció** – Az a jelenség, amikor az MI valósnak látszó, de nem létező
+információt (például bibliográfiai tételt vagy levéltári jelzetet) állít elő.
+
+**megbízható MI-szolgáltatás** – Az egyetem szerződéses keretében, egyetemi
+fiókkal használt MI-környezet (a dékáni utasítás példája: az egyetemi Teams,
+Copilot). Csak a szerzői jogvédett tartalom bemenetként való használatát oldja
+fel; a személyes adatokra és a képzési szintű tiltásokra vonatkozó szabályokat
+nem érinti.
+
+**MI-használati nyilatkozat** – A beadott írásműhöz csatolt, aláírt
+dokumentum, amelyben a hallgató számot ad arról, használt-e MI-eszközt, és ha
+igen, milyen céllal, milyen módon, melyiket és a dolgozat mely részében. A
+szakdolgozat kötelező eleme; a valótlan tartalmú nyilatkozat a plágiummal azonos
+megítélés alá esik.
+
+**prompt** – Az MI-nek adott utasítás vagy kérdés, amely meghatározza a kívánt
+kimenetet. Ahol a szakos szabályozás előírja, a nyilatkozatban a promptolást is
+pontosan dokumentálni kell.
+
+**prompt engineering** – Az utasítás olyan megszerkesztése, amelyet a generatív
+modell értelmezni és végrehajtani tud; jellemzői: világos, specifikus,
+strukturált.
+
+**RAG (visszakeresés-alapú generálás)** – Olyan MI-megoldás, amely előbb egy
+megadott dokumentumgyűjteményben keres, és csak azután fogalmaz választ a
+megtalált szövegekből; ezért kevesebbet hallucinál és hivatkozni is tud a
+forrásaira.
+
+**nagy nyelvi modell** – Statisztikai mintafelismerő rendszer, amely nagy
+szövegmennyiségen tanult, és valószínűségeket számol a következő szó
+előrejelzésére.
+
+**transzparencia (MI-használatban)** – Annak dokumentálása, hogy a kutató melyik
+eszközt mire és hogyan használta, és miként ellenőrizte az eredményt.
+
+**tiltott használat** – A szabályzat által kifejezetten megtiltott MI-használat,
+amely a plágiummal azonos megítélés alá esik.
+
+**tréningadat-torzítás (bias)** – Az a jelenség, hogy az MI a tanítóadatok
+egyenetlenségeit (nyelvi, kulturális, perspektivikus túlsúlyokat) tükrözi és
+felerősíti.
+
+**validálás (validáció)** – Az MI által generált eredmény emberi ellenőrzése és
+hitelesítése független, megbízható forrásból; az MI-használat kötelező
+kísérőlépése.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- 4/2025. (X. 28.) rektori utasítás a mesterséges intelligencia oktatásban
+  történő használatáról az Eötvös Loránd Tudományegyetemen. Budapest, 2025.
+  október 28.
+- II/2025 (XII. 12.) sz. dékáni utasítás: Az ELTE Bölcsészettudományi Karának
+  hallgatói MI-használatra vonatkozó szabályozása. 1. sz. melléklet: Nyilatkozat
+  mesterségesintelligencia-eszköz felhasználásáról.
+- *Mesterséges intelligencia használati szabályzat.* ELTE BTK Történeti Intézet,
+  történelem szakos graduális képzések.
+- Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+  Segédtudományai Tanszék, 2026. 2.6. alfejezet.
+  <https://ringorsolya.github.io/adat_tortenettudomany/>
+- Ring Orsolya: *Hatékony segédeszköz vagy a félreértelmezések forrása?
+  AI-eszközök lehetőségei és korlátai a kutatásban.* Előadás, ELTE BTK
+  Történelem Segédtudományai Tanszék, 2026. 03. 11.
+
+## Linkek és eszközök
+
+- Mesterségesintelligencia-eszköz felhasználásának szabályozása a
+  Bölcsészettudományi Karon (a három dokumentum letölthető innen) –
+  <https://www.btk.elte.hu/MI-eszkoz-felhasznalasanak-szabalyozasa-a-BTK-n> –
+  elérve: 2026. 08. 23.
+- Szabályozta az ELTE a mesterséges intelligencia használatát az oktatásban
+  (egyetemi hír, 2025. 11. 20.) –
+  <https://www.elte.hu/szabalyozta-az-elte-a-mesterseges-intelligencia-hasznalatat-az-oktatasban>
+  – elérve: 2026. 08. 23.
+- Ring Orsolya: *Adat a történettudományban* (online tankönyv) – <https://ringorsolya.github.io/adat_tortenettudomany/> – elérve: 2026. 08. 20.
+- Transkribus (kézírásfelismerés) – <https://www.transkribus.org/> – elérve: 2026. 08. 20.

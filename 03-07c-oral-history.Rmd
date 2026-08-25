@@ -1,0 +1,994 @@
+# Oral history: az elbeszélt emlékezet mint forrás {#oralhistory}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [Filmhíradók Online](#filmhiradok) |
+| **Ajánlott utána** | [Adatkezelés és adatvédelem](#adatvedelem), [Mesterséges intelligencia](#mi) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A Canvas-exportban nem szerepel oral history modul; a fejezet teljes egészében a
+felsorolt felületek saját ismertetői és próbakeresések, valamint két hivatkozott
+magyar módszertani tanulmány alapján készült, **2026. augusztus 24-i állapot
+szerint**. Az egyes állítások forrását a
+[Mi honnan származik?](#forrasjegyzek) függelék tételesen felsorolja.
+
+**Kiegészítendő:** (1) a fejezet egy szakmai lektort igényel, aki oral historyval
+foglalkozik – különösen a 6. szakasz interjúmódszertani része; (2) az
+esettanulmány jelenleg egy elvégezhető gyakorlat vázlata, nem végigvezetett
+példa; (3) érdemes volna felvenni egy negyedik gyűjteményt is (például az
+1956-os Intézet Oral History Archívumát), ha a hozzáférési feltételei
+ellenőrizhetők.
+:::
+
+## Miről szól ez a fejezet?
+
+Eddig írott iratokkal, fényképekkel és filmekkel dolgoztunk. Ez a fejezet arról a
+forrástípusról szól, amely **nem volt meg addig, amíg a kutató létre nem hozta**:
+a történeti interjúról.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönböztesse egymástól az esemény idejét és a visszaemlékezés
+   keletkezésének idejét, és megmondja, miért mindkettő fontos;
+2. megtaláljon egy interjút a 20. Század Hangja Archívumban, és a metaadatlapról
+   leolvassa a hozzáférési szintjét;
+3. keressen a Szabad Európa Rádió 1956-os műsorainak szó szerinti leiratában, és
+   ellenőrizze a találatait;
+4. megmondja, miben más a Centropa szerkesztett életrajza, mint egy szó szerinti
+   interjúátirat, és hogyan kell rá hivatkozni;
+5. felsorolja azokat a dokumentumokat, amelyek egy szakszerűen archivált
+   interjúhoz tartoznak, és azokat a nyilatkozatokat, amelyek a felhasználását
+   szabályozzák;
+6. megtervezzen egy saját interjút a hozzájárulástól a leiratig – és eldöntse,
+   használhat-e hozzá gépi leiratozót.
+:::
+
+## Bevezetés
+
+A [Mi a forrás?](#mi-a-forras) fejezet azzal kezdte: forrás minden, amiből a
+múltra következtetni tudunk. Az oral history ennek a mondatnak a legkényesebb
+esete, mert itt a forrás **a kutató közreműködésével jön létre**: a kutató nem
+csupán megtalálja, hanem részben létre is hozza.[^oh1]
+
+[^oh1]: Vértesi Lázár: Oral history. A szemtanúként elbeszélt történelem lehetőségei. *Aetas*, 2004/1. 158–172., itt 165. („Nem csupán felfedezi a forrásokat, hanem részben teremti is azokat.")
+
+Ez elsőre gyanúsnak hangzik. Pedig nem az: ugyanez igaz egy régészeti ásatásra
+vagy egy kérdőíves felvételre is. A különbség annyi, hogy az interjúnál a
+létrehozás nyoma ott marad a forrásban – a kérdésekben, a hallgatásokban, abban,
+hogy ki ült szemben az elbeszélővel. Éppen ezért az oral history-forrás a
+forráskritika szempontjából nem szegényebb, hanem **gazdagabb** a többinél:
+egyszerre őrzi azt, amiről beszélnek, és azt, ahogyan a beszéd pillanatában
+látták.
+
+## 1. Mi az oral history – és mikor forrás? {#oh-fogalom}
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: oral history**
+
+Kutatási módszer és forrástípus egyszerre: a kutató szándékosan, kutatási céllal
+készít és rögzít visszaemlékező interjút olyan személlyel, aki egy múltbeli
+eseménynek, folyamatnak vagy élethelyzetnek részese vagy tanúja volt – majd a
+felvételt és a hozzá tartozó dokumentációt megőrizhető, kutatható formában
+archiválja.
+:::
+
+Két dolog van ebben a meghatározásban, ami könnyen elsikkad.
+
+Az egyik: **kutatási céllal**. Egy családi videó a nagymama nyolcvanadik
+születésnapjáról nem oral history-interjú, még ha sok mindent el is mesél benne.
+Attól lesz azzá, hogy kérdés vezérli, és hogy a felvétel mellé odakerül, ki
+kérdezte, mikor, miért és milyen körülmények között.
+
+A másik: **archiválja**. Az interjú, amely a kutató merevlemezén marad, a
+tudomány számára nem létezik: nem ellenőrizhető, nem hivatkozható, és a kutató
+halálával elvész. A magyar oral history-gyűjtemények éppen ezért nem az interjúk
+raktárai, hanem intézmények, amelyek a megőrzés *feltételeit* is kezelik.
+
+### 1.1 Amit az interjú tud, és amit nem {#oh-mit-tud}
+
+| Amire az interjú a legjobb forrás | Amire önmagában nem elég |
+|---|---|
+| Mindennapok, munkahelyi és családi élet, amiről nem keletkezett irat | Pontos dátumok, számadatok, jogszabályi részletek |
+| Az, hogy a résztvevők **hogyan élték meg** és hogyan magyarázták az eseményeket | Az események menetének rekonstruálása |
+| Azoknak a csoportoknak a története, amelyek nem hagytak hátra írott forrást | Egy döntés hivatalos indoklása |
+| Az emlékezet alakulása: mit gondolt erről a beszélő az interjú idején | Egy állítás igazságtartalmának eldöntése |
+
+Az oral history-források és a többi forrás **kölcsönösen ellenőrzik
+egymást**[^oh3] – a szóbeli forrás nem helyettesíti az iratot, és az irat sem a
+szóbelit.
+
+[^oh3]: Vértesi 2004: 165.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A leggyakoribb kezdő hiba**
+
+Az interjút úgy olvasni, mint egy jegyzőkönyvet: kiemelni belőle az évszámokat és
+a neveket, mint valami adatbázisból.
+
+Egy 2005-ben felvett interjú a második világháborúról nem 1944-es forrás. **Két
+időpontja van**: az elbeszélt eseményé és az elbeszélésé.[^oh2] Aki csak az
+évszámokat írja ki, épp azt dobja el, amiért az interjú készült.
+:::
+
+[^oh2]: Gyáni Gábort idézi Horváth Sándor: Muszáj interjúzni? Az oral history mint nyilvános és/vagy szakszerű történelem. *Forrás*, 2011/7–8. 21–38., itt 22.: az emlékezéssel „nem a múlt szintén narratív módon feldolgozott tapasztalatát, hanem a jelen horizontjából feltáruló múltat beszéljük el".
+
+::: {.box .pelda}
+[Példa]{.cimke}
+Egy 1970-es években készült gyári munkásinterjúból nem fogja megtudni, mekkora
+volt pontosan a bérfeszültség a Salgótarjáni Síküveggyárban – arra ott a
+vállalati irat. Azt viszont csak innen tudja meg, hogy a munkások mit gondoltak
+róla, milyen szavakkal beszéltek egymás pozíciójáról, és mit tartottak
+igazságosnak. A két forrás ugyanarról szól, de nem ugyanazt mondja – és épp ez a
+használható bennük.
+:::
+
+### 1.2 Az interjú mint közös termék {#oh-kozos}
+
+Az oral history gyakorlatában a „hogyan kérdezzünk” kérdését fokozatosan
+felváltotta a **„hogyan hallgassunk”** kérdése – és ezzel párhuzamosan az
+interjúalanyból *interjúpartner* lett.[^oh4]
+
+[^oh4]: Horváth 2011: 36.
+
+Ez nem udvariassági fordulat: azt jelenti, hogy az elbeszélés nem egyszerű
+adatszolgáltatás, hanem közös jelentésalkotás.
+
+Ebből két gyakorlati következmény adódik a dolgozatához:
+
+1. **Az interjú készítőjének neve forráskritikai adat.** Nem mindegy, hogy egy
+   holokauszt-túlélővel egy kortárs történész, egy családtag vagy egy külföldi
+   kutató beszélgetett-e.
+2. **A kérdéseket is idézni kell**, legalábbis akkor, amikor egy válaszra
+   hivatkozik. Kérdés nélkül a válasz mást jelent.
+
+## 2. A 20. Század Hangja Archívum {#oh-voices}
+
+A legnagyobb magyar kvalitatív kutatási archívum. A Magyar Tudományos Akadémia
+Szociológiai Kutatóintézetében hívták életre **2009 tavaszán**, 2019 óta a
+Társadalomtudományi Kutatóközpont Kutatási Dokumentációs Központjának részeként
+működik. Célja saját megfogalmazása szerint, hogy feltérképezze és kutathatóvá
+tegye a társadalomkutatók birtokában lévő hangzó és képi anyagokat, valamint a
+kutatások során keletkezett írott dokumentumokat.
+
+Két honlapja van, és ezt érdemes rögtön az elején tisztázni, mert sokan itt
+akadnak el:
+
+| Cím | Mire való |
+|---|---|
+| `20szazadhangja.tk.hu` | A bemutatkozó oldal: itt olvasható **minden gyűjtemény részletes ismertetője**, és innen tölthetők le a nyilatkozatok. |
+| `voices.tk.mta.hu` | Maga az adattár: itt lehet **böngészni a tételeket** és megnézni a metaadatlapjukat. |
+
+### 2.1 Mit őriz? {#oh-voices-mit}
+
+Nem interjúkat őriz, hanem **kutatásokat**. Ez a legfontosabb különbség a többi
+gyűjteményhez képest. Egy gyűjtemény jellemzően egy társadalomkutató életművének
+nyersanyaga: interjúk és átirataik, kérdőívek, adatlapok, terepjegyzetek,
+fényképek, kutatási jelentések és a belőlük született tanulmányok.
+
+Néhány példa a gyűjtemények közül, hogy lássa a nagyságrendeket és a
+tematikai szélességet:
+
+- **Kemény István gyűjteménye** – az 1971-es reprezentatív cigányvizsgálat
+  anyaga, 283 dokumentum.
+- **Munkáséletmód kutatás** – budapesti gyárak dolgozóinak életmódvizsgálata az
+  1970-es évek közepéről, 630 dokumentum, mintegy 1200 emberről.
+- **Kamarás István gyűjteménye** – papi élet, bázisközösségek, megtérés,
+  irodalomrecepció 1976 és 1990 között; 1101 digitalizált dokumentum, köztük
+  nagyjából 550 interjúátirat.
+- **Munkaszolgálat 1939–1945** – a nemzetközi *Dokumentation Zwangsarbeit*
+  kutatás magyar része: 19 magyar nyelvű, egyenként 2–4 órás élettörténeti
+  interjú.
+- **Roma Polgárjogi Esték** – roma aktivisták, művészek, politikusok
+  élettörténetei 2012–2013-ból, 288 dokumentum.
+- **Szuhay Péter gyűjteménye** – a roma holokauszt kutatása 12 településen,
+  2005-ből, 376 dokumentum.
+
+A lista 2026 augusztusában közel negyven gyűjteményt sorol fel. A teljes,
+folyamatosan bővülő felsorolás a *Kutatható gyűjtemények* oldalon olvasható.
+
+### 2.2 Hogyan böngésszen? {#oh-voices-bongeszes}
+
+Az adattár minden gyűjteményen belül hatféle böngészési szempontot kínál:
+
+- beküldés dátuma szerint,
+- **szerzők** szerint,
+- címek szerint,
+- tárgyszavak szerint,
+- **kutatásvezetők** szerint,
+- **kutatási módszerek** szerint,
+- dokumentumtípus szerint.
+
+Az utolsó három szokatlan, és a leghasznosabb. Ha például azt szeretné látni,
+mely kutatások dolgoztak félig strukturált interjúval, azt itt módszer szerint
+kiválaszthatja – az írott források világában erre nincs megfelelő.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A „szerző” itt nem az interjúalany**
+
+Az adattár Dublin Core-alapú metaadatokat használ (lásd a
+[Mi az adatbázis?](#mi-az-adatbazis) fejezetet). Ebben a `dc.contributor.author`
+mező **az interjú készítőjét** jelöli, nem azt, aki beszél.
+
+Ez logikus – a szerzői jogi értelemben vett szerző valóban a kérdező –, de
+könnyű félreolvasni. Aki a szerzőnévre hivatkozik abban a hitben, hogy az
+interjúalanyt idézi, rossz nevet ír a lábjegyzetbe.
+:::
+
+### 2.3 Mit lát egy tételen? {#oh-voices-rekord}
+
+Minden tételnek van egy egyszerű és egy teljes metaadatlapja. A teljes lap
+mutatja meg igazán, mit tud az archívum.
+
+![**1. ábra.** Egy interjútétel teljes metaadatlapja a 20. Század Hangja Archívumban.](images/oralhistory/01-voices-rekord.jpg)
+
+Négy dolgot érdemes megjegyezni róla.
+
+**(1) A hozzáférési szint önálló metaadatmező.** A `dc.rights` mezőben ott áll,
+hogy az adott tétel „korlátozás nélkül hozzáférhető” – vagy éppen nem az. Ne a
+gyűjtemény egészéről feltételezze a hozzáférhetőséget: a Munkaszolgálat-gyűjtemény
+ismertetője például kifejezetten kimondja, hogy „az interjúkhoz különböző
+hozzáférési jogosultságok tartoznak”.
+
+**(2) Egy tétel = egy interjú összes dokumentuma.** A példában szereplő
+tételhez hozzájárulási nyilatkozat, ötoldalas adatlap, háromoldalas protokoll és
+biográfia, két interjúátirat (az eredeti és a fordítás), négy videórészlet és
+öt hangfájl tartozik. Erről szól az 5. ábra: egyetlen interjúból ennyi minden
+keletkezik.
+
+**(3) A tétel címe sorszám, a név külön mezőben van.** A `voices.interviewee.public`
+mező neve maga fogalmazza meg a szabályt: ide csak a **nyilvánosan megnevezhető**
+interjúalany kerül. Ahol nincs ilyen hozzájárulás, ott a tétel névtelen marad.
+
+**(4) A kutatás neve is ott van.** A `voices.title.research` mezőből derül ki,
+melyik projekt keretében készült az interjú, a `voices.pi` mezőből pedig, ki
+vezette azt. Enélkül az interjú kontextus nélküli szöveg volna.
+
+### 2.4 Hogyan jut hozzá az anyaghoz? {#oh-voices-hozzaferes}
+
+A metaadatokat bárki megnézheti. A fájlok megnyitásához **felhasználói
+nyilatkozat** kell: az archívum honlapjáról letölthető, ki kell tölteni, aláírni,
+és e-mailben vagy postán beküldeni. A nyilatkozat egyben adatkezelési szabályzat
+is.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ezt időben intézze el.**
+
+A nyilatkozat elküldése és a hozzáférés megnyitása nem azonnali. Ha egy
+szemináriumi dolgozathoz oral history-forrást tervez használni, a nyilatkozatot a
+félév elején küldje el, ne a leadás előtti héten.
+
+Addig sem áll a munka: a gyűjteményismertetők és a metaadatlapok szabadon
+olvashatók, és ezekből már meg lehet tervezni, pontosan mely tételekre lesz
+szüksége.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért van egyáltalán szükség nyilatkozatra?**
+
+Mert az archívumban őrzött anyagok jelentős része **élő vagy nemrég élt emberek
+személyes adata**, és a felhasználás feltételeit nem az archívum találta ki,
+hanem az interjúalany szabta meg – a saját hozzájárulási nyilatkozatában (lásd
+a 6.2 szakaszt). A felhasználói nyilatkozattal Ön ennek a láncnak az utolsó
+szemévé válik.
+
+
+Ennek a rendszernek van egy tudományos hozadéka is: lehetővé teszi a
+**másodelemzést**, vagyis azt, hogy egy 1971-ben más kérdéssel felvett anyagot
+ma valaki egészen más kérdéssel olvasson újra. Több gyűjtemény ismertetője
+kifejezetten erre buzdít.
+:::
+
+## 3. Az OSZK Történeti Interjúk Tára és a Magyar Október {#oh-oszk}
+
+Az Országos Széchényi Könyvtár audiovizuális gyűjteményének központi egysége a
+**Történeti Interjúk Tára**, amely 1985-ös megalakulása óta gyűjt és készít
+filmes, majd videós életútinterjúkat.
+
+Az előtörténete önmagában is tanulságos. A dokumentumfilmesek egy része – a
+*Századunk*-csoport munkatársai, elsősorban Bokor Péter filmrendező – már a
+kezdetektől felismerte, hogy a teljes felvétel értékesebb, mint a belőle
+összevágott műsor: a napi adásba csak másolat került, az eredeti anyagot
+megőrizték. A tár lényegében ebből a hagyatékból nőtt ki.
+
+Ma **mintegy 1500 interjú** van a gyűjteményben, az egyórástól a negyvenórás,
+sok alkalommal felvett élettörténetig, sokféle hordozón: filmen, UMATIC-on,
+Beta SP-n, VHS-en, DVCam-en, DVD-n és elektronikus formában. A tár a felvételek
+szövegét folyamatosan legépeli, a régi, papírra gépelt átiratokat pedig
+számítógépre viszi.
+
+### 3.1 A hármas engedély {#oh-oszk-engedely}
+
+Ez a fejezet legszigorúbb hozzáférési modellje, és érdemes pontosan megjegyezni.
+Az interjúk **hármas engedéllyel** kutathatók:
+
+1. az **interjúalany**,
+2. az **interjú készítője**,
+3. és az **interjútár vezetője** engedélyével.
+
+Ezen felül kutatói nyilatkozatot kell kitölteni, a kutatás pedig **helyben**, a
+Történeti Fénykép- és Interjútár olvasótermében történik.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ezt egy féléves szemináriumi dolgozat időkeretébe nehéz beilleszteni.**
+
+Ha a témájához feltétlenül ebből a tárból kellene interjú, azzal **hónapokkal
+korábban** kell elkezdeni foglalkozni, és a témavezetőjével együtt.
+:::
+
+2020 végén indult egy program, amely a tár anyagából válogatva, kontextusba
+helyezve, a szerzői jogi törvénnyel összhangban hozna létre digitális
+tartalomszolgáltatást.
+
+### 3.2 Ami viszont szabadon kutatható: a Szabad Európa Rádió 1956-os adásai {#oh-szer}
+
+Az OSZK Jelenkortörténeti Gyűjteményének része a **Szabad Európa Rádió
+Archívuma**. 1997 óta a könyvtár – megállapodás alapján – „örökös és át nem
+ruházható joggal” bír a magyar szerkesztőség archív gyűjteménye felett.
+
+A gyűjtemény legizgalmasabb részének útja regényes. A forradalom után Adenauer
+német kancellár bekérette a Szabad Európa Rádióban elhangzott adásanyagokat,
+hogy megvizsgálják, elhangzott-e fegyveres ellenállásra való egyértelmű
+felszólítás. A hangfelvételek ezután a koblenzi Bundesarchivba kerültek, onnan
+pedig 2001 őszén **311 darab 90 perces hangszalag** érkezett a magyar nemzeti
+könyvtárba: az 1956. október 22. és november 13. között elhangzott SZER-adások.
+A tár munkatársai ezeket digitalizálták, és **elkészítették a szöveges
+leiratot**.
+
+Az eredmény a **magyaroktober.hu** oldalon szabadon kutatható; a rádiós rész
+külön címen, a `szer.oszk.hu` felületen érhető el.
+
+Ez a fejezet egyetlen olyan anyaga, amelyet **most, azonnal, regisztráció nélkül,
+otthonról** használni tud – és amelyben szó szerinti szövegre lehet keresni.
+
+![**2. ábra.** Keresés a Szabad Európa Rádió 1956-os műsorainak szó szerinti leiratában.](images/oralhistory/02-szer-kereses.jpg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A találatszám még nem válasz**
+
+2026. augusztus 24-én a `Corvin köz` keresés hat találatot adott. Ebből három
+1956. október 20-ról és 22-ről származik – vagyis **a Corvin köznél vívott harcok
+előttről**. Ha valaki csak a találatszámot nézi, könnyen arra jut, hogy a Szabad
+Európa már október 20-án beszélt a Corvin közről.
+
+Nem beszélt. Az október 20-i adás – az *Ifjúság hangja* című műsor – leiratában a
+„Corvin” szó egyetlen helyen fordul elő: egy filmajánlóban, a **Corvin mozi**
+neveként.
+
+A tanulság általános, és minden szabadszavas keresőre igaz: **a kereső nem
+feltétlenül kezeli kifejezésként a beírt szavakat.** Mielőtt egy találatra
+hivatkozik, nyissa meg a leiratot, és nézze meg, hol és milyen értelemben
+szerepel benne a keresett szó. Ugyanez a probléma jött elő a
+[Cikkszintű keresés](#cikkszintu-kereses) fejezet operátorainál is.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Amit ez a felület tud, és más nem**
+
+Minden találat mellett ott a **pontos időpont percre**, a műsor hossza, címe,
+szerkesztője és műsorkategóriája – és megnyitva a teljes szó szerinti leirat,
+valamint maga a hangfelvétel.
+
+Ez azt jelenti, hogy egy 1956-os témájú dolgozatban **percre datálható
+szövegforrást** tud idézni, és mellé oda tudja tenni, hogy ki szerkesztette az
+adást. Írott forrásból ilyen pontosságot ritkán kap.
+
+Figyeljen viszont a dátumhatárra: a feldolgozott műsorfolyam 1956 néhány hetét
+fedi le, nem a SZER teljes, 1950-től 1993-ig tartó működését.
+:::
+
+## 4. Centropa: szerkesztett életrajzok {#oh-centropa}
+
+A Centropa közép- és kelet-európai zsidó családok 20. századi élettörténeteit
+gyűjti. Az *Életrajzok* felület magyarul is használható, és a három gyűjtemény
+közül ez az, amelyik a legkevesebb akadályt állítja az olvasó elé: a teljes
+szöveg és a hozzá tartozó családi fényképanyag regisztráció nélkül olvasható.
+
+![**3. ábra.** A Centropa Életrajzok keresőfelülete és a kutatóknak szóló közlemény.](images/oralhistory/03-centropa-szurok.jpg)
+
+### 4.1 Amit tudni kell róla, mielőtt idézne {#oh-centropa-kritika}
+
+**(1) Ez nem szó szerinti átirat, hanem szerkesztett elbeszélés.** A felületen
+folyamatos, olvasható életrajzi szöveget talál, nem kérdés-felelet formájú
+interjúátiratot. A szerkesztés maga is értelmezés: kihagy, sorrendet választ,
+összevon. Ha egy mondatot idéz belőle, azt idézi, ahogyan a Centropa
+megszerkesztette – ezt a dolgozatban jelezni kell.
+
+**(2) Az eredeti nyelvű, szó szerinti átirat máshol van.** Az oldal saját
+közleménye szerint a Centropa archívumát megvásárolta a washingtoni Holokauszt
+Emlékmúzeum (USHMM), amely az interjúk eredeti nyelvű, szó szerinti átiratait és
+a nagy felbontású fényképeket is elérhetővé tudja tenni. Ha tehát a *pontos
+szöveg* kell, oda kell fordulni.
+
+**(3) Kötelező hivatkozási formula van.** Ugyanez a közlemény kimondja, hogy
+minden publikációban fel kell tüntetni: „A Washingtoni Egyesült Államok
+Holokauszt Emlékmúzeum Centropa-gyűjteményéből”.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A magyar oldal előre beállított szűrővel nyílik meg**
+
+A `centropa.org/hu/biographies` címen a nyelvi szűrő eleve **magyar** értéken
+áll, és a kiírt 227 találat ezért a *magyar nyelvű* tételek száma, nem az
+archívum egésze. A nyelvválasztóban ott van többek között az angol, a német és a
+cseh is.
+
+A számokat ne adja össze: ugyanaz az élettörténet több nyelven is szerepelhet,
+mert a Centropa az interjúk jelentős részét fordításban is közli.
+:::
+
+### 4.2 Mit lát egy életrajzon? {#oh-centropa-rekord}
+
+Minden életrajz mellett ott a forráskritikához szükséges minimum: **ki készítette
+az interjút**, **melyik évben**, **hol**, és **melyik projekt keretében**. A
+szöveg mellett két további fül található: a *Fotók*, illetve a *Photos on a map*,
+amely a családi fényképeket térképre helyezi.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Nézze meg a mezők jelentését, mielőtt szűrne rájuk.**
+
+Egy 2004-ben Kolozsvárott készült interjú rekordjában az *Interjú helyszíne*
+mezőben Kolozsvár áll – az *Ország* mezőben viszont Magyarország. Nem tudjuk
+biztosan, mit rögzít ez a mező (elképzelhető, hogy a Centropa melyik irodája
+készítette az interjút), és amíg nem tudjuk, **nem szabad ráépíteni egy
+állítást**.
+
+Ez a fejezet visszatérő tanulsága, és a [Térbeli adatbázisok](#terbeli-adatbazisok)
+fejezet is ugyanezt mondta: egy szűrő akkor használható, ha tudjuk, mit mér.
+Ellenőrizze néhány rekordon, mielőtt statisztikát csinál belőle.
+:::
+
+## 5. A három gyűjtemény együtt {#oh-osszehasonlitas}
+
+![**4. ábra.** Három oral history gyűjtemény – mit őriz, mi látszik belőle otthonról, és mi kell a teljes anyaghoz.](images/oralhistory/04-harom-gyujtemeny.svg)
+
+Ha egy mondatban kellene eldönteni, hova induljon:
+
+- **1956-os témához** → a Magyar Október / SZER-leiratok, azonnal.
+- **Társadalomtörténeti, munkás-, roma- vagy oktatástörténeti témához** →
+  a 20. Század Hangja, a nyilatkozat elküldése után.
+- **Család-, mindennapok- és zsidó közösségtörténethez** → a Centropa,
+  a szerkesztettség jelzésével.
+- **Ha csak ez az egy interjú kellene, és sehol nincs meg** → akkor jön a
+  6. szakasz.
+
+
+## 5.1 Gyakorló: melyik gyűjteményhez fordulna? {#oh-gyakorlo}
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="ohGyakorlo">
+<p class="gyakorlo-fejlec">Nyolc kutatási helyzet. Mindegyiknél döntse el, hova indulna először. Figyelje meg, hogy nem mindig a leggazdagabb gyűjtemény a jó válasz – néha az számít, mennyi idő alatt jut hozzá.</p>
+<div class="gyakorlo-allapot"><span id="ohHaladas">1 / 8</span> · helyes: <span id="ohPont">0</span></div>
+<div class="gyakorlo-kartya">
+<div class="gyakorlo-cimke">A KUTATÁSI HELYZET</div>
+<p class="gyakorlo-kerdes" id="ohEset"></p>
+</div>
+<div class="gyakorlo-gombok" id="ohGombok"></div>
+<div class="gyakorlo-valasz" id="ohValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="ohTovabb" hidden>Következő eset &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="ohUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var esetek=[
+{e:"Az 1956-os forradalom napjaiban elhangzott rádióadások szó szerinti szövegére van szüksége, lehetőleg ma.",h:"szer",m:"A Magyar Október / SZER-felület az egyetlen ebben a fejezetben, amely regisztráció nélkül, azonnal használható – és percre pontos időbélyeggel adja meg, mikor hangzott el az adás."},
+{e:"Az 1970-es évek magyar szociológiai kutatásaiban készült munkásinterjúkat keres, a hozzájuk tartozó kérdőívekkel és kutatási jelentésekkel együtt.",h:"voices",m:"A 20. Század Hangja nem interjúkat őriz, hanem egész kutatásokat: az interjú mellett ott az adatlap, a kérdőív, a terepjegyzet és a tanulmány is. A fájlokhoz felhasználói nyilatkozat kell."},
+{e:"Egy vidéki zsidó család két világháború közötti mindennapjairól keres visszaemlékezést, magyarul, azonnal olvashatóan.",h:"centropa",m:"A Centropa életrajzai regisztráció nélkül olvashatók, magyarul is. Idézéskor viszont jelezni kell, hogy szerkesztett elbeszélésről van szó, nem szó szerinti átiratról."},
+{e:"Egy 1980-as években filmre vett, többórás életútinterjút szeretne megnézni egy közéleti szereplővel.",h:"oszk",m:"A Történeti Interjúk Tára gyűjti ezeket 1985 óta. Számoljon azzal, hogy hármas engedély kell hozzá – az interjúalanyé, a készítőé és a tár vezetőjéé –, és helyben, az olvasóteremben kutatható."},
+{e:"A kérdése: hogyan beszélnek ma a falu egykori középparasztjai a téeszesítésről.",h:"sajat",m:"Erre nincs kész gyűjtemény: a „ma” szó saját interjút kíván. Kezdje a hozzájárulási nyilatkozattal, és a felvétel mellé készítsen adatlapot és protokollt is."},
+{e:"Meg akarja nézni, hányszor és milyen összefüggésben hangzott el a „munkástanács” szó a forradalom alatti adásokban.",h:"szer",m:"Szó szerinti leiratban lehet keresni. De a találatszám még nem válasz: nyissa meg a leiratokat, és nézze meg, valóban abban az értelemben szerepel-e a szó."},
+{e:"Egy 1971-es reprezentatív cigányvizsgálat teljes kutatási dokumentációját keresi.",h:"voices",m:"Kemény István gyűjteménye, 283 dokumentum. Ez pontosan az az eset, amiért ez az archívum kutatásonként és nem interjúnként rendezi az anyagot."},
+{e:"Egy 2005-ben felvett, több órás élettörténeti interjúra van szüksége egy második világháborús kényszermunkással.",h:"voices",m:"A Munkaszolgálat 1939–1945 gyűjteményben tizenkilenc magyar nyelvű, egyenként két-négy órás interjú található. Az egyes tételekhez különböző hozzáférési szint tartozik – a metaadatlapon ellenőrizze."}
+];
+var cimkek={voices:"20. Század Hangja",oszk:"OSZK Történeti Interjúk Tára",szer:"Magyar Október / SZER",centropa:"Centropa",sajat:"Saját interjút kell készíteni"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var esetE=el("ohEset"),gombokE=el("ohGombok"),valaszE=el("ohValasz");
+var tovabbE=el("ohTovabb"),ujraE=el("ohUjra"),haladasE=el("ohHaladas"),pontE=el("ohPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+esetE.textContent=e.e;
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.h);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.h]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A válasz: "+cimkek[e.h]+".</strong> "+e.m;
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". A vezérfonal: <em>előbb azt kérdezze meg, mennyi ideje van, csak utána azt, hol a leggazdagabb az anyag.</em> Egy féléves dolgozathoz a szabadon elérhető gyűjtemények reálisak; a hármas engedélyt kívánó anyaghoz hónapokkal korábban kell hozzáfogni.</p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Melyik gyűjteményhez fordulna?**
+
+Döntse el minden helyzetről, hová indulna először: **20. Század Hangja**,
+**OSZK Történeti Interjúk Tára**, **Magyar Október / SZER**, **Centropa**, vagy
+**saját interjút kell készíteni**.
+
+| Kutatási helyzet | Válasz |
+|---|---|
+| 1956-os rádióadások szó szerinti szövege, lehetőleg ma | Magyar Október / SZER |
+| 1970-es évekbeli munkásinterjúk a kérdőívekkel és jelentésekkel együtt | 20. Század Hangja |
+| Vidéki zsidó család mindennapjai, magyarul, azonnal olvashatóan | Centropa |
+| Filmre vett, többórás életútinterjú egy közéleti szereplővel | OSZK Történeti Interjúk Tára |
+| „Hogyan beszélnek **ma** a falu egykori középparasztjai…" | Saját interjú |
+| Hányszor hangzott el a „munkástanács" szó a forradalom alatt | Magyar Október / SZER |
+| Az 1971-es cigányvizsgálat teljes dokumentációja | 20. Század Hangja |
+| 2005-ös élettörténeti interjú egy kényszermunkással | 20. Század Hangja |
+
+A vezérfonal: **előbb azt kérdezze meg, mennyi ideje van, csak utána azt, hol a
+leggazdagabb az anyag.**
+:::
+:::
+
+## 6. Ha saját interjút készít {#oh-sajat}
+
+Ez a szakasz nem helyettesíti a módszertani szakirodalmat, és nem is arra való,
+hogy elolvasása után azonnal interjút készítsen. Célja felhívni a figyelmet az
+interjúkészítés lehetőségére és korlátaira.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Saját interjút csak a témavezetőjével egyeztetve készítsen.**
+
+Az interjú élő emberek személyes – gyakran különleges – adatait hozza létre és
+rögzíti. Ennek adatvédelmi következményei vannak, amelyekért Ön felel. Erről az
+[Adatkezelés és adatvédelem](#adatvedelem) fejezet szól, és a 6.5 szakasznak is
+ez a tárgya.
+:::
+
+### 6.1 Kérdés, nem téma {#oh-sajat-kerdes}
+
+Az interjú akkor lesz forrás, ha kutatási kérdés hívta életre. „Beszélgetek a
+nagypapámmal a téeszesítésről” még nem kutatás; „azt szeretném megérteni, hogyan
+beszélnek ma a falu egykori középparasztjai a belépés kényszeréről” már az.
+
+Ez ugyanaz a lépés, amit a [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas)
+fejezet kérdésélesítő feladata gyakoroltat.
+
+### 6.2 A hozzájárulás {#oh-sajat-hozzajarulas}
+
+A hozzájárulási nyilatkozat nem adminisztratív teher, hanem az a dokumentum,
+amelyben **az interjúalany szabja meg, mit lehet a szöveggel később kezdeni**.
+A 20. Század Hangja Archívum honlapjáról letölthető ilyen minta – ez a legjobb
+kiindulópont, mert egy működő archívum gyakorlatát tükrözi.
+
+Legalább ezekre kell kiterjednie:
+
+- ki készíti az interjút, milyen kutatás keretében, milyen célra;
+- készül-e hangfelvétel, videó, átirat;
+- **megnevezhető-e** az interjúalany, vagy csak névtelenül idézhető;
+- felhasználható-e a szöveg későbbi kutatásokhoz (másodelemzés), és
+  elhelyezhető-e archívumban;
+- van-e olyan része az elbeszélésnek, amelyet az alany zárolni kér, és
+  visszavonhatja-e később a hozzájárulást.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A hozzájárulás nem egy aláírás, hanem egy beszélgetés.**
+
+Az aláírt papír a beszélgetés lenyomata, nem a helyettesítője. Az interjú előtt
+mondja el érthetően, magyarul, mit fog csinálni a felvétellel – és utána is
+kérdezze meg, maradt-e olyan, amit az alany mégsem szeretne írásban látni.
+
+Az oral history etikai kérdései éppen azért kerültek az utóbbi időben előtérbe,
+mert felmerült az interjúpartnerek emlékezetének „kirablásával” kapcsolatos
+aggodalom.[^oh5]
+:::
+
+[^oh5]: Horváth 2011: 38.
+
+### 6.3 Az interjúhelyzet {#oh-sajat-helyzet}
+
+A szakirodalom egyik legfontosabb tanulsága, hogy a jó interjú nem attól jó, hogy
+sok kérdést tesz fel. Az élettörténeti interjúk gyakorlatában a hangsúly a
+kérdezésről a **hallgatásra** helyeződik: az első kérdés után a kérdező lehetőleg
+hagyja, hogy az interjúpartner maga építse fel az élettörténeti nagyelbeszélést,
+és inkább jelenlétével, mint közbeszólásaival biztassa.[^oh6]
+
+[^oh6]: Horváth 2011: 36–37.
+
+Amit ebből a gyakorlatra le lehet fordítani:
+
+- **Egy jó nyitókérdés** többet ér, mint húsz jó részletkérdés. Az élettörténeti
+  interjú nyitókérdése rendszerint tág és nyitott.
+- **A hallgatás nem üresjárat.** A csend után gyakran a legfontosabb mondat jön.
+- **A részletkérdések a végére valók** – amikor a saját elbeszélés már lezárult.
+- **Ne javítsa ki az alanyt.** Ha egy évszám nem stimmel, jegyezze fel, és
+  ellenőrizze utólag más forrásból. A tévedés maga is adat.
+- **A körülmények is forrás.** Ki volt még a szobában, mi hangzott el a felvétel
+  előtt és után – ez a *protokoll* tárgya (lásd a következő szakaszt).
+
+### 6.4 Ami az interjú után keletkezik {#oh-sajat-dokumentumok}
+
+Az archívumok gyakorlata megmutatja, mi tartozik egy szakszerűen elkészített
+interjúhoz. A 2.3 szakaszban látott tétel négy dokumentumtípust tartalmazott a
+felvételen kívül – és ugyanezt a négyet kell Önnek is előállítania.
+
+![**5. ábra.** Egy interjú útja az interjúalanytól a későbbi kutatóig, a keletkező dokumentumokkal és a három nyilatkozattal.](images/oralhistory/05-interju-dokumentumai.svg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Adatlap és protokoll nélkül az interjú nehezen használható forrás.**
+
+Sem datálni, sem elhelyezni nem lehet: nem derül ki, ki beszél, mikor, milyen
+kutatásban és milyen helyzetben. Öt év múlva Ön maga sem fogja tudni.
+
+Ezt a két dokumentumot **az interjú napján** írja meg, ne később.
+:::
+
+### 6.5 Leiratozás – és mikor használhat gépi segítséget? {#oh-sajat-leirat}
+
+A leiratozás a munka leglassabb része: egy óra beszéd kézzel leírva rendszerint
+négy-hat óra. Kézenfekvő gépi beszédfelismerőhöz nyúlni. Magyar nyelvre a
+legismertebb ilyen szolgáltatás az **Alrite**, amely a hangból és videóból
+leiratot készít, időbélyeggel,
+beszélőelkülönítéssel, felirattal és fordítással; a leiratban keresni is lehet.
+Használatához regisztráció kell, a folyamatos használat pedig előfizetéshez
+kötött – a pontos csomagokat és feltételeket az oldalon kell megnézni, mert
+változnak.
+
+És most jön az a rész, ami miatt ez a szakasz itt van.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Interjúfelvétel feltöltése egy felhőszolgáltatásba.**
+
+Az ELTE BTK Történeti Intézetének MI használati szabályzata a 3.6. pontban
+**szigorúan tiltja**, hogy MI-rendszerbe kerüljenek – többek között – az *oral
+history interjúk átirataiban szereplő személyes adatok*, valamint a nem publikált
+kutatási eredmények. Ugyanezt mondja ki a 4/2025. (X. 28.) rektori utasítás 4.3.
+és 6.4. pontja a személyes adatokra általában.
+
+Egy frissen felvett interjú hangfájlja **tele van személyes adattal**: nevekkel,
+címekkel, születési évekkel, egészségügyi és vallási adatokkal – és magával a
+hanggal, amely azonosít.
+
+Ez nem formaság: az adatvédelmi előírások megsértése a szabályzat 8.1. pontja
+szerint súlyos vétség.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Mit tehet ehelyett?**
+
+1. **Kérdezze meg a témavezetőjét,** mielőtt bármit feltölt, és kérje írásban a
+   választ.
+2. **Terjessze ki a hozzájárulási nyilatkozatot.** Ha az alany kifejezetten
+   hozzájárul ahhoz, hogy a felvétel gépi leiratozáshoz külső szolgáltatóhoz
+   kerüljön, az más helyzet – de akkor tudnia kell megmondani neki, melyik
+   szolgáltatóhoz és milyen feltételekkel.
+3. **Olvassa el a szolgáltató adatkezelési tájékoztatóját** – hol tárolják a
+   fájlt, meddig, és felhasználják-e modelltanításra.
+4. **Ha bizonytalan, írja le kézzel.** Lassabb, de a leiratozás közben olyan
+   dolgokat vesz észre – szünetet, hangsúlyt, önjavítást –, amit a gép nem jelöl,
+   és amit egy jó elemzés használni tud.
+
+Az MI-használat teljes szabályozását a
+[Mesterséges intelligencia](#mi) fejezet 4. szakasza tárgyalja; a
+nyilatkozattételi kötelezettség erre az esetre is vonatkozik.
+
+**És az egyetemi Teams?** Az sem megoldás. A dékáni utasítás által
+„megbízható MI-szolgáltatásnak" nevezett környezet a *szerzői jogvédett*
+tartalom bevitelét engedi meg – a **személyes adatét nem**. Egy interjúfelvétel
+pedig tele van személyes adattal. Lásd a
+[Mesterséges intelligencia](#mi-megbizhato) fejezet vonatkozó alszakaszát.
+:::
+
+::: {.szerkesztoi}
+## Esettanulmány
+
+[Szerkesztői megjegyzés]{.cimke}
+Az alábbi esettanulmány elvégezhető, de a szövegben nem végigvezetett: a
+konkrét találatok és idézetek beillesztése a fejezet szerzőjére vár. A vázlat
+szándékosan olyan anyagra épül, amely regisztráció nélkül elérhető, tehát a
+kidolgozáshoz nem kell megvárni egy hozzáférési engedélyt.
+:::
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy nap kétféle hangja – 1956. november 4.**
+
+*A kérdés:* hogyan beszélt a szovjet bevonulás napjáról a Szabad Európa Rádió
+akkor – és hogyan beszélnek róla a visszaemlékezők évtizedekkel később?
+
+*A lépések:*
+
+1. A `szer.oszk.hu` felületen szűkítse a dátumot 1956. november 3–5-re, és nézze
+   végig, milyen műsorok szerepelnek. Válasszon ki egy tudósítást, és olvassa el
+   a teljes leiratát.
+2. Jegyezze fel a műsor pontos időpontját, címét, szerkesztőjét és
+   műsorkategóriáját – ezek lesznek a hivatkozás adatai.
+3. Keresse meg ugyanennek a napnak az emlékét egy visszaemlékezésben: a Centropa
+   magyar életrajzai között több olyan is van, amelyben az 1956-os ősz szerepel.
+4. Írja le, mi a különbség a két szöveg **időszerkezetében**: az egyik a
+   történés közben, a másik a történés után évtizedekkel keletkezett.
+5. Végül: melyik kérdésre melyiket használná? Fogalmazzon meg egy-egy kutatási
+   kérdést, amelyre az egyik jó forrás, a másik nem.
+
+*Amit tanulni lehet belőle:* nem azt, hogy melyik forrás „igazabb”, hanem hogy
+más kérdésre válaszolnak. A kettős datálás elve itt kézzelfoghatóvá válik.
+:::
+
+## Reflexiós feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – A találat és a szöveg**
+
+a) A `szer.oszk.hu` felületen keressen rá egy Önt érdeklő kifejezésre (például:
+   *munkástanács*, *Kossuth tér*, *határ*).
+
+b) Jegyezze fel a találatok számát, majd **nyisson meg legalább hármat**, és
+   keresse meg a leiratban, hol szerepel a keresett szó.
+
+c) Készítsen táblázatot: dátum – műsor címe – a szó tényleges előfordulása –
+   *valóban arról szól-e, amire Ön gondolt?*
+
+d) Írjon egy bekezdést arról, hány találat bizonyult félrevezetőnek, és miért.
+
+*Elvárt formátum:* háromsoros táblázat + kb. 150 szavas reflexió.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Olvasson egy metaadatlapot**
+
+Nyissa meg a `voices.tk.mta.hu` oldalt, válasszon ki egy gyűjteményt, azon belül
+egy tételt, és nézze meg a **teljes** elembejegyzését.
+
+a) Mi a tétel hozzáférési szintje? Melyik mezőből derül ki?
+
+b) Ki a `dc.contributor.author`, és ki a `voices.interviewee.public`? Mi köztük a
+   különbség?
+
+c) Melyik kutatásban készült az interjú, és ki vezette azt?
+
+d) Milyen dokumentumtípusok tartoznak a tételhez? Hány fájl, és milyen
+   formátumban?
+
+e) Írja meg úgy a tétel hivatkozását, hogy abból egy olvasó vissza tudja találni
+   – a tartós azonosító (handle) felhasználásával.
+
+*Elvárt formátum:* öt rövid válasz + egy kész hivatkozás.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Tervezzen egy interjút (nem kell elkészítenie)**
+
+Válasszon egy témát, amelyhez saját interjú illene, és készítsen **interjútervet**:
+
+a) egy mondatban a kutatási kérdés;
+
+b) kit kérdezne meg, és miért éppen őt;
+
+c) a nyitókérdés – pontosan úgy, ahogyan feltenné;
+
+d) öt részletkérdés, amelyeket csak az elbeszélés lezárása után tenne fel;
+
+e) mit tartalmazna a hozzájárulási nyilatkozat: nevesíthető-e az alany,
+   archiválható-e a felvétel, visszavonható-e a hozzájárulás;
+
+f) hogyan készítené el a leiratot – és ha gépi segítséget használna, milyen
+   engedéllyel és milyen feltételekkel (lásd a 6.5 szakaszt).
+
+*Elvárt formátum:* kb. egyoldalas interjúterv.
+:::
+
+## Önellenőrző kérdések
+
+**1. Miért mondjuk, hogy egy visszaemlékező interjúnak két időpontja van?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert az elbeszélt esemény ideje és az elbeszélés ideje két különböző dolog. Egy
+2005-ben felvett interjú a második világháborúról nem 1944-es forrás: azt is
+őrzi, hogyan látta a beszélő 2005-ben azt, ami 1944-ben történt.</p>
+</details>
+
+**2. A 20. Század Hangja Archívumban kit jelöl a „szerző” mező?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az interjú készítőjét, nem az interjúalanyt. Az interjúalany külön mezőben
+(<code>voices.interviewee.public</code>) szerepel, és csak akkor, ha nyilvánosan
+megnevezhető.</p>
+</details>
+
+**3. Honnan tudja meg, hogy egy tétel hozzáférhető-e korlátozás nélkül?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A teljes metaadatlap <code>dc.rights</code> mezőjéből. A hozzáférési szint
+tételenként eltérhet, ezért a gyűjtemény egészéről nem szabad rá
+következtetni.</p>
+</details>
+
+**4. Mit jelent az OSZK Történeti Interjúk Tárában a „hármas engedély”?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, hogy az interjú kutatásához az interjúalany, az interjú készítője és az
+interjútár vezetője engedélye is kell – ezen felül kutatói nyilatkozat, és a
+kutatás helyben, az olvasóteremben történik.</p>
+</details>
+
+**5. Mi a különbség egy Centropa-életrajz és egy interjúátirat között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A Centropa-életrajz szerkesztett, folyamatos elbeszélés, nem szó szerinti
+átirat. A szerkesztés maga is értelmezés, ezért idézéskor jelezni kell. Az
+eredeti nyelvű, szó szerinti átiratokat a washingtoni Holokauszt Emlékmúzeum
+(USHMM) tudja elérhetővé tenni, amely a gyűjteményt megvásárolta.</p>
+</details>
+
+**6. Miért nem elég a találatszám egy szabadszavas keresőben?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a kereső nem feltétlenül kezeli kifejezésként a beírt szavakat. A
+<code>Corvin köz</code> keresés olyan 1956. október 20-i adást is találatként
+adott, amelynek leiratában a „Corvin” egy mozi neveként szerepel. Hivatkozás
+előtt meg kell nyitni a szöveget, és meg kell nézni a tényleges előfordulást.</p>
+</details>
+
+**7. Melyik négy dokumentum tartozik egy szakszerűen archivált interjúhoz?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A felvétel, az átirat, az adatlap (ki, mikor, hol, milyen kutatásban) és a
+protokoll (a kérdező feljegyzése az interjúhelyzetről, rövid életrajzzal). Ezen
+felül a felhasználást a hozzájárulási, a letéti és a felhasználói nyilatkozat
+szabályozza.</p>
+</details>
+
+**8. Feltöltheti-e egy frissen felvett interjú hangfájlját egy online
+leiratozó szolgáltatásba?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Alapesetben nem. A Történeti Intézet MI használati szabályzatának 3.6. pontja
+szigorúan tiltja az oral history interjúk átirataiban szereplő személyes adatok
+MI-rendszerbe vitelét, a rektori utasítás 4.3. és 6.4. pontja pedig a személyes
+adatokét általában. Kivétel csak a témavezető vagy kutatásvezető kifejezett
+írásos engedélyével van.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben azzal a forrástípussal ismerkedtünk meg, amely a kutató
+közreműködésével jön létre. Láttuk, hogy az interjúnak két időpontja van, és hogy
+ez nem hibája, hanem a legfőbb értéke: egyszerre őrzi az eseményt és azt, ahogyan
+később látták.
+
+Három magyar nyelven használható gyűjteményt jártunk körül, három különböző
+hozzáférési modellel. A **20. Század Hangja Archívum** egész kutatások anyagát
+őrzi, metaadatai szabadon olvashatók, a fájlokhoz felhasználói nyilatkozat kell.
+Az **OSZK Történeti Interjúk Tára** mintegy 1500 életútinterjút őriz, hármas
+engedéllyel és helyben kutathatóan – ugyanakkor a **Magyar Október / SZER**
+felületén az 1956-os rádióadások hangja és szó szerinti leirata bárki számára
+szabadon kereshető. A **Centropa** szerkesztett életrajzai a legkönnyebben
+elérhetők, de éppen a szerkesztettségüket kell a hivatkozásban jelezni.
+
+Végül átvettük, mi tartozik egy saját interjúhoz: a kutatási kérdéstől a
+hozzájárulási nyilatkozaton át a felvételig, az átiratig, az adatlapig és a
+protokollig. És láttuk, hogy a leiratozás gépesítése nem technikai, hanem
+**adatvédelmi** kérdés: egy interjúfelvétel feltöltése külső szolgáltatóhoz
+adattovábbítás, amelyet az egyetemi és intézeti szabályozás alapesetben tilt.
+
+A fejezet legfontosabb mondata: **az interjú nem attól lesz forrás, hogy
+felvették, hanem attól, hogy dokumentálták.**
+
+## Kulcsfogalmak
+
+**adatlap (interjúé)** – Az interjú alapadatait rögzítő dokumentum: ki, mikor,
+hol, milyen kutatás keretében készítette, kivel. Enélkül az interjú nem
+datálható és nem kritizálható forrásként.
+
+**hozzájárulási nyilatkozat** – Az interjúalany által aláírt dokumentum, amelyben
+meghatározza, milyen feltételekkel használható fel később az elbeszélése:
+megnevezhető-e, archiválható-e, felhasználható-e másodelemzéshez.
+
+**kettős datálás** – Az az elv, hogy egy visszaemlékező forrásnál mindig két
+időpontot kell megadni és figyelembe venni: az elbeszélt eseményét és az
+elbeszélés keletkezéséét.
+
+**másodelemzés** – Egy korábbi kutatás céljára felvett anyag újraolvasása egy
+másik kutatási kérdés szempontjából; a kvalitatív kutatási archívumok egyik fő
+célja, hogy ezt lehetővé tegyék.
+
+**oral history** – Kutatási módszer és forrástípus: kutatási céllal készített,
+rögzített és archivált visszaemlékező interjú egy esemény, folyamat vagy
+élethelyzet részesével vagy tanújával.
+
+**protokoll (interjúé)** – A kérdező feljegyzése magáról az interjúhelyzetről –
+körülmények, jelenlévők, a felvételen kívül elhangzottak –, rendszerint rövid
+életrajzi összefoglalóval együtt.
+
+**szerkesztett életrajz** – Interjúból készült, folyamatos elbeszéléssé
+formált szöveg, amely nem azonos a szó szerinti átirattal; a szerkesztés maga is
+értelmezői döntések sora.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Horváth Sándor: Muszáj interjúzni? Az oral history mint nyilvános és/vagy
+  szakszerű történelem. *Forrás*, 2011/7–8. 21–38.
+  <http://epa.oszk.hu/02900/02931/00145/pdf/EPA02931_forras_2011_7-8_021-038.pdf>
+- Vértesi Lázár: Oral history. A szemtanúként elbeszélt történelem lehetőségei.
+  *Aetas*, 2004/1. 158–172.
+  <https://epa.oszk.hu/00800/00861/00027/pdf/vertesi.pdf>
+- A 20. Század Hangja Archívum és Kutatóműhely gyűjteményismertetői és
+  letölthető nyilatkozatai (TK SZI).
+- Az Országos Széchényi Könyvtár ismertetője az audiovizuális dokumentumokról
+  (Történeti Interjúk Tára, Magyar Mozgóképkincs Gyűjtemény, Szabad Európa Rádió
+  Archívum, Médiafigyelő Gyűjtemény).
+- A Centropa *Életrajzok* felületének kutatóknak szóló közleménye.
+- 4/2025. (X. 28.) rektori utasítás a mesterséges intelligencia oktatásban
+  történő használatáról az Eötvös Loránd Tudományegyetemen, 4.3. és 6.4. pont.
+- *Mesterséges intelligencia használati szabályzat.* ELTE BTK Történeti Intézet,
+  3.6. és 8.1. pont.
+
+### Ajánlott irodalom {-}
+
+- „Interjúzni muszáj." A magyar oral history gyűjtemények története. *Ujkor.hu*
+  <https://ujkor.hu/content/interjuzni-muszaj-a-magyar-oral-history-gyujtemenyek-tortenete>
+
+## Linkek és eszközök
+
+- 20. Század Hangja Archívum és Kutatóműhely (bemutatkozó oldal) – <https://20szazadhangja.tk.hu/kutathato-gyujtemenyek-uj> – elérve: 2026. 08. 24.
+- 20. Század Hangja – letölthető nyilatkozatok – <https://20szazadhangja.tk.hu/letoltheto-dokumentumok> – elérve: 2026. 08. 24.
+- 20. Század Hangja adattár (böngészés, metaadatlapok) – <https://voices.tk.mta.hu/> – elérve: 2026. 08. 24.
+- OSZK – audiovizuális dokumentumok – <https://oszk.hu/av_dokumentumok> – elérve: 2026. 08. 24.
+- Magyar Október – az 1956-os forradalom online adatbázisa – <https://www.magyaroktober.hu/> – elérve: 2026. 08. 24.
+- Szabad Európa Rádió 1956-os műsorai, leirattal – <https://szer.oszk.hu/> – elérve: 2026. 08. 24.
+- Centropa – Életrajzok – <https://www.centropa.org/hu/biographies> – elérve: 2026. 08. 24.
+- Alrite (magyar nyelvű gépi leiratozó szolgáltatás) – <https://alrite.io/> – elérve: 2026. 08. 24.

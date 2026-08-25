@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A Magyar Tudós Társaság tagsága mint hierarchikus adatmodell: az Akadémia alatt osztályok, az osztályok alatt tagok. Széchenyi István alapítóként egyik osztály alá sem sorolható be.">
+<title>A hierarchikus modell: az akadémiai osztálybeosztás</title>
+<defs><marker id="h1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="1.89">HIERARCHIKUS MODELL – MINDEN ELEMNEK EGY SZÜLŐJE VAN</text>
+
+<rect x="315" y="44" width="260" height="40" rx="5" fill="#1f2933"/>
+<text x="445" y="69" text-anchor="middle" font-size="18.2" font-weight="bold" fill="#ffffff">MAGYAR TUDÓS TÁRSASÁG</text>
+
+<path d="M445,86 L445,102 L165,102 L165,118" fill="none" stroke="#5c6b7a" stroke-width="1.5" marker-end="url(#h1)"/>
+<path d="M445,86 L445,102 L445,118" fill="none" stroke="#5c6b7a" stroke-width="1.5" marker-end="url(#h1)"/>
+<path d="M445,86 L445,102 L725,102 L725,118" fill="none" stroke="#5c6b7a" stroke-width="1.5" marker-end="url(#h1)"/>
+
+<rect x="60" y="122" width="210" height="40" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="165" y="147" text-anchor="middle" font-size="17.6" fill="#1f2933">nyelvtudományi osztály</text>
+<rect x="340" y="122" width="210" height="40" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="445" y="147" text-anchor="middle" font-size="17.6" fill="#1f2933">történettudományi osztály</text>
+<rect x="620" y="122" width="210" height="40" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="725" y="147" text-anchor="middle" font-size="17.6" fill="#1f2933">filozófiai osztály</text>
+
+<path d="M445,164 L445,180 L360,180 L360,196" fill="none" stroke="#5c6b7a" stroke-width="1.5" marker-end="url(#h1)"/>
+<path d="M445,164 L445,180 L530,180 L530,196" fill="none" stroke="#5c6b7a" stroke-width="1.5" marker-end="url(#h1)"/>
+<path d="M165,164 L165,196" fill="none" stroke="#5c6b7a" stroke-width="1.5" marker-end="url(#h1)"/>
+<path d="M725,164 L725,196" fill="none" stroke="#5c6b7a" stroke-width="1.5" marker-end="url(#h1)"/>
+
+<rect x="75" y="200" width="180" height="34" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="165" y="222" text-anchor="middle" font-size="16.9" fill="#1f2933">Helmeczy Mihály</text>
+<rect x="280" y="200" width="160" height="34" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="360" y="222" text-anchor="middle" font-size="16.9" fill="#1f2933">Teleki József</text>
+<rect x="450" y="200" width="160" height="34" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="530" y="222" text-anchor="middle" font-size="16.9" fill="#1f2933">Horvát István</text>
+<rect x="635" y="200" width="180" height="34" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="725" y="222" text-anchor="middle" font-size="16.9" fill="#1f2933">Döbrentei Gábor</text>
+
+<line x1="24" y1="256" x2="856" y2="256" stroke="#d7dee5"/>
+
+<rect x="24" y="272" width="400" height="76" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.6"/>
+<text x="40" y="294" font-size="16.2" font-weight="bold" fill="#c53030">AHOL A MODELL MEGTÖRIK</text>
+<text x="40" y="315" font-size="16.2" fill="#1f2933">Széchenyi István alapítóként egyik osztály alá</text>
+<text x="40" y="333" font-size="16.2" fill="#1f2933">sem sorolható – az adatsorban „—" áll a helyén.</text>
+
+<rect x="440" y="272" width="416" height="76" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.4"/>
+<text x="456" y="294" font-size="16.2" font-weight="bold" fill="#5c6b7a">ELŐNY ÉS KORLÁT</text>
+<text x="456" y="315" font-size="16.2" fill="#1f2933">Gyors navigáció szülő és gyerek között. Viszont</text>
+<text x="456" y="333" font-size="16.2" fill="#1f2933">a sok-sok kapcsolatot nem tudja kezelni.</text>
+</svg>

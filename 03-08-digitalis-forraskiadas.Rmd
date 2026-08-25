@@ -1,0 +1,926 @@
+# Digitális forráskiadás {#forraskiadas}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [Digitalizálás és OCR](#ocr) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet a Canvas „Digitális forráskiadás” moduljának oldalain alapul
+(`06_Modul`, `06_01`–`06_04`, `06_07`). A `06_05` (Digitalizálás) és `06_06`
+(OCR) oldalak anyaga az [OCR](#ocr) fejezetbe került, hogy ne ismétlődjön.
+
+A fejezet 2., 6. és 7. szakaszát (a levéltári adatbázis és a forráskiadás
+elhatárolása, a hazai gyakorlatok, az összegzés) utólag egészítettük ki a
+szerkesztő tanulmányából:
+
+> Ring Orsolya: Történeti források kiadása a digitális világban – lehetőségek és
+> gyakorlat. *Magyar Tudomány* 186. (2025) 10. sz. 2039–2050., illetve annak
+> bővített online változata: *Adat a történettudományban*, 4. fejezet.
+> <https://ringorsolya.github.io/adat_tortenettudomany/>
+
+**Kiegészítendő:** egy konkrét magyar forráskiadás végigvezetett
+esettanulmánya; a TEI-kódolás gyakorlati bemutatása egy mintaelemzésen.
+*(A dHUpla felületéről 2026. 08. 24-én készült képernyőkép; a kiadások listája
+félévente ellenőrizendő.)*
+:::
+
+## Miről szól ez a fejezet?
+
+Ez a fejezet arról szól, mi történik akkor, amikor egy történeti forrásból
+tudományos igényű digitális kiadvány lesz. Megnézzük a forráskiadás típusait, a
+munkafolyamat lépéseit a tervezéstől a közzétételig, a metaadatstruktúra
+megtervezését és a formátumválasztás szempontjait. Végül egy magyar platformot, a
+dHUplát mutatjuk be.
+
+A fejezet nemcsak azoknak szól, akik maguk készítenek forráskiadást: aki *használ*
+digitális forráskiadást, annak is tudnia kell, milyen döntések állnak mögötte –
+ez a forráskritika része.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti a digitális forráskiadás négy típusát (fakszimile, teljes
+   szövegű, kritikai, fordítás), és mindegyikhez példát hoz;
+2. felsorolja a forráskiadás munkafolyamatának fő lépéseit, és megnevezi, melyik
+   lépésben milyen döntés születik;
+3. egy konkrét dokumentumról megállapítja a szerzői jogi státuszát a 70 éves
+   védelmi idő szabálya alapján;
+4. összeállítja egy forrás alapvető (deskriptív) és technikai metaadatait;
+5. indokolt választást tesz a kiadás formátuma (PDF, XML/TEI, JPEG/PNG) között
+   egy adott kiadási cél mellett.
+:::
+
+## Bevezetés
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: digitális forráskiadás**
+
+Olyan tudományos gyakorlat, amely a történeti dokumentumokat nemcsak
+digitalizált formában, hanem kritikai jegyzetekkel, metaadatokkal és kereshető
+módon teszi hozzáférhetővé a kutatók és az érdeklődők számára. A cél nem csupán a
+forrás digitalizálása, hanem annak tudományos feldolgozása és az eredeti
+dokumentum értelmezésének segítése.
+:::
+
+Miért van szükség digitális forráskiadásokra?
+
+- **Hozzáférhetőség.** A digitalizált dokumentumok könnyen elérhetők online
+  felületeken, ami különösen fontos azoknál a forrásoknál, amelyek fizikai
+  formában nehezen hozzáférhetők.
+- **Kereshetőség.** A szöveg digitalizálása lehetővé teszi a kulcsszavak és
+  kifejezések gyors keresését. Ez jelentősen meggyorsítja a kutatási munkát,
+  különösen nagy terjedelmű források esetén.
+- **Metaadatok hozzáadása.** A dokumentumokat kiegészítik olyan információkkal,
+  mint a szerző, a keletkezés dátuma, a helyszín és a témakör. Ezek elősegítik a
+  dokumentumok rendszerezését és könnyebb visszakereshetőségét.
+- **Kritikai jegyzetek.** A forráskiadások magyarázatokkal, jegyzetekkel és
+  szövegkritikai megjegyzésekkel gazdagodnak, amelyek segítik a szöveg tudományos
+  feldolgozását.
+- **Kapcsolhatóság.** A digitalizált források más adatbázisokhoz és forrásokhoz
+  kapcsolhatók, így kontextusba helyezhetők és hálózatokba rendezhetők.
+- **Interaktivitás és vizualizáció.** A felhasználók megjegyzéseket fűzhetnek a
+  szöveghez, vagy grafikus ábrázolásokat, kapcsolati hálókat is elérhetnek.
+
+## 1. A digitális forráskiadás típusai
+
+A digitális forráskiadás nem egységes módszer, hanem különböző formákat és
+típusokat foglal magában. A történeti dokumentumok digitalizálásának célja és a
+kutatási igények határozzák meg, hogy milyen típusú kiadás készül.
+
+### 1.1 Fakszimile kiadás
+
+**Jellemzői:** az eredeti dokumentum képi megjelenítése digitalizált formában; a
+dokumentum eredeti külalakjának és formátumának megőrzése.
+
+**Előnyei:** a forrás eredeti formájában látható, ami fontos a paleográfiai és
+filológiai vizsgálatokhoz; a képi megjelenítés lehetővé teszi az eredeti írás, az
+aláírások és a pecsétek tanulmányozását.
+
+**Hátrányai:** kereshetősége korlátozott, csak a kép megtekintésére alkalmas; az
+eredeti szöveg nem szerkeszthető, nem másolható.
+
+**Példa:** régi oklevelek digitalizált másolatai az Országos Levéltár honlapján.
+
+### 1.2 Teljes szövegű kiadás
+
+**Jellemzői:** a dokumentum szövegének átírt és digitalizált változata; kereshető
+és szerkeszthető formában érhető el.
+
+**Előnyei:** könnyen kereshető kulcsszavak alapján; a szöveg nyelvi elemzése
+egyszerűen elvégezhető.
+
+**Hátrányai:** az eredeti dokumentum formátuma elveszik; előfordulhatnak átírási
+hibák, különösen kézírásos anyagok esetében.
+
+**Példa:** Móricz Zsigmond levelezése a dHUpla platformon.
+
+### 1.3 Kritikai kiadás
+
+**Jellemzői:** a dokumentum szövegének átírása jegyzetekkel és kritikai
+megjegyzésekkel ellátva; a szöveg variánsait és értelmezési lehetőségeit is
+tartalmazza.
+
+**Előnyei:** tudományos igényű feldolgozás részletes magyarázatokkal; segít az
+olvasónak megérteni az eltérő szövegváltozatok közötti különbségeket.
+
+**Hátrányai:** nagy szakmai felkészültséget igényel; elkészítése időigényes és
+bonyolult.
+
+**Példa:** Kölcsey Ferenc összes verseinek kritikai kiadása.
+
+### 1.4 Fordítás
+
+**Jellemzői:** az eredeti nyelven íródott dokumentum átírt és fordított
+változata; gyakran párhuzamosan jelenik meg az eredeti és a fordított szöveg.
+
+**Előnyei:** idegen nyelvű források könnyebb megértése; a történeti kontextus
+bemutatása több nyelven.
+
+**Hátrányai:** a fordítás eltérhet az eredeti szöveg jelentésétől; az eredeti
+nyelvi sajátosságok elveszhetnek.
+
+**Példa:** latin nyelvű középkori oklevelek magyar fordításai.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A négy típus nem zárja ki egymást – a jó digitális forráskiadás gyakran
+**egyszerre** kínálja a fakszimilét (oldalkép) és a teljes szövegű átiratot,
+kritikai jegyzetekkel. Amikor forráskiadást használ, mindig nézze meg, melyik
+réteget látja éppen: az oldalképet vagy az átiratot. Idézni az oldalkép alapján
+ellenőrzött szöveget szabad.
+:::
+
+![**1. ábra.** A digitális forráskiadás négy típusa: mit ad, mire jó és mit veszít el mindegyik.](images/forraskiadas/01-kiadastipusok.svg)
+
+## 2. Mi *nem* forráskiadás? – a levéltári adatbázis elhatárolása
+
+Ez a könyv IV. része végig levéltári adatbázisokról szól: a
+[Hungaricanáról](#hungaricana), az [ELP](#elp)-ről, a [LIR](#lir)-ről, az
+[Állambiztonsági archontológiáról](#archontologia). Fontos tisztázni, hogy
+**ezek nem forráskiadások** – és hogy miért nem.
+
+A szakirodalom gyakran tárgyalja együtt a levéltári adatbázisokat és a digitális
+forráskiadásokat, elmosva a határt közöttük. Helyesebb a kettőt különválasztani –
+ahogyan „egy mikrofilmtekercset sem tekintünk forráskiadásnak”.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: tudományos digitális szövegkiadás**
+
+Olyan kiadás, amely a történeti dokumentum **kritikai reprezentációja**: a
+forrást digitális formában jeleníti meg, metaadatokkal látja el, és
+szövegkritikai megjegyzéseket fűz hozzá. **Nem** tekinthető annak az a
+digitalizált dokumentum, amely nem reflektál a szöveg és a hordozó
+sajátosságaira.
+:::
+
+A két forma logikája alapvetően eltér:
+
+| Szempont | Levéltári adatbázis | Digitális forráskiadás |
+|---|---|---|
+| Kiindulópont | az **adatstruktúra** | az adott **forrás** vagy forráscsoport |
+| Szervezőelv | szabvány vagy előre rögzített változók | egységes elvek, de az **egyedit** kezeli |
+| Cél | az iratra vonatkozó információ elérhetővé tétele, nyilvántartás | a forrás kritikai közreadása |
+| Tudományos apparátus | nincs | van (jegyzetek, szövegkritika, bevezető tanulmány) |
+| Hasonlat | „segédlettel ellátott mikrofilmtekercs” | kritikai kiadás digitálisan |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Az adatbázisban tárolt adat önmagában nem informatívabb, mint ami az eredeti
+iratban van.**
+
+Az adatbázis előnye máshol van: az **egységes adatszerkezetben**, az ebből
+következő **összekapcsolhatóságban** és a **gyors kereshetőségben**. Ez sok, de
+nem ugyanaz, mint a forráskritikai feldolgozás.
+
+Mind a levéltári adatbázisok, mind a tudományos igényű digitális forráskiadás
+szakmai fejlődését szolgálja, ha a két kategóriát nem mossuk össze.
+:::
+
+### 2.1 A papíralapú forráskiadás típusai – amiből a digitális örököl
+
+A digitális forráskiadás típusai (1. szakasz) a papíralapú hagyományból nőttek
+ki. Érdemes ismerni az eredetit is:
+
+- **Fakszimile kiadás** – az eredetivel megegyező tartalmi és formai jegyekkel
+  rendelkező hasonmás; a formai és anyagi hűségre koncentrál, különösen középkori
+  és kora újkori iratoknál.
+- **Regeszta** – az okleveleket kivonatosan közli, tudományos apparátussal.
+- **Teljes szövegű közlés** – a teljes szöveget publikálja, előre meghatározott
+  elvek szerint átírva és normalizálva.
+- **Kritikai szövegkiadás** – a fentin túl szövegkritikai apparátusban közli a
+  szövegbeli és a példányok közötti különbségeket.
+- **Fordítás** – itt is kiemelten fontos a jegyzetapparátus.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Egy hiányzó szabvány**
+
+A magyar forráskiadásnak egyetlen hivatalos szabályzata van, és az **1920-ban**
+jelent meg. A digitális technika azóta gyökeresen átalakította a lehetőségeket,
+**de jelenleg nem áll rendelkezésre olyan szabvány, amely minimálisan
+meghatározná a történeti források digitális kiadásával szemben támasztott
+elvárásokat.**
+
+Ez nem elméleti hiány. Mivel a 20. századi géppel írt iratok OCR-ezése ma már
+könnyű, kevés erőfeszítéssel készíthetők olyan „kiadványok”, amelyek nem estek át
+alapos szöveggondozáson – ami a kézírásos szövegek átírásánál kényszerűségből
+mindig megtörténik.
+:::
+
+### 2.2 Internetes forrásközlés – lehetőség és veszély
+
+Egy kutató ma minimális költséggel publikálhat egy forrást bármely weboldalon. Ez
+leginkább a fakszimile kiadásra hasonlít, azzal a különbséggel, hogy míg egy
+fakszimile kötetben tematikusan több iratot publikálnak, az interneten egyetlen
+irat közzététele is lehetséges.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A jelzetétől megfosztott iratkép önálló életre kel.**
+
+Az internetes iratpublikálás fő veszélye, hogy a kép a levéltári jelzete nélkül
+kerül fel, és onnantól nem lehet rá hivatkozni, sem egy nagyobb irategység
+részeként értelmezni. Ez ugyanaz a probléma, amiről a
+[Hungaricana](#hungaricana) fejezet „A találat nem azonos a forrással” doboza
+szól – csak itt a közzétevő hibájából.
+:::
+
+Magyar fórumok, amelyek ezt tudományos igénnyel teszik:
+
+- **ArchívNET** – kifejezetten a történeti források online publikálására
+  létrehozott internetes folyóirat; papíralapú változata nincs.
+- **Betekintő** – levéltári kiadás, tanulmányokkal, nyomtatásban is megjelenik.
+
+Ezekben legtöbbször nem az iratok szkennelt változata, hanem a **teljes szövegű
+átirat** jelenik meg kísérőtanulmánnyal és jegyzetapparátussal. Ez teljesíti a
+tudományos forráskiadás alapkritériumait – de csak részben használja ki a
+digitális publikálás technikai lehetőségeit.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Digitalizált kiadás vs. digitális kiadás**
+
+Egy papíralapon megtervezett és elkészített kiadás tartalma és funkciói **nem
+változnak meg** attól, hogy digitalizálják – ez *digitalizált* kiadás.
+
+Egy *digitális* forráskiadás viszont **nem adható ki nyomtatásban** a tartalom és
+a funkcionalitás jelentős csökkenése nélkül: a nyomtatás során elveszik a
+lehetőség, hogy ugyanabból az elektronikus kódból nagyszámú dokumentumot
+lényegében korlátlan számú nézetben jelenítsünk meg.
+:::
+
+## 3. Hogyan készül a digitális forráskiadás?
+
+A digitális forráskiadás elkészítése több szakaszból áll, amelyek gondos
+tervezést, szakértelmet és megfelelő technikai megoldásokat igényelnek.
+
+### 3.1 Célkitűzés meghatározása
+
+Miért szeretnénk digitalizálni az adott forrást?
+
+- **Tudományos kutatás:** az eredeti források elérhetővé tétele és kritikai
+  feldolgozása.
+- **Közösségi hozzáférés:** széles közönség számára elérhető források.
+- **Oktatási cél:** források bemutatása egyetemi vagy középiskolai
+  felhasználásra.
+
+Példák: Móricz Zsigmond levelezésénél a cél az irodalmi élet és a
+társadalomtörténet vizsgálata; középkori okleveleknél a cél a történeti hűség és
+a kritikai elemzés biztosítása.
+
+### 3.2 Források kiválasztása
+
+Mely dokumentumok kerülnek feldolgozásra? Lehet egy adott szerző teljes
+levelezése; tematikus gyűjtemény (például politikai röplapok); vagy különleges
+történeti értékkel bíró dokumentumok (naplók, visszaemlékezések).
+
+Szempontok a kiválasztáshoz:
+
+- **Relevancia:** a téma kutatásának szempontjából fontos dokumentumok.
+- **Eredetiség:** a dokumentumok hitelessége és történeti értéke.
+- **Hozzáférhetőség:** fizikai elérhetőség és szkennelési lehetőségek.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A forráskiadás **maga is válogatás**. Amikor később egy kutató ezt a kiadást
+használja, azzal a szerkesztői döntéssel is dolgozik, hogy mi került bele és mi
+nem. Ezért közöl minden komoly forráskiadás bevezető tanulmányt a kiválasztás
+elveiről – és ezért érdemes ezt a bevezetőt elolvasni, mielőtt az anyagot
+használja.
+:::
+
+### 3.3 Szerzői jogi helyzet tisztázása
+
+A digitális forráskiadás során kiemelten fontos a szerzői jogi helyzet alapos
+tisztázása. A szerzői jog védelme biztosítja a szerzők és jogutódok érdekeit, és
+meghatározza, hogy mikor és hogyan lehet egy dokumentumot nyilvánosan közzétenni.
+
+**A szerzői jogi védelem időtartama.** A szerzői jogi védelem Magyarországon
+általában **a szerző halálától számított 70 évig** tart. A védelem időtartama nem
+a dokumentum keletkezési dátumától függ, hanem a szerző halálának időpontjától. A
+70 év elteltével a mű **közkinccsé** válik, vagyis szabadon felhasználható,
+digitalizálható és közzétehető.
+
+::: {.box .pelda}
+[Példa]{.cimke}
+Móricz Zsigmond 1942-ben halt meg, így az ő művei 2012-től váltak közkinccsé. Ady
+Endre 1919-ben hunyt el, így művei 1989 óta szabadon felhasználhatók.
+:::
+
+**Mikor szükséges jogutódi engedély?** Ha a szerző halála óta kevesebb mint 70 év
+telt el, akkor a dokumentum szerzői jogi védelem alatt áll. Az ilyen művek
+digitalizálása és közzététele előtt engedélyt kell kérni a jogutódoktól (család,
+örökös, kiadó). Az engedély megszerzése dokumentált formában történjen, hogy
+később igazolható legyen a jogszerű felhasználás.
+
+**Kivétel: közhasznú dokumentumok.** Bizonyos dokumentumok nem esnek szerzői jogi
+védelem alá, mert közérdekű adatokat tartalmaznak vagy az állam alkotta őket:
+hivatalos iratok (törvények, rendeletek, bírósági határozatok); közérdekű adatok
+(nyilvános statisztikák, jelentések); állami szervek által létrehozott anyagok.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A közhasznú dokumentumok **nem azonosak** a kulturális értékű történeti
+dokumentumokkal (levelek, naplók), amelyek szerzői jogvédelem alá eshetnek. Egy
+irodalmi mű, még ha hivatalos iratok között is található, **nem válik
+automatikusan közhasznúvá.**
+:::
+
+**Hogyan ellenőrizhetjük a jogi helyzetet?** A Szellemi Tulajdon Nemzeti
+Hivatalának szerzői jogi adatbázisaiból; digitalizált könyvtári adatbázisokból,
+amelyek gyakran tartalmaznak jogi információkat; levéltári nyilvántartásokból,
+ahol a dokumentum eredeti tárolási helye is megismerhető.
+
+### 3.4 Digitalizálás és OCR
+
+A munkafolyamat következő két lépése – a szkennelés technikai paramétereinek
+megválasztása és az optikai karakterfelismerés – önálló fejezetet kapott: lásd a
+[Digitalizálás és OCR](#ocr) fejezetet.
+
+A történeti forráskiadás azonban egy ponton túllép a klasszikus OCR-en: a
+levéltári anyag túlnyomó része **kézírás**, amelyet a nyomtatott betűkre
+kifejlesztett karakterfelismerő nem tud olvasni. Erre a feladatra külön
+eszközcsalád jött létre, a kézírás-felismerés (HTR, *handwritten text
+recognition*).
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A Transkribus és a kézírás-felismerés**
+
+A **Transkribus** európai uniós projektek keretében fejlesztett platform,
+amely nemcsak szövegfelismerésre, hanem képelemzésre és a dokumentum
+szerkezetének felismerésére is alkalmas: kezeli a kézzel írt táblázatos
+formákat, és azonosítani tudja az utólagos bejegyzéseket is.
+
+A gép azonban itt is csak segédeszköz. Az adott kézírás olvasására az
+algoritmust **meg kell tanítani**: ehhez megfelelő mennyiségű szöveget kézzel
+kell átírni, és ezt az átiratot mintaként a rendszer elé tenni. A platform
+kooperációra épül, több kutató dolgozhat közösen ugyanazon a dokumentumon –
+így a betanításhoz szükséges munka megosztható.
+
+**Miért gyengébb a magyar HTR?** Az angol és a német nyelvű kézírás
+felismerése jelenleg sokkal pontosabb, mert ezeken a nyelveken már jóval több
+szöveget dolgoztak fel, vagyis a háttérben futó mesterségesintelligencia-alapú
+alkalmazás több forrásból tanulhatott. Ez nem a magyar nyelv sajátossága,
+hanem a rendelkezésre álló tanítóanyag mennyiségének kérdése: magyar nyelvű
+szövegek betanításával az algoritmus teljesítménye javítható. Ebből következik,
+hogy minden magyar HTR-projekt egyben közjószágot is termel.
+
+Forrás: Ring Orsolya: *Történeti források kiadása a digitális világban*
+(Magyar Tudomány, 2025); Transkribus – <https://www.transkribus.org/>
+:::
+
+## 4. A metaadatstruktúra megtervezése
+
+A digitális forráskiadás során a metaadatok struktúrájának megtervezése alapvető
+fontosságú.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: metaadat**
+
+Olyan információ, amely leírja, rendszerezi és kontextusba helyezi a digitális
+dokumentumot. Segítségével a digitalizált tartalmak kereshetők, visszakereshetők
+és más forrásokkal összekapcsolhatók.
+:::
+
+### 4.1 Alapvető (deskriptív) metaadatok
+
+Ezek az adatok írják le a dokumentum tartalmát és kontextusát.
+
+| Mező | Mit tartalmaz? | Példa |
+|---|---|---|
+| **Szerző** | A dokumentum alkotója; több szerző esetén mindegyik | *Móricz Zsigmond* |
+| **Cím** | A dokumentum hivatalos megnevezése; ha nincs, rövid leírás | *Móricz Zsigmond levele Hatvany Lajoshoz* |
+| **Dátum** | A keletkezés vagy kiadás dátuma (év, hónap, nap) | *1928. május 14.* |
+| **Helyszín** | A létrehozás helye vagy kapcsolódó földrajzi adat | *Budapest* |
+| **Témakör** | A dokumentum tárgya, szabványos kulcsszavakkal | *Irodalomtörténet, 20. századi magyar irodalom* |
+| **Nyelv** | A dokumentum nyelve, ISO nyelvkóddal | *hu* |
+
+### 4.2 Technikai metaadatok
+
+Ezek az adatok a digitális objektum technikai jellemzőit írják le.
+
+| Mező | Mit tartalmaz? | Példa |
+|---|---|---|
+| **Fájlformátum** | A digitális dokumentum formátuma | *PDF/A* |
+| **Fájlméret** | A fájl digitális mérete | *5,2 MB* |
+| **Forrás eredete** | Az eredeti dokumentum lelőhelye, gyűjteménye | *OSZK Kézirattár, Fond 123* |
+| **Digitalizálás dátuma** | Mikor történt a digitalizálás | *2025. március 10.* |
+| **Jogállás** | A szerzői jogi helyzet vagy licenc | *Közkincs (public domain)* |
+
+### 4.3 Metaadat-szabványok
+
+A metaadatok egységesítése érdekében szabványokat alkalmazunk.
+
+**Dublin Core.** Célja alapadatok tárolása és a könnyű hozzáférés biztosítása. Fő
+elemei: *Title* (cím), *Creator* (szerző), *Subject* (témakör), *Date* (dátum),
+*Format* (formátum). Előnye, hogy egyszerű, széles körben elfogadott és könnyen
+alkalmazható.
+
+**TEI (Text Encoding Initiative).** Nemzetközi szabvány, amely a történeti és
+irodalmi szövegek digitális kiadására szolgál. Célja, hogy a szövegeket olyan
+formában jelenítse meg, amely a kutatók és a felhasználók számára is könnyen
+kereshető, strukturált és metaadatokkal gazdagított.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: TEI (Text Encoding Initiative)**
+
+Nemzetközi, XML-alapú kódolási szabvány történeti és irodalmi szövegek digitális
+kiadásához. A szöveg elemeit (nevek, helyek, dátumok, szövegváltozatok, jegyzetek)
+címkékkel jelöli, így azok géppel is feldolgozhatóvá és kereshetővé válnak.
+:::
+
+Miért hasznos a TEI?
+
+- **Strukturált szövegkezelés:** lehetővé teszi a szövegek logikai és
+  hierarchikus elrendezését.
+- **Tudományos feldolgozás:** a szöveg elemzéséhez szükséges metaadatok és
+  annotációk könnyen kezelhetők.
+- **Kereshetőség:** az XML-alapú struktúra miatt a szöveg egyes elemei (nevek,
+  helyek, dátumok) könnyen visszakereshetők.
+- **Interoperabilitás:** a TEI-formátum széles körben elfogadott a digitális
+  bölcsészeti projektekben.
+
+## 5. A formátum kiválasztása
+
+A formátum meghatározza a dokumentumok kezelésének, megjelenítésének és
+felhasználásának módját. A választás a dokumentum típusától, a felhasználás
+céljától és a kutatási igényektől függ.
+
+**PDF (Portable Document Format).** Statikus, nyomtatásra alkalmas
+dokumentumformátum, amely megőrzi az eredeti elrendezést, formázást és képi
+megjelenítést. Előnye, hogy minden eszközön azonos, könnyen nyomtatható és
+archiválható. Hátránya, hogy a szöveg nem minden esetben kereshető (ha nem
+tartalmaz OCR-adatokat), és nehezen szerkeszthető. Tipikus felhasználás:
+fakszimile kiadások.
+
+**XML/TEI.** Strukturált szövegformátum, amely címkékkel jelöli a szöveg
+szerkezetét, és alkalmas a szövegek logikai felosztására, annotációjára és
+elemzésére. Előnye a részletes, pontos szövegstruktúra; kiválóan alkalmas
+tudományos kiadásokhoz és szövegváltozatok kezelésére. Hátránya, hogy kezelése
+bonyolult lehet nem szakértő felhasználók számára, és létrehozása időigényes.
+Tipikus felhasználás: tudományos forráskiadások.
+
+**JPEG / PNG.** Képfájlformátumok a dokumentumok vizuális megjelenítésére. A JPEG
+tömörített, a PNG veszteségmentes. Előnyük, hogy magas felbontásban is könnyen
+megoszthatók. Hátrányuk, hogy a képek szöveges tartalma nem kereshető, és a
+kiváló minőség nagy fájlméretet jelent. Tipikus felhasználás: fakszimile
+kiadások, kéziratok, eredeti dokumentumok megjelenítése.
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Egy forráskiadás három rétege**
+
+A Móricz-levelezés kiadásánál mindhárom formátum megjelenik: az eredeti levél
+szkennelt képe JPEG formátumban; a levelek fakszimile változata PDF-ben; a
+szöveges átirat pedig TEI-ben, amely a kritikai jegyzeteket is tartalmazza.
+:::
+
+## 6. A dHUpla platform
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: dHUpla**
+
+A **dHUpla** (Digitális Bölcsészeti Platform) olyan online felület, amely
+lehetővé teszi a történeti és irodalmi dokumentumok digitális forráskiadását. A
+platform célja, hogy a kutatók, oktatók és hallgatók számára könnyen
+hozzáférhetővé tegye a tudományos igényességgel digitalizált és feldolgozott
+dokumentumokat.
+:::
+
+**Az eszköz alapadatai**
+
+| | |
+|---|---|
+| **Eszköz neve** | dHUpla – Digitális Bölcsészeti Platform |
+| **URL** | <https://dhupla.hu/> |
+| **Üzemeltető** | Országos Széchényi Könyvtár Digitális Bölcsészeti Központja, a Petőfi Irodalmi Múzeum közreműködésével |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül |
+| **Tartalomtípus** | Kritikai szövegkiadások, levelezéskiadások, folyóiratkiadás; kézirat-fakszimile és TEI-átirat |
+| **Fő menüpontok** | Szövegkiadások, Entitástár, Kreatív tartalmak, Műhely |
+
+### 6.1 Mi érhető el rajta?
+
+A platform nem egyetlen kiadás, hanem **kiadások gyűjtőhelye**. A *Szövegkiadások*
+menüpont alatt egymástól független projektek állnak, közös felülettel és közös
+entitástárral:
+
+| Kiadás | Típus | Mit tartalmaz? |
+|---|---|---|
+| **Móricz Zsigmond levelezése (1892–1913)** | digitális kritikai kiadás (2.0 verzió) | A 6.6 szakasz esetpéldája |
+| **Móricz Zsigmond: Tükör (1914–1917)** | digitális forráskiadás | Világháborús naplófeljegyzések a hátországból és a hadszíntérről |
+| **Petőfi Sándor levelezése** | digitális forráskiadás | A költő levelezésének az OSZK-ban őrzött része |
+| **Kiss József levelezése** | digitális forráskiadás | *A Hét* alapító szerkesztőjének levelezése (PIM és OSZK) |
+| **Keresztury Dezső levelezése** | digitális forráskiadás | Az OSZK Kézirattárának legterjedelmesebb levelezésanyaga, közel 70 év |
+| **Illyés Gyula naplói és jegyzetei** | digitális forráskiadás | Naplójegyzetek |
+| **A Tett** | digitális forráskiadás | Az avantgárd folyóirat 1915–1916-os évfolyama |
+| **Gróf Teleki László tanácsadása a nevelésről [1796]** | digitális népszerűsítő kiadás | Kiadatlan 18. századi pedagógiai kézirat |
+
+*(A lista 2026. 08. 24-i állapot; a platform folyamatosan bővül.)*
+
+![**2. ábra.** A dHUpla Szövegkiadások oldala. Minden kiadásnál ott áll a típusa és – ahol van – a verziószáma. *(Képernyőkép, 2026. 08. 24.)*](images/dhupla/01-szovegkiadasok.jpg)
+
+Történészhallgatóként ezek elsőre irodalmi kiadásoknak látszanak – és azok is.
+De egy levelezéskiadás **társadalomtörténeti forrás** is: kik írtak kinek, milyen
+gyakran, honnan hova, milyen ügyekben. A dHUpla épp ezt teszi vizsgálhatóvá,
+mert a leveleket nemcsak szövegként, hanem **adatként** is kezeli.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Az entitástár a lényeg.**
+
+A dHUpla külön menüpontja az **Entitástár**: a kiadásokban előforduló személyek,
+helyek és intézmények közös nyilvántartása. Ez teszi lehetővé, hogy ugyanaz a
+személy több kiadásban is azonosítható legyen – és ez az, amiből a következő
+szakaszban tárgyalt vizualizációk készülnek. Aki csak a levélszövegeket olvassa
+el, a platform felét használja ki.
+:::
+
+### 6.2 A kreatív tartalmak: amikor a kiadásból adat lesz {#dhupla-kreativ}
+
+A *kreatív* menüpont a platform legérdekesebb része a történész számára, mert
+itt látszik meg, mire jó, hogy a kiadás nemcsak szöveget, hanem **azonosított
+entitásokat** tárol. A vizualizációk mögött nincs új forrás: ugyanaz a
+levélanyag áll bennük, csak nem levelenként, hanem **összesítve**.
+
+![**3. ábra.** A dHUpla Kreatív tartalmak oldala. *(Képernyőkép, 2026. 08. 25.)*](images/dhupla/02-kreativ.jpg)
+
+**Kapcsolati hálók.** A csomópontok a levelezőpartnerek, az élek a
+levélváltások. A platformon jelenleg négy ilyen áll: **Vas István**,
+**Széchényi Ferenc** (mintegy hétszáz autográf levélváltás alapján), **Kiss
+József** és **Móricz Zsigmond** (520 kézirat, 136 levelezőpartner). Ezek nem
+illusztrációk: azt mutatják meg, ki állt a kapcsolathálózat közepén, kik voltak
+a peremén, és mely csoportok kapcsolódtak egymáshoz – olyan kérdések, amelyeket
+a levelek egyenkénti elolvasásával nem lehet megválaszolni.
+
+![**4. ábra.** Egy kapcsolati háló a kiadás entitástárából. *(Képernyőkép, 2026. 08. 25.)*](images/dhupla/03-kapcsolati-halo.jpg)
+
+**Családfa.** A **Móricz-családfa** a Móricz- és a Holics-család rokonsági
+hálózatát ábrázolja: négy család, öt generáció, összesen 409 személy adata és
+viszonyrendszere. A [Családfakutatás](#csaladfakutatas) fejezet szempontjából
+ez mintapélda arra, hogyan néz ki egy **forrásokra visszavezetett**, publikált
+családfa – szemben a kereskedelmi szolgáltatások felhasználói fáival.
+
+**Térképes nézet.** Az *Írói levélváltások térben és időben* több levelezést
+együtt vizsgál: a helyszínekből kiindulva mutatja a személyek és levelek
+hálózatát. Ez a [Térbeli adatbázisok](#terbeli-adatbazisok) fejezet logikáját
+követi – az adat egy helyhez tartozik.
+
+**Szövegstatisztika.** Szófelhők (Móricz-levelezés, Kiss József) és
+**stilometriai** elemzések (a Móricz-regénykorpusz és a levelezés
+stílusvizsgálata, konszenzusháló-ábrákkal). Ezek a
+[szöveg mint adat](#adat) megközelítés – a *távoli olvasás* – működő magyar
+példái.
+
+Emellett ismeretterjesztő tartalmak is vannak (virtuális szabadulószoba,
+Móricz-séta, keresztrejtvény, adventi kalendárium), valamint egy önálló
+sajtóelemzési projekt az orosz–ukrán háború magyar online sajtóbeli
+szóhasználatáról.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A vizualizáció nem forrás – hivatkozni a kiadásra kell.**
+
+Egy kapcsolati háló vagy egy szófelhő a kiadás adatainak **feldolgozása**: az
+látszik rajta, amit a kiadás entitástára tartalmaz, és úgy, ahogy a készítők
+kiválogatták. Ha egy ilyen ábrából von le következtetést, mindig írja meg,
+**melyik korpuszon** készült (a Széchényi-háló például „a projekt első
+szakaszában", a nemzeti könyvtárban őrzött levelezésből), és hivatkozzon a
+mögötte álló kiadásra is – nem csak a képre.
+:::
+
+### 6.3 Miért jött létre a dHUpla?
+
+- **Hogy hozzáférhetővé tegye a történeti forrásokat:** a digitalizált anyagokat
+  nemcsak megtekinthetővé, hanem kereshetővé és elemezhetővé teszi.
+- **Hogy támogassa a digitális bölcsészeti kutatásokat:** a platformon található
+  források a digitális filológia és történettudomány új eszközeit alkalmazzák.
+- **Hogy ösztönözze a közösségi alapú tudományos munkát:** a dokumentumok
+  feldolgozásában különböző kutatócsoportok is részt vehetnek.
+
+### 6.4 Fő funkciók
+
+**Források digitalizálása és publikálása.** A dHUpla lehetővé teszi a történeti
+dokumentumok digitalizálását, metaadatokkal való ellátását és online
+közzétételét. A publikált források szöveges átiratai kereshetők és annotálhatók.
+Példa: a Móricz Zsigmond levelezése projekt keretében a levelek digitalizálása és
+TEI-alapú feldolgozása.
+
+**Metaadatkezelés és annotálás.** A platform támogatja a
+[TEI](https://tei-c.org/) szabványt, amely biztosítja a szövegek strukturált
+kezelését. A metaadatok között szerepel a szerző, a cím, a dátum, a témakör és a
+nyelv. Az annotációs lehetőség segíti a tudományos feldolgozást: kritikai
+jegyzetek, szövegvariánsok összehasonlítása, történeti magyarázatok.
+
+**Kereshetőség és interaktivitás.** A dHUpla lehetővé teszi a kulcsszavas
+keresést az összes digitalizált forrás között. A keresési eredmények szűrhetők
+dátum, szerző és témakör szerint.
+
+### 6.5 Az annotálás típusai
+
+- **Szöveges megjegyzés:** az adott szövegrészhez kapcsolódó rövid magyarázat.
+- **Hivatkozás:** külső forrásra vagy más dokumentumra mutató link.
+- **Szövegvariáns megjelölése:** azonos szövegrészek különböző változatainak
+  bemutatása.
+
+A platform által publikált dokumentumok forráskritikai ellenőrzésen,
+metaadat-kiegészítésen és hitelesítési folyamaton esnek át.
+
+### 6.6 Esetpélda: a Móricz-levelezés
+
+A **Móricz Zsigmond levelezése** kiadás jól mutatja, mit tud egy digitális
+forráskiadás a nyomtatotthoz képest.
+
+- **Kézirat és átirat egymás mellett.** A felület egyszerre jeleníti meg a levél
+  kéziratos változatát és az átírását, az átiratban pedig ott állnak a
+  szövegkritikai megjegyzések is. A használó tehát nem kényszerül arra, hogy
+  elhiggye az átírást: ellenőrizheti.
+- **A nevek nem csak nevek.** A szövegben szereplő személynevek közvetlenül
+  kapcsolódnak az **entitástárhoz**, azon keresztül pedig a
+  **névtéradatbázishoz**. Ez teszi lehetővé, hogy a kiadás más
+  gyűjteményekkel is összekapcsolható legyen.
+- **A kiadás bővíthető.** A második kiadás közel **száz levéllel bővebb** az
+  elsőnél. Nyomtatásban ez új kötetet jelentett volna; itt a kiadás
+  továbbépült, és a korábbi hivatkozások is érvényben maradtak.
+- **Vizuális böngészés.** A felület kreatív tartalmak megjelenítésére is
+  alkalmas: a vizuális nézeteken **kapcsolati hálókat** vagy **családfákat**
+  böngészhetünk, vagyis a levelezés nemcsak olvasható, hanem elemezhető is.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A bővíthetőség a hivatkozás szempontjából kétélű. Ha egy digitális kiadásra
+hivatkozik, mindig adja meg a **kiadás verzióját (ha van) és a letöltés
+dátumát** – különben az olvasó nem tudja rekonstruálni, melyik állapotot látta.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Egy TEI-annotáló demóeszköz**
+
+Annak megértéséhez, mit csinál valójában egy annotáló felület, nem kell
+platformra regisztrálni. A fejezet szerzőjének demóeszköze egyetlen
+HTML-fájl, amely telepítés nélkül, a böngészőben megnyitva működik. Három
+nézete van:
+
+- **Dokumentumok** – a forrásszövegek kártyás nézetben, az annotációk
+  típusonkénti összesítésével; a *Szerkesztés* gombbal a meglévő dokumentumok
+  metaadatai módosíthatók.
+- **Annotálás** – az egérrel kijelölt szövegrészhez entitástípus választható
+  (Személy, Intézmény, Mű, Dátum, Hely, Egyéb), majd azonosító és opcionális
+  megjegyzés adható meg. A jobb oldali listában az annotációk utólag
+  szerkeszthetők vagy törölhetők.
+- **Kapcsolatháló** – az annotációkból automatikusan generált hálózatgráf,
+  amelyen a csomópontok az entitásokat jelölik, az élek pedig az együttes
+  előfordulásokat: a tömör él az egy dokumentumon belüli, a szaggatott a több
+  dokumentumban is megjelenő együttállást.
+
+Az eszköz automatikusan ment a böngésző tárába (localStorage), így a munka
+újratöltés után folytatható, az elkészült annotáció pedig HTML, **TEI XML** és
+JSON formátumban exportálható. A TEI XML export mutatja meg a leglátványosabban
+a lényeget: a kijelölésekből géppel olvasható, szabványos kód lesz.
+:::
+
+::: {.szerkesztoi}
+## Esettanulmány
+
+[Szerkesztői megjegyzés]{.cimke}
+Ide egy konkrét magyar digitális forráskiadás végigvezetett bemutatása kívánkozik
+(javaslat: a dHUplán elérhető *Írói levélváltások térben és időben* vagy a
+Móricz-levelezés). A kidolgozás a fejezet szerzőjének feladata, mert konkrét,
+a platformon lefuttatott lekérdezéseket igényel.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Szerzői jogi státusz megállapítása**
+
+Az alábbi öt szerző esetében állapítsa meg, hogy műveik ma közkincsnek
+számítanak-e, és írja le a számítás menetét (halálozási év + 70 év).
+
+a) Egy 1935-ben elhunyt szerző.
+b) Egy 1958-ban elhunyt szerző.
+c) Egy 1919-ben elhunyt szerző.
+d) Egy 1942-ben elhunyt szerző.
+e) Egy 1990-ben elhunyt szerző.
+
+Ezután válasszon ki egy Önt érdeklő 20. századi magyar szerzőt, nézzen utána a
+halálozási évének, és állapítsa meg a művei jogi státuszát. Jelölje meg, honnan
+vette az adatot.
+
+*Elvárt formátum:* táblázat + két-három mondatos indoklás a saját példához.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Metaadatlap készítése**
+
+Válasszon ki egy digitalizált dokumentumot valamelyik korábban megismert
+adatbázisból (Hungaricana, ELP, dHUpla).
+
+a) Töltse ki hozzá a fejezet 4.1 és 4.2 pontjában szereplő metaadattáblákat,
+   amennyire az elérhető adatokból tudja.
+
+b) Jelölje meg, mely mezőket **nem** tudta kitölteni, és írja le, mit jelent ez
+   a forrás kutathatósága szempontjából.
+
+c) Döntse el, milyen formátumban adná ki ezt a dokumentumot (PDF, XML/TEI,
+   JPEG/PNG vagy ezek kombinációja), és indokolja a döntést.
+
+*Elvárt formátum:* két kitöltött táblázat + kb. 150 szavas indoklás.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a különbség a fakszimile és a teljes szövegű kiadás között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A fakszimile az eredeti dokumentum képi megjelenítése: megőrzi a külalakot, de
+kereshetősége korlátozott. A teljes szövegű kiadás a szöveg átírt, kereshető és
+szerkeszthető változata, amelyben viszont az eredeti formátum elveszik, és
+átírási hibák is előfordulhatnak.</p>
+</details>
+
+**2. Meddig tart Magyarországon a szerzői jogi védelem?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Általában a szerző halálától számított 70 évig. A védelem időtartama nem a
+keletkezés dátumától, hanem a szerző halálának időpontjától függ; utána a mű
+közkinccsé válik.</p>
+</details>
+
+**3. Mi a különbség a deskriptív és a technikai metaadat között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A deskriptív metaadat a dokumentum tartalmát és kontextusát írja le (szerző,
+cím, dátum, helyszín, témakör, nyelv). A technikai metaadat a digitális objektum
+jellemzőit (fájlformátum, méret, forrás eredete, digitalizálás dátuma,
+jogállás).</p>
+</details>
+
+**4. Mire való a TEI?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nemzetközi, XML-alapú szabvány történeti és irodalmi szövegek digitális
+kiadásához: címkékkel jelöli a szöveg szerkezetét és elemeit, így a szöveg
+strukturáltan kezelhető, kereshető és más rendszerekkel átjárható.</p>
+</details>
+
+**5. Miért fontos elolvasni egy forráskiadás bevezető tanulmányát?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a forráskiadás maga is válogatás: a bevezető ismerteti, mely dokumentumok
+kerültek be és milyen elvek alapján, továbbá milyen átírási és jegyzetelési
+szabályokat követtek. Enélkül nem tudjuk értékelni, mit reprezentál az
+anyag.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben megismerte a digitális forráskiadás fogalmát és négy fő
+típusát, végigkövette a munkafolyamatot a célkitűzéstől a jogi helyzet
+tisztázásán át a metaadatolásig és a formátumválasztásig, végül megismerte a
+magyar dHUpla platformot.
+
+**Mit nyer a kutatás a digitális forráskiadással?** Mindenekelőtt azt, hogy
+gyakorlatilag megszűnnek a terjedelmi korlátok: nem a nyomdaköltség dönti el,
+hány levél kerül be a kiadásba, és a kiadás utólag is bővíthető. Szabványos
+adatstruktúrát és megfelelő keretrendszert használva az így készült
+forráskiadások csatlakozhatnak az egységes névtéradatbázisokhoz, vagyis
+összekapcsolhatók más gyűjteményekkel. Végül a strukturált szöveg új
+kérdésfeltevéseket enged meg: szövegbányászati elemzést, szerzőazonosítást,
+kapcsolati hálózatok vizualizálását.
+
+**Mi a nehézsége?** Legalábbis kezdetben magas a bekerülési költség: kell hozzá
+megfelelően képzett munkatárs, stabil tárolási környezet és hosszú távon
+fenntartott infrastruktúra. A digitális kiadás ráadásul nem reprodukálható
+teljes egészében nyomtatásban – ami előny a használatban, az kötöttség a
+megőrzésben: ha a platform megszűnik, a kiadás is elérhetetlenné válik. Ezért
+tartozik a digitális forráskiadáshoz elválaszthatatlanul a megőrzés kérdése is
+(lásd az [Adatpublikálás és megőrzés](#adatpublikalas) fejezetet).
+
+A legfontosabb tanulság a **használó** szempontjából: minden digitális
+forráskiadás mögött szerkesztői döntések sora áll – mit válogattak be, hogyan
+írták át, milyen jegyzeteket fűztek hozzá, milyen metaadatokat rögzítettek. Ezek
+a döntések meghatározzák, mit tud kikeresni belőle, és mit nem. Egy forráskiadás
+használata ezért mindig két forráskritikát igényel: egyet az eredeti forrásra,
+egyet a kiadásra.
+
+## Kulcsfogalmak
+
+**digitális forráskiadás** – Történeti dokumentumok tudományos igényű,
+kritikai jegyzetekkel és metaadatokkal ellátott, kereshető digitális közzététele.
+
+**digitalizált kiadás vs. digitális kiadás** – A digitalizált kiadás egy
+nyomtatott kiadvány elektronikus másolata; a digitális kiadás a digitális
+közeg logikája szerint készül, és nem reprodukálható maradéktalanul nyomtatásban.
+
+**entitástár** – A kiadásban azonosított személyek, helyek, intézmények és művek
+nyilvántartása, amelyhez a szövegben szereplő említések hozzákapcsolódnak.
+
+**HTR (handwritten text recognition)** – Kézírás-felismerés: a kézzel írt
+szövegek gépi olvasására szolgáló, betanítást igénylő eljárás (pl. Transkribus).
+
+**névtéradatbázis** – Szabványosított névazonosítókat tartalmazó adatbázis,
+amely lehetővé teszi, hogy különböző gyűjtemények ugyanarra a személyre
+ugyanazzal az azonosítóval hivatkozzanak.
+
+**regeszta** – A forrás tartalmi kivonata, amely a teljes szöveg közlése helyett
+a lényegi információt rögzíti.
+
+**Dublin Core** – Egyszerű, széles körben elfogadott metaadat-szabvány
+alapadatok tárolására.
+
+**fakszimile kiadás** – Az eredeti dokumentum képi megjelenítése digitalizált
+formában, az eredeti külalak megőrzésével.
+
+**kritikai kiadás** – A szöveg átírása jegyzetekkel, kritikai megjegyzésekkel és
+a szövegváltozatok bemutatásával.
+
+**közkincs (public domain)** – Olyan mű, amelynek szerzői jogi védelmi ideje
+lejárt (Magyarországon a szerző halálától számított 70 év után), és így szabadon
+felhasználható.
+
+**metaadat** – A digitális dokumentumot leíró, rendszerező és kontextusba
+helyező információ; lehet deskriptív vagy technikai.
+
+**TEI (Text Encoding Initiative)** – Nemzetközi, XML-alapú kódolási szabvány
+történeti és irodalmi szövegek digitális kiadásához.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+
+- Ring Orsolya: Történeti források kiadása a digitális világban – lehetőségek és
+  gyakorlat. *Magyar Tudomány* 186. (2025) 10. sz. 2039–2050.
+  <https://www.akjournals.com/view/journals/2065/186/10/article-p2039.xml>
+  (a fejezet 2., 3.4. és 6. szakaszának, valamint az Összefoglalásnak a
+  forrása)
+
+### Ajánlott irodalom {-}
+
+- Kenyeres István (szerk.): A történeti források kiadásának módszertani
+  kérdései. *FONS* 7. (2000) 1. sz.
+- Kóta Péter: Digitális forráskiadás. Gondolatok alapvető kérdésekről. *Turul*
+  88. (2015) 4. sz. 130–143.
+- Maróthy Szilvia: A tudományos elektronikus szövegkiadások feldolgozása. In:
+  Kiszl Péter – Csík Tibor (szerk.): *Valóságos könyvtár – könyvtári valóság.*
+  Budapest, ELTE BTK, 2018. 351–356. <https://doi.org/10.21862/vkkv2018.351>
+- Nagy Sándor: Adatbázisépítés és forráskiadás. *Levéltári Közlemények* 78.
+  (2007) 1. sz. 173–176.
+- Reisz T. Csaba: Történelem egy kattintásra? *Századok* 152. (2018) 685–694.
+- Ress Imre: Digitális forráskiadás vagy elektronikus mutatózás? *Levéltári
+  Közlemények* 77. (2006) 1. sz. 13–31.
+- Sahle, Patrick: What Is a Scholarly Digital Edition? In: Driscoll, Matthew
+  James – Pierazzo, Elena (szerk.): *Digital Scholarly Editing. Theories and
+  Practices.* Cambridge, Open Book Publishers, 2016. 19–39.
+- Sipos András: A digitalizálás mint a levéltári forráskiadás új útja? In:
+  Korompay Klára et al. (szerk.): *Forráskutatás, forráskiadás,
+  tudománytörténet, II.* Budapest, Magyar Nyelvtudományi Társaság, 2014. 64–72.
+- A Magyar Történelmi Társulat forráskiadási szabályzata. *Századok*
+  1919–1920. Melléklet, 1–24.
+
+## Linkek és eszközök
+
+- dHUpla – Digitális Bölcsészeti Platform – <https://dhupla.hu/> – elérve: 2026. 08. 20.
+- TEI Consortium – <https://tei-c.org/> – elérve: 2026. 08. 20.
+- DigiPhil – <https://digiphil.hu/> – elérve: 2026. 08. 20.
+- Szellemi Tulajdon Nemzeti Hivatala – <https://www.sztnh.gov.hu/> – elérve: 2026. 08. 20.
+- Transkribus (kézírásfelismerés) – <https://www.transkribus.org/> – elérve: 2026. 08. 20.
+- Móricz Zsigmond levelezése (dHUpla) – <https://dhupla.hu/collection/moricz-zsigmond-levelezes> – elérve: 2026. 08. 20.
+- ArchívNET – XX. századi történeti források – <https://www.archivnet.hu/> – elérve: 2026. 08. 20.
+- TEI P5 példadokumentum – <https://tei-c.org/release/doc/tei-p5-doc/en/html/examples-TEI.html> – elérve: 2026. 08. 20.

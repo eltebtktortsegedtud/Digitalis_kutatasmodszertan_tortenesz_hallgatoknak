@@ -1,0 +1,372 @@
+# Academia.edu és ResearchGate {#academia}
+
+| | |
+|---|---|
+| **Szerző(k)** | Selmeczi Péter |
+| **Becsült feldolgozási idő** | 30 perc |
+| **Előfeltétel** | [Repozitóriumok és nyílt hozzáférés](#repozitoriumok) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+## Az eszközök alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Academia.edu |
+| **URL** | <https://www.academia.edu/> |
+| **Üzemeltető** | Academia, Inc. |
+| **Hozzáférés** | Korlátozott: a rekordok kereséséhez regisztráció szükséges; egyes szolgáltatásokhoz további előfizetés kell. |
+| **Regisztráció** | A felhasználói felület eléréséhez, új adatok beviteléhez szükséges. |
+| **Tartalomtípus** | Szakirodalmi és tudományos ismeretterjesztő művek; szerzőik azonosító-, idézettségi és publikációs adatai |
+| **Időkörök** | Folyamatos |
+
+| | |
+|---|---|
+| **Eszköz neve** | ResearchGate |
+| **URL** | <https://www.researchgate.net/> |
+| **Üzemeltető** | ResearchGate GmbH |
+| **Hozzáférés** | Korlátozott: a rekordok kereséséhez regisztráció szükséges. |
+| **Regisztráció** | A felhasználói felület eléréséhez, új adatok beviteléhez szükséges. |
+| **Tartalomtípus** | Szakirodalmi és tudományos ismeretterjesztő művek; szerzőik azonosító-, idézettségi és publikációs adatai |
+| **Időkörök** | Folyamatos |
+
+## Miről szól ez a fejezet?
+
+A fejezetben arról lesz szó, hogy miért hasznosak az olyan oldalak, mint az
+*Academia.edu* és a *ResearchGate*, ugyanakkor miért tekinthetők ezek inkább
+egyfajta „tudományos közösségi hálónak”, mintsem valódi online
+repozitóriumoknak. Mi a szerepük a tudományos életben?
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti az Academia.edu és a ResearchGate funkcióit, és megnevezi a
+   köztük lévő legfontosabb eltérést (prémium szolgáltatások);
+2. önállóan lefuttat egy keresést mindkét felületen, és felismeri, hogy a
+   találati lista mit tartalmaz és mit nem;
+3. négy szempont (fenntartói jelleg, hosszú távú megőrzés, átjárhatóság, Open
+   Access) mentén megindokolja, miért nem tekinthetők ezek valódi
+   repozitóriumnak;
+4. eldönti egy saját publikációról, hogy jogszerűen feltölthető-e ezekre a
+   platformokra.
+:::
+
+## Bevezetés
+
+Az előző fejezetekben már beszéltünk arról, hogy a mai világban egyre fontosabb,
+hogy valaki ne „csak” publikálja a művét valamely tudományos platformon (legyen
+szó akár nyomtatott, akár digitális folyóiratokról), hanem törekednie kell arra,
+hogy munkája minél láthatóbb legyen mások számára is (lásd az adatbázisok és a
+repozitóriumok szerepét). Az új kutatási eredmények így könnyebben tudnak utat
+találni maguknak a közönség felé, újabb feltárásokat is ösztönözve.
+
+Ma már kiveszőben van az a sokáig hagyományosnak vett tudósattitűd, hogy a
+kutatók egyfajta „elefántcsonttoronyban alkotó, magányos alakok”, és előtérbe
+kerülnek az olyan követelmények, mint a hasonló szakterületen dolgozó tudósok
+kooperációja vagy a kutatócsoportok szervezése. Számos olyan kutatási téma van,
+amely felkínálja, sőt megköveteli az interdiszciplináris megközelítést – egy
+freskó ugyanúgy forrásul szolgálhat egy történész és egy művészettörténész
+számára, de mindkettőnek saját kutatási módszertana van, és kérdésfelvetéseik is
+eltérnek.
+
+Ezek nem teljesen új keletű dolgok: a tudósoknak megvoltak a maguk csatornái az
+egymás közti párbeszédre eddig is – folyóiratok hasábjain, konferenciák és
+szimpóziumok folyosóin. Azonban az online térben létrejövő közösségi hálózatok
+nagy löketet adtak ennek: megkönnyítik és felgyorsítják a kutatások megosztását
+és az ezek mentén létrejövő diskurzusok kialakulását. Az ilyen közösségi
+hálózatok közé tartozik az *Academia.edu* és a *ResearchGate* is.
+
+## 1. Az Academia.edu
+
+Az [Academia.edu](https://www.academia.edu/) tudományos közösségi platform, ahol
+kutatók, egyetemi hallgatók és szakemberek oszthatják meg kutatásaikat,
+publikációikat és más tudományos munkáikat. Olyasmi, mint egy „LinkedIn a
+tudósoknak”: célja, hogy a világ minden tájáról összekösse az azonos területen
+dolgozó embereket, és megkönnyítse a tudományos publikációkhoz való hozzáférést.
+Emellett segíthet abban is, hogy a kutatások nagyobb közönséghez jussanak el.
+
+![**1. ábra.** A fejezet szerzőjének kezdőlapja az Academia.edu felületén, bejelentkezés után. *(Forrás: <https://elte.academia.edu/P%C3%A9terSelmeczi> – elérve: 2026. 08. 12.)*](images/academia/image1.jpg)
+
+A felület használatához regisztrálni kell, ez azonban teljes mértékben ingyenes.
+Bárki feltöltheti kutatásait és hozzáférhet mások munkáihoz. Vannak azonban
+prémium funkciók, amelyekért fizetni kell. Ilyen például:
+
+- részletes statisztikák elérése arról, hogy kik olvassák a munkáit;
+- annak megismerése, hogy a mások által feltöltött publikációkban valóban
+  hivatkoznak-e valamelyik írására;
+- hatékonyabb keresési lehetőségek.
+
+Ez utóbbi azért is lehet fontos, mert alapesetben kizárólag a feltöltött
+dokumentumok címében (illetve a felhasználói profilok közt) talált egyezéseket
+mutatja eredményként az oldal; a törzsszövegben talált egyezésekről csak egy
+számértéket ad, a konkrét fájlokat csupán előfizetés megléte ellenében teszi
+láthatóvá.
+
+::: {.box .pelda}
+[Példa]{.cimke}
+Lássunk egy konkrét arányt: a „hadifoglyok” kifejezésre 23 találat érkezett a
+címben való előfordulásra, míg az algoritmus 1609 olyan dokumentumot jelzett
+találatként, amelynek a törzsszövegében legalább egyszer előfordul ugyanez a
+kifejezés (2026. augusztus 12-i állapot). A törzsszöveges találatok listája
+ingyenes fiókkal nem nyitható meg.
+:::
+
+![**2. ábra.** Keresés a „hadifoglyok” kulcsszóra. A keresés csak azokat a találatokat adja ki, amelyek a közlemények címében tartalmazzák a szót. Szűrni időkörre vagy más szempontok szerint az ingyenes fiókkal nem lehetséges. *(Forrás: <https://www.academia.edu/search?q=hadifoglyok&tab=0> – elérve: 2026. 08. 12.)*](images/academia/image2.jpg)
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+Az Academia.edu nem egyetemi vagy felsőoktatási intézmény, ezért a jelenlegi
+szabályok szerint nem lenne jogosult az `.edu` domainvégződésre. Az
+Academia.edu nevet azonban 1999-ben regisztrálták – még azelőtt, hogy az `.edu`
+domainneveket kizárólag akkreditált oktatási intézmények igényelhették volna.
+:::
+
+## 2. A ResearchGate
+
+A [ResearchGate](https://www.researchgate.net/) az előbbihez hasonló tudományos
+közösségi platform, ahol kutatók megoszthatják publikációikat, kérdéseket
+tehetnek fel egymásnak és kollégákkal léphetnek kapcsolatba. Ez a platform is
+lehetővé teszi, hogy követni lehessen más tudósok munkáját, valamint hogy
+szakmai eszmecserét folytassanak egymással.
+
+Alapvetően ingyenes: a kutatók ingyenesen feltölthetik publikációikat,
+hozzáférhetnek mások munkáihoz, és használhatják az oldal által kínált funkciók
+legtöbbjét. Az oldal nem rendelkezik olyan fizetős prémium szolgáltatásokkal,
+mint az Academia.edu, így általában minden felhasználó számára az összes
+alapvető funkció nyitottnak számít.
+
+![**3. ábra.** A fejezet szerzőjének kezdőlapja a ResearchGate felületén, bejelentkezés után. *(Forrás: <https://www.researchgate.net/> – elérve: 2026. 08. 12.)*](images/academia/image3.jpg)
+
+## 3. Tekinthető-e online repozitóriumnak az Academia.edu?
+
+Az Academia.edu és a hozzá hasonló oldalak sok hasonló funkcióval bírnak, mint
+az online repozitóriumok (például fájlok érhetők el rajtuk keresztül, teljes
+terjedelemben), ugyanakkor a tudományos közösség és a könyvtárosok inkább
+„akadémiai közösségi hálózatként” (*academic social network*) definiálják az
+oldalt, és élesen megkülönböztetik a hivatalos repozitóriumoktól. A
+megkülönböztetés legfontosabb oka, hogy az ilyen oldalak üzleti céljai és
+működési elvei teljesen mások, mint a nyílt tudományt támogató rendszereké.
+
+**A cél.** A repozitóriumok a tudományos eredmények nyílt és ingyenes
+terjesztése, valamint archiválása miatt jöttek létre; a közösségi hálók
+elsőrendű feladata a kapcsolatépítés és a profitszerzés (adatok értékesítése,
+elérési szintek – lásd a prémiumszolgáltatásokat – pénzösszeghez kötése).
+
+**A hosszú távú megőrzés.** A valódi repozitóriumok mögött garantált a hosszú
+távú megőrzés (gyakran állami, egyetemi vagy kutatóintézeti finanszírozással és
+szerverekkel, akár külön jogszabályokkal övezve), míg az Academia.edu esetében,
+mint magáncégnél, erre nincs garancia. A cég bármikor megszűnhet,
+megváltoztathatja az üzleti modelljét, vagy törölheti a fájlokat.
+
+**Az átjárhatóság.** A repozitóriumoknál előfeltétel, hogy az adatok
+rögzítésénél nyílt szabványokat (pl. OAI-PMH) használjanak; az Academia.edu
+esetében ez más gyűjtemények felé zárt: az adatokat nem lehet szabványos gépi
+úton (API-n keresztül) kinyerni a könyvtárak számára.
+
+**Az Open Access-megfelelés.** Az egyik legfontosabb különbséget mégis talán az
+jelenti, hogy az Academia.edu – mivel a rajta lévő tartalmak eléréséért
+regisztrációt kér – valójában nem felel meg az Open Access előírásainak.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Szerzői jogi buktató**
+
+A legtöbb nagy tudományos kiadó (pl. Elsevier, Springer, Wiley) szerződése
+megengedi, hogy a kutató a cikkének egy bizonyos verzióját feltöltse a saját
+egyetemének intézményi repozitóriumába. Azt viszont kifejezetten tiltják, hogy
+azt kereskedelmi oldalakra – mint az Academia.edu – is feltöltsék. Emiatt az
+Academia.edu-n nagyon gyakoriak a kiadók általi tömeges tartalomtörlési
+felszólítások („takedown notices”). 2013 végén például a világ legnagyobb
+tudományos kiadója, az Elsevier a *Digital Millennium Copyright Act* (DMCA)
+alapján több ezer felszólítást küldött az Academia.edu-nak, hogy azonnal
+töröljék a platformról a kutatók által feltöltött, szerzői jogvédelem alatt álló
+cikkeket.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Mi a helyes sorrend?**
+
+A tudományos konszenzust nagyjából úgy lehetne összefoglalni, hogy a
+publikációkat **először egy valódi, non-profit repozitóriumba kell feltölteni**.
+Minden folyóiratnak, tudományos publikálási fórumnak megvannak az előre
+lefektetett szabályzatai arról, hogy az eredeti megjelenést követően mennyi
+idővel lehet az adott tanulmányt szabadon elérhetővé tenni (lásd az Open Access
+utakat). Az Academia.edu-n vagy a közösségi médiában csak ezután, a kitételeket
+figyelembe véve érdemes megosztani a munkánkat – de fájl feltöltése helyett
+biztonságosabb csak a hivatalos repozitóriumi linket közzétenni.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A vita**
+
+Sasvári Péter és Urbanovics Anna (NKE) megjegyzik, hogy az egyetemi
+repozitóriumok nyíltsága és átjárhatósága is „kétes” abban az értelemben, hogy
+általában intézményi e-mail-címhez (tehát intézményi státuszhoz) van kötve a
+tartalmukhoz való hozzáférés.
+
+A témáról elsősorban az angolszász irodalomban írnak. Katie Fortney és Justin
+Gonder járták körbe, hogy mi a különbség a nyílt repozitóriumok és az
+Academia.edu-hoz hasonló közösségi hálók felépítése és működése között (lásd a
+felhasznált irodalmat). Sarah Bond a *Forbes* hasábjain írt cikket arról, hogy
+az Academia.edu egy időben tervezte: egyes kutatók plusz pénzösszegekért cserébe
+„előkelőbb helyet” vásárolhassanak maguknak az algoritmus találatai között. Ezt
+végül a széles körű tiltakozás megakadályozta, de ehelyett került bevezetésre az
+oldalon – prémiumszolgáltatásként – az egyes publikációk és kutatói profilok
+közösségi elérésének fejlettebb adatelemzése.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: tudományos közösségi háló (academic social network)**
+
+Kereskedelmi alapon működő online platform, amelynek elsődleges célja a kutatók
+közötti kapcsolatépítés és a publikációk megosztása. Fájlokat tesz elérhetővé,
+de nem garantál hosszú távú megőrzést, nem használ nyílt átjárhatósági
+szabványokat, és a hozzáférést regisztrációhoz (esetenként előfizetéshez) köti –
+ezért nem tekinthető repozitóriumnak.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: Open Access (nyílt hozzáférés)**
+
+A tudományos eredmények és publikációk ingyenes, akadálymentes online
+elérhetősége. Bárki szabadon olvashatja, letöltheti, másolhatja és felhasználhatja
+a cikkeket pénzügyi vagy jogi korlátok nélkül, ha feltünteti a forrást.
+:::
+
+::: {.szerkesztoi}
+## Esettanulmány
+
+[Szerkesztői megjegyzés]{.cimke}
+A gyakorlati sablon szerint ide fél–egy oldalas esettanulmány tartozik. A
+leadott kéziratban ez a szekció hiányzik. Javasolt kiindulópont: egy konkrét
+magyar történeti tanulmány útjának végigkövetése a folyóirattól a repozitóriumon
+át a közösségi hálóig, összevetve, hogy melyik felületen milyen verzió és milyen
+metaadat érhető el.
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Ugyanaz a keresés három felületen**
+
+a) Válasszon egy szűk történeti témát (2–3 szavas keresőkifejezés).
+
+b) Futtassa le ugyanazt a keresést az [MTMT](#mtmt)-ben, a REAL-ban és az
+   Academia.edu-n.
+
+c) Jegyezze fel felületenként: hány találatot kapott, hány esetben jutott el
+   ténylegesen a teljes szöveghez, és milyen metaadatok álltak rendelkezésre.
+
+d) Egy bekezdésben indokolja, melyik felületet ajánlaná egy elsőéves
+   hallgatónak elsőként, és miért.
+
+*Elvárt formátum:* háromsoros táblázat + egy bekezdésnyi indoklás.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mire szolgál az Academia.edu?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Tudományos közösségi platform, ahol kutatók, egyetemi hallgatók és
+szakemberek megoszthatják kutatásaikat, publikációikat és más tudományos
+munkáikat.</p>
+</details>
+
+**2. Szabadon hozzáférhető, nonprofit oldalról van szó?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem: magánvállalkozás áll mögötte, az oldal tartalmainak eléréséhez
+regisztrálni kell, és több funkció kizárólag prémium előfizetéssel
+használható.</p>
+</details>
+
+**3. Miért nem tekintik online repozitóriumnak az Academia.edu és a ResearchGate
+oldalakat?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert nem felelnek meg a repozitóriumok követelményeinek: nincs korlátlan
+hozzáférés, nincs stabil intézményi háttér és garantált hosszú távú megőrzés,
+nem nyílt szabványok szerint rögzítik az adatokat, és nem teljesítik az Open
+Access feltételeit.</p>
+</details>
+
+**4. Mi a fő különbség az Academia.edu és a ResearchGate között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A ResearchGate nem rendelkezik olyan fizetős prémium szolgáltatásokkal, mint
+az Academia.edu, így minden alapvető funkciója minden felhasználó számára nyitva
+áll.</p>
+</details>
+
+**5. Mi a helyes sorrend egy saját publikáció megosztásánál?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Először egy valódi, non-profit repozitóriumba kell feltölteni, a folyóirat
+szabályzatában megadott várakozási idő figyelembevételével. Ezután a közösségi
+hálókon célszerű nem a fájlt, hanem a hivatalos repozitóriumi linket
+megosztani.</p>
+</details>
+
+## Összefoglalás
+
+A fejezetben arról volt szó, hogy miért fontos az Academia.edu és a hozzá
+hasonló tudományos közösségi hálók működése: megkönnyítik és felgyorsítják a
+kutatások megosztását, valamint az ezek mentén létrejövő diskurzusok
+kialakulását. Tisztáztuk ugyanakkor, hogy ezek nem tekinthetők nyilvános online
+repozitóriumoknak, hiszen a repozitóriumok követelményeinek (non-profit jelleg,
+stabil intézményi háttér, az adatállomány tartós megőrzésének garantálása, az
+adatok rögzítése nyílt szabványok alapján, Open Access) nem felelnek meg;
+szerepük pedig a tudományos közösségen belül is vitákkal övezett.
+
+Hallgatóként a gyakorlati tanulság kettős: ezeken az oldalakon érdemes keresni,
+mert néha innen jutunk el olyan szöveghez, ami máshol nem érhető el – de a
+hivatkozásban mindig az eredeti megjelenési helyet kell megadni, nem a közösségi
+háló linkjét.
+
+## Kulcsfogalmak
+
+**academic social network (tudományos közösségi háló)** – Kereskedelmi online
+platform kutatók kapcsolatépítésére és publikációmegosztásra; nem repozitórium.
+
+**Open Access (nyílt hozzáférés)** – A tudományos publikációk ingyenes,
+akadálymentes online elérhetősége.
+
+**online repozitórium** – Non-profit, intézményi hátterű digitális archívum,
+amely nyílt szabványok szerint teszi elérhetővé a tudományos publikációkat.
+
+**takedown notice** – Szerzői jogi jogosult által küldött felszólítás jogsértő
+tartalom eltávolítására.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Fortney, Katie – Gonder, Justin: A social networking site is not an open access
+  repository. <https://osc.universityofcalifornia.edu/2015/12/a-social-networking-site-is-not-an-open-access-repository/>
+  (elérve: 2026. 08. 13.)
+- Fitzpatrick, Kathleen: Academia, Not Edu. <https://kfitz.info/academia-not-edu/>
+  (elérve: 2026. 08. 13.)
+- Bond, Sarah: Dear Scholars, Delete Your Account At Academia.Edu. *Forbes*,
+  2017. jan. 23. <https://www.forbes.com/sites/drsarahbond/2017/01/23/dear-scholars-delete-your-account-at-academia-edu/>
+  (elérve: 2026. 08. 13.)
+- Ruff, Corinne: Scholars Criticize Academia.edu Proposal to Charge Authors for
+  Recommendations. *The Chronicle of Higher Education*.
+  <https://www.chronicle.com/article/scholars-criticize-academia-edu-proposal-to-charge-authors-for-recommendations/>
+  (elérve: 2026. 08. 13.)
+- Sasvári Péter – Urbanovics Anna: *A tudományos publikálás alapjai.* Budapest,
+  2019.
+
+## Linkek és eszközök
+
+- Academia.edu – <https://www.academia.edu/> – elérve: 2026. 08. 12.
+- ResearchGate – <https://www.researchgate.net/> – elérve: 2026. 08. 12.
+- NKFIH Open Access Tudástár – <https://nkfih.gov.hu/hivatalrol/open-acces-tudastar/open-access-tudastar> – elérve: 2026. 08. 20.
+- Open Science – publikálási modellek – <https://openscience.hu/modellek/> – elérve: 2026. 08. 20.

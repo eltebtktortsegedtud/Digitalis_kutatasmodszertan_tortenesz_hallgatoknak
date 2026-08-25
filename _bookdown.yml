@@ -1,0 +1,62 @@
+book_filename: "digitalis-kutatasmodszertan"
+delete_merged_file: true
+language:
+  label:
+    fig: "ábra "
+    tab: "táblázat "
+  ui:
+    chapter_name: ""
+    appendix_name: "Függelék "
+rmd_files:
+  - index.Rmd
+  - 00-kolofon.Rmd
+  - 00-hasznalati-utmutato.Rmd
+  - 01-00-part-alapok.Rmd
+  - 01-01-tortenetiKutatas.Rmd
+  - 01-02-digitalis-bolcseszet.Rmd
+  - 01-03-ocr.Rmd
+  - 02-00-part-szakirodalom.Rmd
+  - 02-01-szakirodalomkereses.Rmd
+  - 02-01b-cikkszintu-kereses.Rmd
+  - 02-02-mtmt.Rmd
+  - 02-03-repozitoriumok.Rmd
+  - 02-04-academia-researchgate.Rmd
+  - 02-05-orcid-doi.Rmd
+  - 02-06-szaktars.Rmd
+  - 02-07-arcanum.Rmd
+  - 02-08-zotero.Rmd
+  - 03-00-part-forras.Rmd
+  - 03-01-mi-a-forras.Rmd
+  - 03-02-leveltari-rendszer.Rmd
+  - 03-03-elp.Rmd
+  - 03-04-lir.Rmd
+  - 03-05-arcanum-forras.Rmd
+  - 03-06-europeana.Rmd
+  - 03-07-fortepan.Rmd
+  - 03-07b-filmhiradok.Rmd
+  - 03-07c-oral-history.Rmd
+  - 03-08-digitalis-forraskiadas.Rmd
+  - 04-00-part-adat.Rmd
+  - 04-00b-adat-a-tortenettudomanyban.Rmd
+  - 04-00c-mi-az-adatbazis.Rmd
+  - 04-01-hungaricana.Rmd
+  - 04-01d-adatbazisok-online.Rmd
+  - 04-02-budapest-idogep.Rmd
+  - 04-02b-terbeli-adatbazisok.Rmd
+  - 04-03-archontologia.Rmd
+  - 04-04-tuntetesek.Rmd
+  - 04-04b-csaladfakutatas.Rmd
+  - 04-05-tovabbi-adatbazisok.Rmd
+  - 04-07-tablazattol-adatbazisig.Rmd
+  - 04-06-adatbazisepites.Rmd
+  - 05-00-part-tovabbi.Rmd
+  - 05-01-mesterseges-intelligencia.Rmd
+  - 05-02-vizualizacio.Rmd
+  - 05-03-adatkezeles-adatvedelem.Rmd
+  - 05-04-adatpublikalas.Rmd
+  - 90-00-part-fuggelek.Rmd
+  - 90-01-glosszarium.Rmd
+  - 90-02-linkgyujtemeny.Rmd
+  - 90-03-forrasjegyzek.Rmd
+  - 90-04-szerzoknek.Rmd
+  - 90-05-allapot.Rmd

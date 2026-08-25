@@ -1,0 +1,488 @@
+# Europeana: európai közgyűjtemények egy felületen {#europeana}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 75 perc |
+| **Előfeltétel** | [Hungaricana](#hungaricana), [Mi a forrás?](#mi-a-forras), [Mi az adatbázis?](#mi-az-adatbazis) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ehhez a fejezethez sem volt anyag a projektmappában és a Canvas-exportban; a
+tartalomjegyzék viszont az Europeanát a pótlandó adatbázisok között sorolta fel.
+A fejezet a felület saját dokumentációja és a szerkesztő próbakeresései alapján
+készült, **2026. augusztus 21-i állapot szerint**.
+
+**Ellenőrizendő és pótlandó:** (1) képernyőképek; (2) a tételszámok egy adott nap
+állapotát rögzítik, félévente frissítendők; (3) a fejezet 4. szakaszának
+jogállapot-táblázatát érdemes jogi szakértővel ellenőriztetni, mielőtt a
+tankönyv nyilvánossá válik – a szöveg a jogi nyilatkozatok *olvasásáról* szól,
+nem ad jogi tanácsot; (4) a magyar aggregátorok pontos köre és az általuk
+beszállított tételszám tisztázandó.
+:::
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Europeana |
+| **URL** | <https://www.europeana.eu/hu> |
+| **Üzemeltető** | Europeana Foundation, az Európai Unió támogatásával |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül kereshető |
+| **Regisztráció** | Csak a kedvencek és a saját galériák mentéséhez |
+| **Tartalomtípus** | **Aggregátor:** több mint kétezer európai közgyűjtemény digitalizált anyagának leíró adatai – kép, szöveg, hang, videó, 3D |
+| **Időkörök** | Az ókortól napjainkig, gyűjteményenként eltérően |
+| **Méret** | 2026. 08.: kb. 33,6 millió kép, 24,4 millió szöveg, 1,2 millió hang, 369 ezer videó, 9864 3D-tétel |
+| **Fontos korlát** | A tétel **nem a dokumentum**, hanem a róla szóló leírás: a tárgy az őrző intézménynél marad, és a jogállapot rekordonként eltérhet |
+
+## Miről szól ez a fejezet?
+
+A [Hungaricana](#hungaricana) magyar közgyűjtemények anyagát szolgáltatja. Az
+Europeana ugyanezt teszi európai léptékben: több mint kétezer intézmény
+digitalizált anyagát kereshetjük egyetlen felületen.
+
+A fejezet azonban nem elsősorban egy újabb keresőfelületről szól. Az Europeana
+azért különösen tanulságos, mert **működési elve** – az aggregáció – olyan
+kérdéseket tesz szemléletessé, amelyek minden nagy digitális gyűjteményre
+érvényesek: honnan jön a metaadat, ki felel a minőségéért, mit jelent a
+jogállapot-jelzés, és mit tud mondani a hiány.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. elmagyarázza az aggregáció működését, és megmondja, mit tárol az Europeana és
+   mi marad az intézménynél;
+2. összeállítson egy összetett keresést a felület mezőivel és szűrőivel;
+3. értelmezze a jogállapot-jelzéseket, és megkülönböztesse a jogi tényt a
+   szolgáltató nyilatkozatától;
+4. felismerje az aggregált metaadat tipikus hibáit: a duplumokat, a
+   névváltozatokat és a gépi fordítás torzításait;
+5. szabályosan hivatkozzon egy Europeanán megtalált tételre.
+:::
+
+## Bevezetés
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: Europeana**
+
+Az Európai Unió támogatásával működő közös hozzáférési pont Európa digitalizált
+kulturális örökségéhez. Nem gyűjtemény, hanem **aggregátor**: több mint kétezer
+európai közgyűjtemény digitalizált anyagának leíró adatait gyűjti egy
+keresőfelületre.
+:::
+
+2026 augusztusában a felület a következő nagyságrendeket mutatta:
+
+| Típus | Tételszám |
+|---|---:|
+| kép | 33 634 914 |
+| szöveg | 24 400 436 |
+| hang | 1 222 844 |
+| videó | 368 765 |
+| 3D | 9 864 |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ez a szám nem azt jelenti, amit elsőre gondolna.** Az „ötvenkilencmillió tétel"
+nem ötvenkilencmillió *különböző* dokumentum. Ugyanaz a mű több intézménytől is
+bekerülhet, és a tételek egy része nem önálló dokumentum, hanem annak egy
+darabja (egy lapszám, egy oldal, egy fénykép egy sorozatból). A számot
+nagyságrendként érdemes olvasni, nem leltárként.
+:::
+
+## 1. Hogyan működik? Az aggregációs lánc
+
+![**1. ábra.** Az aggregációs lánc. Az Europeana a leírást tárolja és egy előnézetet mutat – maga a tárgy végig az őrző intézménynél marad.](images/europeana/01-aggregacios-lanc.svg)
+
+Az Europeana saját leírása szerint **nem dolgozik közvetlenül** a kétezer
+intézménnyel: közéjük **aggregátorok** hálózata ékelődik – nemzeti vagy szakmai
+gyűjtőpontok –, amelyek összegyűjtik, ellenőrzik és gazdagítják az adatokat
+(például földrajzi helyet rendelnek hozzájuk, vagy személyekhez, helyekhez,
+témákhoz kapcsolják őket).
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért fontos ez a történésznek?**
+
+Mert megmagyarázza, **honnan erednek a hibák**. Az Europeana leírásának minősége
+annyi, amennyit az intézmény adott és az aggregátor át tudott venni. Az
+Europeana nem javítja ki a hiányos katalógustételt, és nem egyesíti a
+duplumokat.
+
+Ez ugyanaz a probléma, amelyet a [Mi az adatbázis?](#mi-az-adatbazis) fejezet
+adatintegritásként tárgyalt – csak itt nem egyetlen adatbázison belül
+jelentkezik, hanem kétezer forrásból összeöntött adaton.
+:::
+
+## 2. Keresés
+
+### 2.1 Mezők
+
+A részletes keresésben mezőre lehet keresni. A legfontosabbak: **Full-text**
+(teljes szöveg, ahol van), a négy gyűjtőmező – **What** (mi), **When**
+(mikor), **Where** (hol), **Who** (ki) –, valamint az egyedi mezők: cím,
+alternatív cím, alkotó, közreműködők, leírás, kiadó, dátum, keletkezési idő,
+azonosító, jogok, forrás, tárgyszó, típus, hely, provenienciа. Minden feltételhez
+választható a **contains** vagy a **does not contain** módosító, és több feltétel
+kapcsolható össze.
+
+### 2.2 Szűrők
+
+| Szűrő | Mire jó? |
+|---|---|
+| **Theme** | témakör (régészet, művészet, divat, sajtó…) |
+| **Type of media** | kép, szöveg, hang, videó, 3D |
+| **Can I use this?** | felhasználhatóság a jogállapot alapján |
+| **Providing country** | a szolgáltató intézmény országa |
+| **Language** | a leírás vagy a tétel nyelve |
+| **Aggregator** | melyik gyűjtőponton át érkezett |
+| **Providing institution** | a konkrét intézmény |
+| **Rights statement** | pontos jogi nyilatkozat |
+| **Colour, Image orientation, Image size, File format** | képi tulajdonságok |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Két szűrőt érdemes rögtön megtanulni. A **Providing institution** akkor kell, ha
+egy adott gyűjtemény anyagát akarja végignézni – így az Europeana
+gyűjteményböngészővé válik. A **Can I use this?** pedig akkor, ha az anyagot
+publikálni is szeretné: ezzel eleve csak olyan tételeket lát, amelyeknél ez
+jogilag rendezett.
+:::
+
+## 3. A találati lista olvasása
+
+Minden találat megadja a **szolgáltató intézményt**, a címet, egy leírásrészletet,
+a médiatípust és – ez a legfontosabb – a **jogállapot-jelzést**.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A jogállapot-jelzés és a szolgáltató neve a találati lista két legfontosabb
+adata. Hogy ez a gyakorlatban mit jelent, azt a fejezet
+[esettanulmánya](#europeana) mutatja meg egy konkrét kereséssel: ugyanaz a
+19. századi munka hat rekordban, négyféle jogállapottal szerepelt.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A gépi fordítás torzít.** Az Europeana a leírásokat automatikusan lefordítja a
+felület nyelvére. Ugyanebben a keresésben szerepelt egy tétel *„Slaughterhouses
+and scenen from Hungary's Revolution"* címmel, egy másiknál a leírás
+*„Marczius of the Year on 16"* alakban jelent meg, egy harmadikban a
+*„Tensile:"* szó állt ott, ahol nyilvánvalóan más szerepelt az eredetiben.
+
+**Mindig nézze meg az eredeti nyelvű leírást** („View this item in another
+language"), mielőtt a leírásra hivatkozik vagy annak alapján kizár egy tételt.
+A gépi fordítás a keresést is befolyásolja: ha a fordított alakra keres, az
+eredetit nem feltétlenül találja meg.
+:::
+
+## 4. Jogállapotok: mit szabad kezdeni vele?
+
+Az Europeana a nemzetközi **rightsstatements.org** nyilatkozatait és a
+**Creative Commons** licenceket használja. A gyakorlatban a következőkkel
+találkozik:
+
+| Jelzés | Mit jelent? |
+|---|---|
+| **Public Domain** | közkincs; szabadon felhasználható |
+| **CC0** | a jogosult lemondott minden jogáról |
+| **CC BY** / **CC BY-SA** | szabadon felhasználható, megnevezéssel (a SA: azonos feltételekkel megosztva) |
+| **CC BY-NC** és rokonai | csak nem kereskedelmi célra |
+| **No Copyright – Non-Commercial Use Only** | a szolgáltató szerint nincs szerzői jogi védelem, de csak nem kereskedelmi használatot enged |
+| **No Copyright – Other Known Legal Restrictions** | nincs szerzői jog, de más jogi korlát van (pl. szerződéses) |
+| **In Copyright** | védett mű |
+| **Copyright Not Evaluated** | **nem vizsgálták meg** – a bizonytalanság jelzése |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A „Copyright Not Evaluated" nem azt jelenti, hogy tilos.** Azt jelenti, hogy a
+kérdést senki nem tette fel. Ilyenkor Önnek kell utánajárnia – a szerző halálának
+évéből és a magyar szerzői jogi védelmi időből (a szerző halálát követő év
+első napjától számított 70 év) kiindulva, ahogy a
+[Digitális forráskiadás](#forraskiadas) fejezet 3.3 pontja leírja.
+
+És fordítva: az **„In Copyright" jelzés sem feltétlenül helytálló**, ahogy a
+fenti esettanulmány mutatja. A jelzés a szolgáltató álláspontja. Ha publikálni
+készül, ne a jelzésre hagyatkozzon, hanem tisztázza a tényleges jogi helyzetet –
+és ha az intézmény álláspontja ettől eltér, vegye fel vele a kapcsolatot.
+
+Ez a fejezet a nyilatkozatok *olvasásáról* szól. Konkrét felhasználási kérdésben
+kérjen szakértői véleményt; a szerkesztő nem jogász.
+:::
+
+## 5. Hogyan hivatkozzon rá?
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A forrás az intézménynél lévő dokumentum, nem az Europeana-rekord.**
+
+Ez ugyanaz az elv, amelyet a [Mi a forrás?](#mi-a-forras) fejezet a remediációról
+mond, és amelyet a [Hungaricana](#hungaricana) fejezetnél is alkalmaztunk. Az
+Europeana **közvetítő réteg** – ráadásul itt kettő is van: az aggregátor és a
+portál.
+
+A hivatkozásnak ezért az **őrző intézményre és annak azonosítójára** kell
+mutatnia. Ezt a tételoldal „View on the providing institution's website" linkje
+adja meg: kattintson rá, és onnan vegye az adatokat.
+
+**Rossz:** Europeana, History of the war in Hungary…, elérve 2026.
+
+**Jó:** Wenkstern, Otto: *History of the war in Hungary in 1848 and 1849.*
+[kiadási adatok az intézményi rekordból]. Országos Széchényi Könyvtár, [jelzet].
+Elérhető: [az intézményi rekord URL-je] (elérve: 2026. 08. 21.);
+megtalálva az Europeana portálon.
+:::
+
+## 6. Mire jó, és mire nem?
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Amire jó:**
+
+- **Felfedezés.** Egyetlen kereséssel kétezer intézményt fésül át – olyanokat is,
+  amelyekről nem tudta, hogy van magyar vonatkozású anyaguk. A fenti
+  próbakeresésben a bajor, az oxfordi, a francia, a szerb és a litván
+  gyűjtemény is előjött.
+- **Külföldi gyűjtemények magyar anyaga.** A magyar történelem forrásainak jelentős
+  része külföldi közgyűjteményekben van; ezek magyar felületen nem, itt viszont
+  előkerülnek.
+- **Jogtiszta illusztráció.** A „Can I use this?" szűrővel gyorsan találhat
+  szabadon felhasználható képet előadáshoz, dolgozathoz, kiállításhoz.
+- **Anyagtípusok, amelyeket a szöveges adatbázisok nem adnak:** tárgyak, érmék,
+  viseletek, hangfelvételek, filmek.
+
+**Amire nem jó:**
+
+- **Teljes szövegű kutatásra.** Sok tételnél csak a leírás kereshető, maga a
+  szöveg nem. Erre az [Arcanum Újságok](#arcanum) és a
+  [Szaktárs](#szaktars) való.
+- **Mennyiségi állításokra.** A duplumok és az egyenetlen feltöltöttség miatt a
+  találatszám nem mérőszám.
+- **Végpontnak.** Az Europeana megtalálja a tételt; megnézni, letölteni és
+  hivatkozni az intézmény oldalán kell.
+:::
+
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy könyv, hat rekord, négyféle jogállapot**
+
+Egy próbakeresés (`1848 Hungary`, 2026. augusztus 21., 4327 találat) első oldalán
+Otto Wenkstern *History of the war in Hungary in 1848 and 1849* című, 19. századi
+munkája **hatszor** szerepelt, különböző intézményektől – és a jogállapota
+rekordonként más volt:
+
+| Szolgáltató | Jogállapot-jelzés |
+|---|---|
+| Országos Széchényi Könyvtár | In Copyright |
+| Országos Széchényi Könyvtár (másik rekord) | Copyright Not Evaluated |
+| Bayerische Staatsbibliothek (három rekord) | No Copyright – Non-Commercial Use Only |
+| Bodleian Libraries, Oxford | In Copyright |
+
+Ugyanaz a mű, ugyanabból a korszakból. A szerző a 19. században élt, tehát a
+védelmi idő minden számítás szerint rég lejárt – a mű **közkincs**.
+
+Az alkotó neve is háromféle alakban szerepelt: *Otto Wenkstern*, *Wenkstern,
+Otto*, *Otto von. Wenckstern*. Két rekordban pedig egyenesen technikai
+azonosító került a szerző helyére (`/direct/2179544`, `#agentOf:nhf0ppn_1`).
+
+**Három tanulság adódik ebből:**
+
+1. **A jogállapot-jelzés nem jogi tény, hanem a szolgáltató nyilatkozata.** Azt
+   mondja meg, mit gondol az intézmény a jogi helyzetről – és az intézmények
+   óvatosak. A „Copyright Not Evaluated" azt jelenti: nem vizsgálták meg.
+2. **A duplumok nem hibák, hanem az aggregáció természetes következményei.** A
+   találatszám nem művek száma. Aki „hány dokumentum maradt fenn?" típusú
+   kérdésre találatszámmal válaszol, súlyosan téved.
+3. **A névváltozatok miatt az alkotóra keresés hiányos.** Ez pontosan az a
+   probléma, amelyre a névtéradatbázisok születtek (lásd
+   [Digitális forráskiadás](#forraskiadas)) – az Europeana ezt a munkát az
+   aggregátorokra hagyja, azok pedig különböző mélységben végzik el.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Duplumkeresés (25 perc)**
+
+Válasszon egy 19. századi magyar vonatkozású művet vagy témát, és keressen rá az
+Europeanán.
+
+a) Nézze át az első két találati oldalt: van-e olyan mű, amely többször
+   szerepel? Hány rekordban, mely intézményektől?
+b) Egyezik-e a jogállapot-jelzésük? Ha nem, mi lehet az eltérés oka?
+c) Egyezik-e az alkotó nevének írásmódja?
+d) Írja le két mondatban, mit jelent mindez a találatszám értelmezésére nézve.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – A lánc végigjárása (20 perc)**
+
+Válasszon egy tetszőleges tételt, amelynél van digitalizált kép.
+
+a) Jegyezze fel, mit lát az Europeana tételoldalán: milyen mezők vannak kitöltve,
+   és mi hiányzik.
+b) Kattintson a „View on the providing institution's website" linkre.
+c) Vesse össze a kettőt: milyen adat van meg az intézménynél, ami az Europeanán
+   nincs? Van-e fordítva is ilyen (amit az aggregátor tett hozzá)?
+d) Állítsa össze a helyes hivatkozást.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Jogállapot-vizsgálat (30 perc)**
+
+Keressen három olyan tételt, amelynek jogállapota **„Copyright Not Evaluated"**
+vagy **„In Copyright"**, de a keletkezési ideje alapján valószínűleg közkincs.
+
+a) Mindháromnál nézze meg, mit tud kideríteni a szerzőről és a halálozási évéről
+   (segítség: [Arcanum Kézikönyvtár](#arcanum) életrajzi lexikonai).
+b) A magyar védelmi idő alapján mi a véleménye a tényleges jogi helyzetről?
+c) Fogalmazzon meg egy rövid, udvarias e-mailt az intézménynek, amelyben a
+   jelzés felülvizsgálatát kéri. (Az e-mailt **ne küldje el** – ez
+   szemináriumi gyakorlat.)
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**4. feladat – Külföldön őrzött magyar anyag (30 perc)**
+
+Szűkítse a keresést a **Providing country** szűrővel egy nem magyar országra, és
+keressen magyar vonatkozású anyagot.
+
+a) Milyen intézményeknél talált? Sorolja fel ötöt.
+b) Válasszon ki egy tételt, amelyről nem tudott, hogy létezik, és írjon róla fél
+   oldalt: mi az, hol őrzik, mihez lenne használható?
+:::
+
+## Önellenőrző kérdések
+
+**1. Mit tárol az Europeana, és mi marad az intézménynél?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az Europeana a leíró adatokat (metaadatot) és egy előnézetet tárol; maga a
+tárgy és a teljes felbontású digitális másolat az őrző intézménynél marad. Ezért
+vezet minden tételoldalról link az intézmény saját oldalára, és ezért kell a
+hivatkozásnak is oda mutatnia.</p>
+</details>
+
+**2. Mi az aggregátor szerepe a láncban?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nemzeti vagy szakmai gyűjtőpont az intézmények és az Europeana között:
+összegyűjti, ellenőrzi és gazdagítja az adatokat (földrajzi hely, személyek,
+témák hozzárendelése). Az Europeana nem dolgozik közvetlenül a kétezer
+intézménnyel.</p>
+</details>
+
+**3. Miért nem mérőszám a találatszám?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert ugyanaz a mű több intézménytől is bekerülhet (duplumok), mert egy tétel
+lehet egy dokumentum része is (lapszám, oldal), és mert a feltöltöttség
+intézményenként rendkívül egyenetlen. „Hány ilyen dokumentum maradt fenn?"
+típusú kérdésre az Europeana találatszáma nem válasz.</p>
+</details>
+
+**4. Mit jelent a „Copyright Not Evaluated" jelzés?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, hogy a szolgáltató intézmény nem vizsgálta meg a jogi helyzetet – nem
+azt, hogy a felhasználás tilos. Ilyenkor a kutatónak kell utánajárnia, például a
+szerző halálozási évéből és a védelmi időből kiindulva.</p>
+</details>
+
+**5. Miért lehet ugyanannak a 19. századi műnek négyféle jogállapota?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a jelzés nem jogi tény, hanem az adott szolgáltató intézmény
+nyilatkozata a saját digitális másolatáról. Az intézmények óvatosak és eltérő
+gyakorlatot követnek; van, amelyik meg sem vizsgálta a kérdést. A mű maga
+ettől még lehet közkincs.</p>
+</details>
+
+**6. Miért kell megnézni az eredeti nyelvű leírást?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a felület automatikusan lefordítja a leírásokat, és a gépi fordítás
+gyakran torzít vagy értelmetlenné válik. Ha a fordított szövegre hagyatkozik,
+téves következtetést vonhat le – és ha a fordított alakra keres, az eredetit nem
+találja meg.</p>
+</details>
+
+**7. Mikor NEM az Europeana a megfelelő eszköz?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Teljes szövegű kutatásra (arra az Arcanum Újságok vagy a Szaktárs való),
+mennyiségi állítások alátámasztására (a duplumok miatt), és végpontként – a
+tételt mindig az intézmény oldalán kell megnézni és onnan hivatkozni.</p>
+</details>
+
+## Összefoglalás
+
+Az Europeana több mint kétezer európai közgyűjtemény anyagát teszi egy helyen
+kereshetővé, és ezzel olyan gyűjteményeket is elérhetővé tesz, amelyekről a
+magyar kutató nem is tudott. A magyar történelem forrásainak jelentős része
+külföldön van – ez a felület az egyik legjobb út hozzájuk.
+
+A használatához azonban meg kell érteni, hogy **aggregátor**: a leírást tárolja,
+nem a tárgyat, és a leírás minősége annyi, amennyit az intézmény adott. Ebből
+következik a fejezet három gyakorlati szabálya. A találatszám **nem mérőszám**,
+mert tele van duplummal. A jogállapot-jelzés **nem jogi tény**, hanem a
+szolgáltató nyilatkozata. És a kutatás az Europeanán **kezdődik**, de az őrző
+intézménynél ér véget – ott kell megnézni a tárgyat, és oda kell hivatkozni.
+
+## Kulcsfogalmak
+
+**aggregátor** – Nemzeti vagy szakmai gyűjtőpont, amely intézmények digitalizált
+anyagának leíró adatait összegyűjti, ellenőrzi, gazdagítja és továbbadja egy
+közös portálnak.
+
+**Copyright Not Evaluated** – Jogállapot-jelzés, amely azt közli, hogy a
+szolgáltató nem vizsgálta meg a szerzői jogi helyzetet; nem tiltás, hanem a
+bizonytalanság jelzése.
+
+**Creative Commons licenc** – Szabványos felhasználási engedélycsalád (CC0, CC BY,
+CC BY-SA, CC BY-NC), amely előre rögzíti, mit tehet a felhasználó a művel.
+
+**Europeana** – Az Európai Unió támogatásával működő közös hozzáférési pont
+Európa digitalizált kulturális örökségéhez; több mint kétezer intézmény anyagát
+aggregálja.
+
+**jogállapot-jelzés (rights statement)** – A szolgáltató intézmény nyilatkozata a
+digitális másolat jogi helyzetéről; nem azonos a mű tényleges jogi státuszával.
+
+**szolgáltató intézmény (providing institution)** – Az a közgyűjtemény, amely a
+tárgyat őrzi és a digitális másolatot előállította; a hivatkozás mindig rá mutat.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Europeana – „About us" oldal és a portál keresőfelülete; a fejezetben szereplő
+  tételszámok és találati példák a szerkesztő próbakereséseiből származnak
+  (`1848 Hungary`, 4327 találat) – elérve: 2026. 08. 21.
+
+### Ajánlott irodalom {-}
+
+- Rights Statements – a nemzetközi jogállapot-nyilatkozatok hivatalos leírásai.
+  <https://rightsstatements.org/>
+- Creative Commons – a licencek hivatalos ismertetője.
+  <https://creativecommons.org/licenses/>
+
+## Linkek és eszközök
+
+- Europeana – <https://www.europeana.eu/hu> – elérve: 2026. 08. 21.
+- Europeana – Rólunk – <https://www.europeana.eu/en/about-us> – elérve: 2026. 08. 21.
+- Europeana Pro (szakmai oldal, aggregátorhálózat) – <https://pro.europeana.eu/> – elérve: 2026. 08. 21.
+- Rights Statements – <https://rightsstatements.org/> – elérve: 2026. 08. 21.
+- Creative Commons licencek – <https://creativecommons.org/licenses/> – elérve: 2026. 08. 21.

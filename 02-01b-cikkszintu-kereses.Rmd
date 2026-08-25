@@ -1,0 +1,618 @@
+# Cikkszintű és nemzetközi keresés {#cikkszintu-kereses}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 60 perc |
+| **Előfeltétel** | [Könyvtári keresőfelületek](#szakirodalomkereses) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ez a fejezet 2026 augusztusában vált le a
+[Könyvtári keresőfelületek](#szakirodalomkereses) fejezetről, amely addigra
+nyolcezer szónál is hosszabb lett. A MATARKA-alfejezet a felület saját
+ismertetője és a szerkesztő próbakeresései alapján készült, **2026. augusztus
+21-i állapot szerint**; a Google Scholar- és a JSTOR-rész a Canvas-tananyagból.
+
+**Kiegészítendő:** a **HUMANUS** (az OSZK humán tudományi cikkbibliográfiája)
+önálló bemutatása, valamint képernyőképek. A tételszámok félévente frissítendők.
+:::
+
+## Miről szól ez a fejezet?
+
+Az előző fejezet felületei egy dolgot nem tudnak: **a folyóiratszámok belsejébe
+nézni**. A katalógus megmondja, hogy a *Századok* megvan a könyvtárban, de nem
+azt, hogy melyik évfolyamában van cikk a témájáról.
+
+Ez a fejezet erről szól: a **cikkszintű** kereséséről magyar folyóiratokban
+(MATARKA), valamint a **nemzetközi** tudományos keresésről (Google Scholar,
+JSTOR). A záró gyakorló pedig azt teszi próbára, hogy egy adott kutatási
+helyzetben melyik felületen érdemes kezdeni.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti a kiadványszintű, a cikkszintű és a teljes szövegű keresést,
+   és megmondja, melyik kérdéshez melyik való;
+2. a MATARKA-ban cikkszintű keresést futtat, évkörre és szakterületre szűkít, és
+   megtalálja a teljes szöveghez vezető linket;
+3. megnevezi a MATARKA vakfoltját, és megmondja, mivel pótolható;
+4. a Google Scholarban megkeresi egy tanulmány szabadon elérhető változatát, és
+   kiexportálja a hivatkozását;
+5. a JSTOR-ban intézményi belépéssel összetett keresést futtat, és felismeri,
+   mely tartalmakhoz van tényleges hozzáférése;
+6. egy megadott kutatási helyzethez kiválasztja a megfelelő keresőfelületet, és
+   megindokolja a választását.
+:::
+
+## 1. MATARKA: cikkszintű keresés a magyar folyóiratokban {#matarka}
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ez az alfejezet a felület saját ismertetője és a szerkesztő próbakeresései
+alapján készült, **2026. augusztus 21-i állapot szerint**. Képernyőképek
+pótlása szükséges; a tételszámok félévente frissítendők.
+:::
+
+**Az eszköz alapadatai**
+
+| | |
+|---|---|
+| **Eszköz neve** | MATARKA – Magyar folyóiratok tartalomjegyzékeinek kereshető adatbázisa |
+| **URL** | <https://matarka.hu/> |
+| **Üzemeltető** | Miskolci Egyetem Könyvtár, Levéltár, Múzeum |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül |
+| **Regisztráció** | Nem szükséges |
+| **Tartalomtípus** | Folyóiratcikkek bibliográfiai adatai (szerző, cím, rovat, oldalszám); a cikkek kb. 30%-ánál link a teljes szöveghez |
+| **Időkörök** | 1800-tól napjainkig |
+| **Méret** | Több mint 2,5 millió cikk, 1800 fölötti folyóirat (2026. 08.) |
+
+Az eddigi keresőfelületek egy dolgot nem tudnak: **a folyóiratszámok belsejébe
+nézni**. A katalógus megmondja, hogy a *Századok* megvan a könyvtárban, de nem
+azt, hogy melyik évfolyamában van cikk a témájáról. Erre való a MATARKA.
+
+### 1.1 Mi ez, és ki csinálja?
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: MATARKA**
+
+*MAgyar folyóiratok TARtalomjegyzékeinek Kereshető Adatbázisa.* 2002 óta
+működik, a **Miskolci Egyetem Könyvtár, Levéltár, Múzeum** fejleszti és
+üzemelteti. Túlnyomórészt Magyarországon megjelenő tudományos és szakmai
+folyóiratok tartalomjegyzékét teszi kereshetővé – **bárki számára
+térítésmentesen**.
+:::
+
+A számok 2026 augusztusában: több mint **2,5 millió feldolgozott cikk**, **1800
+fölötti folyóirat**, és a cikkek nagyjából **30%-ánál** el is lehet jutni a
+teljes szöveghez.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Ki írja bele az adatokat?**
+
+Ez nem mellékes kérdés, mert megmagyarázza a gyűjtemény egyenetlenségeit. Az
+adatbázis háromféleképpen gyarapszik:
+
+1. **Kézi bevitel**, a lapszámok kézbevételével – ezt a MATARKA-t építő **több
+   mint 50 könyvtár** munkatársai végzik. **A könyvtárak maguk döntik el, mely
+   folyóiratokat dolgozzák fel.**
+2. **Szerkesztőségek és önkéntesek** küldik be a tartalomjegyzéket
+   konvertálható formátumban.
+3. **Gépi adatátvétel** az [Elektronikus Periodika Archívumból](https://epa.oszk.hu/) (EPA), az
+   Akadémiai Kiadótól és folyóirat-honlapokról.
+
+Az első pont a lényeg. A lefedettség nem központi döntés eredménye, hanem
+**ötven könyvtár egyenkénti választásáé**. Ebből következik, hogy egy folyóirat
+lehet évtizedekre visszamenőleg feldolgozva, egy másik csak néhány évfolyamig –
+és ez nem a folyóirat fontosságáról szól.
+:::
+
+![**1. ábra.** A MATARKA nyitóoldala: három keresési út és a szűkítők. *(Képernyőkép, 2026. 08. 23.)*](images/matarka/01-nyitooldal.jpg)
+
+### 1.2 Mit indexel – és mit nem?
+
+Ez az alfejezet legfontosabb kérdése, mert ebből következik minden más.
+
+![**2. ábra.** Mi kerül be egy cikkből a MATARKA-ba, és mi marad ki.](images/matarka/02-mit-indexel.svg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A MATARKA nem teljes szövegű kereső.** A tartalomjegyzéket dolgozza fel:
+szerzőt, címet, rovatot, oldalszámot – és semmi mást. Az absztrakt, a
+kulcsszavak és a cikk szövege **nincs benne**.
+
+A gyakorlati következmény egy mondatban: **ha egy cikk a témájáról szól, de a
+címében nem szerepel a keresőszava, a MATARKA felületén nem találja meg – az
+Arcanumon viszont igen.** A kettő nem egymás alternatívája: a MATARKA a
+címadás emberi szűrésére épül, az Arcanum a teljes szövegre. Ilyenkor tehát az
+[Arcanum Újságok](#arcanum) teljes szövegű keresőjéhez érdemes fordulni – és
+fordítva is: ha az Arcanum sok ezer találatot ad, a MATARKA szűkebb listája
+mondja meg, mely írások szólnak *tényleg* a témáról.
+:::
+
+### 1.3 A három szint
+
+![**3. ábra.** Ugyanaz a keresőszó három felületen. A számok nem versenyeznek: más kérdésre válaszolnak.](images/matarka/01-harom-szint.svg)
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy szó, három adatbázis**
+
+A `filoxéra` keresőszó 2026. augusztus 21-én a következőt adta:
+
+| Felület | Találat | Mit jelent? |
+|---|---:|---|
+| **MATARKA** | **36 cikk** | ennyi cikk címében szerepel a szó |
+| **Arcanum Újságok** | **22 092** | ennyi *oldalon* előfordul a szó |
+
+A MATARKA a találatokat rögtön szét is bontja aszerint, **melyik mezőben** van
+az egyezés – és ez a bontás önmagában tanulságos volt:
+
+- szerzők nevében: **0 cikk**
+- cikkek címében: **36 cikk**
+
+A felület tehát maga mondja meg, mit indexel: szerzőt és címet. Semmi mást nem
+tudott volna felajánlani.
+
+**Miért nem a nagyobb szám a jobb?** Mert a 22 092 túlnyomó része olyan oldal,
+ahol a filoxéra egyetlen mellékes említés – egy borászati hirdetés, egy
+megyegyűlési tudósítás féltmondata. A 36 viszont mind olyan írás, amelyről a
+**szerző maga is azt gondolta, hogy erről szól**, mert beleírta a címbe. A
+címbe kerülés egy emberi szűrés eredménye, és ez a MATARKA legnagyobb értéke.
+
+**Egy találat, amit érdemes megnézni.** A 36 között ott van ez:
+
+> Pilkhoffer Mónika: Présházból nyaraló : a filoxéra hatása a pécsi Mecsekoldal
+> építészetére. *Urbs : magyar várostörténeti évkönyv*, 2022. 16. sz. 347–369.
+
+Ez a tétel jól mutatja, mire jó a cikkszintű keresés. Egy szőlészeti járvány és
+egy város **építészettörténete** – ezt az összefüggést tárgyszóra keresve
+aligha találná meg, mert egyik tárgyszó alá sem tartozik rendesen. A cím
+viszont mindkettőt tartalmazza, tehát a MATARKA megtalálja.
+:::
+
+### 1.4 Egy találat felépítése
+
+Egy MATARKA-tétel a következőket adja meg:
+
+| Mező | Példa |
+|---|---|
+| **Szerzők** | Silling István |
+| **Cím** | Adalék a bácskai szőlőkről és borokról a filoxéra előtti korból |
+| **Folyóirat, év, évfolyam, szám, oldal** | *Létünk*, 2025. (5. évf.) 1. sz. 43–58. old. |
+| **Teljes szöveg** | link, ha van – és annak megnevezése, hol van |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A „Teljes szöveg" sor megmondja, **hol** él a cikk:
+[Elektronikus Periodika Archívum](https://epa.oszk.hu/),
+[Hungaricana](#hungaricana), a folyóirat saját honlapja. Ez a MATARKA
+másik nagy haszna: nemcsak megtalálja a cikket, hanem elvezet hozzá.
+
+Ha nincs link, a tétel akkor is teljes értékű **bibliográfiai adat** – ennyi
+kell ahhoz, hogy a cikket könyvtárban kikérje vagy könyvtárközi kölcsönzéssel
+megrendelje.
+:::
+
+### 1.5 Szűkítés és böngészés
+
+A találatok utólag szűkíthetők **évkör** (1800-tól napjainkig), **szakterület**
+(a Történelem önálló kategória) és **konkrét folyóirat** szerint. Két jelölővel
+tovább szűrhet: csak a **teljes szöveggel elérhető** cikkekre, illetve csak az
+**EPA-ban archiváltakra**.
+
+A keresésen kívül két böngészési mód van: az **Index** (szerzők és címszavak
+betűrendes listája) és a **Folyóiratok** menüpont, ahol egy adott folyóirat
+lapszámait lehet végigjárni.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A folyóiratszám végigböngészése alulértékelt módszer.** Ha talált egy releváns
+cikket, nyissa meg annak a lapszámnak a teljes tartalomjegyzékét. A tematikus
+számokban a szomszédos cikkek gyakran ugyanarról szólnak – ezeket egyetlen
+kereséssel sem találná meg, mert más szavakkal írták a címüket.
+:::
+
+## 2. Google Scholar
+
+A [Google Scholar](https://scholar.google.hu/) ingyenes keresőmotor, amely
+tudományos cikkek, tanulmányok, könyvek, konferencia-előadások és egyéb
+tudományos források között segít keresni. Regisztrált kutatók létrehozhatnak
+saját profilt, amelyen publikációikat megjeleníthetik, de az oldalon nem lehet
+közvetlenül dokumentumokat feltölteni vagy közvetlen kapcsolatot építeni más
+kutatókkal. Teljesen ingyenes, és széles körű, multidiszciplináris keresést tesz
+lehetővé.
+
+A Google Scholar alkalmas:
+
+- **Hivatkozások keresésére.** Minden cikkhez automatikusan generál egy *Cite*
+  (idézet) gombot, amely különböző formátumokban (pl. APA, MLA, Chicago) adja meg
+  a megfelelő hivatkozást. Ez gyorsítja a dolgozatok forrásainak kezelését.
+- **Az idézetek számának megjelenítésére.** Megmutatja, hogy egy adott cikket
+  hányszor idéztek más kutatók, ami segíthet megítélni egy cikk tudományos
+  jelentőségét.
+- **Értesítések küldésére.** Beállíthatunk értesítéseket kulcsszavakra,
+  szerzőkre vagy konkrét cikkekre, így értesítést kapunk, ha új publikációk
+  jelennek meg a témában.
+- **Elérhető verziók követésére.** Ha egy fizetős folyóiratban megjelenő cikkre
+  kattintunk, a Google Scholar gyakran kínál *All versions* lehetőséget, ahol
+  megtalálhatjuk az ingyenesen elérhető változatokat is (pl. preprint vagy
+  egyetemi repozitóriumokban őrzött verzió).
+- **Saját profil létrehozására.** Ennek segítségével automatikusan követhető,
+  hogy hányan idézik a saját munkánkat.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Az *All versions* (Minden változat) link a Google Scholar egyik legértékesebb,
+de legkevésbé ismert funkciója. Ha egy cikk a kiadói oldalon fizetős, gyakran
+ugyanaz a szöveg szabadon elérhető egy egyetemi repozitóriumban – ezt a linket
+itt találja meg.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A Google Scholar által generált hivatkozás **nem** felel meg automatikusan a
+magyar történeti folyóiratok által alkalmazott hivatkozási rendszereknek, és
+gyakran hibás: az ékezetes karakterek sérülhetnek, a
+szerzők vezeték- és keresztneve felcserélődhet, a magyar folyóiratadatok
+hiányosak lehetnek. A generált hivatkozást mindig ellenőrizze és javítsa.
+:::
+
+## 3. JSTOR
+
+A [**JSTOR**](https://www.jstor.org/) az ITHAKA nevű non-profit szervezet által
+létrehozott és fenntartott archívum, amely tudományos folyóiratokhoz (kisebb
+részben könyvekhez és forrásanyagokhoz) kínál széles körű hozzáférést. Számos
+tudományterületre kiterjed, tehát multidiszciplináris adatbázisról beszélhetünk.
+**Retrospektív**, azaz a tartalmak némi késéssel kerülnek fel az adatbázisba: a
+folyóiratok legfrissebb 2–5 évfolyama nem érhető el benne.
+
+A JSTOR-on lévő dokumentumok közötti kereséshez nem szükséges regisztráció, a
+szövegek tényleges eléréséhez ugyanakkor regisztrálni, illetve belépni kell az
+oldalra. Ez az ELTE beiratkozott hallgatói számára a *Log in through your
+institution* lehetőségen keresztül lehetséges, de az oldal felajánlja, hogy akár
+az egyetemi e-mail-címével saját profilt is létrehozzon.
+
+A keresőfelület a Google keresőjéhez hasonló, de az egyszerű keresőszavas
+keresés mellett összetett keresésre is lehetőség van. Kiválasztható, hogy milyen
+szövegtípusban keressen a rendszer (*Item Type*). Ötféle lehetőség van:
+*Articles* (szakcikkek), *Reviews* (recenziók), *Books* (könyvek), *Research
+Reports* (kutatási jelentések) és *Miscellaneous* (egyéb, pl. közlemények,
+szerkesztői levelek).
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A JSTOR alapbeállítása félrevezető lehet.** Az adatbázis alapértelmezetten
+csak abban a részlegben keres, amelyet a felhasználó intézménye biztosít
+(*Content I can access*). Az intézmények ugyanis évente fizetnek elő a
+nyilvánosan elérhető adatbázisokra, és a JSTOR esetében is előfizetői
+csomagokról beszélhetünk (alapgyűjtemény és kiegészítő csomagok).
+
+Az *All Content* beállítással (*Select an access type → All content*) a teljes
+adatbázisban kereshetünk, ugyanakkor csak azokhoz a tételekhez lesz korlátlan
+hozzáférésünk (pl. teljes letöltés valamely fájlformátumban), amelyekre az
+intézményének előfizetése van.
+
+Ha tehát „nincs találat”, először ellenőrizze, hogy nem a hozzáférési szűrő
+korlátoz-e.
+:::
+
+Az adatbázis használatához angol nyelvű videós segítség érhető el:
+<https://guides.jstor.org/c.php?g=1227490&p=9885780>
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A katalógus nem minden.** Az eddigiek metaadatra keresnek: címre, szerzőre,
+tárgyszóra. Van azonban két olyan magyar felület, amely a könyvek és a
+folyóiratok **teljes szövegében** keres, és ezért egészen más találatokat ad:
+a [Szaktárs](#szaktars) és az [Arcanum Újságok](#arcanum). Érdemes mindkettőt
+használni – a kettő nem helyettesíti, hanem kiegészíti egymást.
+:::
+
+## 4. Hivatkozáskezelés
+
+A források áttekinthetősége és a tudományos hivatkozások pontos megadása
+elengedhetetlen egy jól strukturált történeti munka elkészítéséhez. A
+hivatkozáskezelő szoftverek segítenek a bibliográfiák létrehozásában és az
+idézések rendszerezésében. Népszerű eszközök:
+
+- **Zotero** – ingyenes és könnyen használható, böngészőbe integrálható
+  hivatkozáskezelő;
+- **Mendeley** – tudományos közösségi platformmal egybekötött
+  referencia-menedzser;
+- **EndNote** – professzionális kutatóknak szánt eszköz.
+
+A kurzus keretében a Zoteróval ismerkedünk meg részletesen – lásd a
+[Zotero](#zotero) fejezetet.
+
+## Gyakorlás: melyik felületen keresne? {#kereso-gyakorlo}
+
+Az eddig megismert felületek nem versenytársak: más-más részletességi szinten
+dolgoznak. Nyolc kutatási helyzet – döntse el mindegyikről, hol kezdene.
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="keresoGyakorlo">
+<div class="gyakorlo-allapot"><span id="szHaladas">1 / 8</span> · helyes: <span id="szPont">0</span></div>
+<div class="gyakorlo-kartya">
+<div class="gyakorlo-cimke">A KUTATÁSI HELYZET</div>
+<p class="gyakorlo-dok" id="szEset"></p>
+</div>
+<div class="gyakorlo-gombok" id="szGombok"></div>
+<div class="gyakorlo-valasz" id="szValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="szTovabb" hidden>Következő &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="szUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var esetek=[
+{e:"Tudni szeretné, van-e a könyvtárban a kezében lévő hivatkozás szerinti kötet.",h:"katalogus",m:"A katalógus a kiadvány egészének adatait tartja nyilván, és megmondja a lelőhelyet is. Erre nem való sem a MATARKA (az cikkeket ismer), sem a teljes szövegű kereső."},
+{e:"Egy szűk témáról szeretné tudni, írtak-e róla magyar folyóiratcikket az elmúlt húsz évben.",h:"matarka",m:"Ez a MATARKA alapesete: cikkszintű keresés magyar folyóiratokban, évkörre szűkítve. A címben szereplő szó erős jel arra, hogy a cikk tényleg erről szól."},
+{e:"Egy 1875-ös újságcikkre lenne szüksége, amely egy helyi eseményről tudósít.",h:"teljes",m:"Ez korabeli sajtó, vagyis forrás – az [Arcanum Újságok](#arcanum) teljes szövegű keresése kell hozzá. A MATARKA tudományos és szakmai folyóiratok tartalomjegyzékét dolgozza fel, nem a 19. századi napisajtót."},
+{e:"Van egy szerzőneve, és szeretné tudni, mit publikált magyar folyóiratokban.",h:"matarka",m:"A MATARKA indexeli a szerzőket, és a szerzőnév szerinti keresés a legmegbízhatóbb módja ennek. Kiegészítésül érdemes az [MTMT](#mtmt)-t is megnézni, ha a szerző magyar kutató."},
+{e:"Egy monográfia 214. oldalán említett adatra emlékszik, de nem tudja, melyik könyvben olvasta.",h:"teljes",m:"Csak teljes szövegű keresés segít: a [Szaktárs](#szaktars) a könyvek belsejében keres. Sem a katalógus, sem a MATARKA nem lát bele a kötet szövegébe."},
+{e:"Szeretné megnézni, mi jelent meg egy adott folyóirat egy adott tematikus számában.",h:"matarka",m:"A MATARKA „Folyóiratok” menüpontjában a lapszámok külön-külön böngészhetők. Ez a legjobb módszer arra, hogy egy tematikus szám összes írását átlássa – keresés helyett."},
+{e:"Egy tanulmány érdemben szól a témájáról, de a címében egészen más szerepel.",h:"teljes",m:"Ez a MATARKA vakfoltja: csak a címadáson átment szavakat ismeri. Ilyenkor a teljes szövegű keresés az egyetlen esély – vagy egy másik cikk hivatkozásjegyzéke."},
+{e:"Egy külföldi szerző angol nyelvű tanulmányát keresi egy nemzetközi folyóiratban.",h:"nemzetkozi",m:"A MATARKA túlnyomórészt Magyarországon megjelenő folyóiratokat dolgoz fel. Nemzetközi anyaghoz a Google Scholar, a JSTOR vagy az EBSCO/ProQuest való."}
+];
+var cimkek={katalogus:"Könyvtári katalógus",matarka:"MATARKA",teljes:"Teljes szövegű kereső (Arcanum, Szaktárs)",nemzetkozi:"Nemzetközi adatbázis"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var esetE=el("szEset"),gombokE=el("szGombok"),valaszE=el("szValasz");
+var tovabbE=el("szTovabb"),ujraE=el("szUjra"),haladasE=el("szHaladas"),pontE=el("szPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+esetE.textContent=e.e;
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.h);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.h]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A válasz: "+cimkek[e.h]+".</strong> "+e.m;
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". A vezérfonal: <em>a katalógus a kötetet ismeri, a MATARKA a cikk címét, a teljes szövegű kereső minden szót.</em> Először mindig azt kérdezze meg, milyen mélységben kell keresnie.</p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Melyik felületen keresne?**
+
+Döntse el minden helyzetről, hol kezdene: **könyvtári katalógus**, **MATARKA**,
+**teljes szövegű kereső** (Arcanum, Szaktárs) vagy **nemzetközi adatbázis**.
+Indokolja egy mondatban.
+
+| # | A kutatási helyzet |
+|---|---|
+| 1 | Tudni szeretné, van-e a könyvtárban a kezében lévő hivatkozás szerinti kötet. |
+| 2 | Egy szűk témáról szeretné tudni, írtak-e róla magyar folyóiratcikket az elmúlt húsz évben. |
+| 3 | Egy 1875-ös újságcikkre lenne szüksége egy helyi eseményről. |
+| 4 | Van egy szerzőneve, és szeretné tudni, mit publikált magyar folyóiratokban. |
+| 5 | Egy monográfia 214. oldalán említett adatra emlékszik, de nem tudja, melyik könyvben olvasta. |
+| 6 | Meg szeretné nézni, mi jelent meg egy folyóirat adott tematikus számában. |
+| 7 | Egy tanulmány érdemben szól a témájáról, de a címében más szerepel. |
+| 8 | Külföldi szerző angol nyelvű tanulmányát keresi nemzetközi folyóiratban. |
+:::
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Ugyanaz a kérdés, négy felület, négy szám**
+
+Egy hallgató témája a 19. század végi filoxéravész. Nézzük meg, mit mond
+ugyanarra a szóra a négy felület – a számok 2026. augusztus 21–22-i
+próbakeresésekből valók.
+
+| Felület | Találat | Mit jelent? |
+|---|---:|---|
+| **MATARKA** | 36 cikk | ennyi cikk **címében** szerepel a szó |
+| **Arcanum Újságok** | 22 092 | ennyi **oldalon** fordul elő |
+| **Széchényi Híd** (tárgyszó) | – | ennyi tételről mondta ki egy katalogizáló, hogy erről szól |
+| **Google Scholar** | – | nemzetközi kitekintés, idézettséggel |
+
+**A négy szám nem versenyzik.** A 36 azt jelenti, hogy ennyi cikk szól róla
+annyira, hogy a szerző a **címébe is beleírta** – ez erős jel. A 22 092 azt,
+hogy ennyi oldalon **előfordul** a szó, köztük egyetlen mellékes említésként is.
+
+**A tipikus hallgatói hiba** a nagyobb számot tartani jobb eredménynek. Pedig a
+MATARKA azért ad kevesebbet, mert **szűrt**: emberi címadáson ment át.
+
+**A gyakorlati sorrend.** Kezdje a cikkszintű indexszel, mert az adja a
+legsűrűbb, legrelevánsabb halmazt. Ha kevés jön, menjen a teljes szövegűre – de
+akkor számoljon azzal, hogy a találatok nagy részét el kell dobnia. A
+nemzetközi felületeket akkor nyissa meg, ha a téma túlmutat a magyar
+szakirodalmon.
+
+*(A táblázat két sorát a záró gyakorlatban Ön tölti ki.)*
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Folyóiratok**
+
+Különböző történettudományi folyóiratok internetes oldalán nézzen utána az
+alábbiaknak:
+
+a) Mely évben jelent meg a *Századok* 156. évfolyamának 5. száma?
+
+b) Ebben a számban milyen nagyobb egységekbe rendezve találhatók az írások?
+
+c) Mely évben jelent meg az *Aetas* folyóirat 32. évfolyama?
+
+d) Ezen évfolyam 3. számának mi volt a fő témája?
+
+e) Ebben a számban milyen négy nagy tematikus blokkban jelentek meg az írások?
+
+f) Mi volt a témája a *Korall* folyóirat 63. számának, és mely évben jelent meg?
+
+g) Ki írt ebben a számban könyvismertetést Simon Attila egy könyvéről, és melyik
+   volt ez a könyv (pontos bibliográfiai adatokkal)?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Négy felület, négy szám (30 perc)**
+
+Válasszon egy keresőszót a saját témájából, és futtassa le a
+[MATARKA](#matarka), az [Arcanum Újságok](#arcanum-forras), a
+[Széchényi Híd](#oszk) tárgyszó mezője és a Google Scholar felületén.
+
+a) Jegyezze fel mind a négy találatszámot.
+b) Írja le egy-egy mondatban, **mit mér** az adott szám.
+c) Melyik halmazból indulna el, és miért? Melyiket hagyná utolsónak?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – A vakfolt (20 perc)**
+
+Keressen a MATARKA-ban egy Önt érdeklő témára, majd ugyanerre a témára az
+[Arcanum Újságok](#arcanum-forras) teljes szövegű keresésével.
+
+a) Talált-e olyan tanulmányt a teljes szövegű keresésben, amelyet a MATARKA nem
+   hozott?
+b) Ha igen, nézze meg a **címét**: miért maradt ki? (Nem szerepel benne a
+   keresőszó? Más szóval írták körül?)
+c) Mit tanult ebből arról, hogy mikor nem elég a cikkszintű index?
+:::
+
+## Önellenőrző kérdések
+
+**1. Mit indexel a MATARKA, és mit nem?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A folyóiratok <strong>tartalomjegyzékét</strong> dolgozza fel: szerzőt, címet,
+rovatot, oldalszámot. Az absztrakt, a kulcsszavak és a cikk szövege nincs benne.
+Ezért csak azt találja meg, ami a szerző <em>címadásán</em> átment.</p>
+</details>
+
+**2. Mi a JSTOR alapbeállításának buktatója?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Alapértelmezetten csak az intézményi előfizetés által lefedett tartalomban
+keres (<em>Content I can access</em>). Az <em>All Content</em> beállítással
+szélesebb körben kereshetünk, de teljes hozzáférésünk továbbra is csak az
+előfizetett tételekhez lesz.</p>
+</details>
+
+**3. Miért érdemes megnézni a Google Scholar *All versions* linkjét?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert egy fizetős kiadói változat mellett gyakran létezik szabadon elérhető
+verzió is (preprint vagy repozitóriumi példány), amit ez a link mutat meg.</p>
+</details>
+
+**4. Igaz-e, hogy a Google Scholarban csak bibliográfiai hivatkozásokat lehet
+találni, a tanulmányok szövegéhez innen nem lehet eljutni?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem igaz. A találatokból sok esetben közvetlenül eljutunk a teljes szöveghez,
+különösen az <em>All versions</em> linken keresztül elérhető repozitóriumi
+példányokhoz.</p>
+</details>
+
+**5. Melyik keresőfelületen található meg egyszerre több magyar könyvtár
+állománya?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A <a href="https://www.mokka.hu/">MOKKA</a> (Magyar Országos Közös Katalógus) felületén.</p>
+</details>
+
+
+## Összefoglalás
+
+A cikkszintű keresés azt tudja, amit a katalógus nem: **belelát a
+folyóiratszámba**. A [MATARKA](#matarka) a magyar folyóiratok tartalomjegyzékét
+teszi kereshetővé – szerzőt, címet, oldalszámot, semmi mást. Ez egyszerre az
+erőssége és a korlátja: amit talál, azt egy **emberi címadás** hitelesíti; amit
+nem talál, az lehet, hogy csak más szóval szerepel a címben.
+
+A **Google Scholar** a nemzetközi kitekintést és az idézettségi kontextust adja,
+a **JSTOR** az előfizetett nemzetközi folyóiratanyagot – utóbbinál érdemes
+figyelni az alapbeállításra, mert alapértelmezetten csak a hozzáférhető
+tartalomban keres.
+
+A vezérfonal, amelyet érdemes megjegyezni: **a katalógus a kötetet ismeri, a
+MATARKA a cikk címét, a teljes szövegű kereső minden szót.**
+
+## Kulcsfogalmak
+
+**cikkszintű index** – Olyan adatbázis, amely nem a kiadvány egészét, hanem az
+egyes cikkeket írja le; a MATARKA a folyóiratok tartalomjegyzékéből építi.
+
+**MATARKA** – Magyar folyóiratok tartalomjegyzékeinek kereshető adatbázisa; a
+Miskolci Egyetem Könyvtár, Levéltár, Múzeum üzemelteti, ingyenes.
+
+**tudományos keresőmotor** – Olyan kereső, amely tudományos publikációk között
+keres, és rendszerint idézettségi adatokat is közöl (például Google Scholar).
+
+**idézettség** – Annak mérőszáma, hányszor hivatkoztak egy műre; a téma
+feltárásában a hivatkozó munkák gyakran fontosabbak, mint a kiindulási mű.
+
+**intézményi hozzáférés** – Az egyetem előfizetése révén elérhető tartalom;
+belépés nélkül ugyanaz a felület mást mutat.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- MATARKA – Magyar folyóiratok tartalomjegyzékeinek kereshető adatbázisa: a
+  szolgáltatás saját ismertetője és keresési súgója.
+  <https://matarka.hu/> (elérve: 2026. 08. 21.)
+- Google Scholar. <https://scholar.google.com/> (elérve: 2026. 08. 21.)
+- JSTOR. <https://www.jstor.org/> (elérve: 2026. 08. 21.)
+
+## Linkek és eszközök
+
+| Név | URL | Mire jó? |
+|---|---|---|
+| MATARKA | <https://matarka.hu/> | magyar folyóiratcikkek cikkszintű keresése |
+| HUMANUS | <https://humanus.oszk.hu/> | humán tudományi cikkbibliográfia, könyvfejezetekkel |
+| Google Scholar | <https://scholar.google.hu/> | nemzetközi tudományos keresés, idézettség |
+| JSTOR | <https://www.jstor.org/> | előfizetett nemzetközi folyóiratanyag |
+| EBSCO | <https://www.ebsco.com/> | nemzetközi adatbázis-szolgáltató |
+| ProQuest | <https://www.proquest.com/> | nemzetközi adatbázis-szolgáltató |

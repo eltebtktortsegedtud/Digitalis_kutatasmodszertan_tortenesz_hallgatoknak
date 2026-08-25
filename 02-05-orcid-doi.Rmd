@@ -1,0 +1,363 @@
+# Szerzői és dokumentumazonosítók: ORCID és DOI {#orcid-doi}
+
+| | |
+|---|---|
+| **Szerző(k)** | Selmeczi Péter |
+| **Becsült feldolgozási idő** | 30 perc |
+| **Előfeltétel** | [Repozitóriumok és nyílt hozzáférés](#repozitoriumok), [MTMT](#mtmt) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+## Az eszközök alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | ORCID (Open Researcher and Contributor ID) |
+| **URL** | <https://orcid.org/> |
+| **Üzemeltető** | ORCID (nonprofit szervezet) |
+| **Hozzáférés** | Ingyenes; a nyilvános profilok regisztráció nélkül böngészhetők |
+| **Regisztráció** | Saját azonosító igényléséhez és a profil szerkesztéséhez szükséges |
+| **Tartalomtípus** | Kutatói azonosítók és a hozzájuk kapcsolt publikációs, intézményi és pályafutási adatok |
+| **Időkörök** | 2012-től folyamatosan |
+
+| | |
+|---|---|
+| **Eszköz neve** | DOI (Digital Object Identifier) |
+| **URL** | <https://www.doi.org/> |
+| **Üzemeltető** | International DOI Foundation; a kiosztást regisztrációs ügynökségek (pl. Crossref, DataCite) végzik |
+| **Hozzáférés** | Ingyenes: bármely DOI feloldható a `doi.org` címen |
+| **Regisztráció** | A kutatónak nem kell regisztrálnia; DOI-t a kiadó vagy az adattár igényel |
+| **Tartalomtípus** | Digitális objektumok – tanulmányok, kötetek, adatsorok, ábrák – állandó azonosítói |
+| **Időkörök** | 2000-től folyamatosan |
+
+## Miről szól ez a fejezet?
+
+A fejezetben – visszautalva olyan fogalmakra, mint a repozitóriumok – arról lesz
+szó, hogy a nemzetközi publikációs térben milyen szerzői és dokumentumazonosítók
+vannak, amelyek segítik az egyes tudományos teljesítmények könnyebb elérését és
+a tudományos eredmények láthatóságának növelését, valamint hogy milyen előnyeik
+vannak ezeknek.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti a szerzői azonosítót a dokumentumazonosítótól, és mindkettőre
+   példát hoz;
+2. az ORCID felületén megtalál egy adott kutatót, és eldönti, hogy a
+   találati listából melyik rekord tartozik hozzá;
+3. egy DOI-azonosítóból önállóan eljut a hivatkozott tanulmányhoz;
+4. megindokolja, miért marad használható egy DOI akkor is, ha a folyóirat
+   weboldala megváltozik;
+5. összekapcsolja egy szerző MTMT-adatlapját és ORCID-azonosítóját.
+:::
+
+## Bevezetés
+
+„*Publish or perish*”, avagy aki nem publikál, nem is létezik – szokta volt
+mondani a művelt angolszász. A mai világban azonban nem elég, ha valaki
+publikálja az adott művét valamely tudományos platformon (legyen az papíralapú,
+például egy nyomtatott folyóirat, vagy digitális formátumú): ezt úgy kell
+megtennie, hogy minél láthatóbb legyen mások számára is. A publikációkat,
+eredményeket oly módon kell közzétenni, hogy ezáltal a szerzők széles körben
+ismertté váljanak, a publikáció elérhető legyen, a kutatás hatása növekedjen
+(idézettség), és hogy a kutató eredményei beépülhessenek a tudományos életbe, új
+eredmények születéséhez járuljanak hozzá.
+
+A láthatóság növelése érdekében a kutatónak és munkáinak ott kell lenniük a
+különböző **repozitóriumokban**; meg kell választania, hogy milyen jellegű
+folyóiratban szeretne publikálni; **szerzői azonosítót** kell létrehoznia;
+illetve szintén a munkáinak minél szélesebb körű elérését szolgálja az, ha
+**Open Access** módon publikálja azokat.
+
+A következő ábra azt foglalja össze, hogy a három rendszer – az ORCID, a DOI és
+az [MTMT](#mtmt) – melyik kérdésre válaszol, és hogyan kapcsolódnak egymáshoz.
+
+![**1. ábra.** Ki írta, mit írt, hol van nyilvántartva? Az ORCID, a DOI és az MTMT viszonya.](images/azonositok/01-azonositok.svg)
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: online repozitórium**
+
+Olyan digitális archívum, amely tudományos publikációkat, kutatási anyagokat és
+forrásokat tesz szabadon vagy korlátozott hozzáféréssel elérhetővé. Lehet
+egyetemi adatbázis, nemzeti könyvtári gyűjtemény vagy tematikus történeti
+repozitórium.
+:::
+
+A **szerzői azonosítók** célja, hogy a szerzők egyértelműen azonosíthatók
+legyenek, és a szerző és publikációi összekapcsolhatók legyenek. Használatuk
+előnyei, hogy a gyakori nevek megkülönböztethetők; összeköthetők a különböző
+névalakok és névváltozások; és kiküszöbölhetők az intézményváltás okozta
+azonosítási problémák. Két típust különböztethetünk meg: szabadon regisztrálható
+és adatbázishoz kötött azonosítókat.
+
+## 1. Szerzői azonosító – az ORCID
+
+A szerzői azonosítók közül az egyik legismertebb, legelterjedtebb az *Open
+Researcher and Contributor ID*, röviden **ORCID** (<https://orcid.org/>). Az
+ORCID non-profit független szervezet, amely egy 16 karakterből álló azonosítót
+biztosít, amellyel a kutatók egyértelműen megkülönböztethetik magukat egymástól;
+továbbá megoldást kínál a kutatási eredmények és tevékenységek egyéni
+azonosítókhoz történő összerendelésére is. Az ORCID számos rendszerbe integrált,
+amelyeket elsősorban kiadók, támogatók, intézmények és egyéb kutatással
+kapcsolatos szolgáltatások használnak (például a magyar [MTMT](#mtmt)-vel is
+összekapcsolható).
+
+Ilyen azonosító létrehozására, igénylésére bárki számára lehetőség van az ORCID
+oldalán való regisztrációval. Ezzel létrejön egy alkotói profil, nyilvánosan
+elérhető publikációs listával (amely részben automatikusan is frissül), illetve a
+létrejövő ORCID-azonosító feltüntethető a saját publikációkon.
+
+![**2. ábra.** Az ORCID kezdőoldala. *(Forrás: <https://orcid.org/> – elérve: 2026. 08. 06.)*](images/orcid/image3.jpg)
+
+Hogy mindennek hasznosságát megértsük, menjünk fel az ORCID főoldalára, és
+futtassunk le egy egyszerű keresést a „Juhász Balázs” keresőszóval. Láthatjuk,
+hogy mintegy 1914 találatot jelez a kereső (2026. augusztus 12-i állapot). Ez a
+találati lista minden olyan szerzői rekordot magába foglal, amely tartalmazza
+valamelyiket a „Balázs” és a „Juhász” szavak közül – első helyen azokat a
+találatokat feltüntetve, amelyeknek mindkét szó részét képezi.
+
+Láthatjuk, hogy több azonos nevű embert is találtunk, akiknél bár az intézményi
+affiliáció is fel van tüntetve a név mellett, ez sem garantálja, hogy világosan
+megállapítsuk, melyik személy az, akinek adataira, publikációira kíváncsiak
+vagyunk. (Egy szervezeti egységben több hasonló nevű ember is dolgozhat vagy
+dolgozhatott, akár eltérő időben.) Ezen a listán azonban látható, hogy minden
+rekordnál van egy olyan adatelem, amely nem ismétlődik, és egyértelműen egy
+személyhez köthető: ez az **ORCID iD**. Ez minden kétséget kizáróan azonosítja a
+keresett szerzőt. Egy kutató neve ugyanis változhat az évek során (például
+házasságkötés útján felveszi a házastársa nevét), az ORCID-kódja azonban ekkor is
+változatlan marad, végigkíséri a kutatót az egész életpályáján.
+
+![**3. ábra.** A „Juhász Balázs” keresőszó találati listája az ORCID oldalán. *(Forrás: [ORCID keresés](https://orcid.org/orcid-search/search?searchQuery=Juh%C3%A1sz%20Bal%C3%A1zs) – elérve: 2026. 08. 06.)*](images/orcid/image4.jpg)
+
+Az ORCID oldalán az azonosítóhoz tartozó személyes adatok is megtekinthetők: a
+munkahelyek, a tanulmányokkal kapcsolatos adatok, illetve a szerzőhöz tartozó
+bibliográfiai lista is. Más típusú szerzői azonosítók is feltüntetésre
+kerülhetnek (pl. Scopus Author ID).
+
+![**4. ábra.** Juhász Balázs (ELTE BTK) adatlapja az ORCID oldalán. *(Forrás: <https://orcid.org/0000-0002-2515-4773> – elérve: 2026. 08. 06.)*](images/orcid/image5.jpg)
+
+## 2. Dokumentumazonosító – a DOI
+
+Nemcsak a szerzőknek, hanem a dokumentumoknak is lehetnek egyedi azonosítói. A
+nyomtatásban megjelenő dokumentumoknál például ilyen az ISBN-szám; az online
+elérhető dokumentumok egyértelmű azonosítását pedig a **DOI** (*Digital Object
+Identifier*, <https://www.doi.org/>) jelenti.
+
+A DOI egyedi alfanumerikus karakterlánc, amely biztosítja az online megjelenő
+közlemények egyértelmű azonosítását és hosszú távú elérését. Mindig a `10.`
+karaktersorozattal kezdődik, majd a pont után számjegyek azonosítják a
+szervezetet, kiadót vagy folyóiratot. A **szuffixet**, vagyis az utótagot a
+szerkesztőségnek (a rendszerhez csatlakozó szervezetnek) kell összeállítania,
+saját hatáskörben meghatározott séma szerint. Bővebb tájékoztató angolul:
+<https://www.doi.org/the-identifier/what-is-a-doi/>
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: ISBN**
+
+Az ISBN (*International Standard Book Number*, azaz Nemzetközi Szabványos
+Könyvazonosító) egyedi, 13 számjegyű (2007 előtt 10 jegyű) numerikus kód, amely
+a könyvek és egyéb önálló kiadványok pontos azonosítására szolgál világszerte.
+Hazai alkalmazásához az [OSZK
+útmutatója](https://oszk.hu/sites/default/files/ISBN-utmutato-%2020121220.pdf)
+ad eligazítást.
+:::
+
+Egy-egy tanulmány elérési, hozzáférési linkje gyakran sérülhet abban az esetben,
+ha egy tudományos folyóirat weboldala megújul, vagy a cikk átkerül egy másik
+szerverre. Ilyenkor a hagyományos webes linkek (URL-ek) gyakran eltörnek (ez az
+úgynevezett „404-es hiba”). A DOI fontos előnye, hogy olyan állandó linket
+jelent, amely mögött egy központi adatbázis folyamatosan frissíti, hogy éppen
+hol található meg az adott cikk az interneten. Ha rákattint egy DOI-ra, mindig a
+cikk aktuális, hivatalos oldalára jut.
+
+![**5. ábra.** Juhász Balázs egyik tanulmányának bevezetője. A szerző neve, affiliációja és elérhetősége mellett fel van tüntetve a szerzői azonosító (ORCID) is; a jobb felső sarokban pedig magának az írásműnek a DOI-azonosítója. *(Forrás: <https://ojs.elte.hu/otkontinens/article/view/11874/9877> – elérve: 2026. 08. 06.)*](images/orcid/image6.jpg)
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ha elakad**
+
+Mind az ORCID-, mind a DOI-azonosítók kapcsán készített részletes segédleteket az
+MTA KIK. Ezek itt érhetők el: <https://openaccess.mtak.hu/orcid-2/> és
+<https://openaccess.mtak.hu/doi/>
+:::
+
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Adatbázisok tartalmának összekötése az azonosítók segítségével**
+
+Az előzőekben tárgyalt nemzetközi azonosítók célja a szerzők és a tudományos
+munkák egyértelmű azonosítása, valamint az egymással való összekapcsolás
+lehetővé tétele. Hogy ez a gyakorlatban hogyan néz ki, Kiss Farkas Gábor
+irodalomtörténész (neolatinista) egyik tanulmányán keresztül mutatjuk be.
+
+Keressük fel az ORCID honlapját (<https://orcid.org/>), és írjuk be a keresőbe
+Kiss Farkas Gábor nevét. A találati listán több azonos vagy hasonló nevű személy
+rekordja is megjelenhet, így használjuk a fejünket: az ELTE egyik oktatóját
+keressük. Ha megtaláltuk a keresett személyt, az ORCID-ra rákattintva a szerző
+adatlapjára érkezünk. Látjuk listázva a vonatkozó publikációit, köztük például a
+*Neolatin irodalom, szerecsenek és a Tátra-hegymászás története* című munkáját
+is. Itt fel van tüntetve magának az írásműnek az azonosítója is
+(`10.14232/antikren.2025.15.135-146`). Ha rákattintunk, el is érjük a tanulmányt.
+
+![**6. ábra.** Kiss Farkas Gábor ORCID-profilja és a vonatkozó tanulmány leírása a DOI-azonosítójával. *(Forrás: <https://orcid.org/0000-0002-8632-5855> – elérve: 2026. 08. 06.)*](images/orcid/image1.jpg)
+
+A tanulmány leírásánál
+(<https://ojs.bibl.u-szeged.hu/index.php/antikrene/article/view/46444>) szintén
+megtaláljuk a szerző ORCID-ját. Ez is mutatja, hogy az azonosítók össze vannak
+kötve egymással: a tanulmánytól a szerzőhöz, a szerzőtől a tanulmányhoz is el
+tudunk jutni rajtuk keresztül.
+
+![**7. ábra.** Kiss Farkas Gábor tanulmánya. *(Forrás: <https://ojs.bibl.u-szeged.hu/index.php/antikrene/article/view/46444> – elérve: 2026. 08. 06.)*](images/orcid/image2.jpg)
+
+Eddig könnyű a dolog – de mi a helyzet akkor, ha a tanulmány DOI-azonosítóját
+egy nyomtatott kiadványban vagy egy másik tanulmány lábjegyzetében találtuk meg?
+
+Kézenfekvőnek tűnik, hogy ha a tanulmány címe is fel van tüntetve abban a
+lábjegyzetben, akkor azt írjuk be valamelyik szakirodalmi keresőbe. Ez azonban
+nem mindig hozza meg a kívánt eredményt: több írásműnek is hasonló lehet a címe,
+de egy szerzőnek is lehet több hasonló vagy közel azonos című munkája. A
+DOI-azonosítót beírhatjuk az internetes keresőmezőbe is – jó eséllyel
+megtaláljuk a kívánt írásművet, de nem garantált, hogy az első helyen fogja
+kiadni a kereső.
+
+A leghatékonyabb, ha a DOI oldalán keresztül próbáljuk elérni az adott írásművet.
+A DOI főoldalának (<https://www.doi.org/>) aljára görgetve találunk egy
+keresőmezőt, amelybe kifejezetten DOI-azonosítókat lehet bemásolni. Tegyük ezt
+meg: ezen keresztül is az adott tanulmányhoz jutunk, fölösleges keresőkörök
+nélkül.
+
+![**8. ábra.** Kiss Farkas Gábor tanulmányának DOI-azonosítóját bemásoltuk az erre szolgáló keresőmezőbe a DOI honlapjának főoldalán. *(Forrás: <https://www.doi.org/> – elérve: 2026. 08. 06.)*](images/orcid/image7.jpg)
+
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Azonosítók használata a gyakorlatban**
+
+A feladat az, hogy az eddig megismert azonosítók használatát, felismerését
+gyakoroljuk. Korábbi fejezetben már vettük az MTMT adatbázisának használatát,
+így a feladat kiindulópontját is ez jelenti.
+
+a) Keressen rá az MTMT-ben Schweininger Péter nevére.
+
+b) Nézze meg a szerzői adatlapot. Az ORCID mellett milyen személyi azonosítók
+   vannak feltüntetve?
+
+c) Kattintson rá Schweininger ORCID-azonosítójára. Hány munkáját találja meg itt
+   listázva (darabszám)?
+
+d) Keresse meg a *Sváb világok. Migráció és mentalitás Száron, 1729–1848* c.
+   publikációját. Kattintson rá az itt található DOI-kódra. Hová, milyen
+   repozitóriumba érkezett?
+
+e) Milyen jellegű dokumentumról van szó?
+
+f) Nyissa meg a DOI honlapját. A főoldal alján lévő keresőmezőbe másolja be az
+   előbb megtalált DOI-kódot. Sikeresen eljut ezen az úton is az írásműhöz?
+
+*Elvárt formátum:* a kérdésekre adott válaszok szöveges formában.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mire szolgál az ORCID?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A szerzők egyedi azonosítását teszi lehetővé: 16 karakterből álló, tartós
+azonosító, amely a névváltozásoktól és az intézményváltástól függetlenül
+végigkíséri a kutatót.</p>
+</details>
+
+**2. Mire szolgál a DOI?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Egy konkrét, online megjelent digitális objektum (tanulmány, könyv, adat)
+egyedi azonosítására és hosszú távú elérhetőségének biztosítására.</p>
+</details>
+
+**3. Kaphat-e DOI-azonosítót egy kizárólag nyomtatásban megjelent kiadvány?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem: a DOI digitális objektumok azonosítására szolgál. Nyomtatott
+kiadványoknál az ISBN tölti be ezt a szerepet.</p>
+</details>
+
+**4. Összeköthető-e valakinek az MTMT-adatlapja és az ORCID-azonosítója?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Igen: ha valaki rendelkezik ORCID-dal, azt a saját MTMT-felületén is
+feltüntetheti, a kettő összekapcsolható.</p>
+</details>
+
+**5. Miért nem törik el egy DOI-hivatkozás, ha a folyóirat weboldala megújul?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a DOI mögött központi adatbázis áll, amely folyamatosan frissíti, hogy
+az adott cikk éppen hol található meg az interneten; a DOI így állandó
+hivatkozás marad.</p>
+</details>
+
+## Összefoglalás
+
+A fejezetben arról volt szó, miért fontosak az adott szerzők, illetve az online
+elérhető dokumentumok egységes azonosítását szolgáló kódok. A **DOI** digitális
+objektumok (cikk, könyv, adat, szoftver) egyedi azonosítását teszi lehetővé;
+előnye, hogy a dokumentum akkor is megtalálható és hivatkozható marad, ha az
+eredeti weboldal linkje megváltozik. Az **ORCID** személyeket (kutatót, alkotót)
+azonosít egyedi módon, amely alapján egy publikáció szerzője akkor is
+egyértelműen beazonosítható, ha megváltozott a neve vagy az affiliációja az évek
+során. Ezek az azonosítók lehetővé teszik a publikációk könnyebb összekötését
+szerzőikkel, illetve megtalálásukat az egyes adatbázisokban (pl. MTMT).
+
+## Kulcsfogalmak
+
+**DOI (Digital Object Identifier)** – Digitális objektumazonosító: egyedi
+hivatkozás, amely információkat tartalmaz egy objektumról (pl. online
+dokumentumról vagy adatkészletről) és annak eléréséről. Biztosítja az online
+megjelenő közlemények egyértelmű azonosítását és hosszú távú elérhetőségét.
+
+**ISBN** – Nemzetközi Szabványos Könyvazonosító: 13 (2007 előtt 10) számjegyű
+kód könyvek és önálló kiadványok azonosítására.
+
+**ORCID (Open Researcher and Contributor ID)** – Ingyenesen létrehozható,
+egyedi és tartós, 16 karakterből álló kutatói azonosító. Egyértelműen
+összekapcsolja a kutatót tudományos munkásságával, függetlenül attól, hogy a
+neve milyen formában jelenik meg, vagy hogy pályafutása során mely intézményben,
+országban vagy tudományterületen dolgozik.
+
+**szuffix (DOI-utótag)** – A DOI pont utáni része, amelyet a kiadó vagy
+szerkesztőség állít össze saját séma szerint.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Az ORCID leírása az MTA KIK Open Access oldalán.
+  <https://openaccess.mtak.hu/orcid-2/> (elérve: 2026. 08. 12.)
+- A DOI leírása az MTA KIK Open Access oldalán.
+  <https://openaccess.mtak.hu/doi/> (elérve: 2026. 08. 12.)
+- Markó-Markechné Zelei Edit (ELTE BTK Bölcsészettudományi Kari Könyvtár)
+  prezentációja az ORCID-ról.
+  <https://konyvtar.btk.elte.hu/dstore/document/9662/ORCID.pdf>
+  (elérve: 2026. 08. 12.)
+- Bilicsi Erika: *DOI regisztráció a Magyar Tudományos Akadémia Könyvtár és
+  Információs Központban. A szolgáltatás első évének tapasztalatai.* In:
+  Networkshop 2015, Sárospatak, 2015. március 31. – április 2.
+  <https://web.archive.org/web/20170103235838/http://real.mtak.hu/44021/>
+  (elérve: 2026. 08. 12.)
+
+## Linkek és eszközök
+
+- ORCID – <https://orcid.org/> – elérve: 2026. 08. 12.
+- DOI – <https://www.doi.org/> – elérve: 2026. 08. 12.
+- Mi az a DOI? (angol) – <https://www.doi.org/the-identifier/what-is-a-doi/> – elérve: 2026. 08. 12.
+- OSZK ISBN-útmutató – <https://oszk.hu/sites/default/files/ISBN-utmutato-%2020121220.pdf> – elérve: 2026. 08. 20.

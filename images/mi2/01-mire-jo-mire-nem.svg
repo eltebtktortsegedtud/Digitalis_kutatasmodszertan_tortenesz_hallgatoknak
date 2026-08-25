@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="Mire jó és mire nem a mesterséges intelligencia a történeti kutatásban, és hogyan kell ellenőrizni egy MI-től kapott hivatkozást.">
+<title>Az MI a történeti kutatásban: mire jó, mire nem</title>
+<defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="15.6" font-weight="bold" fill="#5c6b7a" letter-spacing="1.82">A HATÁRVONAL: MIT CSINÁL ÖN HELYETT, ÉS MIT NEM CSINÁLHAT ÖN HELYETT</text>
+
+<rect x="24" y="46" width="424" height="212" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+<text x="236" y="72" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#2f855a">SEGÍTHET – ha ellenőrzi</text>
+<text x="42" y="100" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">Ötletgenerálás</tspan> – kérdésfinomítás, kulcsszavak</text>
+<text x="42" y="124" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">Összefoglalás</tspan> – hosszú szöveg gyors átnézése</text>
+<text x="42" y="148" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">Fordítás</tspan> – idegen nyelvű forrás első olvasata</text>
+<text x="42" y="172" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">OCR, transzkripció</tspan> – gépi olvasás</text>
+<text x="42" y="196" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">Kategorizálás</tspan> – nagy adatmennyiség előszűrése</text>
+<text x="42" y="220" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">Adattisztítás</tspan> – duplikátumok, ellentmondások</text>
+<text x="42" y="246" font-size="15.0" font-style="italic" fill="#2f855a">Közös bennük: a gép előkészít, Ön dönt.</text>
+
+<rect x="472" y="46" width="424" height="212" rx="6" fill="#fff5f5" stroke="#c53030" stroke-width="2"/>
+<text x="684" y="72" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#c53030">NEM BÍZHATÓ RÁ</text>
+<text x="490" y="100" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">Bibliográfia előállítása</tspan> – kitalál tételeket</text>
+<text x="490" y="124" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">Történeti tények</tspan> – téved évszámban, névben</text>
+<text x="490" y="148" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">Levéltári jelzetek</tspan> – nem létezőt is „megad”</text>
+<text x="490" y="172" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">Forráskritika</tspan> – nem érti a kontextust,</text>
+<text x="500" y="188" font-size="15.6" fill="#1f2933">az iróniát, a szarkazmust</text>
+<text x="490" y="212" font-size="15.6" fill="#1f2933">• <tspan font-weight="bold">A dolgozat megírása</tspan> – az Ön gondolata kell</text>
+<text x="490" y="246" font-size="15.0" font-style="italic" fill="#c53030">Közös bennük: a gép nem tud, csak valószínűsít.</text>
+
+<rect x="24" y="282" width="872" height="30" rx="5" fill="#2d3748"/>
+<text x="460" y="303" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#ffffff" letter-spacing="0.78">AZ ELLENŐRZÉS ÚTJA – MINDEN MI-TŐL KAPOTT HIVATKOZÁSRA</text>
+
+<rect x="24" y="326" width="196" height="70" rx="6" fill="#ffffff" stroke="#5c6b7a" stroke-width="1.6"/>
+<text x="122" y="350" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#1f2933">Megvan az MTMT-ben?</text>
+<text x="122" y="372" text-anchor="middle" font-size="15.0" fill="#5c6b7a">magyar szerző, magyar</text>
+<text x="122" y="388" text-anchor="middle" font-size="15.0" fill="#5c6b7a">publikáció</text>
+
+<path d="M224,361 L250,361" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#a1)"/>
+
+<rect x="254" y="326" width="196" height="70" rx="6" fill="#ffffff" stroke="#5c6b7a" stroke-width="1.6"/>
+<text x="352" y="350" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#1f2933">Megvan a REAL-ban?</text>
+<text x="352" y="372" text-anchor="middle" font-size="15.0" fill="#5c6b7a">teljes szöveg, ha</text>
+<text x="352" y="388" text-anchor="middle" font-size="15.0" fill="#5c6b7a">nyílt hozzáférésű</text>
+
+<path d="M454,361 L480,361" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#a1)"/>
+
+<rect x="484" y="326" width="196" height="70" rx="6" fill="#ffffff" stroke="#5c6b7a" stroke-width="1.6"/>
+<text x="582" y="350" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#1f2933">Megvan a katalógusban?</text>
+<text x="582" y="372" text-anchor="middle" font-size="15.0" fill="#5c6b7a">Széchényi Híd, ELTEfind,</text>
+<text x="582" y="388" text-anchor="middle" font-size="15.0" fill="#5c6b7a">MATARKA</text>
+
+<path d="M684,361 L710,361" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#a1)"/>
+
+<rect x="714" y="326" width="182" height="70" rx="6" fill="#fff5f5" stroke="#c53030" stroke-width="2"/>
+<text x="805" y="350" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#c53030">Egyikben sincs?</text>
+<text x="805" y="374" text-anchor="middle" font-size="15.6" fill="#1f2933">Akkor valószínűleg</text>
+<text x="805" y="390" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#c53030">nem létezik.</text>
+
+<line x1="24" y1="422" x2="896" y2="422" stroke="#d7dee5"/>
+<text x="24" y="446" font-size="16.3" fill="#1f2933">Ez az ellenőrzés <tspan font-weight="bold">két perc</tspan> – egy hallucinált tétel egy szemináriumi dolgozatban viszont súlyos hiba.</text>
+<text x="24" y="472" font-size="16.3" fill="#1f2933">A hallucinált hivatkozás azért veszélyes, mert <tspan font-style="italic">pontosan úgy néz ki, mint egy valódi:</tspan> van szerzője,</text>
+<text x="24" y="490" font-size="16.3" fill="#1f2933">címe, folyóirata, évfolyama, oldalszáma. A formátum tökéletes – csak a tétel nem létezik.</text>
+<text x="24" y="514" font-size="15.0" font-style="italic" fill="#5c6b7a">Ugyanerre figyelmeztet az MNL Kutatószolgálatának 2026. augusztus 19-i közleménye is.</text>
+</svg>

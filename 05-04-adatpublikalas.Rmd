@@ -1,0 +1,523 @@
+# Adatok publikálása, dokumentáció, etika {#adatpublikalas}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Adatkezelés és adatvédelem](#adatvedelem), [A táblázattól az adatbázisig](#tablazattol-adatbazisig) |
+| **Ajánlott hozzá** | [Adatbázisépítés saját adatokon](#adatbazisepites) – haladó |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ez a fejezet a tartalomjegyzékben nem szerepelt önálló tételként, de a
+kutatási folyamat záró lépéseként logikusan ide tartozik, és a
+[Adatkezelés és adatvédelem](#adatvedelem) fejezet természetes folytatása.
+
+Anyaga a szerkesztő másik online tankönyvéből származik:
+
+> Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+> Segédtudományai Tanszék, 2026. 15. fejezet („Adatok publikálása,
+> dokumentáció, etika”). <https://ringorsolya.github.io/adat_tortenettudomany/>
+
+BA-szintre rövidítve. **Eldöntendő:** kell-e ez a fejezet egy BA-tankönyvbe,
+vagy elég a szakdolgozók számára továbbutalni a másik kötetre. Mellette szól,
+hogy a szakdolgozat melléklete és a nyílt tudomány követelményei ma már a BA-t
+végzőket is elérik.
+:::
+
+## Miről szól ez a fejezet?
+
+Az előző fejezetek adatgyűjtésről, adatbázis-építésről és vizualizációról
+szóltak. Most az utolsó – és gyakran alulbecsült – lépés következik: mi történik
+az adattal a kutatás után. Megnézzük, miért érdemes publikálni, mit jelentenek a
+FAIR alapelvek, hogyan kell dokumentálni egy adatbázist, milyen licencet
+válasszunk, és hol húzódnak az adatvédelmi és etikai határok.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. saját szavaival elmagyarázza a FAIR négy alapelvét, és mindegyikhez példát hoz
+   történeti adatra;
+2. összeállít egy README-t egy kisebb saját adatsorhoz, kódkönyvvel együtt;
+3. indokolt licencválasztást tesz egy adatpublikációhoz;
+4. eldönti egy konkrét kutatási helyzetről, hogy a GDPR hatálya alá esik-e, és
+   megnevezi a lehetséges jogalapot;
+5. végigmegy egy adatpublikációs ellenőrző listán a közzététel előtt.
+:::
+
+## Bevezetés: miért publikáljunk egyáltalán?
+
+**Tudományos reprodukálhatóság.** Az állítások csak akkor ellenőrizhetők, ha a
+forrásadatok hozzáférhetők. Enélkül mások teljes adatgyűjtést kell hogy
+elvégezzenek ahhoz, hogy megnézzék, igaza volt-e Önnek.
+
+**Közpénzből finanszírozott kutatás.** A támogatási szerződések (NKFIH, Horizon
+Europe) szinte mindig előírják a nyílt adatpublikálást, általában a FAIR
+alapelvek szerint.
+
+**Tudománytörténeti értékőrzés.** Egy gondosan felépített adatbázis évtizedek
+múlva is forrásértékű marad. Melléklet nélkül publikálva viszont „halott”: az
+eredmény megmarad, az alapja elvész.
+
+**Közösségi építkezés.** Nyíltan közzétett adatokra mások ráépítenek, szélesítik
+a korpuszt, más kérdéseket vizsgálnak, más adatbázisokkal összekapcsolják.
+
+## 1. FAIR – a nyílt adatpublikálás négy alapelve
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: FAIR alapelvek**
+
+A 2016-ban közzétett *FAIR Guiding Principles for scientific data management and
+stewardship* rövidítése; ma az EU és a fő finanszírozók alapkövetelménye.
+:::
+
+| Betű | Jelentés | Történeti adatra értelmezve |
+|---|---|---|
+| **F** – *Findable* | megtalálható | tartós azonosító (DOI), részletes metaadat, indexált repozitórium |
+| **A** – *Accessible* | hozzáférhető | nyílt URL, szabványos protokoll, szükség szerinti hitelesítés |
+| **I** – *Interoperable* | interoperábilis | nyílt formátum (CSV, JSON, TEI-XML), szabványos vokabulárium |
+| **R** – *Reusable* | újrahasználható | világos licenc, részletes dokumentáció, provenance-információ |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A FAIR nem azonos a teljesen nyílt hozzáféréssel.**
+
+Szenzitív adat is lehet FAIR: a hozzáférés ilyenkor korlátozható, de a
+megtalálhatóság, az interoperabilitás és az újrahasználhatóság formálisan
+biztosított marad. Vagyis a rekord létezéséről és tartalmáról lehet tudni akkor
+is, ha maga az adat csak kérésre, ellenőrzött feltételek mellett érhető el.
+:::
+
+## 2. Hol publikáljunk?
+
+| Repozitórium | Profil | Előnye |
+|---|---|---|
+| **Zenodo** | általános, CERN-üzemeltetés | ingyenes, DOI, verziókezelés, GitHub-integráció |
+| **Figshare** | általános, kereskedelmi | felhasználóbarát, hosszú távú archiválás |
+| **OSF** | projektfókuszú | teljes kutatási projekt kezelése, preregisztráció |
+| **Harvard Dataverse** | társadalomtudomány | kiforrott metaadat-szabványok (DDI) |
+| **CLARIN** | nyelvtechnológia, humán | TEI-XML, korpuszszabványok |
+| **Hungaricana** | magyar kultúrtörténet | nemzeti közgyűjteményi hálózat |
+| **GitHub** | verziókezelés | nem hivatalos adatrepozitórium; DOI-ért Zenodóval kell integrálni |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ökölszabály.** Kisebb-közepes prozopográfiai vagy forrásközlő adatbázisra a
+**Zenodo** a legszélesebb körben elfogadott. Nyelvtechnológiai vagy TEI-XML
+korpuszra a **CLARIN**. Preregisztrált kutatásra az **OSF**.
+:::
+
+![**1. ábra.** A FAIR négy alapelve történeti adatra értelmezve, és a repozitóriumválasztás ökölszabálya.](images/adatpublikalas/01-fair.svg)
+
+### 2.1 Egy tipikus publikálás Zenodón
+
+1. **Regisztráció** a `zenodo.org` oldalon – [ORCID](#orcid-doi)-dal javasolt, az
+   automatikus profilintegráció miatt.
+2. **Feltöltés:** fájlok beküldése (CSV, XLSX, JSON, PDF-dokumentáció, README).
+3. **Metaadat-kitöltés:** szerzők ORCID-del, cím, leírás, kulcsszavak, dátum,
+   nyelvek, kapcsolódó publikációk DOI-jai.
+4. **Licencválasztás** (lásd a 4. szakaszt).
+5. **Közzététel:** a Zenodo állandó [DOI](#orcid-doi)-t ad
+   (`10.5281/zenodo.XXXXXXX`).
+6. **A DOI beillesztése** a tanulmányba – lábjegyzetben vagy külön „Data
+   availability statement” szakaszban.
+
+A Zenodo támogatja a **verziókezelést**: későbbi kiegészítéskor új verzió hozható
+létre saját DOI-val, de közös „concept DOI”-hoz tartozik.
+
+## 3. A README mint műfaj
+
+A README (`README.md` vagy `README.txt`) a repozitórium gyökerébe kerül.
+**Nélküle a legjobb adat is használhatatlan** – az olvasó nem tudja, mit
+jelentenek az oszlopok, hogyan gyűjtötték őket, mit lehet velük csinálni.
+
+### 3.1 Mit tartalmazzon?
+
+- **Rövid leírás** – 3–5 mondat: mi van az adatban, milyen kérdésre készült, mely
+  időszakra és területre vonatkozik.
+- **Szerzők és hozzájárulás** – név, intézmény, ORCID, szerep (adatgyűjtés /
+  tisztítás / elemzés / dokumentáció).
+- **Az adatbázis szerkezete** – fájllista, mindegyikhez rövid magyarázat és
+  rekordszám.
+- **Kódkönyv (data dictionary)** – oszloponként: típus, lehetséges értékek,
+  magyarázat.
+- **Források** – mely elsődleges és másodlagos forrásokból származik az adat.
+- **Adatgyűjtés módszertana** – hogyan válogattuk ki az eseteket, mit tettünk a
+  bizonytalan adatokkal.
+- **Harmonizálási döntések** – a tisztítás elvei.
+- **Ismert hiányosságok** – mit **nem** tudunk az adatról, hol vannak
+  szisztematikus torzítások.
+- **Verzióhistória** – mi változott az egyes verziók között.
+- **Licenc** és **preferált citálási forma**.
+- **Kapcsolat.**
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Egy kódkönyv-részlet**
+
+| Oszlop | Típus | Értékek | Magyarázat |
+|---|---|---|---|
+| `szemely_id` | egész szám | 1–1870 | egyedi azonosító |
+| `nev` | szöveg | szabad szöveg | „Vezetéknév Keresztnév” |
+| `szul_ev` | egész szám | 1880–1935 | születési év; üres = ismeretlen |
+| `vallas` | szöveg | rk, ref, ev, izr | kódtábla a `vallasok.csv`-ben |
+
+Enélkül a `vallas` oszlop `rk` értéke semmit sem jelent egy külső olvasónak.
+:::
+
+### 3.2 Négy gyakori hiba
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+- **„Önmagáért beszélő” oszlopnevek.** A `status` vagy `tipus` oszlop
+  kódrendszere nélkül az adat használhatatlan.
+- **A harmonizálási döntések dokumentálásának hiánya.** Öt év múlva Ön maga sem
+  fogja tudni, miért lett „R. k.”-ból „Római katolikus”.
+- **A „hiányzik” kódolásának elmulasztása.** Üres cella, `n.a.`, `NULL`, `-`, `?`
+  – legalább tudni kell, melyik volt melyik.
+- **Verzióhistória hiánya.** Több verziónál az olvasó nem tudja, mi változott.
+:::
+
+### 3.3 Gépi metaadat
+
+A README emberi olvasóra szabott; a gépi feldolgozáshoz strukturált metaadat
+kell. A leggyakoribb szabványok: **Dublin Core** (általános, 15 mező – lásd a
+[Digitális forráskiadás](#forraskiadas) fejezetet), **DDI** (társadalomtudományi
+adathalmazok), **TEI P5** (kritikai forráskiadások, szövegkorpuszok),
+**DataCite** (a DOI-kiadásnál elvárt).
+
+A gyakorlatban **kézzel nem kell XML-t írni**: a repozitóriumok webes űrlapon
+kérdezik be a mezőket, és a háttérben generálják a megfelelő fájlt.
+
+## 4. Licencek
+
+A licenc **jogilag** szabályozza az újrahasználást.
+
+| Licenc | Feltétel | Mikor? |
+|---|---|---|
+| **CC0 1.0** | semmi (közkincs) | közkincsből származó adat, nincs szerzői jogi érdekünk |
+| **CC-BY 4.0** | attribúció kötelező | akadémiai publikálás – a leggyakoribb választás |
+| **CC-BY-SA 4.0** | attribúció + azonos licenc | ha a ráépítéseknek is nyíltnak kell maradniuk |
+| **CC-BY-NC 4.0** | attribúció + nem kereskedelmi | óvatosság a kommercializálástól |
+| **ODbL** | attribúció + SA, adatbázis-specifikus | tiszta adatbázislicenc (az OpenStreetMap ezt használja) |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Ha nincs speciális ok a korlátozásra, a **CC-BY 4.0** a standard. Az *NC*
+(nem kereskedelmi) és az *ND* (nem származtatható) akadémiai adatnál **inkább
+hátráltat, mint segít**: megakadályozza tankönyvek, aggregátorprojektek és
+publikációs platformok általi felhasználást.
+
+**Fontos:** a Creative Commons licencek **adatra és szövegre** valók, **nem
+kódra**. Szoftverhez MIT, Apache 2.0 vagy GPL licenc való.
+:::
+
+## 5. GDPR a történeti kutatásban
+
+A GDPR a **természetes személyek személyes adataira** vonatkozik. Történeti
+kutatásban két fő eset különíthető el.
+
+### 5.1 Elhunyt személyek
+
+A GDPR kifejezetten kimondja, hogy **nem terjed ki elhunyt személyek adataira**
+(27. preambulumbekezdés). Egy 19. századi vagy korábbi prozopográfia alapvetően
+GDPR-mentes. A tagállami jog azonban ezt kiegészítheti:
+
+- **Magyarországon** az Infotv. nem szabályozza külön az elhunytak adatait, de a
+  **kegyeleti jog** (Ptk.) alapján a hozzátartozók a személyhez fűződő jog
+  sérelme esetén felléphetnek. Ez különösen érzékeny adatokra vonatkozik
+  (szexualitás, betegség, bűncselekmény).
+- **Más tagállamokban** (például Dánia, Olaszország) a GDPR kifejezetten
+  kiterjeszthető elhunytak adataira – nemzetközi publikálásnál ezt mérlegelni
+  kell.
+
+### 5.2 Élő személyek
+
+A kortárs prozopográfia általában a GDPR hatálya alá esik. Két tipikus jogalap:
+
+**Tudományos kutatás** (GDPR 89. cikk): tudományos, statisztikai vagy levéltári
+célú feldolgozás megengedett **megfelelő biztosítékok** mellett –
+adatminimalizálás, álnevesítés, hozzáférés-szabályozás, intézményi etikai
+engedély.
+
+**Hozzájárulás** (GDPR 6. cikk (1) a)): a személy írásos, tájékozott
+hozzájárulása. Nagy mintánál ritkán praktikus, de interjú- vagy
+életútkutatásnál standard.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Kortárs adaton soha ne publikáljon név + cím + születési dátum kombinációt
+nyílt adathalmazként.** Az ilyen adat **álnevesítve** (azonosítóval, a neveket
+külön tartva, hozzáférés-szabályozottan) publikálandó.
+:::
+
+### 5.3 Különleges (szenzitív) kategóriák
+
+A GDPR 9. cikke szigorúbb védelmet ír elő az alábbi adatokra: faji vagy etnikai
+hovatartozás, politikai vélemény, vallási vagy filozófiai meggyőződés,
+szakszervezeti tagság, genetikai és biometrikus adat, egészség, szexuális élet
+vagy orientáció.
+
+Történeti kutatásban a **vallási hovatartozás** és a **politikai vélemény vagy
+párttagság** rendszeresen előkerül. Elhunyt személyeknél ez nem GDPR-probléma;
+élőknél igen, és intézményi etikai engedély is szükséges lehet.
+
+## 6. Kutatói etika – ami túlmutat a jogon
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Kegyeleti érzékenység.** Egy elhunyt személy családjának fájhat a részletes,
+negatív tónusú karrierfeltárás, még ha jogilag rendben is van. Különösen
+érzékeny a Horthy-, a Rákosi- és a Kádár-rendszer: az érintettek ma többnyire
+elhunytak, de leszármazottaik élnek, és a párttagság vagy a besúgói múlt
+feltárása súlyos kegyeleti következménnyel járhat.
+
+Ez közvetlenül érinti az [Állambiztonsági archontológia](#archontologia) és a
+[LIR](#lir) fejezetekben tárgyalt adatokat.
+:::
+
+**Archivális szerződések.** Ha levéltári anyagból gyűjtött, az intézmény
+szerződése rendszerint tartalmaz **felhasználási klauzulát** – például hogy a
+digitalizált kép nem publikálható, csak az abból kinyert adat. Ezt pontosan be
+kell tartani.
+
+**Élő kutatói közösség.** Ha egy témán többen dolgoznak párhuzamosan, a korai
+publikálás kisajátíthatja a területet. Etikus gyakorlat a korai adat megosztása a
+közösséggel az elemzés közben.
+
+**Attribúció.** Ha az adat egy részét más kutató gyűjtötte, vagy korábbi
+publikációból vette, **névvel meg kell említeni** – akkor is, ha formális
+engedély nem volt kötelező.
+
+## 7. Hosszú távú megőrzés
+
+A publikálás **nem azonos** az archiválással. Egy ingyenes kereskedelmi
+szolgáltatás tíz év múlva már nem biztos, hogy létezik.
+
+- **Intézményi repozitórium.** Az egyetemek (ELTE EDIT, MTA REAL)
+  disszertációkat és mellékleteiket őrzik; az intézmény garantálja a megőrzést.
+- **OAIS-szabványú letéti szolgáltatás** (például a Zenodo a CERN
+  adatkezelésével) – formális hosszú távú megőrzési ígérettel.
+- **Formátumfüggetlenség.** A `.docx` vagy `.xlsx` húsz év múlva nehezen
+  olvasható; a `.csv`, `.xml`, `.json`, `.txt` gyakorlatilag örök. A Word mellett
+  **CSV- vagy TEI-XML-változat** is szükséges.
+- **Több helyen.** Egy repozitórium és egy verziókezelő, vagy intézményi és
+  kereskedelmi. A LOCKSS elve: *Lots of Copies Keep Stuff Safe.*
+
+## 8. Publikálási ellenőrző lista
+
+| Lépés | Kérdés |
+|---|---|
+| 1. Nyers + harmonizált adat | Mindkét verzió elérhető? Egyértelmű, melyik melyik? |
+| 2. README | Minden oszlopnak van magyarázata? A harmonizálási döntések dokumentáltak? |
+| 3. Metaadat | Szerzők, dátum, kulcsszavak, kapcsolódó DOI-k kitöltve? |
+| 4. Licenc | Megfelelő licenc választva? Adatra és kódra külön? |
+| 5. Forrásattribúció | Minden forráshivatkozás pontos? A korábbi gyűjtők említve? |
+| 6. Adatvédelem | Van-e élő személy? Ha igen, álnevesítve vagy hozzáférés-szabályozva? |
+| 7. Repozitórium | Kiválasztva? Megfelel a finanszírozó előírásainak? |
+| 8. DOI | A kiadott DOI beillesztve a tanulmányba? |
+| 9. Verziózás | Ha később változni fog, van verziózási terv? |
+| 10. Biztonsági másolat | Van saját gépen vagy intézményi felhőben? |
+
+A lista végigmenése néhány óra munka – de a kutatás társadalmi értékét
+sokszorosára emeli.
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Ugyanaz az adatsor, két állapotban**
+
+Egy hallgató szakdolgozatához összeállít egy táblázatot: 1200 sor, egy vármegye
+1873-as kolerahalálozásairól, anyakönyvekből gyűjtve. A dolgozat elkészül. Mi
+történjen az adatsorral?
+
+**A) A szokásos vég.** A fájl neve `kolera_vegleges_JAVITOTT2.xlsx`, és a
+hallgató laptopján marad. Öt év múlva:
+
+- senki nem tudja, melyik oszlop mit jelent (`hal_ok2`, `tel_kod`);
+- nem derül ki, melyik anyakönyvekből származik – nincs jelzet;
+- nem tudni, mi volt üres cella és mi „nincs adat";
+- a fájl formátuma addigra elavult, a laptop pedig elveszett.
+
+**B) A publikálható változat.** Ugyanaz az adat, négy különbséggel:
+
+1. **Nyílt formátum:** `.csv`, nem `.xlsx` – szoftvertől függetlenül olvasható.
+2. **README** mellette: mit tartalmaz, mikor és hogyan gyűjtötték, mit jelent
+   minden oszlop, mit jelent az üres cella, milyen döntések születtek a
+   kétes esetekben.
+3. **Forrásmegjelölés soronként:** minden rekordhoz [levéltári
+   jelzet](#leveltari-rendszer) – így bárki visszaellenőrizheti.
+4. **Repozitóriumban elhelyezve**, azonosítóval (DOI) és **licenccel** – így
+   hivatkozható és jogilag egyértelmű.
+
+**Mi a különbség a két állapot között?** Ugyanannyi munka fekszik bennük. A
+különbség a **dokumentációban** van – és abban, hogy a második változat
+**önmagában is tudományos teljesítmény**: hivatkozható, újrahasznosítható, és a
+hallgató publikációs listájára is felkerülhet.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Amit nem szabad publikálni.** Ha az adatsorban élő személyek azonosítható
+adatai vannak, a nyílt közzététel **jogsértő** lehet. Ilyenkor az adatot
+anonimizálni kell, vagy csak a **leíró statisztikát** és a metaadatokat
+publikálni, magát az adatsort pedig korlátozott hozzáféréssel elhelyezni. Erről
+szól az [Adatkezelés és adatvédelem](#adatvedelem) fejezet.
+:::
+
+**A gyakorlati tanács:** a README-t **ne a végén írja meg**, hanem a kutatás
+elején kezdje el, és menet közben vezesse. Ami a gyűjtés közben magától
+értetődő döntésnek látszik, az fél év múlva megfejthetetlen lesz.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – README készítése**
+
+Vegye elő azt a kis adatsort, amelyet az
+[Adatbázisépítés](#adatbazisepites) fejezet 1. feladatában tervezett (vagy
+készítsen egy 15–20 soros minitáblázatot bármilyen forrásból).
+
+a) Írjon hozzá README-t a fejezet 3.1 pontjának szerkezete szerint.
+
+b) A kódkönyvben minden oszlophoz adja meg a típust, a lehetséges értékeket és
+   a magyarázatot.
+
+c) Külön szakaszban írja le, **mit nem tud** az adatról, és hol lehetnek
+   szisztematikus torzítások.
+
+*Elvárt formátum:* kb. 500 szavas README (Markdown vagy sima szöveg) + a
+táblázat.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Jogi és etikai döntés**
+
+Az alábbi négy helyzetről döntse el, (a) a GDPR hatálya alá esik-e, (b) milyen
+jogalapon dolgozhatna, (c) milyen etikai megfontolás merül fel, és (d) milyen
+formában publikálná az adatot.
+
+1. Egy 1780-as úrbéri összeírás jobbágyneveinek adatbázisa.
+2. Az 1950-es évek járási tanácselnökeinek archontológiája.
+3. Egy 2015-ös civil szervezet aktivistáiról készült interjúsorozat.
+4. Egy 1930-as évekbeli iskolai anyakönyv, amely a tanulók vallását is
+   tartalmazza.
+
+*Elvárt formátum:* négysoros táblázat + kb. 150 szavas összegző reflexió.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mit jelent a FAIR négy betűje?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Findable (megtalálható – tartós azonosító, metaadat), Accessible
+(hozzáférhető – nyílt URL, szabványos protokoll), Interoperable (interoperábilis
+– nyílt formátum, szabványos vokabulárium), Reusable (újrahasználható – világos
+licenc, dokumentáció, provenance).</p>
+</details>
+
+**2. Igaz-e, hogy a FAIR = teljesen nyílt hozzáférés?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem. Szenzitív adat is lehet FAIR: a hozzáférés korlátozható, de a
+megtalálhatóság, az interoperabilitás és az újrahasználhatóság formálisan
+biztosított marad.</p>
+</details>
+
+**3. Melyik licenc a standard akadémiai adatpublikáláshoz, és miért nem az NC?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A CC-BY 4.0. A nem kereskedelmi (NC) és a nem származtatható (ND) kikötés
+akadémiai adatnál inkább hátráltat: megakadályozza tankönyvek,
+aggregátorprojektek és publikációs platformok általi felhasználást.</p>
+</details>
+
+**4. Kiterjed-e a GDPR az elhunyt személyek adataira?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A GDPR maga nem terjed ki rájuk (27. preambulumbekezdés), de a tagállami jog
+kiegészítheti. Magyarországon a kegyeleti jog alapján a hozzátartozók
+felléphetnek, különösen érzékeny adatok esetén.</p>
+</details>
+
+**5. Miért nem elég a Word-fájl a hosszú távú megőrzéshez?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a zárt, alkalmazásfüggő formátumok húsz év múlva nehezen olvashatók. A
+CSV, XML, JSON és TXT formátumok gyakorlatilag időtállók, ezért a Word vagy Excel
+mellett ilyen változatot is közzé kell tenni.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben a kutatási folyamat záró lépését vettük végig. Láttuk, miért
+tudományos kötelezettség az adatok publikálása, és megismertük a FAIR négy
+alapelvét. Végigvettük, hol publikáljunk, hogyan dokumentáljunk (README és
+kódkönyv), milyen licencet válasszunk, és hol húzódnak a GDPR, a kegyeleti jog
+és a kutatói etika határai. Végül összeállítottuk a közzététel előtti ellenőrző
+listát.
+
+A fejezet legfontosabb üzenete: **az adat dokumentáció nélkül nem adat, hanem
+számsor.** Aki nem írja le, mit jelentenek az oszlopai és milyen döntések
+alakították őket, az néhány év múlva a saját munkáját sem fogja tudni
+használni – másokról nem is beszélve.
+
+## Kulcsfogalmak
+
+**álnevesítés (pszeudonimizálás)** – Olyan eljárás, amelynek során a személyes
+azonosítókat azonosítóra cseréljük, és a feloldókulcsot elkülönítve, védetten
+tároljuk.
+
+**DOI** – Digitális objektumazonosító; az adatpublikáció állandó, hivatkozható
+címe (lásd az [ORCID és DOI](#orcid-doi) fejezetet).
+
+**FAIR alapelvek** – Megtalálható, hozzáférhető, interoperábilis,
+újrahasználható – a nyílt adatpublikálás négy követelménye.
+
+**kegyeleti jog** – A Ptk. által védett jog, amely alapján a hozzátartozók
+felléphetnek elhunyt személy személyhez fűződő jogának sérelme esetén.
+
+**kódkönyv (data dictionary)** – Az adatbázis oszlopainak leírása: típus,
+lehetséges értékek, jelentés.
+
+**LOCKSS** – *Lots of Copies Keep Stuff Safe*: a több helyen tárolás
+megőrzési elve.
+
+**README** – A repozitórium gyökerében álló dokumentáció, amely nélkül az adat
+nem értelmezhető.
+
+**repozitórium (adatrepozitórium)** – Kutatási adatok tartós megőrzésére és
+közzétételére szolgáló szolgáltatás (pl. Zenodo, Dataverse, CLARIN).
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+  Segédtudományai Tanszék, 2026. 15. fejezet.
+  <https://ringorsolya.github.io/adat_tortenettudomany/>
+- Wilkinson, Mark D. et al.: The FAIR Guiding Principles for scientific data
+  management and stewardship. *Scientific Data* 3. (2016) 160018.
+  <https://doi.org/10.1038/sdata.2016.18>
+- Az Európai Parlament és a Tanács (EU) 2016/679 rendelete (GDPR), 6., 9. és
+  89. cikk, valamint 27. preambulumbekezdés.
+
+## Linkek és eszközök
+
+- Zenodo – <https://zenodo.org/> – elérve: 2026. 08. 20.
+- Zenodo súgó – <https://help.zenodo.org/> – elérve: 2026. 08. 20.
+- Open Science Framework (OSF) – <https://osf.io/> – elérve: 2026. 08. 20.
+- Harvard Dataverse – <https://dataverse.harvard.edu/> – elérve: 2026. 08. 20.
+- CLARIN – <https://www.clarin.eu/> – elérve: 2026. 08. 20.
+- Creative Commons licencválasztó – <https://chooser-beta.creativecommons.org/> – elérve: 2026. 08. 20.
+- DMPTool (adatkezelési terv sablonok) – <https://dmptool.org/> – elérve: 2026. 08. 20.
+- MTA REAL repozitórium – <https://real.mtak.hu/> – elérve: 2026. 08. 20.

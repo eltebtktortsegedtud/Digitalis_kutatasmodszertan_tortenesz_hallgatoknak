@@ -1,0 +1,142 @@
+# Kolofon {#kolofon .unnumbered}
+
+**Digitális kutatásmódszertan történészeknek**\
+*Online tankönyv történelem alapszakos hallgatóknak*
+
+| | |
+|---|---|
+| **Kiadó műhely** | Eötvös Loránd Tudományegyetem, Bölcsészettudományi Kar – **Történelem Segédtudományai Tanszék** |
+| **Kurzus** | **BBN-DIG-001/TÖR** |
+| **Szerkesztő, tárgyfelelős** | Ring Orsolya |
+| **Szerzők** | Bakó Zsigmond, Gyulai Katalin, Havasi-Mészáros Dániel, Kulcsár Anna, Ring Orsolya, Selmeczi Péter |
+| **Online** | <https://ringorsolya.github.io/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak_BA_OT/> |
+| **Verzió / dátum** | v0.1 – 2026. augusztus |
+| **Licenc** | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.hu) – a kötet szövegére és a hozzá készült ábrákra |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Két adat még kitöltendő, és szándékosan nincs kitalálva:
+
+- a **kurzus hivatalos címe** a tanrendi nyilvántartás szerint (a `BBN-DIG-001/TÖR`
+  kód mellé);
+- a **DOI**: a Zenodo az első GitHub-kiadás (release) után adja meg. A kolofonba
+  a „concept DOI" kerüljön, mert az mindig a legfrissebb változatra mutat – a
+  verziónkénti DOI-t a hivatkozó választja ki, ha egy adott változatra hivatkozik.
+
+A tanszék hivatalos megnevezését is érdemes egyszer ellenőrizni: itt az „ELTE
+BTK – Történelem Segédtudományai Tanszék” alak szerepel, intézeti szint nélkül.
+:::
+
+## A fejezetek szerzői {#kolofon-szerzok .unnumbered}
+
+Az alábbi táblázat fejezetenként sorolja fel a szerzőket. Ugyanez az adat minden
+fejezet elején, a fejezetfejlécben is megtalálható.
+
+### I. Alapok {-}
+
+| Fejezet | Szerző |
+|---|---|
+| [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas) | Ring Orsolya |
+| [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet) | Ring Orsolya |
+| [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr) | Selmeczi Péter |
+
+### II. Mi a szakirodalom? {-}
+
+| Fejezet | Szerző |
+|---|---|
+| [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | Ring Orsolya |
+| [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses) | Ring Orsolya |
+| [Magyar Tudományos Művek Tára (MTMT)](#mtmt) | Selmeczi Péter |
+| [Repozitóriumok és nyílt hozzáférés](#repozitoriumok) | Ring Orsolya |
+| [Academia.edu és ResearchGate](#academia) | Selmeczi Péter |
+| [Szerzői és dokumentumazonosítók: ORCID és DOI](#orcid-doi) | Selmeczi Péter |
+| [Szaktárs: magyar szakkönyvek egy felületen](#szaktars) | Ring Orsolya |
+| [Az Arcanum tudományos gyűjteményei](#arcanum) | Ring Orsolya |
+| [Hivatkozáskezelés: a Zotero](#zotero) | Ring Orsolya |
+
+### III. Mi a forrás? {-}
+
+| Fejezet | Szerző |
+|---|---|
+| [Mi a forrás?](#mi-a-forras) | Ring Orsolya |
+| [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer) | Ring Orsolya |
+| [Elektronikus Levéltári Portál (ELP)](#elp) | Bakó Zsigmond |
+| [Levéltári Információs Rendszer (LIR)](#lir) | Havasi-Mészáros Dániel |
+| [Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei](#arcanum-forras) | Gyulai Katalin |
+| [Europeana: európai közgyűjtemények egy felületen](#europeana) | Ring Orsolya |
+| [Fortepan: közösségi fotóarchívum](#fortepan) | Ring Orsolya |
+| [Filmhíradók Online: a mozgókép mint forrás](#filmhiradok) | Ring Orsolya |
+| [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory) | Ring Orsolya |
+| [Digitális forráskiadás](#forraskiadas) | Ring Orsolya |
+
+### IV. Adat a történettudományban {-}
+
+| Fejezet | Szerző |
+|---|---|
+| [Adat a történettudományban](#adat) | Ring Orsolya |
+| [Mi az adatbázis?](#mi-az-adatbazis) | Ring Orsolya |
+| [Hungaricana Közgyűjteményi Portál](#hungaricana) | Ring Orsolya |
+| [AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol) | Ring Orsolya |
+| [Budapest Időgép](#idogep) | Kulcsár Anna |
+| [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok) | Ring Orsolya |
+| [Állambiztonsági archontológia](#archontologia) | Kulcsár Anna |
+| [Tüntetések, demonstrációk 1988–1989](#tuntetesek) | Havasi-Mészáros Dániel |
+| [Családfakutatás: felületek és forráskritika](#csaladfakutatas) | Ring Orsolya |
+| [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig) *(haladó)* | Ring Orsolya |
+| [Adatbázisépítés saját adatokon](#adatbazisepites) *(haladó)* | Ring Orsolya |
+
+### V. Kitekintés {-}
+
+| Fejezet | Szerző |
+|---|---|
+| [Mesterséges intelligencia a történeti kutatásban](#mi) | Ring Orsolya |
+| [Kutatási eredmények vizualizálása](#vizualizacio) | Ring Orsolya |
+| [Adatkezelés és adatvédelem](#adatvedelem) | Ring Orsolya |
+| [Adatok publikálása, dokumentáció, etika](#adatpublikalas) | Ring Orsolya |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A [További történeti adatbázisok](#tovabbi-adatbazisok) fejezet még kidolgozás
+alatt áll, ezért nincs hozzá szerző rendelve. A függelék részei (Szószedet,
+Linkgyűjtemény, forrásjegyzék, Szerzőkalauz, A kötet állapota) szerkesztői
+összeállítások, illetve automatikusan generált listák.
+:::
+
+## Az ábrákról {#kolofon-abrak .unnumbered}
+
+A kötet kétféle képet használ:
+
+- **Képernyőképek.** Az adott felületről egy megadott időpontban készült
+  felvételek; a felvétel dátuma minden esetben ott áll a képaláírásban. A
+  bemutatott felületek időközben megváltozhattak.
+- **Magyarázó ábrák.** A kötethez készült sematikus rajzok (folyamatábrák,
+  fogalmi vázlatok). Ezek nem képernyőképek, hanem a szöveg állításait
+  összefoglaló szerkesztői ábrák.
+
+Ahol egy ábra nem a kötethez készült, a képaláírás megnevezi a forrását. Az
+egyes fejezetek szöveges forrásait a fejezetek végén álló *Felhasznált és
+ajánlott irodalom* szakaszok sorolják fel.
+
+## Felhasználás és hivatkozás {#kolofon-hivatkozas .unnumbered}
+
+A kötet szövege és a hozzá készült magyarázó ábrák a
+[Creative Commons Nevezd meg! – Ne add el! – Így add tovább! 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.hu)
+licenc alatt állnak: szabadon másolhatók, terjeszthetők és átdolgozhatók, ha
+megnevezi a szerzőket, nem használja őket kereskedelmi célra, és a származékos
+művet ugyanezzel a licenccel adja tovább.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A képernyőképekre ez nem vonatkozik.** A kötet mások által üzemeltetett
+felületekről készült képernyőképeket is tartalmaz. Ezek az illető szolgáltatás
+és a rajtuk megjelenő tartalom jogosultjait illetik, és a kötetben oktatási célú
+idézésként szerepelnek, a forrás megnevezésével. Ha egy ilyen képet újra
+felhasználna, ahhoz külön engedélyt kell kérnie – vagy készítsen saját
+képernyőképet.
+:::
+
+## Hivatkozási rend {#kolofon-hivatkozas-rend .unnumbered}
+
+A kötet a *Korall* folyóirat hivatkozási rendjét követi. Online források
+esetén a hivatkozás mindig tartalmazza az elérés dátumát, egységesen
+`elérve: ÉÉÉÉ. HH. NN.` alakban.

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470"
+     font-family="Georgia, 'Times New Roman', serif" role="img"
+     aria-label="A remediáció négy rétege: eredeti újság, képfájl, OCR-szöveg, keresőfelület. Minden réteg elvesz és hozzáad valamit.">
+  <title>Remediáció: mit tesz hozzá és mit vesz el minden közvetítő réteg?</title>
+  <defs>
+    <marker id="n3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="30" font-size="14.4" font-weight="bold" fill="#5c6b7a" letter-spacing="1.75">A RÉTEG</text>
+  <text x="352" y="30" font-size="14.4" font-weight="bold" fill="#c53030" letter-spacing="1.75">– AMIT ELVESZ</text>
+  <text x="616" y="30" font-size="14.4" font-weight="bold" fill="#2f855a" letter-spacing="1.75">+ AMIT HOZZÁAD</text>
+  <line x1="30" y1="40" x2="830" y2="40" stroke="#d7dee5"/>
+
+  <!-- 0. az eredeti -->
+  <rect x="30" y="56" width="300" height="62" rx="6" fill="#1f2933"/>
+  <text x="50" y="82" font-size="18.1" font-weight="bold" fill="#ffffff">Az eredeti újságszám</text>
+  <text x="50" y="104" font-size="15.6" fill="#cbd5e0">papír, tinta, gyűrődés, kötés</text>
+  <text x="352" y="93" font-size="16.3" fill="#a0aec0">— (ez maga a forrás)</text>
+
+  <path d="M180,120 L180,144" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#n3)"/>
+
+  <!-- 1. képfájl -->
+  <rect x="30" y="150" width="300" height="62" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.8"/>
+  <text x="50" y="176" font-size="18.1" font-weight="bold" fill="#2b6cb0">1. Digitalizált képfájl</text>
+  <text x="50" y="198" font-size="15.6" fill="#1f2933">szkennelt oldal, JPEG/TIFF</text>
+  <text x="352" y="172" font-size="15.6" fill="#1f2933">az anyagi minőség, a papír</text>
+  <text x="352" y="189" font-size="15.6" fill="#1f2933">színe, a fizikai kontextus</text>
+  <text x="352" y="206" font-size="15.6" fill="#1f2933">(hol volt, kié volt)</text>
+  <text x="616" y="181" font-size="15.6" fill="#1f2933">távoli hozzáférés,</text>
+  <text x="616" y="198" font-size="15.6" fill="#1f2933">nagyítás, tartós másolat</text>
+
+  <path d="M180,214 L180,238" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#n3)"/>
+
+  <!-- 2. OCR -->
+  <rect x="30" y="244" width="300" height="62" rx="6" fill="#fdf6e7" stroke="#b7791f" stroke-width="1.8"/>
+  <text x="50" y="270" font-size="18.1" font-weight="bold" fill="#b7791f">2. OCR-szöveg</text>
+  <text x="50" y="292" font-size="15.6" fill="#1f2933">gépi karakterfelismerés</text>
+  <text x="352" y="266" font-size="15.6" fill="#1f2933">a tipográfia, a tördelés,</text>
+  <text x="352" y="283" font-size="15.6" fill="#1f2933">az illusztráció helye –</text>
+  <text x="352" y="300" font-size="15.6" fill="#1f2933">és pontosságot: hibát ejt</text>
+  <text x="616" y="275" font-size="15.6" fill="#1f2933">teljes szövegű keresés,</text>
+  <text x="616" y="292" font-size="15.6" fill="#1f2933">gépi elemezhetőség</text>
+
+  <path d="M180,308 L180,332" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#n3)"/>
+
+  <!-- 3. felület -->
+  <rect x="30" y="338" width="300" height="62" rx="6" fill="#f3eefc" stroke="#6b46c1" stroke-width="1.8"/>
+  <text x="50" y="364" font-size="18.1" font-weight="bold" fill="#6b46c1">3. Keresőfelület</text>
+  <text x="50" y="386" font-size="15.6" fill="#1f2933">pl. Hungaricana</text>
+  <text x="352" y="360" font-size="15.6" fill="#1f2933">a gyűjtemény egészének</text>
+  <text x="352" y="377" font-size="15.6" fill="#1f2933">áttekintését: csak a talált</text>
+  <text x="352" y="394" font-size="15.6" fill="#1f2933">részletet látjuk</text>
+  <text x="616" y="369" font-size="15.6" fill="#1f2933">új kontextust: gyűjteményi</text>
+  <text x="616" y="386" font-size="15.6" fill="#1f2933">besorolás, metaadat, link</text>
+
+  <line x1="30" y1="424" x2="830" y2="424" stroke="#d7dee5"/>
+  <text x="30" y="448" font-size="16.9" font-style="italic" fill="#5c6b7a">
+    Amit a képernyőn lát, az nem „a sajtó”, hanem: a sajtó képfájlban + az OCR-szöveg + a felület.
+  </text>
+  <text x="30" y="466" font-size="16.9" font-style="italic" fill="#5c6b7a">
+    A forráskritika ezért mind a négy szintre kérdez rá.
+  </text>
+</svg>

@@ -1,0 +1,406 @@
+# Digitális bölcsészet és digitális történettudomány {#digitalis-bolcseszet}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet a Canvas-tananyag `01_03`, `01_04`, `01_05` és `01_06` oldalain
+alapul, tankönyvi formára szerkesztve. A „Mélyebben” doboz és a
+tudománytörténeti kontextus bővítése, valamint a nemzetközi szakirodalom
+beemelése még hátravan.
+:::
+
+## Miről szól ez a fejezet?
+
+Ez a fejezet két fogalmat tisztáz – a digitális bölcsészetet és a digitális
+történettudományt –, és elhelyezi mellettük a digitális kulturális örökség
+fogalmát. Áttekinti, hogy a digitális eszközök a kutatási folyamat mely
+szakaszaiban segíthetnek, és hol vannak a korlátaik. Egy magyar projektet mutat
+be közelebbről: a Budapest Időgépet.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti a digitális bölcsészet és a digitális történettudomány
+   fogalmát, és megnevezi a köztük lévő viszonyt;
+2. felsorol legalább három hazai digitális bölcsészeti műhelyt és megnevezi,
+   melyik intézményhez tartozik;
+3. a kutatási folyamat négy szakaszához (forrásgyűjtés, elemzés, publikálás,
+   ismeretterjesztés) hozzárendeli a jellemző digitális eszköztípusokat;
+4. kritikailag értékeli a digitális eszközök korlátait, és érvel amellett, hogy
+   miért nem helyettesítik a történészi kritikai gondolkodást;
+5. egy konkrét digitális történeti projektről (Budapest Időgép) megállapítja,
+   milyen forrásokra és technológiákra épül, és milyen kutatási kérdésekhez
+   használható.
+:::
+
+## Bevezetés
+
+A történettudomány hagyományosan a levéltárakban és könyvtárakban fellelhető
+forrásokra támaszkodik. A digitalizáció és az informatikai fejlődés azonban
+alapjaiban változtatta meg a kutatás lehetőségeit. Egyre több történelmi
+dokumentum, térkép és levéltári anyag válik elérhetővé digitális formában, ami
+lehetővé teszi a kutatók számára, hogy könnyebben érjék el a forrásokat és a
+szakirodalmat.
+
+A digitalizáció előnyei egyértelműek: az online adatbázisok és digitalizált
+levéltári források révén olyan anyagok is hozzáférhetővé válnak, amelyekhez
+korábban csak levéltárakban vagy könyvtárakban lehetett hozzájutni. Ez lehetővé
+teszi az idő- és térbeli korlátok áthidalását. Emellett a digitális adatkezelés
+és elemzés új módszereket biztosít a kutatóknak.
+
+Ez a fejezet előbb a fogalmakat tisztázza, majd végigveszi, hogy a kutatási
+folyamat mely pontján milyen digitális eszközök jönnek szóba, és a végén két
+konkrét magyar projekten mutatja be, mit jelent mindez a gyakorlatban.
+
+## 1. A digitális bölcsészet
+
+A **digitális bölcsészet** kifejezés a digitális eszközök és technikák
+használatára utal a bölcsészettudományi kutatásokban. Interdiszciplináris
+terület, amely a kutatók széles körét tömöríti: irodalmároktól a történészeken
+át a nyelvészekig és az informatikusokig. A digitális bölcsészet területén
+működő kutatócsoportok együtt dolgoznak a digitális technológiák kifejlesztésén
+és az azokkal történő elemzéseken azért, hogy a hagyományos humán tudományok
+kutatását fejlesszék a digitális módszerekkel és eszközökkel.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: digitális bölcsészet**
+
+Interdiszciplináris terület, amely a digitális eszközök és technikák
+használatát jelenti a bölcsészettudományi kutatásokban. Művelői egyszerre
+fejlesztik a digitális technológiákat és végzik velük az elemzéseket, azzal a
+céllal, hogy a hagyományos humán tudományok kutatását digitális módszerekkel
+gazdagítsák.
+:::
+
+A digitális bölcsészetnek több hazai műhelye működik, például:
+
+- az Országos Széchényi Könyvtár digitális bölcsészeti platformja, a
+  [dHUpla](https://dhupla.hu/);
+- az Irodalomtudományi Intézet digitális filológiai projektje, a
+  [DigiPhil](https://digiphil.hu/);
+- a [*Digitális Bölcsészet*](https://ojs.elte.hu/digitalisbolcseszet/index)
+  folyóirat.
+
+## 2. A digitális történettudomány
+
+A **digitális történettudomány** a digitális bölcsészet egyik ága, amely
+digitális kutatási módszerekkel kapcsolja össze a történeti kutatást. Eredményei
+közé tartoznak a digitális archívumok, a történeti adatvizualizációk, az
+interaktív térképek, és akár a különböző virtuális világok, amelyek a
+felhasználó számára hozzáférhetőbbé teszik a történelmet.
+
+A legújabb digitális történeti projektek középpontjában a technikai innováció, a
+szövegbányászat, a korpusznyelvészet, a hálózatelemzés, a 3D modellezés, a nagy
+adatelemzés, illetve a legkorszerűbb mesterséges intelligencia alapú eszközök
+történettudományi kutatásban való alkalmazása áll.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: digitális történettudomány**
+
+A digitális bölcsészet azon ága, amely digitális kutatási módszereket kapcsol
+össze a történeti kutatással. Tipikus eredményei: digitális archívumok,
+történeti adatvizualizációk, interaktív térképek, virtuális rekonstrukciók.
+:::
+
+![**1. ábra.** A három fogalom viszonya: a digitális történettudomány a digitális bölcsészet ága, a digitális kulturális örökség pedig nem módszer, hanem tartalom.](images/dh/01-fogalmak.svg)
+
+## 3. Digitális kulturális örökség
+
+A digitális technológiák új lehetőségeket kínálnak a **kulturális örökség**
+megőrzésére is, emellett arra, hogy annak tartalmai minél szélesebb körben
+elérhetők legyenek. A technológiát alkalmazó múzeumok például lehetővé tehetik a
+közönség számára, hogy távolról is megtekinthesse a kiállításokat, sőt akár a ki
+nem állított anyagokat is; kiállításaikat pedig interaktívvá fejleszthetik a
+digitális eszközök segítségével.
+
+Az [Europeana](https://www.europeana.eu/hu) portál az Európai Unió digitális
+platformja a kulturális örökség megőrzésére. A portál több, a történeti kutatás
+számára is hasznos gyűjteménnyel rendelkezik. Hasonló kezdeményezés a magyar
+[Hungaricana](https://www.hungaricana.hu/hu/) portál, amely a magyar kulturális
+örökség egyik legjelentősebb online gyűjteménye (lásd a
+[Hungaricana](#hungaricana) fejezetet).
+
+## 4. Digitális eszközök a kutatási folyamatban
+
+Az alábbiakban áttekintjük, milyen szerepe lehet a digitális eszközöknek a
+történeti kutatás egyes szakaszaiban.
+
+### 4.1 Forrásgyűjtés és -kezelés
+
+*Adatbázisok és archívumok*
+
+- digitális levéltári és könyvtári gyűjtemények használata a források és a
+  szakirodalom felkutatásához;
+- online katalógusrendszerek a különböző gyűjtemények anyagainak áttekintéséhez;
+- szkennelt dokumentumok és digitalizált források közvetlen elérése;
+- OCR (optikai karakterfelismerés) használata régi szövegek digitalizálásához
+  (lásd az [OCR](#ocr) fejezetet).
+
+*Adattárolás és rendszerezés*
+
+- digitális forráskezelő szoftverek a dokumentumok kategorizálásához;
+- metaadatok hozzáadása a források könnyebb visszakereshetőségéért;
+- felhőalapú tárolás a bárhonnan való hozzáféréshez;
+- verziókövetés a források különböző változatainak nyilvántartásához.
+
+### 4.2 Forráskritika és elemzés támogatása
+
+*Automatizált elemzési eszközök*
+
+- szövegelemző szoftverek a források tartalmi vizsgálatához;
+- plágiumkereső eszközök a források eredetiségének ellenőrzéséhez;
+- nyelvtörténeti elemző programok régi szövegek értelmezéséhez;
+- MI-alapú eszközök mintázatok felismeréséhez nagy mennyiségű adatban.
+
+*Időrendi és térbeli vizualizáció*
+
+- digitális idővonalas szoftverek az események kronológiai rendszerezéséhez;
+- térinformatikai rendszerek (GIS) történelmi helyszínek és események
+  térképezéséhez;
+- 3D rekonstrukciós eszközök történelmi helyszínek vizualizációjához.
+
+### 4.3 Tudományos munka és publikálás
+
+*Kollaborációs eszközök*
+
+- online közös munkát lehetővé tevő platformok;
+- verziókövetési rendszerek a kutatási dokumentumok kezeléséhez;
+- videokonferencia-eszközök távoli együttműködéshez;
+- projektmenedzsment-szoftverek a kutatási folyamatok koordinálásához.
+
+*Publikációs támogatás*
+
+- digitális hivatkozáskezelő rendszerek (lásd a [Zotero](#zotero) fejezetet);
+- online publikációs platformok;
+- digitális folyóirat-menedzsment rendszerek;
+- tudományos közösségi hálózatok a kutatások megosztásához (lásd az
+  [Academia.edu és ResearchGate](#academia) fejezetet).
+
+### 4.4 Oktatás és ismeretterjesztés
+
+*Oktatási eszközök*
+
+- e-learning platformok történelmi kurzusok létrehozásához;
+- interaktív történelmi idővonalas alkalmazások;
+- virtuális múzeumok és kiállítások készítése;
+- digitális tananyagfejlesztő eszközök.
+
+*Ismeretterjesztés*
+
+- közösségi média platformok a kutatási eredmények megosztásához;
+- történelmi podcastok és videók készítéséhez szükséges eszközök;
+- digitális storytelling alkalmazások;
+- interaktív webes prezentációs eszközök.
+
+## 5. A digitális eszközök korlátai és kritikai értékelése
+
+*Technikai kihívások*
+
+- régi formátumok és fájltípusok kompatibilitási problémái;
+- a digitális tartalmak hosszú távú megőrzésének kérdései;
+- adatbiztonság és adatvédelem;
+- az eszközök használatához szükséges képzések időigénye.
+
+*Módszertani megfontolások*
+
+- a digitális eszközök nem helyettesíthetik a történészi kritikai gondolkodást;
+- az automatizált elemzések eredményeinek kritikus értékelése szükséges;
+- meg kell találni a hagyományos és digitális módszerek megfelelő egyensúlyát;
+- a források digitalizálásának minőségi kérdései.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Tipikus hiba: „a digitális eszköz elvégzi helyettem a források felkutatását
+és elemzését”**
+
+Nem végzi el. Egy keresőfelület csak azt találja meg, ami digitalizálva és
+metaadatolva van; egy OCR-szöveg tartalmazhat felismerési hibákat; egy
+adatbázisban a benne szereplő adatok kiválogatása maga is szerkesztői döntések
+eredménye. A digitális eszközök használata ezért nem váltja ki, hanem
+*kiegészíti* a forráskritikát – ezt nevezzük **eszközkritikának**.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: eszközkritika**
+
+Annak módszeres vizsgálata, hogy egy digitális eszköz vagy adatbázis milyen
+elvek szerint épült fel, mit tartalmaz és mit nem, milyen torzításokat visz a
+kutatásba, és hogy az általa adott eredmény mennyiben függ a rendszer
+felépítésétől. A forráskritika kiegészítése a digitális kutatásban.
+:::
+
+## 6. Egy magyar példa: a Budapest Időgép
+
+A **Budapest Időgép** egy digitális történeti projekt, amelynek célja, hogy
+interaktív módon rekonstruálja Budapest történelmét. Az online platform
+lehetőséget biztosít térképek, levéltári dokumentumok és fotók együttes
+megtekintésére és elemzésére.
+
+Az időgépben a felhasználók egy adott korszak térképein böngészhetnek,
+megtekinthetik az épületek változását, és hozzáférhetnek az adott helyszínekhez
+kapcsolódó dokumentumokhoz. Az adatbázis a történészek, urbanisták és
+helytörténeti kutatók számára egyaránt hasznos lehet. A
+[Budapest Főváros Levéltára](https://bparchiv.hu/) gondozásában megvalósult
+alkalmazás térben és időben történő barangolás lehetőségét kínálja interaktív
+térképeken keresztül.
+
+A projekt részletes bemutatását a [Budapest Időgép](#idogep) fejezet
+tartalmazza.
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Feladat – Budapest Időgép**
+
+Nézze meg a projektet bemutató videót
+(<https://youtu.be/dezSYxb2T70>), majd írásban válaszoljon az alábbi
+kérdésekre:
+
+a) Mi a Budapest Időgép projekt célja?
+
+b) Milyen forrásokat és technológiai eszközöket használnak a projektben?
+
+c) Hogyan lehet ezt az eszközt a történeti kutatásban hasznosítani?
+
+*Elvárt formátum:* kérdésenként 3–5 mondat.
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Miért nem elég a keresőmező? – egy eszközkritikai gondolatmenet**
+
+Tegyük fel, hogy egy digitalizált sajtóadatbázisban rákeres egy kifejezésre, és
+tizenkét találatot kap. Mit tud ebből?
+
+Első pillantásra azt, hogy a kifejezés tizenkétszer fordul elő. Valójában
+viszont csak azt tudja, hogy tizenkétszer fordul elő *abban az anyagban, amit
+digitalizáltak, olyan minőségben, amit az OCR fel tudott ismerni, olyan
+íráskép mellett, amit a rendszer az Ön keresőkifejezésével azonosnak fogadott
+el.* Ha az adott lap egyik évfolyama nem került be a gyűjteménybe, ha a
+szkennelés minősége rossz volt, ha a korabeli helyesírás eltért a maitól – a
+találatszám máris mást jelent.
+
+A helyes eljárás ezért három lépésből áll. Először: nézze meg, mit *tartalmaz*
+az adatbázis (mely lapok, mely évfolyamok, milyen teljességgel). Másodszor:
+futtasson több változatot – írásváltozatokat, csonkolást, korabeli alakokat.
+Harmadszor: a találatot mindig vesse össze az eredeti oldalképpel, ne a nyers
+OCR-szöveget idézze.
+
+Ez a három lépés az, amit ebben a könyvben eszközkritikának nevezünk. A
+tanulság nem az, hogy a digitális eszközök megbízhatatlanok, hanem az, hogy –
+mint minden forrás – önmagukban is kritikai vizsgálat tárgyai.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a viszony a digitális bölcsészet és a digitális történettudomány
+között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A digitális történettudomány a digitális bölcsészet egyik ága: a digitális
+kutatási módszereket kifejezetten a történeti kutatással kapcsolja össze.</p>
+</details>
+
+**2. Nevezzen meg két hazai digitális bölcsészeti műhelyt!**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az OSZK digitális bölcsészeti platformja (dHUpla); a DigiPhil (MTA
+Irodalomtudományi Intézet). Emellett említhető a <em>Digitális Bölcsészet</em>
+folyóirat is.</p>
+</details>
+
+**3. Igaz-e, hogy a digitális történettudomány kizárólag technikai eszközök
+használatát jelenti?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem. Az eszközhasználat mellett új kutatási kérdéseket, új módszertani
+megközelítéseket és a hozzájuk tartozó kritikai reflexiót (eszközkritika) is
+magában foglalja.</p>
+</details>
+
+**4. Mi az Europeana?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az Európai Unió digitális platformja a kulturális örökség megőrzésére; több,
+a történeti kutatás számára is hasznos gyűjteménnyel rendelkezik.</p>
+</details>
+
+**5. Miért nem helyettesítik a digitális eszközök a történészi kritikai
+gondolkodást?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert az automatizált elemzések eredményei maguk is értékelést igényelnek: a
+digitalizálás minősége, az adatbázis tartalmi lefedettsége és a szerkesztői
+döntések mind befolyásolják, hogy mit találunk. Ezért a forráskritika mellett
+eszközkritikára is szükség van.</p>
+</details>
+
+## Összefoglalás
+
+A fejezet két fogalmat különített el: a digitális bölcsészet a digitális
+eszközök használatát jelenti a bölcsészettudományokban általában, a digitális
+történettudomány pedig ennek a történeti kutatásra szakosodott ága. Mellettük
+áll a digitális kulturális örökség fogalma, amelynek két meghatározó
+platformja az Europeana és a Hungaricana. Végigvettük, hogy a kutatás négy
+szakaszában (forrásgyűjtés, elemzés, publikálás, ismeretterjesztés) milyen
+eszköztípusok jönnek szóba, majd megfogalmaztuk a legfontosabb módszertani
+tanulságot: a digitális eszközök nem váltják ki a forráskritikát, hanem
+kiegészítik – ez az eszközkritika.
+
+Az itt bevezetett fogalmakat a könyv további részeiben végig használni fogjuk.
+A következő rész a szakirodalom feltárásának eszközeivel foglalkozik.
+
+## Kulcsfogalmak
+
+**digitális bölcsészet** – Interdiszciplináris terület, amely a digitális
+eszközök és technikák használatát jelenti a bölcsészettudományi kutatásokban.
+
+**digitális kulturális örökség** – A kulturális örökség digitális formában
+megőrzött és hozzáférhetővé tett része, illetve az ezt célzó tevékenység.
+
+**digitális történettudomány** – A digitális bölcsészet történeti kutatásra
+szakosodott ága; eredményei többek között digitális archívumok,
+adatvizualizációk, interaktív térképek.
+
+**eszközkritika** – Annak módszeres vizsgálata, hogy egy digitális eszköz
+felépítése és tartalmi lefedettsége miként befolyásolja a kutatás eredményét.
+
+**georeferálás** – Digitalizált térkép pontjainak valós koordináta-rendszerhez
+rendelése (részletesen lásd a [Budapest Időgép](#idogep) fejezetben).
+
+**hálózatelemzés** – Kapcsolatok rendszerének (személyek, intézmények,
+szövegek közötti kötések) kvantitatív vizsgálata.
+
+**szövegbányászat** – Nagy szövegmennyiségből automatizált módszerekkel
+mintázatok, összefüggések kinyerése.
+
+## Felhasznált és ajánlott irodalom
+
+### Ajánlott irodalom {-}
+
+- Maróthy Szilvia: *Digitális bölcsészet. A szövegtől az adatig.* (Betekintés)
+  Budapest, Akadémiai Kiadó, 2020. – magyar nyelvű bevezetés a területbe;
+  szabadon olvasható: <https://mersz.hu/marothy-a-szovegtol-az-adatig>
+- *Digitális Bölcsészet* (folyóirat) – <https://ojs.elte.hu/digitalisbolcseszet/index>
+
+## Linkek és eszközök
+
+- dHUpla – Digitális Bölcsészeti Platform (OSZK) – <https://dhupla.hu/> – elérve: 2026. 08. 20.
+- DigiPhil – <https://digiphil.hu/> – elérve: 2026. 08. 20.
+- Europeana – <https://www.europeana.eu/hu> – elérve: 2026. 08. 20.
+- Hungaricana Közgyűjteményi Portál – <https://www.hungaricana.hu/hu/> – elérve: 2026. 08. 20.
+- Budapest Időgép – <https://www.hungaricana.hu/hu/budapest-idogep/> – elérve: 2026. 08. 20.
+- Budapest Főváros Levéltára – <https://bparchiv.hu/> – elérve: 2026. 08. 20.

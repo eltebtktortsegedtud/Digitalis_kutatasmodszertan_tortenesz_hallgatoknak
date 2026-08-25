@@ -1,0 +1,566 @@
+# AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye {#aol}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Elektronikus Levéltári Portál (ELP)](#elp), [Mi az adatbázis?](#mi-az-adatbazis) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A tartalomjegyzék az AdatbázisokOnline-t (AOL) a pótlandó fejezetek között
+sorolta fel. A fejezet a felület saját ismertetői és a szerkesztő
+próbakeresései alapján készült, **2026. augusztus 21-i állapot szerint**.
+
+**Ellenőrizendő és pótlandó:** (1) képernyőképek; (2) az adatbázisok száma és a
+rekordszám folyamatosan nő, félévente frissítendő; (3) a 4. szakaszban
+kiválasztott hat adatbázis a szerkesztő választása – érdemes a kurzus
+tematikájához igazítani; (4) az „Állami anyakönyvek kézírásfelismeréssel"
+adatbázis lefedettsége (jelenleg főként Pest megyei települések) várhatóan
+bővül, ez ellenőrizendő.
+:::
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | AdatbázisokOnline |
+| **URL** | <https://adatbazisokonline.mnl.gov.hu/> |
+| **Üzemeltető** | Magyar Nemzeti Levéltár |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül kereshető |
+| **Regisztráció** | Nem szükséges |
+| **Tartalomtípus** | **Segédadatbázisok:** a levéltári iratokból kinyert, rekordokba rendezett, tételesen kereshető adat – anyakönyvek, összeírások, hadifogoly-nyilvántartások és sok más |
+| **Időkörök** | A 18. századtól a 20. századig, adatbázisonként eltérően |
+| **Méret** | 2026. 08.: **148 adatbázis**, **6 610 651 rekord** |
+| **Fontos korlát** | Nem a levéltár hivatalos nyilvántartása, hanem **feldolgozás** – a hivatkozásban az eredeti irat jelzetét is meg kell adni (lásd [A magyar levéltári rendszer](#leveltari-rendszer)) |
+
+## Miről szól ez a fejezet?
+
+Az [ELP](#elp) fejezetben megtanulta, hogyan találja meg, **hol** van egy irat.
+Az AdatbázisokOnline a következő lépés: itt nem az iratról szóló leírást, hanem
+magát a **feldolgozott tartalmat** kapja meg – név szerint, tételesen,
+kereshetően.
+
+A felület 2026 augusztusában **148 adatbázist**, **6 610 651 rekordot** és
+**12 973 106** szöveges oldalt, képet és hanganyagot tett kereshetővé. Ez a
+magyar levéltári anyag legnagyobb feldolgozott gyűjteménye.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönböztesse az AOL-t az [ELP](#elp)-től, a [LIR](#lir)-től és a
+   [Hungaricanától](#hungaricana), és megmondja, melyiket mikor használja;
+2. eligazodjon az adatbázisok között a kategóriák és az A–Z lista segítségével;
+3. használja a felület keresőszintaxisát és a találatszűkítőket;
+4. értelmezze a névtér-beállítást, és megmondja, mikor érdemes bekapcsolni;
+5. az „MI magabiztosság küszöb" beállításából levonja a következtetést a gépi
+   feldolgozás megbízhatóságáról;
+6. helyesen hivatkozzon egy AOL-találatra.
+:::
+
+## Bevezetés: melyik felület mire való?
+
+A magyar levéltári online felületek könnyen összekeverednek, pedig más
+intézmények üzemeltetik őket, és másra valók.
+
+| Felület | Üzemeltető | Mit ad? | Mikor használja? |
+|---|---|---|---|
+| **AdatbázisokOnline** | Magyar Nemzeti Levéltár | **feldolgozott, tételes adat** | „Szerepel-e X a forrásban?" |
+| **[ELP](#elp)** | MNL és Budapest Főváros Levéltára | levéltári leírás és digitalizált iratképek | „Hol az irat, és meg tudom-e nézni?" |
+| **[LIR](#lir)** | **Állambiztonsági Szolgálatok Történeti Levéltára** | az ÁBTL leírási egységei és személyrekordjai | „Mi van az állambiztonsági iratanyagban?" |
+| **[Hungaricana](#hungaricana)** | Arcanum, közgyűjteményi partnerekkel | közgyűjteményi anyag, köztük levéltári | „Digitalizálva van-e valahol?" |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A LIR nem a Magyar Nemzeti Levéltár rendszere.** Az Állambiztonsági
+Szolgálatok Történeti Levéltára üzemelteti, és kizárólag az ÁBTL saját őrzési
+körére (1944–1990) vonatkozik. Ez gyakori félreértés, mert a neve általánosnak
+hangzik.
+
+A gyakorlati következmény: ha nem állambiztonsági iratot keres, a LIR-ben nem
+fog megtalálni semmit – nem azért, mert nincs, hanem mert nem ott van.
+:::
+
+Az AdatbázisokOnline tehát nem az irat *helyét* és nem is a *képét* adja
+elsősorban, hanem a belőle kinyert, **rekordokba rendezett tartalmat** – például
+egy összeírás minden egyes nevét külön sorban.
+
+## 1. Hogyan épül fel?
+
+A nyitóoldalon egyetlen keresőmező áll, amely az **összes adatbázisban** keres
+egyszerre. Ez felfedezésre jó, de a komoly munka az egyes adatbázisokon belül
+folyik.
+
+Az adatbázisok kétféleképpen böngészhetők: **kategóriák** és **A–Z lista**
+szerint. A kategóriák a nagy tematikus tömböket mutatják:
+
+- **Családtörténet** és **Helytörténet** – összeírások, anyakönyvek, névtárak;
+- **Középkori gyűjtemény** – oklevelek;
+- **Első világháború**, **Szovjetunióba elhurcoltak**, **Holokauszt
+  forrásválogatás** – 20. századi veszteség- és üldözéstörténeti adatbázisok;
+- **Pártiratok**, **Minisztertanácsi jegyzőkönyvek 1944–1965**,
+  **Külügyminisztérium** – államszocializmus kori kormányzati és pártiratok;
+- **Rendszerváltás vidéken**, **Digitális Roma levéltár**, **Reformáció 500** –
+  tematikus gyűjtések.
+
+![**1. ábra.** Az AdatbázisokOnline nyitóoldala. *(Képernyőkép, 2026. 08. 23.)*](images/aol/01-nyitooldal.jpg)
+
+## 2. Keresés
+
+### 2.1 Szintaxis
+
+A felület a következő jeleket ismeri:
+
+| Jel | Mit csinál? | Példa |
+|---|---|---|
+| `*` | tetszőleges számú karaktert helyettesít | `magyar*` → magyarok, magyaroknak, magyarság |
+| `?` | egy betűt helyettesít | `sz?n` → szent, szán, színben |
+| `" "` | pontos kifejezésre keres | `"magyar"` → a *magyarok*-ra nem talál |
+| `-` | kizárja a találatot | `-alma` → kihagyja, amiben szerepel az *alma* |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Itt is érvényes, amit az [Arcanum](#arcanum) fejezetben mondtunk: **magyar
+szövegben csonkolással keressen.** A levéltári anyagban ehhez még két ok járul.
+Egyrészt a régi helyesírás (`Szentgyörgy` / `Szent-György` / `Szt. György`),
+másrészt a latin nyelvű összeírások ragozott alakjai.
+:::
+
+### 2.2 Szűkítők
+
+Minden adatbázisnak saját szűkítői vannak, amelyek az **adatmodelljét**
+tükrözik. Az 1715. évi országos összeírásnál például: **Téka**, **Kötet**
+(vármegye), **Településcsoport** (járás vagy uradalom).
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A szűkítők elárulják az adatmodellt**
+
+Ez a fejezet legfontosabb módszertani megfigyelése, és közvetlenül a
+[Mi az adatbázis?](#mi-az-adatbazis) fejezetre épül.
+
+Amikor egy AOL-adatbázisban azt látja, hogy „Téka – Kötet – Településcsoport",
+akkor a **levéltári őrzési egységek** hierarchiáját látja: az eredeti iratok
+így vannak elrendezve. Amikor viszont az anyakönyvi adatbázisban „Település –
+Típus – Év" a szűkítő, akkor a **feldolgozott tartalom** logikáját.
+
+A kettő különbsége azt is megmondja, mit lehet kérdezni. Ahol az őrzési egység a
+szűkítő, ott nehéz „minden Kovács nevű" típusú kérdést feltenni; ahol a
+tartalom, ott könnyű. **A találati lista határa az adatmodell határa.**
+:::
+
+### 2.3 Névtér
+
+A keresőben beállítható a **névtér használata**: „Ne használja a névteret",
+illetve **Személy**, **Testületi**, **Földrajzi**.
+
+Ez ugyanaz a megkülönböztetés, amelyet az [Arcanum](#arcanum) fejezet
+tulajdonnév-indexeknél tárgyaltunk: bekapcsolva nem betűsorra, hanem **azonosított
+entitásra** keres. Ha a keresett név gyakori, vagy településnévként és
+személynévként is előfordul, ez sokat javít a találati listán.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A névtér is gépi és emberi munka eredménye, tehát hiányos lehet. **Kétes esetben
+futtassa mindkét változatot** – névtérrel és anélkül –, és vesse össze az
+eredményt.
+:::
+
+### 2.4 A találatszám korlátja
+
+A felület nagy találatszámnál jelzi: *„Túl sok találat, 5000 került
+megjelenítésre."*
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Ez nem hiba, hanem technikai korlát – de módszertani következménye van. Ha
+végig akarja nézni a találatokat, a keresést **szűkítenie kell** (vármegyére,
+évre, típusra), és a részhalmazokat külön kell feldolgoznia. Aki az első
+ötezret nézi végig és abból von le arányokat, **torzított mintán dolgozik**.
+:::
+
+## 3. Ami a gépi feldolgozásról szól: az anyakönyvi kísérlet
+
+Az **„Állami anyakönyvek kézírásfelismeréssel"** adatbázis a felület
+legérdekesebb darabja, mert benne a gépi feldolgozás bizonytalansága
+**látható és állítható**.
+
+Az adatbázis 2026 augusztusában 665 683 oldalt tartalmazott – születési
+(228 450), házassági (140 623) és halotti (296 610) anyakönyvi oldalakat, jelenleg
+főként Pest megyei településekről (Cegléd, Nagykőrös, Vác, Abony, Monor). Az
+1895-ös kezdőév nem véletlen: Magyarországon ekkor vezették be az állami
+anyakönyvezést.
+
+A különlegessége a szűkítők között van:
+
+| Szűkítő | Mit jelent? |
+|---|---|
+| **MI magabiztosság küszöb** | csúszka (alapértelmezés: 30%): milyen biztos legyen a gép a felismerésben ahhoz, hogy a találat megjelenjen |
+| **Adatszegény oldal** | igen/nem – a rendszer megjelöli azokat az oldalakat, amelyekről kevés adatot tudott kinyerni |
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért kivételes ez a csúszka?**
+
+Mert a gépi bizonytalanságot **a használó kezébe adja**. A legtöbb rendszer
+elrejti ezt: vagy megmutat egy találatot, vagy nem, és Ön nem tudja, milyen
+biztos volt benne.
+
+Itt viszont Ön dönt. Alacsony küszöb: sok találat, köztük sok téves – **teljes
+kereséshez** jó, amikor egy konkrét személyt keres és minden esélyt ki akar
+használni. Magas küszöb: kevesebb, de megbízhatóbb találat – **statisztikai
+feldolgozáshoz** jó, amikor arányokat számol.
+
+Két dolog következik ebből. Az egyik gyakorlati: **mindig írja le, milyen
+küszöbön dolgozott**, különben az eredménye nem reprodukálható. A másik
+elvi: ez a csúszka teszi láthatóvá, amit a
+[Digitalizálás és OCR](#ocr) és a
+[Mesterséges intelligencia](#mi) fejezet állít – hogy a gépi felismerés nem
+igen/nem válasz, hanem **valószínűség**. A kézírás-felismerés (HTR)
+természeténél fogva ilyen.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A gépi átirat nem forrás – a felvett anyakönyvi kép az.** Minden találatnál
+nézze meg az oldalképet, és onnan olvassa ki az adatot. A gépi felismerés a
+*megtalálás* eszköze, nem az adat forrása. Ez ugyanaz az elv, amelyet a
+[Mi a forrás?](#mi-a-forras) fejezet a remediációról mond.
+:::
+
+## 4. Hat adatbázis, amit érdemes ismerni
+
+A 148-ból az alábbi hat különböző korszakot és forrástípust képvisel.
+
+| Adatbázis | Korszak | Mire jó? |
+|---|---|---|
+| **Collectio Diplomatica Hungarica** | középkor | oklevelek (DL–DF) – a középkori kutatás alapja |
+| **Az 1715. és 1720. évi országos összeírás** | 18. sz. eleje | az első országos összeírások; hely- és családtörténet alapforrása |
+| **Urbaria et Conscriptiones (E 156)** | 16–19. sz. | urbáriumok és összeírások: birtok, jobbágyság, gazdaságtörténet |
+| **Libri Regii · Királyi Könyvek 1527–1918** | kora újkor – 20. sz. | királyi adományok, nemesítések, kiváltságok |
+| **Állami anyakönyvek (és kézírásfelismeréssel)** | 1895– | személyi adatok: születés, házasság, halál |
+| **Második világháborús veszteségi adatbázis**, **Szovjetunióba elhurcoltak**, **Szovjet táborok magyar foglyai** | 20. sz. | veszteség- és üldözéstörténet, személyi sorsok |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A listából a **helytörténeti kérdésekre** az 1715/1720-as összeírások és az
+*Urbaria et Conscriptiones* a legerősebb kiindulópont; **családtörténetre** az
+anyakönyvek és a *Libri Regii*; **20. századi személyi sorsokra** a veszteségi
+és hadifogoly-adatbázisok. A teljes lista a felület A–Z oldalán érhető el.
+:::
+
+## 5. Hogyan hivatkozzon rá?
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A hivatkozás a levéltári iratra mutat, nem az adatbázisra.**
+
+Az AOL találatai megadják az irat **levéltári azonosítóját** – például
+`HU-MNL-PML-XXXIII.1.a.-187.-b-5.` –, valamint az adatbázis nevét és az oldalt.
+A hivatkozás ezekből épül fel:
+
+> [Levéltár és jelzet], [az irat megnevezése és éve], [oldal]. Elérhető:
+> AdatbázisokOnline, [adatbázis neve], <https://adatbazisokonline.mnl.gov.hu/>
+> (elérve: 2026. 08. 21.)
+
+Ha gépi felismeréssel készült adatbázisból dolgozik, **jelezze a beállított
+magabiztossági küszöböt** is – ez a reprodukálhatóság feltétele.
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy keresés végigvezetve: „Szabó" az 1715. évi országos összeírásban**
+
+Az alábbi munkamenet 2026. augusztus 21-én futott le; a számok ezt az állapotot
+rögzítik, és a keresés bárki által megismételhető.
+
+**1. lépés – a kiindulás.** Nyissuk meg az *Az 1715. évi országos összeírás
+(N 78)* adatbázist. Keresés nélkül **7300 találat** jelenik meg: ennyi az
+adatbázis teljes rekordszáma. A bal oldali szűkítők már itt is elárulják a
+szerkezetet: **Téka**, **Kötet** (vármegye), **Településcsoport** (járás vagy
+uradalom) – vagyis a levéltári őrzési rend, nem a tartalom.
+
+**2. lépés – az első keresés.** Írjuk be az egyszerű keresőmezőbe: `Szabó`.
+Eredmény: **1129 dokumentumban / 1129 érintett oldal**. A szűkítők azonnal
+átszámolódnak, és most már a *találatokra* vonatkoznak:
+
+| Kötet (vármegye) | Találat |
+|---|---:|
+| Zala | 88 |
+| Bihar | 68 |
+| Pest-Pilis-Solt | 67 |
+| Zemplén | 60 |
+| Baranya | 58 |
+
+Ez már önmagában is adat: megmutatja, mely vármegyékben sűrűsödik a keresett
+név – legalábbis abban a formában, ahogy az összeíró leírta.
+
+**3. lépés – csonkolás.** Cseréljük a keresést erre: `Szab*`. Eredmény:
+**1394 dokumentum**, vagyis **265 találattal több** (+23%).
+
+Honnan a különbség? A csonkolt alak megtalálja a `Szabo` (ékezet nélküli),
+`Szabóné`, `Szabad`, `Szabolcs` és hasonló alakokat is. Egy részük valódi
+nyereség (ékezethiány, ragozott alak), másik részük fals találat
+(*Szabolcs* megyenév). **A csonkolás tehát nem ingyen van** – de a 265
+találatból akár több tucat lehet olyan Szabó, akit a pontos keresés kihagyott,
+mert az összeíró vagy az átíró máshogy írta le a nevet.
+
+**4. lépés – egy rekord felépítése.** Nyissunk meg egy találatot. Így néz ki:
+
+| Mező | Érték |
+|---|---|
+| Jelzet | `N78 - 8 - Szabolcs` |
+| Téka | 8 |
+| Kötet | Szabolcs |
+| **Helység** | Beszterecz |
+| **Lipszky-féle név** | Besztercz |
+| **1913-as név** | Beszterecz |
+| **1913-as megye** | Szabolcs |
+| **Mai megye** | Szabolcs-Szatmár-Bereg |
+
+**Itt van a fejezet legfontosabb tanulsága.** A rekord ugyanarról a településről
+**négy állapotot** rögzít: az 1715-ös írásmódot, a Lipszky-féle repertórium
+(19. század eleji) alakját, az 1913-as helységnévtár szerinti nevet és megyét,
+végül a mai megyét. Az adatbázis készítői tehát elvégezték azt a
+**helynév-azonosítási munkát**, amely nélkül a 18. századi adat a mai térképen
+értelmezhetetlen lenne.
+
+Hogy ez mennyit ér, egy másik találat mutatja meg:
+
+| Mező | Érték |
+|---|---|
+| Jelzet | `N78 - 30 - Kraszna` |
+| Helység | Petenye |
+| 1913-as megye | **Szilágy** |
+| Mai megye | **Petenia, RO** |
+
+Ugyanaz a település 1715-ben Kraszna vármegyében, 1913-ban Szilágy vármegyében,
+ma pedig Romániában, *Petenia* néven. Aki csak a mai néven keresne, sosem
+találná meg; aki csak az 1715-ös alakot ismeri, nem tudná, hol keresse ma.
+
+**5. lépés – mit jelent ez a hivatkozásra?** A találat jelzete
+`N78 - 30 - Kraszna`; a hivatkozás ebből épül fel, az adatbázis nevével és az
+elérés dátumával kiegészítve. **Nem** a mai nevet írjuk a hivatkozásba, hanem az
+összeírásban szereplő alakot – a mai megfelelőt legfeljebb zárójelben.
+
+**Amit a keresés nem mond meg.** A találat **oldalszintű**: azt jelenti, hogy az
+adott összeírási oldalon szerepel a keresett betűsor. Hogy hány Szabó nevű
+személy szerepel rajta, egy vagy öt, azt csak az oldalkép elolvasásával lehet
+megállapítani. Aki a 1129-et „1129 Szabó nevű adózóként" olvassa, súlyosan
+téved – ahogy a [Mi az adatbázis?](#mi-az-adatbazis) fejezet
+mondja: a találatszám nem a világ mennyisége, hanem a rekordoké.
+:::
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ez az esettanulmány egyetlen adatbázison vezet végig. Érdemes lenne kiegészíteni
+egy **több adatbázison átívelő** munkamenettel is: ugyanaz a település az
+1715-ös összeírásban → *Urbaria et Conscriptiones* → 1895 utáni anyakönyvek. Ez
+képernyőképeket és a szerző saját kutatási példáját igényli.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – A három felület elhatárolása (15 perc)**
+
+Az alábbi öt kérdéshez döntse el, hogy az AOL, az [ELP](#elp), a [LIR](#lir)
+vagy a [Hungaricana](#hungaricana) a megfelelő kiindulópont, és indokolja egy
+mondatban.
+
+a) Melyik levéltár őrzi egy adott vármegye közgyűlési jegyzőkönyveit?
+b) Szerepel-e egy adott családnév az 1715. évi összeírásban?
+c) Meg tudom-e nézni otthonról egy konkrét irat digitalizált képét?
+d) Milyen dossziét nyitottak egy személyre 1975-ben az állambiztonsági
+   szerveknél?
+e) Digitalizálva van-e valahol egy 19. századi megyei nyomtatvány?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Az esettanulmány megismétlése más néven (30 perc)**
+
+Futtassa végig az esettanulmány öt lépését, de a *Szabó* helyett egy másik
+gyakori családnévvel (Kovács, Tóth, Varga, Molnár…).
+
+a) Hány találatot ad a pontos alak, és hányat a csonkolt?
+b) Mekkora a különbség százalékban? Nagyobb vagy kisebb, mint a *Szabó*
+   esetében – és mi lehet ennek az oka?
+c) Nézzen meg tíz találatot a csonkolt keresésből, amelyek a pontos keresésben
+   nem szerepeltek: hány közülük valódi nyereség, és hány fals találat?
+d) Keressen a találatok között olyan települést, amely ma az országhatáron kívül
+   van. Írja le mind a négy névállapotát.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Az adatmodell visszafejtése (25 perc)**
+
+Válasszon két AOL-adatbázist különböző kategóriákból.
+
+a) Nézze meg mindkettőnél, milyen szűkítők állnak rendelkezésre.
+b) Melyik adatbázis szűkítői tükrözik az **őrzési egységeket**, és melyiké a
+   **feldolgozott tartalmat**?
+c) Fogalmazzon meg mindkettőhöz egy kérdést, amelyet **meg lehet** válaszolni
+   vele, és egyet, amelyet **nem** – és indokolja, miért nem.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**4. feladat – A küszöb hatása (30 perc)**
+
+Nyissa meg az „Állami anyakönyvek kézírásfelismeréssel" adatbázist, és
+keressen rá egy gyakori családnévre.
+
+a) Jegyezze fel a találatszámot az alapértelmezett (30%-os) küszöbön.
+b) Emelje a küszöböt jelentősen, és jegyezze fel az új találatszámot.
+c) Nézzen meg öt találatot a magas és ötöt az alacsony küszöbről: nyissa meg az
+   oldalképet, és ellenőrizze, tényleg ott van-e a keresett név.
+d) Írja le két mondatban: melyik beállítást használná egy konkrét személy
+   felkutatásához, és melyiket egy statisztikai vizsgálathoz? Miért?
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a különbség az AOL, az ELP és a LIR között – és ki üzemelteti őket?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az AdatbázisokOnline a Magyar Nemzeti Levéltár felülete: a feldolgozott,
+tételes tartalmat adja (szerepel-e X a forrásban). Az ELP az MNL és Budapest
+Főváros Levéltára közös portálja: levéltári leírás és digitalizált iratképek. A
+LIR viszont <strong>nem az MNL rendszere</strong>, hanem az Állambiztonsági
+Szolgálatok Történeti Levéltáráé, és kizárólag az ÁBTL 1944–1990 közötti
+őrzési körére vonatkozik.</p>
+</details>
+
+**2. Mit árulnak el a szűkítők egy adatbázisról?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az adatmodelljét. Ha a szűkítők őrzési egységek (téka, kötet), akkor az iratok
+elrendezését tükrözik, és nehéz tartalmi kérdést feltenni. Ha a feldolgozott
+tartalom szerintiek (település, típus, év), akkor könnyű. A találati lista
+határa az adatmodell határa.</p>
+</details>
+
+**3. Mikor érdemes bekapcsolni a névteret?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Ha a keresett név gyakori, vagy több szerepben is előfordul (például
+személynévként és településnévként egyaránt). Ilyenkor a névtér nem betűsorra,
+hanem azonosított entitásra keres, ami erősen csökkenti a zajt. Mivel a névtér
+is hiányos lehet, kétes esetben mindkét változatot érdemes lefuttatni.</p>
+</details>
+
+**4. Mit jelent az „MI magabiztosság küszöb", és hogyan válasszon értéket?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt szabályozza, mennyire legyen biztos a gép a kézírás felismerésében ahhoz,
+hogy a találat megjelenjen. Alacsony küszöb: sok találat, sok tévessel – konkrét
+személy felkutatásához jó. Magas küszöb: kevesebb, de megbízhatóbb – statisztikai
+feldolgozáshoz jó. A használt küszöböt mindig dokumentálni kell.</p>
+</details>
+
+**5. Miért probléma az ötezres megjelenítési korlát?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert ha valaki az első ötezer találatot nézi végig és abból von le arányokat,
+torzított mintán dolgozik. A megoldás a keresés szűkítése (vármegyére, évre,
+típusra) és a részhalmazok külön feldolgozása.</p>
+</details>
+
+**6. Az 1715-ös összeírás rekordja négy névállapotot ad ugyanarról a
+településről. Miért fontos ez?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a település neve és hovatartozása 1715 óta többször megváltozott. A
+rekord megadja az összeírásbeli alakot, a Lipszky-féle (19. század eleji)
+nevet, az 1913-as helységnévtár szerinti nevet és megyét, valamint a mai megyét.
+Enélkül a 18. századi adat a mai térképen értelmezhetetlen lenne – és a
+határváltozás miatt külföldre került települést végképp nem lehetne
+azonosítani.</p>
+</details>
+
+**7. Mit jelent, hogy a találat oldalszintű?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, hogy az adott összeírási oldalon szerepel a keresett betűsor – nem azt,
+hogy hány személyre vonatkozik. Egy oldalon egy és öt Szabó nevű adózó is
+lehet. A találatszám a rekordok száma, nem a világ mennyisége; a tényleges
+adatot az oldalkép elolvasásával kell megállapítani.</p>
+</details>
+
+**8. Mire hivatkozik: az adatbázisra vagy az iratra?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az iratra: a levéltári jelzetre, az irat megnevezésére és az oldalra. Az
+adatbázist és az elérés dátumát az elérés útjaként adjuk meg. Gépi felismeréssel
+készült adatbázisnál a magabiztossági küszöböt is jelezni kell.</p>
+</details>
+
+## Összefoglalás
+
+Az AdatbázisokOnline a Magyar Nemzeti Levéltár felülete, és a magyar levéltári
+anyag legnagyobb feldolgozott gyűjteménye: 148 adatbázis, több mint hatmillió
+rekord. Az [ELP](#elp)-től az különbözteti meg, hogy nem az irat helyét vagy
+képét, hanem a belőle **kinyert tartalmat** adja – tételesen, kereshetően; a
+[LIR](#lir)-től pedig az, hogy az utóbbi **egy másik intézmény**, az
+Állambiztonsági Szolgálatok Történeti Levéltárának rendszere, saját, szűk
+őrzési körrel.
+
+Három dolgot érdemes megjegyezni. Az egyik, hogy **a szűkítők elárulják az
+adatmodellt**, és ezzel azt is, milyen kérdést lehet feltenni az adott
+adatbázisnak: ahol az őrzési egység a rendezőelv, ott nehéz tartalmi kérdést
+feltenni. A másik az „MI magabiztosság küszöb": ez a csúszka a magyar levéltári
+felületek egyik legtanulságosabb eleme, mert **a gépi bizonytalanságot a
+használó kezébe adja** – és ezzel kimondja, amit a legtöbb rendszer elhallgat,
+hogy a gépi felismerés nem tény, hanem valószínűség.
+
+A harmadik az esettanulmányból következik: a jó adatbázis nemcsak megtalál,
+hanem **azonosít is**. Az 1715-ös összeírás rekordjai négy névállapotot adnak
+ugyanarról a településről – ezt a helynév-azonosítási munkát valaki elvégezte,
+és enélkül a 18. századi adat a mai térképen értelmezhetetlen maradna.
+
+## Kulcsfogalmak
+
+**AdatbázisokOnline (AOL)** – A Magyar Nemzeti Levéltár adatbázis-gyűjtő
+felülete: a levéltári iratokból feldolgozott, tételes és kereshető adat.
+
+**adatszegény oldal** – A gépi feldolgozás jelzése arról, hogy egy oldalról
+kevés adatot sikerült kinyerni.
+
+**HTR (kézírás-felismerés)** – Kézzel írt szövegek gépi olvasása; eredménye nem
+biztos átirat, hanem valószínűségi becslés.
+
+**magabiztossági küszöb** – Beállítható érték, amely megszabja, mennyire legyen
+biztos a gépi felismerés ahhoz, hogy a találat megjelenjen; a kutatásban
+dokumentálandó paraméter.
+
+**névtér** – Azonosított entitások (személy, testület, hely) nyilvántartása,
+amelyre betűsor helyett lehet keresni.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- AdatbázisokOnline (Magyar Nemzeti Levéltár) – a felület saját ismertetői,
+  keresési súgója és adatbázis-leírásai; a fejezetben szereplő számok és példák
+  a szerkesztő próbakereséseiből származnak – elérve: 2026. 08. 21.
+
+### Ajánlott irodalom {-}
+
+- Ring Orsolya: Történeti források kiadása a digitális világban – lehetőségek és
+  gyakorlat. *Magyar Tudomány* 186. (2025) 10. sz. 2039–2050.
+  <https://www.akjournals.com/view/journals/2065/186/10/article-p2039.xml>
+
+## Linkek és eszközök
+
+- AdatbázisokOnline – <https://adatbazisokonline.mnl.gov.hu/> – elérve: 2026. 08. 21.
+- AdatbázisokOnline – összes adatbázis (A–Z) – <https://adatbazisokonline.mnl.gov.hu/osszes-adatbazis> – elérve: 2026. 08. 21.
+- Magyar Nemzeti Levéltár – <https://mnl.gov.hu/> – elérve: 2026. 08. 21.

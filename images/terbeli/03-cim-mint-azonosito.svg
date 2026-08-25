@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A cím nem stabil azonosító: négy példa arra, hogyan változik ugyanannak az épületnek a hivatalos megnevezése – írásmód, utcanév, kerület és városhatár szintjén.">
+<title>A cím nem stabil azonosító</title>
+<defs><marker id="c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker></defs>
+
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="1.89">UGYANAZ AZ ÉPÜLET – DE NEM UGYANAZ A SZÖVEG</text>
+
+<rect x="24" y="46" width="404" height="28" rx="5" fill="#8a949e"/>
+<text x="226" y="66" text-anchor="middle" font-size="16.2" font-weight="bold" fill="#ffffff" letter-spacing="0.81">AMI A KORABELI FORRÁSBAN ÁLL</text>
+<rect x="492" y="46" width="404" height="28" rx="5" fill="#2b6cb0"/>
+<text x="694" y="66" text-anchor="middle" font-size="16.2" font-weight="bold" fill="#ffffff" letter-spacing="0.81">AMIT A MAI FELÜLET ISMER</text>
+
+<rect x="24" y="82" width="404" height="52" rx="4" fill="#f7f9fb" stroke="#aab4be" stroke-width="1.4"/>
+<text x="40" y="105" font-size="16.9" fill="#1f2933">VII., <tspan font-weight="bold">Akáczfa</tspan> utca 43.</text>
+<text x="40" y="124" font-size="14.9" font-style="italic" fill="#5c6b7a">1944-es jegyzék</text>
+<rect x="492" y="82" width="404" height="52" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.4"/>
+<text x="508" y="105" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">Akácfa</tspan> utca 43.</text>
+<text x="508" y="124" font-size="14.9" font-style="italic" fill="#c05621">csak az írásmód változott – a gép mégsem talál</text>
+<path d="M432,108 L486,108" fill="none" stroke="#c05621" stroke-width="2" marker-end="url(#c1)"/>
+
+<rect x="24" y="142" width="404" height="52" rx="4" fill="#f7f9fb" stroke="#aab4be" stroke-width="1.4"/>
+<text x="40" y="165" font-size="16.9" fill="#1f2933">VII., <tspan font-weight="bold">Éva</tspan> utca 15.</text>
+<text x="40" y="184" font-size="14.9" font-style="italic" fill="#5c6b7a">1944-es jegyzék</text>
+<rect x="492" y="142" width="404" height="52" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.4"/>
+<text x="508" y="165" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">Asbóth</tspan> utca 15.</text>
+<text x="508" y="184" font-size="14.9" font-style="italic" fill="#c05621">az utcanév más lett</text>
+<path d="M432,168 L486,168" fill="none" stroke="#c05621" stroke-width="2" marker-end="url(#c1)"/>
+
+<rect x="24" y="202" width="404" height="52" rx="4" fill="#f7f9fb" stroke="#aab4be" stroke-width="1.4"/>
+<text x="40" y="225" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">XII.</tspan>, Gömbös Gyula út 6.</text>
+<text x="40" y="244" font-size="14.9" font-style="italic" fill="#5c6b7a">1944-es jegyzék</text>
+<rect x="492" y="202" width="404" height="52" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.4"/>
+<text x="508" y="225" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">I.</tspan> kerület, Alkotás utca 6.</text>
+<text x="508" y="244" font-size="14.9" font-style="italic" fill="#c05621">az utcanév és a kerület is más lett</text>
+<path d="M432,228 L486,228" fill="none" stroke="#c05621" stroke-width="2" marker-end="url(#c1)"/>
+
+<rect x="24" y="262" width="404" height="70" rx="4" fill="#f7f9fb" stroke="#aab4be" stroke-width="1.4"/>
+<text x="40" y="285" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">Sztálin út 60.</tspan> (1950-es évek)</text>
+<text x="40" y="304" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">Magyar Ifjúság útja 60.</tspan> (1957)</text>
+<text x="40" y="323" font-size="14.9" font-style="italic" fill="#5c6b7a">a Topotéma saját dokumentumcímeiből</text>
+<rect x="492" y="262" width="404" height="70" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.4"/>
+<text x="508" y="285" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">Budapest, Andrássy út 60., 1062</tspan></text>
+<text x="508" y="309" font-size="14.9" font-style="italic" fill="#c05621">egy épület, három egymást követő hivatalos név –</text>
+<text x="508" y="325" font-size="14.9" font-style="italic" fill="#c05621">a keresőmező csak a maiat ismeri</text>
+<path d="M432,292 L486,292" fill="none" stroke="#c05621" stroke-width="2" marker-end="url(#c1)"/>
+
+<line x1="24" y1="356" x2="896" y2="356" stroke="#d7dee5"/>
+
+<text x="24" y="380" font-size="17.6" font-weight="bold" fill="#1f2933">Mi következik ebből a gyakorlatban?</text>
+<text x="24" y="404" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">1.</tspan> A mai cím <tspan font-style="italic">jó belépő</tspan>: ezt ismeri a felület, ezzel lehet megtalálni a rekordot.</text>
+<text x="24" y="430" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">2.</tspan> A hivatkozáshoz és a levéltári kereséshez viszont a <tspan font-weight="bold">korabeli névalak</tspan> kell – az áll az iraton.</text>
+<text x="24" y="456" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">3.</tspan> Aki saját adatbázist épít, <tspan font-weight="bold">mindkettőt külön mezőben</tspan> tárolja: a forrásbeli és a mai alakot.</text>
+
+<text x="24" y="492" font-size="16.2" font-style="italic" fill="#c53030">A csillagos házak listája éppen ezt teszi: minden tétel mai címmel szerepel, alatta zárójelben az 1944-es</text>
+<text x="24" y="510" font-size="16.2" font-style="italic" fill="#c53030">alakkal. Ez nem díszítés, hanem a legfontosabb módszertani döntés az egész adatbázisban.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="Egy folyóirat tartalomjegyzékének anatómiája: mely mezők kerülnek a MATARKA-ba és melyek nem.">
+<title>Mi kerül a MATARKA-ba egy tartalomjegyzékből?</title>
+<defs><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker>
+<marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker></defs>
+
+<text x="24" y="26" font-size="15.0" font-weight="bold" fill="#5c6b7a" letter-spacing="1.75">EGY CIKK – ÉS AMI BELŐLE ADATBÁZISBA KERÜL</text>
+
+<rect x="24" y="44" width="380" height="300" rx="6" fill="#ffffff" stroke="#4a5568" stroke-width="1.6"/>
+<text x="44" y="70" font-size="13.8" font-weight="bold" fill="#5c6b7a" letter-spacing="1.50">A FOLYÓIRATSZÁM</text>
+<line x1="44" y1="78" x2="384" y2="78" stroke="#d7dee5"/>
+
+<rect x="40" y="90" width="348" height="26" fill="#ecf7f0"/>
+<text x="50" y="108" font-size="15.6" font-weight="bold" fill="#1f2933">Pilkhoffer Mónika</text>
+<rect x="40" y="120" width="348" height="42" fill="#ecf7f0"/>
+<text x="50" y="138" font-size="15.6" fill="#1f2933">Présházból nyaraló: a filoxéra hatása</text>
+<text x="50" y="155" font-size="15.6" fill="#1f2933">a pécsi Mecsekoldal építészetére</text>
+<rect x="40" y="166" width="348" height="26" fill="#ecf7f0"/>
+<text x="50" y="184" font-size="15.6" fill="#1f2933">Urbs, 2022. 16. sz. 347–369.</text>
+
+<rect x="40" y="200" width="348" height="26" fill="#fdecec"/>
+<text x="50" y="218" font-size="15.0" font-style="italic" fill="#c53030">Kulcsszavak: szőlőművelés, présház…</text>
+<rect x="40" y="230" width="348" height="42" fill="#fdecec"/>
+<text x="50" y="248" font-size="15.0" font-style="italic" fill="#c53030">Absztrakt: A 19. század végi filoxéra-</text>
+<text x="50" y="265" font-size="15.0" font-style="italic" fill="#c53030">járvány nyomán a pécsi szőlőhegyen…</text>
+<rect x="40" y="276" width="348" height="54" fill="#fdecec"/>
+<text x="50" y="294" font-size="15.0" font-style="italic" fill="#c53030">A cikk törzsszövege (23 oldal)</text>
+<text x="50" y="312" font-size="15.0" font-style="italic" fill="#c53030">… a lábjegyzetekkel és a képaláírásokkal</text>
+
+<path d="M408,150 L468,150" fill="none" stroke="#2f855a" stroke-width="2" marker-end="url(#m2)"/>
+<path d="M408,270 L468,270" fill="none" stroke="#c53030" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m3)"/>
+
+<rect x="472" y="60" width="404" height="150" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+<text x="674" y="86" text-anchor="middle" font-size="17.5" font-weight="bold" fill="#2f855a">BEKERÜL A MATARKA-BA</text>
+<text x="492" y="112" font-size="15.6" fill="#1f2933">• szerzők és közreműködők (max. 11 név)</text>
+<text x="492" y="133" font-size="15.6" fill="#1f2933">• a cikk címe (idegen nyelvű is)</text>
+<text x="492" y="154" font-size="15.6" fill="#1f2933">• rovat</text>
+<text x="492" y="175" font-size="15.6" fill="#1f2933">• kezdő és záró oldalszám</text>
+<text x="492" y="196" font-size="15.6" fill="#1f2933">• link a teljes szöveghez, ha van</text>
+
+<rect x="472" y="222" width="404" height="122" rx="6" fill="#fdecec" stroke="#c53030" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="674" y="248" text-anchor="middle" font-size="17.5" font-weight="bold" fill="#c53030">NEM KERÜL BE</text>
+<text x="492" y="274" font-size="15.6" fill="#1f2933">• absztrakt</text>
+<text x="492" y="295" font-size="15.6" fill="#1f2933">• kulcsszavak, tárgyszavak</text>
+<text x="492" y="316" font-size="15.6" fill="#1f2933">• a cikk törzsszövege és jegyzetei</text>
+<text x="492" y="336" font-size="15.0" font-style="italic" fill="#c53030">ezért nem teljes szövegű kereső</text>
+
+<line x1="24" y1="362" x2="876" y2="362" stroke="#d7dee5"/>
+<text x="24" y="386" font-size="16.3" fill="#1f2933"><tspan font-weight="bold">A gyakorlati következmény:</tspan> a MATARKA-ban csak azt találja meg, ami a szerző címadásán átment.</text>
+<text x="24" y="410" font-size="15.6" font-style="italic" fill="#5c6b7a">Ha egy cikk érdemben szól a témájáról, de a címében más szerepel, a MATARKA nem hozza – az Arcanum igen.</text>
+</svg>

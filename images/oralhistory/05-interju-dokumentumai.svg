@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="Egy oral history interjú életútja: a felvételtől az archívumon át a következő kutatóig, és a három nyilatkozat, amely a három átadási ponton keletkezik.">
+<title>Egy interjú útja – és a három nyilatkozat, ami végigkíséri</title>
+<defs><marker id="o1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="14.4" font-weight="bold" fill="#5c6b7a" letter-spacing="1.56">EGY INTERJÚ ÚTJA – ÉS A HÁROM NYILATKOZAT, AMI VÉGIGKÍSÉRI</text>
+
+<rect x="24" y="46" width="256" height="86" rx="5" fill="#fdf0e7" stroke="#c05621" stroke-width="1.8"/>
+<text x="42" y="70" font-size="15.6" font-weight="bold" fill="#c05621">1. AZ INTERJÚALANY</text>
+<text x="42" y="92" font-size="13.8" fill="#1f2933">Elmondja az élettörténetét –</text>
+<text x="42" y="110" font-size="13.8" fill="#1f2933">és eldöntheti, mit lehet vele</text>
+<text x="42" y="124" font-size="13.8" fill="#1f2933">később kezdeni.</text>
+
+<rect x="332" y="46" width="256" height="86" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="350" y="70" font-size="15.6" font-weight="bold" fill="#2b6cb0">2. AZ INTERJÚ KÉSZÍTŐJE</text>
+<text x="350" y="92" font-size="13.8" fill="#1f2933">Kérdez, rögzít, leír, adatlapot</text>
+<text x="350" y="110" font-size="13.8" fill="#1f2933">tölt ki – majd elhelyezi az</text>
+<text x="350" y="124" font-size="13.8" fill="#1f2933">anyagot egy archívumban.</text>
+
+<rect x="640" y="46" width="256" height="86" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.8"/>
+<text x="658" y="70" font-size="15.6" font-weight="bold" fill="#2f855a">3. A KÉSŐBBI KUTATÓ</text>
+<text x="658" y="92" font-size="13.8" fill="#1f2933">Évekkel később megtalálja az</text>
+<text x="658" y="110" font-size="13.8" fill="#1f2933">interjút, és egy egészen más</text>
+<text x="658" y="124" font-size="13.8" fill="#1f2933">kérdésre keres benne választ.</text>
+
+<path d="M284,89 L328,89" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#o1)"/>
+<path d="M592,89 L636,89" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#o1)"/>
+
+<rect x="152" y="150" width="256" height="66" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.6"/>
+<text x="168" y="172" font-size="13.8" font-weight="bold" fill="#c53030">Hozzájárulási nyilatkozat</text>
+<text x="168" y="192" font-size="13.2" fill="#1f2933">Az interjúalany írja alá. Ebben szabja</text>
+<text x="168" y="208" font-size="13.2" fill="#1f2933">meg a későbbi felhasználás feltételeit.</text>
+
+<rect x="460" y="150" width="256" height="66" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.6"/>
+<text x="476" y="172" font-size="13.8" font-weight="bold" fill="#c53030">Letéti nyilatkozat</text>
+<text x="476" y="192" font-size="13.2" fill="#1f2933">A gyűjtemény átadója írja alá, és ebben</text>
+<text x="476" y="208" font-size="13.2" fill="#1f2933">rögzíti az anyag felhasználási szabályait.</text>
+
+<rect x="640" y="228" width="256" height="66" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.6"/>
+<text x="656" y="250" font-size="13.8" font-weight="bold" fill="#c53030">Felhasználói nyilatkozat</text>
+<text x="656" y="270" font-size="13.2" fill="#1f2933">A kutató írja alá – ezzel vállalja, hogy</text>
+<text x="656" y="286" font-size="13.2" fill="#1f2933">betartja az előző kettőben foglaltakat.</text>
+
+<line x1="24" y1="318" x2="896" y2="318" stroke="#d7dee5"/>
+<text x="24" y="344" font-size="15.6" font-weight="bold" fill="#1f2933">Ami egyetlen interjúból az archívumba kerül</text>
+
+<rect x="24" y="358" width="212" height="112" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.6"/>
+<text x="40" y="380" font-size="13.8" font-weight="bold" fill="#1f2933">A felvétel</text>
+<text x="40" y="400" font-size="13.2" fill="#1f2933">Hang- vagy videófelvétel,</text>
+<text x="40" y="416" font-size="13.2" fill="#1f2933">gyakran több órán át,</text>
+<text x="40" y="432" font-size="13.2" fill="#1f2933">több részletben.</text>
+<text x="40" y="456" font-size="12.6" font-style="italic" fill="#5c6b7a">Ez az elsődleges forrás.</text>
+
+<rect x="244" y="358" width="212" height="112" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.6"/>
+<text x="260" y="380" font-size="13.8" font-weight="bold" fill="#1f2933">Az átirat</text>
+<text x="260" y="400" font-size="13.2" fill="#1f2933">A felvétel leírt szövege –</text>
+<text x="260" y="416" font-size="13.2" fill="#1f2933">idegen nyelvű interjúnál</text>
+<text x="260" y="432" font-size="13.2" fill="#1f2933">fordítás is készülhet.</text>
+<text x="260" y="456" font-size="12.6" font-style="italic" fill="#5c6b7a">Már értelmezés eredménye.</text>
+
+<rect x="464" y="358" width="212" height="112" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.6"/>
+<text x="480" y="380" font-size="13.8" font-weight="bold" fill="#1f2933">Az adatlap</text>
+<text x="480" y="400" font-size="13.2" fill="#1f2933">Ki, mikor, hol, milyen</text>
+<text x="480" y="416" font-size="13.2" fill="#1f2933">körülmények között –</text>
+<text x="480" y="432" font-size="13.2" fill="#1f2933">és milyen kutatásban.</text>
+<text x="480" y="456" font-size="12.6" font-style="italic" fill="#5c6b7a">Enélkül nincs forráskritika.</text>
+
+<rect x="684" y="358" width="212" height="112" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.6"/>
+<text x="700" y="380" font-size="13.8" font-weight="bold" fill="#1f2933">A protokoll</text>
+<text x="700" y="400" font-size="13.2" fill="#1f2933">A kérdező feljegyzése az</text>
+<text x="700" y="416" font-size="13.2" fill="#1f2933">interjúhelyzetről, és rövid</text>
+<text x="700" y="432" font-size="13.2" fill="#1f2933">életrajzi összefoglaló.</text>
+<text x="700" y="456" font-size="12.6" font-style="italic" fill="#5c6b7a">A helyzet is forrás.</text>
+
+<rect x="24" y="484" width="872" height="56" rx="5" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.6"/>
+<text x="40" y="506" font-size="13.8" fill="#1f2933">Ha saját interjút készít, <tspan font-weight="bold">mind a négy elem az Ön feladata</tspan> – és a hozzájárulási nyilatkozaté is. Az interjú</text>
+<text x="40" y="524" font-size="13.8" fill="#1f2933">önmagában, adatlap és protokoll nélkül, nehezen használható forrás: sem datálni, sem elhelyezni nem lehet.</text>
+</svg>

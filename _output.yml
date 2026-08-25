@@ -1,0 +1,40 @@
+bookdown::gitbook:
+  css: style.css
+  split_by: section
+  number_sections: true
+  config:
+    toc:
+      collapse: subsection
+      scroll_highlight: true
+      before: |
+        <li><a href="./"><strong>Digitális kutatásmódszertan történészeknek</strong></a></li>
+      after: |
+        <li><a href="https://bookdown.org" target="_blank">bookdown</a></li>
+    toolbar:
+      position: fixed
+    edit: null
+    download: ["pdf", "docx"]
+    search:
+      engine: fuse
+    fontsettings:
+      theme: white
+      family: sans
+      size: 2
+    sharing: null
+    info: true
+
+bookdown::word_document2:
+  reference_docx: null
+  toc: true
+  toc_depth: 3
+  number_sections: true
+  fig_caption: true
+
+bookdown::pdf_book:
+  keep_tex: false
+  latex_engine: xelatex
+  toc_depth: 3
+  number_sections: true
+  citation_package: none
+  documentclass: book
+  papersize: a4

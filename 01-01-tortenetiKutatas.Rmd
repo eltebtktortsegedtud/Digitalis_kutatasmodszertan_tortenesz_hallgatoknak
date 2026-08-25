@@ -1,0 +1,661 @@
+# Hogyan épül fel egy történeti kutatás? {#tortenetikutatas}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | *Bevezetés a történeti kutatás módszereibe és segédleteibe* c. tárgy |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ez a fejezet a kurzus Canvas-tananyagának `01_01` és `01_02` oldalaira épül.
+A szöveg a Canvas-anyag tartalmát követi, tankönyvi formára szerkesztve. Az
+áttekintés részben a *Bevezetés a történelemtudományba és a történelemkutatás
+módszereibe* (szerk. Kerepeszki Róbert – Schrek Katalin, Pécs, Kronosz Kiadó,
+2023) című kötet *Történelem és történettudomány* című fejezetén alapul.
+A pontos oldalszámú hivatkozások pótlása még hátravan.
+
+**Szemléltetés (v0.1).** A fejezet két ábrát és egy interaktív gyakorlót kapott,
+a [Mi a forrás?](#mi-a-forras) fejezetben kipróbált megoldás szerint. Az 1. ábra
+a kutatási folyamatot a könyv öt részéhez rendeli, és a HTML-változatban
+kattintható – ez a kötet navigációs vázlata is egyben. **Ellenőrizendő:** a
+szakasz–fejezet megfeleltetés a szerkesztő javaslata, a tantervi logikához
+igazítható.
+
+A kérdésélesítő gyakorló nyolc esete a fejezet saját „Kerülendő kérdéstípusok”
+dobozából való, **az élesített változatok viszont szerkesztői kiegészítések** –
+példaként, nem konkrét kutatási javaslatként. Érdemes őket a szerző saját
+szakterületéről vett kérdésekre cserélni. A megoldókulcs az oktatói segédletben
+van.
+:::
+
+## Miről szól ez a fejezet?
+
+Ez a fejezet a tankönyv fogalmi kiindulópontja. Áttekinti, mi jellemzi a
+történettudományt mint tudományterületet, milyen korlátok között dolgozik a
+történész, majd végigveszi egy történeti kutatás megtervezésének lépéseit – a
+kutatási kérdés megfogalmazásától a dolgozat szerkezetének felvázolásáig. Az itt
+tisztázott fogalmakra és munkamenetre a könyv minden további fejezete épít:
+amikor később egy adatbázis vagy egy eszköz használatát tanuljuk, mindig az itt
+leírt kutatási folyamat valamelyik lépését támogatjuk vele.
+
+Az alábbi ábra azt mutatja, hogyan felel meg a kutatási folyamat öt szakasza a
+könyv öt részének. A HTML-változatban a fejezetcímek kattinthatók: innen bármikor
+oda ugorhat, ahol az adott lépés eszközeit tárgyaljuk.
+
+<!-- INTERAKTIV KEZDET -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 924 400" width="924" height="400" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="A kutatási folyamat öt szakasza és a hozzájuk tartozó könyvfejezetek.">
+<title>A kutatási folyamat és a könyv felépítése</title>
+<defs><marker id="ny" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+<text x="24" y="26" font-size="12" font-weight="bold" fill="#5c6b7a" letter-spacing="1.5">A KUTATÁSI FOLYAMAT</text>
+<text x="24" y="46" font-size="12.5" font-style="italic" fill="#5c6b7a">A lépések nem szigorú sorrendben követik egymást – gyakran párhuzamosan és iteratívan.</text>
+<rect x="24" y="74" width="158" height="76" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="103" y="100" text-anchor="middle" font-size="12" font-weight="bold" fill="#2b6cb0" letter-spacing="1.2">I. RÉSZ</text>
+<text x="103" y="128" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Kérdés</text>
+<path d="M184,112 L200,112" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#ny)"/>
+<a xlink:href="#tortenetikutatas"><text x="103" y="180" text-anchor="middle" font-size="11.5" fill="#2b6cb0">Történeti kutatás felépítése</text></a>
+<a xlink:href="#digitalis-bolcseszet"><text x="103" y="201" text-anchor="middle" font-size="11.5" fill="#2b6cb0">Digitális bölcsészet</text></a>
+<a xlink:href="#ocr"><text x="103" y="222" text-anchor="middle" font-size="11.5" fill="#2b6cb0">Digitalizálás és OCR</text></a>
+<rect x="204" y="74" width="158" height="76" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+<text x="283" y="100" text-anchor="middle" font-size="12" font-weight="bold" fill="#2f855a" letter-spacing="1.2">II. RÉSZ</text>
+<text x="283" y="128" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Szakirodalom</text>
+<path d="M364,112 L380,112" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#ny)"/>
+<a xlink:href="#szakirodalomkereses"><text x="283" y="180" text-anchor="middle" font-size="11.5" fill="#2f855a">Könyvtári keresőfelületek</text></a>
+<a xlink:href="#cikkszintu-kereses"><text x="283" y="201" text-anchor="middle" font-size="11.5" fill="#2f855a">Cikkszintű keresés</text></a>
+<a xlink:href="#mtmt"><text x="283" y="222" text-anchor="middle" font-size="11.5" fill="#2f855a">MTMT · ORCID · DOI</text></a>
+<a xlink:href="#repozitoriumok"><text x="283" y="243" text-anchor="middle" font-size="11.5" fill="#2f855a">Repozitóriumok</text></a>
+<a xlink:href="#zotero"><text x="283" y="264" text-anchor="middle" font-size="11.5" fill="#2f855a">Zotero</text></a>
+<rect x="384" y="74" width="158" height="76" rx="6" fill="#fdf6e7" stroke="#b7791f" stroke-width="2"/>
+<text x="463" y="100" text-anchor="middle" font-size="12" font-weight="bold" fill="#b7791f" letter-spacing="1.2">III. RÉSZ</text>
+<text x="463" y="128" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Források</text>
+<path d="M544,112 L560,112" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#ny)"/>
+<a xlink:href="#mi-a-forras"><text x="463" y="180" text-anchor="middle" font-size="11.5" fill="#b7791f">Mi a forrás?</text></a>
+<a xlink:href="#leveltari-rendszer"><text x="463" y="201" text-anchor="middle" font-size="11.5" fill="#b7791f">A levéltári rendszer</text></a>
+<a xlink:href="#elp"><text x="463" y="222" text-anchor="middle" font-size="11.5" fill="#b7791f">Levéltári portálok</text></a>
+<a xlink:href="#fortepan"><text x="463" y="243" text-anchor="middle" font-size="11.5" fill="#b7791f">Kép és mozgókép</text></a>
+<a xlink:href="#forraskiadas"><text x="463" y="264" text-anchor="middle" font-size="11.5" fill="#b7791f">Forráskiadás</text></a>
+<rect x="564" y="74" width="158" height="76" rx="6" fill="#f3eefc" stroke="#6b46c1" stroke-width="2"/>
+<text x="643" y="100" text-anchor="middle" font-size="12" font-weight="bold" fill="#6b46c1" letter-spacing="1.2">IV. RÉSZ</text>
+<text x="643" y="128" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Adat</text>
+<path d="M724,112 L740,112" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#ny)"/>
+<a xlink:href="#adat"><text x="643" y="180" text-anchor="middle" font-size="11.5" fill="#6b46c1">Adat a történettudományban</text></a>
+<a xlink:href="#mi-az-adatbazis"><text x="643" y="201" text-anchor="middle" font-size="11.5" fill="#6b46c1">Mi az adatbázis?</text></a>
+<a xlink:href="#hungaricana"><text x="643" y="222" text-anchor="middle" font-size="11.5" fill="#6b46c1">Történeti adatbázisok</text></a>
+<a xlink:href="#terbeli-adatbazisok"><text x="643" y="243" text-anchor="middle" font-size="11.5" fill="#6b46c1">Térbeli adatbázisok</text></a>
+<a xlink:href="#adatbazisepites"><text x="643" y="264" text-anchor="middle" font-size="11.5" fill="#6b46c1">Adatbázisépítés</text></a>
+<rect x="744" y="74" width="158" height="76" rx="6" fill="#fdf0e7" stroke="#c05621" stroke-width="2"/>
+<text x="823" y="100" text-anchor="middle" font-size="12" font-weight="bold" fill="#c05621" letter-spacing="1.2">V. RÉSZ</text>
+<text x="823" y="128" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Közlés</text>
+<a xlink:href="#vizualizacio"><text x="823" y="180" text-anchor="middle" font-size="11.5" fill="#c05621">Vizualizálás</text></a>
+<a xlink:href="#adatvedelem"><text x="823" y="201" text-anchor="middle" font-size="11.5" fill="#c05621">Adatvédelem</text></a>
+<a xlink:href="#adatpublikalas"><text x="823" y="222" text-anchor="middle" font-size="11.5" fill="#c05621">Adatpublikálás</text></a>
+<a xlink:href="#mi"><text x="823" y="243" text-anchor="middle" font-size="11.5" fill="#c05621">Mesterséges intelligencia</text></a>
+<path d="M820,324 C820,366 103,366 103,324" fill="none" stroke="#a0aec0" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ny)"/>
+<text x="462" y="390" text-anchor="middle" font-size="12.5" font-style="italic" fill="#5c6b7a">Az új forrás vagy adat gyakran visszahat a kérdésre – ilyenkor a kérdést élesítjük újra.</text>
+</svg>
+<p class="abra-alairas"><strong>1. ábra.</strong> A kutatási folyamat öt szakasza és a könyv öt része közötti kapcsolat. A fejezetnevek kattinthatók.</p>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+![**1. ábra.** A kutatási folyamat öt szakasza és a könyv öt része közötti kapcsolat.](images/tortenetiKutatas/01-kutatasi-folyamat.svg)
+:::
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti a múlt eseményeit a történettudomány által róluk alkotott
+   képtől, és példával alátámasztja, miért változik ez a kép;
+2. felsorolja és saját szavaival elmagyarázza a múlt teljes körű
+   megismerhetőségének forrásoldali és a történész személyéből fakadó korlátait;
+3. egy megadott kutatási kérdésről eldönti, hogy specifikus, megválaszolható,
+   releváns és analitikus-e, és indokolja a döntését;
+4. saját témájához megfogalmaz egy jól körülhatárolt kutatási kérdést, megadva
+   az időbeli és térbeli kereteket;
+5. felvázolja egy történeti kutatás megtervezésének fő lépéseit, és elhelyezi
+   bennük a digitális eszközök szerepét.
+:::
+
+## Bevezetés
+
+A történettudomány hagyományosan a **bölcsészettudományok** körébe tartozik, de
+kapcsolódik a **társadalomtudományokhoz** is. Alapvetően kutatáson, a releváns
+források összegyűjtésén, azok kritikus értelmezésén és a következtetések
+levonásán alapul. A történettudomány **paradigmákkal**, azaz értelmezési
+mintákkal dolgozik, amelyek folyamatosan változnak.
+
+Ebből következik a fejezet egyik legfontosabb állítása: a történelem **nem
+egyszerűen az egykori események kronológiája**. A múlt eseményeit a maguk
+teljességében nem lehet rekonstruálni, elmesélni. A történész munkája során
+egyfajta *olvasatát* adhatja az egykor történteknek azáltal, hogy a
+rendelkezésére álló forrásokat elemzi és értelmezi. Az újonnan fellelt források
+és a módszertani újítások révén a történelem egyes eseményeiről, jelenségeiről
+alkotott képünk folyamatosan változik.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A történész soha nem egészítheti ki forrásait fikciókkal, amelyeket nem tud
+alátámasztani – de nem is hallgathat el olyan tényeket, amelyekre nézve forrásai
+vannak, még akkor sem, ha azok ellentmondanak korábbi tudásának.
+:::
+
+A történésznek munkája során nem elég csak a források tartalmát visszaadnia:
+**értelmeznie is kell** azokat. Közben tisztában kell lennie azzal, hogy a
+források **szubjektívek** – azaz egy bizonyos nézőpontot mutatnak be – és
+**töredékesek**, azaz nem képesek az egykori eseményeket a maguk teljességében
+leírni.
+
+## 1. Mit tudhatunk meg a múltról?
+
+### 1.1 A megismerés forrásoldali korlátai
+
+A múlt teljes körű megismerhetőségét több tényező korlátozza:
+
+- nem minden eseményt jegyeztek fel;
+- a feljegyzéseknek csak töredéke maradt fenn;
+- a fennmaradt források közül nem mindegyiket vizsgálták – például mert az egyes
+  források nem egy időben kerülnek napvilágra.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: paradigma (a történettudományban)**
+
+Értelmezési minta: az a fogalmi és módszertani keret, amelyen belül egy adott
+korszak történészei a kérdéseiket megfogalmazzák és a forrásaikat értelmezik. A
+paradigmák folyamatosan változnak, és ezzel együtt változik a múltról alkotott
+képünk is.
+:::
+
+### 1.2 A történész személyes korlátai
+
+A forrásoldali korlátok mellett számolni kell a történész személyes korlátaival
+is. A történész
+
+- nem tudja teljesen függetleníteni magát saját korától és személyiségétől;
+- befolyásolhatja az értékrendje, politikai nézetei, vallási meggyőződése;
+- a környezete és a kultúrája is hat a munkájára.
+
+A történész **felelőssége**, hogy mindezeknek tudatában legyen, minél inkább
+próbáljon meg függetlenedni tőlük, és forrásaira támaszkodva, szigorú
+forráskritikát alkalmazva, elemzéseit dokumentálva dolgozzon.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+Az itt vázolt áttekintés a *Bevezetés a történelemtudományba és a
+történelemkutatás módszereibe* (szerk. Kerepeszki Róbert – Schrek Katalin, Pécs,
+Kronosz Kiadó, 2023) *Történelem és történettudomány* című fejezetén alapul. Ezt
+a kötetet a kurzus egészéhez kiegészítő irodalomként ajánljuk.
+:::
+
+![**2. ábra.** A múlt megismerését két, egymásra rakódó szűkítő korlátozza. A történész felelőssége nem az, hogy eltüntesse őket, hanem hogy láthatóvá tegye.](images/tortenetiKutatas/02-megismeres-korlatai.svg)
+
+## 2. Egy történeti kutatás megtervezése
+
+Az alábbiakban egy történeti kutatás megtervezésének fontosabb lépéseit
+foglaljuk össze. Fontos megjegyezni, hogy ezek a lépések **nem feltétlenül
+követik szigorúan egymást**: sokszor párhuzamosan vagy iteratív módon történnek.
+A kutatás során új szempontok merülhetnek fel, amelyek miatt módosítani kell az
+eredeti tervet.
+
+### 2.1 A kutatási téma pontos meghatározása
+
+**a) A vizsgálni kívánt történelmi időszak és földrajzi terület behatárolása**
+
+- Pontosan meg kell határozni a vizsgált korszak kezdő- és végpontját (például
+  „1867–1918” vagy „a Rákóczi-szabadságharc időszaka”).
+- Indokolni kell, miért épp ezt az időszakot választottuk.
+- Figyelembe kell venni, hogy az időkeret kezelhető mennyiségű forrásanyagot
+  jelentsen.
+- A vizsgált terület pontos meghatározása (lehet egy ország, régió, város vagy
+  akár több helyszín összehasonlítása).
+- A korabeli közigazgatási határok figyelembevétele.
+- A terület történeti kontextusának tisztázása.
+
+**b) A kutatás fókuszának és főbb kérdéseinek megfogalmazása**
+
+- 2–3 főbb kutatási kérdés meghatározása.
+- Több alkérdés kidolgozása.
+- A kérdések legyenek konkrétak és megválaszolhatók a rendelkezésre álló
+  források alapján.
+
+**c) A téma aktualitásának és jelentőségének indoklása.**
+
+### 2.2 A szakirodalom áttekintése
+
+**a) Historiográfiai áttekintés**
+
+- A téma kutatástörténetének feldolgozása.
+- A különböző történészi iskolák, megközelítések azonosítása.
+- A téma nemzetközi és hazai szakirodalmának feltérképezése.
+
+**b) A szakirodalom rendszerezése**
+
+- Alapmunkák, monográfiák összegyűjtése.
+- Szakcikkek, tanulmányok felkutatása.
+- A legújabb kutatási eredmények számbavétele.
+- Bibliográfia készítése és kategorizálása.
+
+**c) Szakirodalmi viták feltárása**
+
+- Az eltérő történészi értelmezések azonosítása.
+- A vitás kérdések tisztázása.
+- A különböző álláspontok ütköztetése.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Ezt a lépést támogatják a könyv II. részének fejezetei: az [MTMT](#mtmt), a
+[könyvtári és tudományos keresőfelületek](#szakirodalomkereses), valamint a
+[repozitóriumok](#repozitoriumok). A bibliográfia rendszerezéséhez a
+[Zotero](#zotero) hivatkozáskezelőt ajánljuk.
+:::
+
+### 2.3 Források azonosítása és kritikai értékelése
+
+**a) Forrástípusok**
+
+- Hivatalos iratok, jegyzőkönyvek, személyes dokumentumok.
+- Korabeli sajtótermékek.
+- Visszaemlékezések, naplók, levelezések.
+- Tárgyi emlékek, régészeti leletek.
+- Statisztikai adatok, összeírások.
+
+**b) A források kritikai értékelése**
+
+- A források megbízhatóságának vizsgálata.
+- A forrásokban rejlő esetleges torzítások azonosítása.
+- A források reprezentativitásának elemzése.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ha nincs elég forrás, a kérdést gondolja újra – ne a forrásokat erőltesse.**
+
+A leggyakoribb kezdő reakció az, hogy a hallgató ragaszkodik az eredeti
+kérdéséhez, és a hiányzó forrásokat próbálja pótolni: egyre távolabbi
+anyagokból következtet, vagy néhány véletlenszerű adatot általánosít. Ez
+tudományosan nem védhető.
+
+A helyes lépés a másik irányba mutat: **a kérdést kell a fennmaradt
+forrásbázishoz igazítani.** Ha nincs meg egy vármegye teljes összeírása, de egy
+járásé igen, akkor a járásról szóló kérdés a jó kérdés. Ha egy döntés hivatalos
+indoklása nem maradt fenn, de a sajtóvisszhangja igen, akkor nem a döntés
+okáról, hanem a döntés fogadtatásáról érdemes kérdezni.
+
+Ez nem kudarc, hanem maga a történészi munka: a
+[Mi a forrás?](#mi-a-forras) fejezet forráshiányról szóló szakasza és a
+kutatási folyamat ábrájának visszacsatoló nyilai ugyanezt mutatják – **a
+kérdés és a forrás egymást alakítja.**
+:::
+
+### 2.4 A módszertan kidolgozása
+
+**a) Történeti módszerek**
+
+- Forráskritika alkalmazása (külső és belső kritika).
+- Összehasonlító elemzés módszertana.
+- Prozopográfiai módszer (ha személyek csoportját vizsgáljuk).
+- Kvantitatív és kvalitatív módszerek meghatározása.
+
+**b) Adatgyűjtési módszerek**
+
+- Jegyzetelési rendszer kialakítása.
+- Adatbázis-építés megtervezése.
+- Fotózási, digitalizálási stratégia kidolgozása.
+- Interjúkészítési módszertan (ha oral history is része a kutatásnak).
+
+**c) Elemzési szempontrendszer**
+
+- Az összegyűjtött adatok rendszerezési módjának meghatározása.
+- Az elemzés főbb szempontjainak kidolgozása.
+- Az eredmények értékelési kritériumainak meghatározása.
+- A következtetések levonásának módszertana.
+
+### 2.5 Időbeli ütemezés
+
+- A kutatás főbb szakaszainak meghatározása.
+- Reális határidők kitűzése.
+- A levéltári és könyvtári kutatómunka időbeli beosztása.
+
+### 2.6 A dolgozat szerkezetének felvázolása
+
+- A fejezetek előzetes struktúrájának kialakítása.
+- A főbb gondolati egységek meghatározása.
+- A várható eredmények előrevetítése.
+
+## 3. Milyen a jó kutatási kérdés?
+
+Egy kutatás sikere nagyrészt azon múlik, hogy a kérdését jól tette-e fel. Négy
+ismérv segít eldönteni, hogy jó kérdéssel dolgozunk-e.
+
+**1. Specifikus és konkrét.** Nem túl általános vagy túl tág. („Milyen volt a
+középkor?” helyett: „Hogyan változott a céhes ipar szerepe Kassán 1400–1450
+között?”) Pontosan meghatározott időbeli és térbeli keretekkel rendelkezik, és
+világosan körülhatárolt témára fókuszál.
+
+**2. Megválaszolható.** A rendelkezésre álló források alapján kutatható; a válasz
+nem evidens, de nem is lehetetlen megtalálni; a szakdolgozat terjedelmi és
+időbeli keretein belül feldolgozható.
+
+**3. Releváns és jelentős.** Új ismeretekkel gazdagítja a történettudományt,
+kapcsolódik a meglévő szakirodalomhoz, és társadalmi vagy tudományos
+szempontból értékes kérdésre keres választ.
+
+**4. Analitikus jellegű.** Nem csak leíró vagy narratív választ igényel;
+lehetőséget ad az elemzésre és értelmezésre; ok-okozati összefüggések
+feltárására ösztönöz.
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Két jó kutatási kérdés**
+
+„Hogyan befolyásolta a filoxérajárvány a tokaji bortermelő közösségek társadalmi
+összetételét 1875–1895 között?” – Specifikus időkeret; konkrét földrajzi terület;
+vizsgálható források (birtokösszeírások, népszámlálási adatok); elemzési
+lehetőség (társadalmi változások).
+
+„Milyen szerepet játszottak a katolikus női szerzetesrendek a leánynevelésben
+Pest-Budán 1850–1870 között?” – Jól körülhatárolt téma; elérhető források
+(iskolai anyakönyvek, rendházi iratok); társadalomtörténeti jelentőség;
+lehetőség összehasonlító elemzésre.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Kerülendő kérdéstípusok**
+
+*Túl tág kérdések:* „Milyen volt a magyar társadalom a dualizmus korában?”,
+„Hogyan fejlődött a középkori városiasodás?”
+
+*Túl szűk kérdések:* „Hány ablaka volt a kassai városházának 1780-ban?”, „Mi
+volt a pozsonyi polgármester kedvenc étele 1845-ben?”
+
+*Források hiányában megválaszolhatatlan kérdések:* „Mit gondoltak a parasztok a
+földesurakról a 11. században?”, „Hogyan élték meg a jobbágyok a mindennapi
+életüket 1514-ben?”
+
+*Egyszerű igen/nem választ igénylő kérdések:* „Volt-e iskola Debrecenben
+1700-ban?”, „Létezett-e céhrendszer Budán a 15. században?”
+:::
+
+## Gyakorlás: mi a baj ezzel a kérdéssel? {#kerdeselesito}
+
+A négy ismérv akkor válik használhatóvá, ha gyenge kérdéseken próbálja ki.
+Az alábbi nyolc kérdés a fenti „Kerülendő kérdéstípusok" doboz példáiból való.
+Döntse el mindegyikről, **melyik hibatípusba** tartozik – utána megnézheti,
+hogyan lehet ugyanabból a témából jó kérdést feltenni.
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="kerdesGyakorlo">
+<div class="gyakorlo-allapot"><span id="kgHaladas">1 / 8</span> · helyes: <span id="kgPont">0</span></div>
+<div class="gyakorlo-kartya">
+<div class="gyakorlo-cimke">A KUTATÁSI KÉRDÉS</div>
+<p class="gyakorlo-dok" id="kgKerdes"></p>
+</div>
+<div class="gyakorlo-gombok" id="kgGombok"></div>
+<div class="gyakorlo-valasz" id="kgValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="kgTovabb" hidden>Következő kérdés &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="kgUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var esetek=[
+{k:"Milyen volt a magyar társadalom a dualizmus korában?",h:"tag",m:"Ötven év, egy egész ország, minden társadalmi réteg. Nincs az a szakdolgozat, amely ezt feldolgozná – és nincs az a válasz, amelyet a bírálat számonkérhetne.",e:"Hogyan változott a budapesti gyáripari munkásság lakhatási helyzete 1890 és 1910 között?"},
+{k:"Hogyan fejlődött a középkori városiasodás?",h:"tag",m:"Hiányzik a térbeli és az időbeli keret, és a „fejlődés” szó eleve egy értékelést csempész a kérdésbe. Így nem kutatható.",e:"Milyen jogi kiváltságokat szereztek a felvidéki bányavárosok a 14. század folyamán?"},
+{k:"Hány ablaka volt a kassai városházának 1780-ban?",h:"szuk",m:"Megválaszolható, de a válasz egyetlen adat, amelyből nem következik semmi. A jó kérdés nem adatot kér, hanem összefüggést.",e:"Hogyan változott a kassai városháza építészeti reprezentációja a 18. század folyamán, és mit árul el ez a városvezetés önképéről?"},
+{k:"Mi volt a pozsonyi polgármester kedvenc étele 1845-ben?",h:"szuk",m:"Egyetlen, elszigetelt adat – ráadásul jó eséllyel forrás sincs hozzá. A téma viszont tágítható: az étkezés társadalomtörténeti kérdéssé tehető.",e:"Milyen szerepet játszottak a közös étkezések a pozsonyi városi elit kapcsolathálójában a reformkorban?"},
+{k:"Mit gondoltak a parasztok a földesurakról a 11. században?",h:"forras",m:"A 11. századi parasztság nem hagyott hátra saját írásos véleményt. Amit kérdezhetünk, az nem a gondolataik, hanem az, amit a fennmaradt források <em>ábrázolnak</em> – és az mindig valaki másnak a nézőpontja.",e:"Hogyan ábrázolják a 11. századi oklevelek a földesúr és a szolgáló népek viszonyát?"},
+{k:"Hogyan élték meg a jobbágyok a mindennapi életüket 1514-ben?",h:"forras",m:"A „hogyan élték meg” belső élményre kérdez, amelyről nincs elsőszemélyű forrás. Át kell fordítani arra, amiről van: a róluk szóló, kívülről írt szövegekre.",e:"Milyen képet közvetítenek a jobbágyság helyzetéről a Dózsa-felkelést követő törvényszövegek?"},
+{k:"Volt-e iskola Debrecenben 1700-ban?",h:"igennem",m:"Egyetlen szóval megválaszolható, és a válasz után nincs hova továbbmenni. Az igen/nem kérdésből általában úgy lesz jó kérdés, hogy megkérdezzük: <em>hogyan</em> vagy <em>kik</em>.",e:"Milyen társadalmi rétegekből érkeztek a debreceni kollégium diákjai a 18. század első felében?"},
+{k:"Létezett-e céhrendszer Budán a 15. században?",h:"igennem",m:"A létezés ténye legfeljebb kiindulópont; a kutatás ott kezdődik, ahol a működésre kérdezünk.",e:"Hogyan szabályozták a budai céhek a mesterré válás feltételeit a 15. században?"}
+];
+var cimkek={tag:"Túl tág",szuk:"Túl szűk",forras:"Források hiányában megválaszolhatatlan",igennem:"Igen/nem kérdés"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var kerdesE=el("kgKerdes"),gombokE=el("kgGombok"),valaszE=el("kgValasz");
+var tovabbE=el("kgTovabb"),ujraE=el("kgUjra"),haladasE=el("kgHaladas"),pontE=el("kgPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+kerdesE.textContent="\u201E"+e.k+"\u201D";
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.h);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.h]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A hiba: "+cimkek[e.h]+".</strong> "+e.m+
+"<p class='gyakorlo-elesitve'><span class='gyakorlo-elesitve-cimke'>ÍGY LESZ BELŐLE JÓ KÉRDÉS</span>\u201E"+e.e+"\u201D</p>";
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". Most fogalmazza meg a saját témájának kérdését – és nézze meg, melyik hibatípusba csúszik bele a legkönnyebben.</p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Mi a baj ezzel a kérdéssel?**
+
+Döntse el minden kérdésről, melyik hibatípusba tartozik: **túl tág**, **túl
+szűk**, **források hiányában megválaszolhatatlan**, vagy **igen/nem kérdés**.
+Ezután fogalmazza át mindegyiket jó kutatási kérdéssé.
+
+| # | A kérdés |
+|---|---|
+| 1 | „Milyen volt a magyar társadalom a dualizmus korában?" |
+| 2 | „Hogyan fejlődött a középkori városiasodás?" |
+| 3 | „Hány ablaka volt a kassai városházának 1780-ban?" |
+| 4 | „Mi volt a pozsonyi polgármester kedvenc étele 1845-ben?" |
+| 5 | „Mit gondoltak a parasztok a földesurakról a 11. században?" |
+| 6 | „Hogyan élték meg a jobbágyok a mindennapi életüket 1514-ben?" |
+| 7 | „Volt-e iskola Debrecenben 1700-ban?" |
+| 8 | „Létezett-e céhrendszer Budán a 15. században?" |
+
+Végül: fogalmazza meg a saját témájának kutatási kérdését, és nézze meg, melyik
+hibatípusba csúszik bele a legkönnyebben. A megoldókulcs az oktatói segédletben
+található.
+:::
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy kérdés felépítése lépésről lépésre**
+
+Tegyük fel, hogy Önt „a 19. századi Budapest” érdekli. Ez még nem kutatási
+kérdés, hanem témamegjelölés: nincs benne sem pontos időhatár, sem konkrét
+vizsgálati szempont, és nem lehet rá forrásokból választ adni.
+
+Első szűkítés: *térben és időben.* „Pest belvárosa 1873 és 1900 között.” Ez már
+kezelhető forrásmennyiséget jelöl ki, és egybeesik egy értelmes történeti
+cezúrával (Pest, Buda és Óbuda 1873-as egyesítése).
+
+Második szűkítés: *tárgyban.* Mi az, ami a területen vizsgálható és amiről
+maradt fenn irat? Például a beépítés és a tulajdonosi kör változása – ehhez
+telekkönyvi betétek, cím- és lakásjegyzékek, közjegyzői okiratok állnak
+rendelkezésre (lásd a [Budapest Időgép](#idogep) fejezetet).
+
+Harmadik lépés: *analitikus megfogalmazás.* Nem „Milyen volt Pest belvárosa?”,
+hanem: „Hogyan változott a Múzeum körút menti telkek tulajdonosi összetétele
+1873 és 1900 között, és mennyiben követte ez a városrész intézményi
+átalakulását?” Ez a kérdés specifikus, forrásokból megválaszolható, kapcsolódik
+a várostörténeti szakirodalomhoz, és összefüggés feltárására ösztönöz.
+
+Figyelje meg, hogy a szűkítés minden lépésében a *forrásadottság* volt a döntő
+szempont. A jó kutatási kérdés nem a levegőben születik, hanem a téma és az
+elérhető forrásbázis párbeszédéből.
+:::
+
+## Reflexiós feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Kutatási kérdés élesítése**
+
+a) Válasszon egy témát, amely érdekli.
+
+b) Fogalmazzon meg hozzá egy első, még tág kutatási kérdést.
+
+c) Szűkítse a kérdést három lépésben – időben, térben és tárgyban –, ahogyan az
+   esettanulmányban láttuk.
+
+d) A végleges kérdésről írja le pontokba szedve, hogy a négy ismérv (specifikus,
+   megválaszolható, releváns, analitikus) miért teljesül rá.
+
+e) Nevezzen meg legalább három forráscsoportot, amelyből a kérdés
+   megválaszolható lenne.
+
+*Elvárt formátum:* kb. féloldalas (250–300 szavas) szöveg.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Rossz kérdések javítása**
+
+Az alábbi négy kérdés mindegyike hibás. Nevezze meg, melyik hibatípusba
+tartozik, majd írja át mindegyiket használható kutatási kérdéssé.
+
+1. „Milyen volt a magyar társadalom a dualizmus korában?”
+2. „Hány ablaka volt a kassai városházának 1780-ban?”
+3. „Mit gondoltak a parasztok a földesurakról a 11. században?”
+4. „Volt-e iskola Debrecenben 1700-ban?”
+
+*Elvárt formátum:* négysoros táblázat (eredeti kérdés – hibatípus – javított
+kérdés).
+:::
+
+## Önellenőrző kérdések
+
+**1. Miért nem azonos a történelem az egykori események kronológiájával?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a múlt eseményeit a maguk teljességében nem lehet rekonstruálni. A
+történész a rendelkezésére álló források elemzésével és értelmezésével egyfajta
+olvasatát adja az egykor történteknek. Új források és módszertani újítások
+nyomán ez a kép folyamatosan változik.</p>
+</details>
+
+**2. Soroljon fel három okot, amiért a múlt nem ismerhető meg teljes körűen a
+források oldaláról!**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem minden eseményt jegyeztek fel; a feljegyzéseknek csak töredéke maradt
+fenn; a fennmaradt források közül nem mindegyiket vizsgálták (például mert nem
+egy időben kerülnek napvilágra).</p>
+</details>
+
+**3. Mit jelent az, hogy a források szubjektívek és töredékesek?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Szubjektívek: egy bizonyos nézőpontot mutatnak be. Töredékesek: nem képesek
+az egykori eseményeket a maguk teljességében leírni. Ezért nem elég a források
+tartalmát visszaadni, értelmezni is kell őket.</p>
+</details>
+
+**4. Melyik a négy ismérv, amely alapján egy kutatási kérdés minősége
+megítélhető?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Specifikus és konkrét; megválaszolható; releváns és jelentős; analitikus
+jellegű.</p>
+</details>
+
+**5. Miért mondjuk, hogy a kutatás tervezésének lépései iteratívak?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert nem szigorú sorrendben követik egymást: sokszor párhuzamosan zajlanak,
+és a kutatás közben felmerülő új szempontok miatt az eredeti tervet módosítani
+kell.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben azt tisztáztuk, hogy a történettudomány forrásokon alapuló,
+értelmező tevékenység, amely nem a múlt teljes rekonstrukciójára, hanem annak
+kritikailag megalapozott olvasatára törekszik. Láttuk, milyen forrásoldali és
+személyes korlátok között dolgozik a történész, és hogy ebből milyen szakmai
+felelősség következik. Végigvettük egy kutatás megtervezésének hat fő lépését, és
+négy ismérv mentén megtanultuk megítélni, mikor jó egy kutatási kérdés.
+
+A könyv további fejezetei mind ennek a munkamenetnek egy-egy lépését támogatják
+digitális eszközökkel: a II. rész a szakirodalom feltárását, a III. rész a
+források elérését és kezelését, a IV. rész pedig konkrét történeti adatbázisok
+használatát mutatja be. A következő fejezet azt tisztázza, mit értünk digitális
+bölcsészeten és digitális történettudományon.
+
+## Kulcsfogalmak
+
+**forráskritika** – A források megbízhatóságának, keletkezési körülményeinek és
+torzításainak módszeres vizsgálata; külső és belső kritikára osztható.
+
+**historiográfia** – A történetírás története; egy téma kutatástörténete, a
+korábbi értelmezések és viták számbavétele.
+
+**kutatási kérdés** – A kutatás vezérkérdése, amely időben és térben behatárolt,
+a források alapján megválaszolható, releváns és elemzésre ösztönző.
+
+**paradigma** – Értelmezési minta, amelyen belül egy adott korszak történészei a
+kérdéseiket megfogalmazzák; folyamatosan változik.
+
+**prozopográfia** – Módszer, amely személyek egy csoportjának közös
+életrajzi jellemzőit vizsgálja a csoportra vonatkozó következtetések levonása
+érdekében.
+
+**reprezentativitás** – Annak kérdése, hogy a fennmaradt és vizsgált források
+mennyire tükrözik a vizsgált jelenség egészét.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Kerepeszki Róbert – Schrek Katalin (szerk.): *Bevezetés a
+  történelemtudományba és a történelemkutatás módszereibe.* Pécs, Kronosz Kiadó,
+  2023. (Különösen: *Történelem és történettudomány* c. fejezet.)
+
+### Ajánlott irodalom {-}
+
+- Babbie, Earl: *A társadalomtudományi kutatás gyakorlata.* Hatodik, átdolgozott
+  kiadás. Budapest, Balassi Kiadó, 2003. – a kutatási kérdés, a fogalmi
+  operacionalizálás és a kutatási terv klasszikus kézikönyve; a
+  [Szaktárs](#szaktars) felületén teljes szöveggel olvasható.
+- Kerepeszki Róbert – Schrek Katalin (szerk.): *Bevezetés a
+  történelemtudományba és a történelemkutatás módszereibe.* Pécs, Kronosz Kiadó,
+  2023. – a kötet egésze a félév során kiegészítő irodalomként ajánlott.
+
+## Linkek és eszközök
+
+- Podcast a történettudomány kérdéseiről – <https://open.spotify.com/episode/6cRkBN1PXiIMdcdGILMLQl> – elérve: 2026. 08. 20.

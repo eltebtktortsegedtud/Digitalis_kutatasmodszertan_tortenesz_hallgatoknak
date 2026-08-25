@@ -1,0 +1,118 @@
+# Linkgyűjtemény {#linkgyujtemeny}
+
+A könyvben hivatkozott online eszközök és felületek gyűjteménye, a fejezetek „Linkek és eszközök” szakaszai alapján. A webes tartalmak változnak: minden tétel mellett szerepel az elérés dátuma.
+
+| Eszköz / oldal | URL | Hol szerepel | Elérve |
+|---|---|---|---|
+| *Digitális Bölcsészet* folyóirat | <https://ojs.elte.hu/digitalisbolcseszet/index> | [Mi a forrás?](#mi-a-forras) | 2026. 08. 20. |
+| 20. Század Hangja | <https://20szazadhangja.tk.hu/letoltheto-dokumentumok> | [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory) | 2026. 08. 24. |
+| 20. Század Hangja adattár (böngészés, metaadatlapok) | <https://voices.tk.mta.hu/> | [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory) | 2026. 08. 24. |
+| 20. Század Hangja Archívum és Kutatóműhely (bemutatkozó oldal) | <https://20szazadhangja.tk.hu/kutathato-gyujtemenyek-uj> | [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory) | 2026. 08. 24. |
+| A Hungaricana súgója | <https://hungaricana.hu/hu/segitseg> | [Hungaricana Közgyűjteményi Portál](#hungaricana) | 2026. 04. 12. |
+| ÁBTL hír az oldal indulásáról | <https://www.abtl.hu/hirek/elindult-a-tuntetesek-demonstraciok-1988-1989-oldal/> | [Tüntetések, demonstrációk 1988–1989](#tuntetesek) | 2026. 06. 11. |
+| Academia.edu | <https://www.academia.edu/> | [Academia.edu és ResearchGate](#academia) | 2026. 08. 12. |
+| Adatbázisépítés Excelben és Accessben (a fejezet forrása) | <https://ringorsolya.github.io/adatbazis_tankonyv_01/> | [Mi az adatbázis?](#mi-az-adatbazis), [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig) | 2026. 08. 20. |
+| AdatbázisokOnline | <https://adatbazisokonline.mnl.gov.hu/> | [Levéltári Információs Rendszer (LIR)](#lir), [Adat a történettudományban](#adat), [AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol), [Családfakutatás: felületek és forráskritika](#csaladfakutatas) | 2026. 08. 20., 2026. 08. 21. |
+| AdatbázisokOnline | <https://adatbazisokonline.mnl.gov.hu/osszes-adatbazis> | [AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol) | 2026. 08. 21. |
+| Állambiztonsági archontológia | <https://www.abtl.hu/ords/archontologia/f?p=108:1> | [Állambiztonsági archontológia](#archontologia) | 2026. 06. 10. |
+| Állambiztonsági archontológia (működő példa) | <https://www.abtl.hu/ords/archontologia/f?p=108:1> | [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites) | 2026. 08. 20. |
+| Állambiztonsági Szolgálatok Történeti Levéltára | <https://www.abtl.hu/> | [Levéltári Információs Rendszer (LIR)](#lir), [Állambiztonsági archontológia](#archontologia) | 2026. 08. 20. |
+| Alrite (magyar nyelvű gépi leiratozó szolgáltatás) | <https://alrite.io/> | [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory) | 2026. 08. 24. |
+| Arcanum | <https://www.arcanum.com/hu/> | [Az Arcanum tudományos gyűjteményei](#arcanum) | 2026. 08. 21. |
+| Arcanum Digitális Tudománytár | <https://adt.arcanum.com> | [Hungaricana Közgyűjteményi Portál](#hungaricana) | 2026. 04. 12. |
+| Arcanum Digitális Tudománytár | <https://adt.arcanum.com/hu/> | [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr), [Adat a történettudományban](#adat) | 2026. 08. 20. |
+| Arcanum Kézikönyvtár | <https://www.arcanum.com/hu/online-kiadvanyok/> | [Az Arcanum tudományos gyűjteményei](#arcanum) | 2026. 08. 21. |
+| Arcanum Térképek | <https://maps.arcanum.com/hu/> | [Az Arcanum tudományos gyűjteményei](#arcanum) | 2026. 08. 21. |
+| Arcanum Újságok (ADT) | <https://adt.arcanum.com/hu/> | [Az Arcanum tudományos gyűjteményei](#arcanum) | 2026. 08. 21. |
+| ArchívNET | <https://www.archivnet.hu/> | [Digitális forráskiadás](#forraskiadas) | 2026. 08. 20. |
+| Az MTMT bemutatkozása | <https://mtmt.hu/bemutatkozas/> | [Magyar Tudományos Művek Tára (MTMT)](#mtmt) | 2026. 08. 06. |
+| Az oldal impresszuma | <https://tuntetes-archivum.hu/impresszum> | [Tüntetések, demonstrációk 1988–1989](#tuntetesek) | 2026. 06. 11. |
+| Budapest Főváros Levéltára | <https://bparchiv.hu/> | [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet), [Elektronikus Levéltári Portál (ELP)](#elp), [Budapest Időgép](#idogep) | 2026. 08. 20. |
+| Budapest Időgép | <https://www.hungaricana.hu/hu/budapest-idogep/> | [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet), [Budapest Időgép](#idogep) | 2026. 08. 09., 2026. 08. 20. |
+| Centropa | <https://www.centropa.org/hu/biographies> | [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory) | 2026. 08. 24. |
+| CLARIN | <https://www.clarin.eu/> | [Adatok publikálása, dokumentáció, etika](#adatpublikalas) | 2026. 08. 20. |
+| Creative Commons licencek | <https://creativecommons.org/licenses/> | [Europeana: európai közgyűjtemények egy felületen](#europeana), [Fortepan: közösségi fotóarchívum](#fortepan) | 2026. 08. 21. |
+| Creative Commons licencválasztó | <https://chooser-beta.creativecommons.org/> | [Adatok publikálása, dokumentáció, etika](#adatpublikalas) | 2026. 08. 20. |
+| Datawrapper | <https://app.datawrapper.de> | [Kutatási eredmények vizualizálása](#vizualizacio) | 2026. 08. 20. |
+| Datawrapper Academy (tutoriálok) | <https://academy.datawrapper.de/> | [Kutatási eredmények vizualizálása](#vizualizacio) | 2026. 08. 20. |
+| Datawrapper Blog | <https://blog.datawrapper.de/> | [Kutatási eredmények vizualizálása](#vizualizacio) | 2026. 08. 20. |
+| dHUpla | <https://dhupla.hu/> | [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet), [Digitális forráskiadás](#forraskiadas) | 2026. 08. 20. |
+| DigiPhil | <https://digiphil.hu/> | [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet), [Digitális forráskiadás](#forraskiadas) | 2026. 08. 20. |
+| DMPTool (adatkezelési terv sablonok) | <https://dmptool.org/> | [Adatok publikálása, dokumentáció, etika](#adatpublikalas) | 2026. 08. 20. |
+| DOI | <https://www.doi.org/> | [Szerzői és dokumentumazonosítók: ORCID és DOI](#orcid-doi) | 2026. 08. 12. |
+| EAD | <https://www.loc.gov/ead/> | [Mi az adatbázis?](#mi-az-adatbazis) | 2026. 08. 20. |
+| EBSCO | <https://www.ebsco.com/> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| Elektronikus Levéltári Portál | <https://www.eleveltar.hu> | [Elektronikus Levéltári Portál (ELP)](#elp) | 2026. 08. 20. |
+| ELTE BTK Digitális Bölcsészet Tanszék | <https://elte-dh.hu/> | [Mi a forrás?](#mi-a-forras) | 2026. 08. 20. |
+| ELTE BTK Kari Könyvtár | <https://konyvtar.btk.elte.hu/> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| ELTE Egyetemi Könyvtár katalógusa | <https://opac.elte.hu/> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| Europeana | <https://www.europeana.eu/en/about-us> | [Europeana: európai közgyűjtemények egy felületen](#europeana) | 2026. 08. 21. |
+| Europeana | <https://www.europeana.eu/hu> | [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet), [Europeana: európai közgyűjtemények egy felületen](#europeana) | 2026. 08. 20., 2026. 08. 21. |
+| Europeana Pro (szakmai oldal, aggregátorhálózat) | <https://pro.europeana.eu/> | [Europeana: európai közgyűjtemények egy felületen](#europeana) | 2026. 08. 21. |
+| Flourish | <https://app.flourish.studio> | [Kutatási eredmények vizualizálása](#vizualizacio) | 2026. 08. 20. |
+| Flourish Help | <https://help.flourish.studio/> | [Kutatási eredmények vizualizálása](#vizualizacio) | 2026. 08. 20. |
+| Fortepan | <https://fortepan.hu/hu/> | [Fortepan: közösségi fotóarchívum](#fortepan) | 2026. 08. 21. |
+| Fortepan Térkép | <https://fortepan.hu/hu/map/> | [Fortepan: közösségi fotóarchívum](#fortepan) | 2026. 08. 22. |
+| Fővárosi Szabó Ervin Könyvtár | <https://www.fszek.hu> | [Budapest Időgép](#idogep) | 2026. 08. 20. |
+| FSZEK | <https://www.fszek.hu> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| Google Scholar | <https://scholar.google.hu/> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses), [Hivatkozáskezelés: a Zotero](#zotero) | 2026. 08. 20. |
+| Harvard Dataverse | <https://dataverse.harvard.edu/> | [Adatok publikálása, dokumentáció, etika](#adatpublikalas) | 2026. 08. 20. |
+| Heti Fortepan blog | <https://hetifortepan.capacenter.hu/> | [Fortepan: közösségi fotóarchívum](#fortepan) | 2026. 08. 21. |
+| Hordozható szkenner és OCR (videó, Wikimedia Commons) | <https://commons.wikimedia.org/wiki/File:Portable_scanner_and_OCR_(video).webm> | [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr) | 2026. 08. 06. |
+| Hungaricana | <https://hungaricana.hu/> | [Adat a történettudományban](#adat) | 2026. 08. 20. |
+| Hungaricana | <https://hungaricana.hu/hu/> | [Az Arcanum tudományos gyűjteményei](#arcanum) | 2026. 08. 21. |
+| Hungaricana Közgyűjteményi Portál | <https://hungaricana.hu> | [Hungaricana Közgyűjteményi Portál](#hungaricana) | 2026. 04. 12. |
+| Hungaricana Közgyűjteményi Portál | <https://www.hungaricana.hu/hu/> | [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet), [Mi a forrás?](#mi-a-forras) | 2026. 08. 20. |
+| JSTOR | <https://www.jstor.org/> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| JSTOR súgó (angol) | <https://guides.jstor.org/c.php?g=1227490&p=9885780> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| Levéltári Információs Rendszer (LIR) | <https://lir.abtl.hu/ords/abtl/r/liron/home> | [Levéltári Információs Rendszer (LIR)](#lir) | 2026. 08. 20. |
+| LibreOffice (ingyenes táblázatkezelő és adatbázis-kezelő) | <https://hu.libreoffice.org/> | [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig) | 2026. 08. 20. |
+| MACSE | <https://macse.hu/> | [Családfakutatás: felületek és forráskritika](#csaladfakutatas) | 2026. 08. 21. |
+| MACSE | <https://macse.hu/society/adattarak.php> | [Családfakutatás: felületek és forráskritika](#csaladfakutatas) | 2026. 08. 21. |
+| Magyar Nemzeti Levéltár | <https://adatbazisokonline.mnl.gov.hu/> | [Hungaricana Közgyűjteményi Portál](#hungaricana) | 2026. 08. 20. |
+| Magyar Nemzeti Levéltár | <https://mnl.gov.hu/> | [Elektronikus Levéltári Portál (ELP)](#elp), [AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol) | 2026. 08. 20., 2026. 08. 21. |
+| Magyar Október | <https://www.magyaroktober.hu/> | [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory) | 2026. 08. 24. |
+| Mi az a DOI? (angol) | <https://www.doi.org/the-identifier/what-is-a-doi/> | [Szerzői és dokumentumazonosítók: ORCID és DOI](#orcid-doi) | 2026. 08. 12. |
+| MOKKA | <https://mokka.hu/> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| Móricz Zsigmond levelezése (dHUpla) | <https://dhupla.hu/collection/moricz-zsigmond-levelezes> | [Digitális forráskiadás](#forraskiadas) | 2026. 08. 20. |
+| MTA 200 | <https://mta200.hu/> | [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites) | 2026. 08. 24. |
+| MTA akadémikusi adattár | <https://akademikus.mtak.hu/> | [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites) | 2026. 08. 24. |
+| MTA KIK Open Access | <https://openaccess.mtak.hu/> | [Repozitóriumok és nyílt hozzáférés](#repozitoriumok) | 2026. 08. 20. |
+| MTA REAL repozitórium | <https://real.mtak.hu/> | [Adatok publikálása, dokumentáció, etika](#adatpublikalas) | 2026. 08. 20. |
+| MTMT főoldal | <https://mtmt.hu/> | [Magyar Tudományos Művek Tára (MTMT)](#mtmt) | 2026. 08. 06. |
+| MTMT nyilvános keresőfelület | <https://m2.mtmt.hu/gui2/> | [Magyar Tudományos Művek Tára (MTMT)](#mtmt) | 2026. 08. 06. |
+| MyHeritage | <https://www.myheritage.hu/> | [Családfakutatás: felületek és forráskritika](#csaladfakutatas) | 2026. 08. 21. |
+| Nemzeti Kibervédelmi Intézet | <https://nki.gov.hu/it-biztonsag/kiadvanyok/segedletek/a-jelszokezelokrol-2/> | [Adatkezelés és adatvédelem](#adatvedelem) | 2026. 08. 20. |
+| Nemzeti Kibervédelmi Intézet | <https://nki.gov.hu/it-biztonsag/kiadvanyok/segedletek/jelszo-vilagnap-2020/> | [Adatkezelés és adatvédelem](#adatvedelem) | 2026. 08. 20. |
+| Nemzeti Kulturális Alap | <https://www.nka.hu/> | [Állambiztonsági archontológia](#archontologia) | 2026. 08. 20. |
+| NKFIH Open Access Tudástár | <https://nkfih.gov.hu/hivatalrol/open-acces-tudastar/open-access-tudastar> | [Repozitóriumok és nyílt hozzáférés](#repozitoriumok), [Academia.edu és ResearchGate](#academia) | 2026. 08. 20. |
+| Open Science | <https://openscience.hu/modellek/> | [Repozitóriumok és nyílt hozzáférés](#repozitoriumok), [Academia.edu és ResearchGate](#academia) | 2026. 08. 20. |
+| Open Science Framework (OSF) | <https://osf.io/> | [Adatok publikálása, dokumentáció, etika](#adatpublikalas) | 2026. 08. 20. |
+| ORCID | <https://orcid.org/> | [Szerzői és dokumentumazonosítók: ORCID és DOI](#orcid-doi) | 2026. 08. 12. |
+| OSZK | <https://oszk.hu/av_dokumentumok> | [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory) | 2026. 08. 24. |
+| OSZK | <https://www.oszk.hu> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| OSZK ISBN-útmutató | <https://oszk.hu/sites/default/files/ISBN-utmutato-%2020121220.pdf> | [Szerzői és dokumentumazonosítók: ORCID és DOI](#orcid-doi) | 2026. 08. 20. |
+| Podcast a történettudomány kérdéseiről | <https://open.spotify.com/episode/6cRkBN1PXiIMdcdGILMLQl> | [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas) | 2026. 08. 20. |
+| ProQuest | <https://www.proquest.com/> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| REAL (MTA Repozitórium) | <https://konyvtar.mta.hu/index.php?name=v_5_5> | [Repozitóriumok és nyílt hozzáférés](#repozitoriumok) | 2026. 08. 20. |
+| ResearchGate | <https://www.researchgate.net/> | [Academia.edu és ResearchGate](#academia) | 2026. 08. 12. |
+| Rights Statements | <https://rightsstatements.org/> | [Europeana: európai közgyűjtemények egy felületen](#europeana) | 2026. 08. 21. |
+| Ring Orsolya: *Adat a történettudományban* (online tankönyv) | <https://ringorsolya.github.io/adat_tortenettudomany/> | [Adat a történettudományban](#adat), [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites), [Mesterséges intelligencia a történeti kutatásban](#mi), [Kutatási eredmények vizualizálása](#vizualizacio) | 2026. 08. 20. |
+| Szabad Európa Rádió 1956-os műsorai, leirattal | <https://szer.oszk.hu/> | [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory) | 2026. 08. 24. |
+| Szaktárs | <https://www.szaktars.hu/> | [Szaktárs: magyar szakkönyvek egy felületen](#szaktars), [Az Arcanum tudományos gyűjteményei](#arcanum) | 2026. 08. 21. |
+| Szaktárs | <https://www.szaktars.hu/felhasznaloi-utmutato/> | [Szaktárs: magyar szakkönyvek egy felületen](#szaktars) | 2026. 08. 21. |
+| Szaktárs | <https://www.szaktars.hu/kiadok/> | [Szaktárs: magyar szakkönyvek egy felületen](#szaktars) | 2026. 08. 21. |
+| Szaktárs | <https://www.szaktars.hu/open-access/> | [Szaktárs: magyar szakkönyvek egy felületen](#szaktars) | 2026. 08. 21. |
+| Szekfű Gyula Könyvtár | <https://konyvtar.btk.elte.hu/szekfu-gyula-konyvtar> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| Szellemi Tulajdon Nemzeti Hivatala | <https://www.sztnh.gov.hu/> | [Digitális forráskiadás](#forraskiadas) | 2026. 08. 20. |
+| TEI Consortium | <https://tei-c.org/> | [Digitális forráskiadás](#forraskiadas) | 2026. 08. 20. |
+| TEI P5 példadokumentum | <https://tei-c.org/release/doc/tei-p5-doc/en/html/examples-TEI.html> | [Digitális forráskiadás](#forraskiadas) | 2026. 08. 20. |
+| Transkribus (kézírásfelismerés) | <https://www.transkribus.org/> | [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr), [Digitális forráskiadás](#forraskiadas), [Mesterséges intelligencia a történeti kutatásban](#mi) | 2026. 08. 20. |
+| Tüntetések, demonstrációk 1988–1989 | <https://tuntetes-archivum.hu> | [Tüntetések, demonstrációk 1988–1989](#tuntetesek) | 2026. 06. 11. |
+| Venice Time Machine | <https://www.youtube.com/watch?v=7wJ8frgSn44> | [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr) | 2026. 08. 06. |
+| WorldCat | <https://search.worldcat.org/> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
+| Zenodo | <https://zenodo.org/> | [Adatok publikálása, dokumentáció, etika](#adatpublikalas) | 2026. 08. 20. |
+| Zenodo súgó | <https://help.zenodo.org/> | [Adatok publikálása, dokumentáció, etika](#adatpublikalas) | 2026. 08. 20. |
+| Zotero | <https://www.zotero.org/> | [Hivatkozáskezelés: a Zotero](#zotero) | 2026. 08. 20. |
+| Zotero letöltés | <https://www.zotero.org/download/> | [Hivatkozáskezelés: a Zotero](#zotero) | 2026. 08. 20. |
+

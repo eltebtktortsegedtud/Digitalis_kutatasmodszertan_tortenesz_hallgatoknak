@@ -1,0 +1,509 @@
+# Szaktárs: magyar szakkönyvek egy felületen {#szaktars}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 60 perc |
+| **Előfeltétel** | [Szakirodalomkeresés](#szakirodalomkereses) |
+| **Ajánlott utána** | [Mi a forrás?](#mi-a-forras) – a forrás és a szakirodalom megkülönböztetéséhez |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ehhez a fejezethez nem volt anyag sem a projektmappában, sem a
+Canvas-exportban. A fejezet a **felület saját dokumentációjának és a
+szerkesztő által elvégzett próbakereséseknek** az alapján készült, 2026.
+augusztus 21-i állapot szerint, ELTE-s intézményi hozzáféréssel.
+
+**Ellenőrizendő és pótlandó:** (1) képernyőképek – a felület bejelentkezést
+igényel, ezért ezeket a szerzőnek kell elkészítenie; (2) a kiadók száma és
+összetétele változik, a fejezetben szereplő állapotot félévente érdemes
+frissíteni; (3) az ELTE előfizetésének pontos köre (mely kiadókra terjed ki)
+tisztázandó a könyvtárral.
+:::
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Szaktárs |
+| **URL** | <https://szaktars.hu/> |
+| **Üzemeltető** | Arcanum Adatbázis Kiadó (a Szakkiadók Társulása – SZAKTÁRS – portálja) |
+| **Hozzáférés** | **A keresés szabad, az olvasás előfizetéses.** Négy szint: szabad keresés · intézményi előfizetés · egyéni előfizetés az „előfizethető” jelölésű kiadóknál · open access kötetek |
+| **Regisztráció** | Az intézményi hozzáférés Shibboleth-belépéssel (ELTE-s azonosítóval) működik |
+| **Tartalomtípus** | Magyar tudományos és szakkönyvkiadók köteteinek **teljes szövege** |
+| **Időkörök** | Túlnyomórészt a 20–21. századi könyvtermés |
+| **Fontos korlát** | A talált szövegrész származhat a törzsszövegből, de a bibliográfiából vagy a jegyzetből is – ezt a találati listán ellenőrizni kell |
+
+## Miről szól ez a fejezet?
+
+A [Szakirodalomkeresés](#szakirodalomkereses) fejezetben katalógusokat és
+tudományos keresőfelületeket néztünk: ezek megmondják, hogy **létezik-e** egy
+könyv, és hol érhető el. Ez a fejezet egy másik típusú felületről szól, amely
+egészen mást tud: a Szaktárs nem a könyvek adatait, hanem a **teljes
+szövegüket** kereshetővé teszi.
+
+A különbség nem apró. Egy katalógusban akkor talál rá egy monográfiára, ha a
+címe vagy a tárgyszavai illenek a kérdéséhez. A Szaktárs viszont megtalálja azt
+a könyvet is, amelynek a 214. oldalán, egyetlen bekezdésben szerepel az a
+személy vagy település, aki vagy amely Önt érdekli – és amelynek a címéből erre
+soha nem következtetett volna.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönböztesse a katalógusban végzett metaadat-keresést a Szaktárs
+   teljes szövegű keresésétől, és megmondja, melyik kérdéshez melyik való;
+2. eligazodjon a hozzáférési szintek között (szabad keresés, intézményi
+   előfizetés, egyéni előfizetés, open access);
+3. összeállítson egy pontos keresőkérdést a felület operátoraival: csonkolással,
+   AND/OR/NOT kapcsolattal és távolsági operátorral;
+4. keresőkifejezéssel kezelje a helyesírási változatokat és az OCR-hibákat;
+5. helyesen olvassa a találati listát: felismerje, ha egy találat nem a
+   törzsszövegből, hanem a bibliográfiából vagy a jegyzetből származik;
+6. szabályosan hivatkozzon egy Szaktárson elért könyvre.
+:::
+
+## Bevezetés
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: Szaktárs**
+
+A Szakkiadók Társulása (SZAKTÁRS) adatbázisportál, amelyet az Arcanum Adatbázis
+Kiadó üzemeltet. Célja, hogy a legfontosabb magyar szakkönyvkiadók műveit egy
+közös felületen, egységesen és teljes szövegében kereshetően tegye elérhetővé –
+a legrégebbi és a legfrissebb kiadványokat egyaránt.
+:::
+
+A Szaktárs egy nagyobb rendszer része. Az Arcanum négy portálja együtt fedi le a
+magyar digitalizált szöveganyag jelentős részét, és mindegyik másra való:
+
+| Felület | Mit tartalmaz? |
+|---|---|
+| **Szaktárs** | szakkönyvkiadók **könyvei** |
+| **Arcanum Újságok (ADT)** | **periodikumok**: napilapok, hetilapok, tudományos folyóiratok |
+| **Arcanum Kézikönyvtár** | lexikonok, szótárak, alapművek |
+| **[Hungaricana](#hungaricana)** | **közgyűjtemények** anyaga és publikációi |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Ha nem találja, amit keres, gyakran nem a keresőkérdéssel van baj, hanem a
+felülettel: rossz helyen keres. Monográfiához Szaktárs, folyóiratcikkhez ADT,
+levéltári irathoz Hungaricana. A négy felület részletes összevetését lásd
+[Az Arcanum adatbázisai](#arcanum) fejezetben.
+:::
+
+## 1. Mit tartalmaz?
+
+A portálhoz csatlakozott kiadók száma folyamatosan nő; 2026 augusztusában
+huszonkilenc kiadó szerepelt rajta. Történész szempontból a legfontosabbak
+között van az **Osiris**, a **Balassi**, a **Gondolat**, a **Napvilág**, a
+**Kronosz**, a **Századvég**, az **Akadémiai Digitális Archívum**, a **Martin
+Opitz**, valamint a **Szegedi Tudományegyetem** kiadványai.
+
+Egy-egy kiadó saját aloldalt kap, ahol a művek **kategóriák szerint** is
+böngészhetők. A Kronosz Kiadó oldalán például 2026 augusztusában 296 kötet
+szerepelt, ezen belül 132 a „Történelem – Magyar", 30 az „Életrajz – Levelezés
+– Napló" és 27 a „Történelem" kategóriában.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A Szaktárs nem teljes, és nem is akar az lenni.** Csak a csatlakozott kiadók
+művei vannak benne. Ha egy szerző könyve nem szerepel, abból **nem következik**,
+hogy nem létezik – csak annyi, hogy a kiadója nem tagja a társulásnak. A
+negatív találat itt soha nem bizonyíték.
+:::
+
+## 2. Hozzáférés
+
+A hozzáférésnek négy szintje van, és érdemes tudni, melyiken áll:
+
+| Szint | Mit jelent? |
+|---|---|
+| **Keresés** | mindenki számára szabad, regisztráció nélkül |
+| **Tartalom megjelenítése** | intézményi előfizetés szükséges |
+| **„Előfizethető" jelölésű kiadók** | egyéni, magánelőfizetés is köthető rájuk |
+| **Open access** | szabadon olvasható, előfizetés nélkül is |
+
+Az előfizető felsőoktatási intézmények hallgatói **Shibboleth**-rendszeren
+keresztül otthonról is hozzáférnek. Egyes kiadók egyes köteteit külön „Open
+access" jelöléssel is közzéteszik – ezeket a portál külön menüpontban gyűjti.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A „keresés szabad, olvasás előfizetéses" modellnek van egy kutatásmódszertani
+haszna: **előfizetés nélkül is meg tudja állapítani, hogy egy könyv releváns-e**
+a témájához. A találati lista megmutatja a könyv címét és az oldalszámot; ezután
+már célzottan kikérheti a kötetet könyvtárból.
+:::
+
+## 3. Keresés
+
+A kereső **szabad szavas keresést** végez a könyvek tartalmában – a
+metaadatoktól függetlenül, a teljes digitális szövegállományban.
+
+### 3.1 Hogyan rangsorol?
+
+A találatok relevancia szerint rendeződnek. Az algoritmus öt szempontot vesz
+figyelembe: milyen gyakran szerepelnek a keresett szavak az adott oldalon;
+milyen hosszú az oldal tartalma; milyen közel állnak egymáshoz a keresett
+kifejezések; pontosan abban a formában fordulnak-e elő, ahogy beírtuk; és
+melyik mezőben van a találat – a **címben, a szerzőnél vagy a
+tartalomjegyzékben** talált egyezés előrébb sorolódik.
+
+### 3.2 Csonkolás
+
+| Jel | Mit helyettesít? |
+|---|---|
+| `*` | tetszőleges számú karaktert |
+| `?` | 0 vagy 1 karaktert |
+| `!` | pontosan 1 karaktert |
+
+### 3.3 Operátorok
+
+| Operátor | Mit csinál? |
+|---|---|
+| `AND` | mindkét kifejezést tartalmazó oldalak |
+| `OR` | legalább az egyiket tartalmazó oldalak |
+| `NOT` | csak a bal oldalit tartalmazó oldalak |
+| `nW` | az adott szavak `n` szó távolságban, **megadott sorrendben** |
+| `nN` | az adott szavak `n` szó távolságban, **tetszőleges sorrendben** |
+
+Kifejezésre idézőjellel kereshet: a `"petőfi sándor"` és a `petőfi 0W sándor`
+ugyanazt adja. Ha maximálisan pontos egyezés kell, az `ESZO` pontos indexben
+kereshet: `ESZO=("petőfi sándor debrecenben")`.
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Mire jó a távolsági operátor?**
+
+A `magyar 3W múzeum` kifejezés olyan oldalakat ad, ahol a két szó legfeljebb
+három szó távolságban, ebben a sorrendben szerepel. Találatok lesznek: *Magyar
+Nemzeti Múzeum*, *Magyar Természettudományi Múzeum*, *Magyar Királyi
+Hadtörténelmi Múzeum*, *magyar állami tulajdonú múzeumok*.
+
+Ez az az eset, amikor egyetlen keresés helyettesít tíz különbözőt: nem kell
+előre tudnia, pontosan hogy hívták az intézményt.
+:::
+
+### 3.4 A történész két legfontosabb keresési eszköze
+
+Az alábbi kettő az, ami a gyakorlatban a legtöbbet számít, mert a **források és
+a régi szakirodalom helyesírása ingadozik**, az OCR pedig hibázik.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**a) Helyesírási változatok egyetlen kereséssel.**
+
+- `s!ket` – megtalálja a *süket* és a *siket* alakot is
+- `s!ket*` – ezen felül a *süketnéma*, *siketnéma*, *süketfajd* alakokat is
+- `c?igány` – megtalálja a *cigány* és a *czigány* alakot is
+
+**b) Téves találatok kizárása.**
+
+- `Üllő NOT (Üllői 0W út)` – az Üllőre keresést megtisztítja az Üllői úttól
+- `bor NOT ESZO=(bőr*)` – a rövid magánhangzós alakot védi a hosszútól
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért kell a csonkolás az OCR miatt?**
+
+A Szaktárs szövege optikai karakterfelismeréssel készült (lásd a
+[Digitalizálás és OCR](#ocr) fejezetet). Az OCR a régi tipográfiánál és a
+rossz nyomatnál hibázik: az *ő* betűből *ó*, az *é*-ből *e* lehet. Ha a keresett
+szó egyetlen betűje hibásan ismerődött fel, a pontos keresés **nem találja meg**
+az oldalt – és Ön azt fogja hinni, hogy nincs róla szó.
+
+A csonkolókarakterek ezt kerülik meg: a `Pet!fi* 0W Sándor*` akkor is talál,
+ha a *Petőfi* második magánhangzóját az OCR elrontotta. Ez nem trükk, hanem a
+digitalizált szövegkorpuszokkal való munka alapkészsége.
+:::
+
+## 4. A találati lista olvasása
+
+A Szaktárs találatai **oldalszintűek**: egy találat nem egy könyv, hanem egy
+könyv egy oldala. A lista minden tételnél megadja a kötet szerzőjét, címét,
+megjelenési helyét és évét, a fejezet címét és az **oldalszámot**, alatta pedig
+egy szövegkörnyezeti részletet, amelyben a keresett kifejezés kiemelve látszik.
+
+A találatok szűkíthetők: **Miben keresi?** (melyik kiadó vagy gyűjtemény),
+**Év**, **Illusztráció**, **Kategória**.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Olvassa el a szövegkörnyezetet, mielőtt megnyitja a találatot.**
+
+A teljes szövegű keresés nem tesz különbséget aközött, hogy a keresett név a
+**törzsszövegben**, egy **lábjegyzetben** vagy a **bibliográfiában** szerepel.
+Egy próbakeresésben – Kronosz Kiadó, `"Dózsa György"` – a 193 találat nagy része
+egyetlen monográfia bibliográfiájának oldalairól származott, ahol a név
+tucatszor előfordul tételcímekben. Ezek formailag tökéletes találatok, de
+tartalmilag semmit nem mondanak Dózsáról.
+
+A szövegkörnyezet ránézésre elárulja, melyikről van szó: a bibliográfiai
+oldalakon nevek és évszámok sorjáznak összefüggő mondatok nélkül.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Egy OCR-nyom a találati listában**
+
+Ugyanebben a próbakeresésben több találat szövegkörnyezete így kezdődött:
+`D­ó­z­s­a Gy­ö­r­g­y Ku­l­t­u­s­z é­s t­ö­r­t­é­n­e­l­e­m`. Ez az oldal
+**élőfeje** (a lapszélen ismétlődő könyvcím), amelyet a nyomda ritkított
+betűkkel szedett, az OCR pedig betűnként, elválasztójelekkel ismert fel.
+
+Két tanulság adódik belőle. Egyrészt: a ritkított szedésű szöveg gyakran
+kereshetetlen marad, mert a keresőnek `D ó z s a` nem azonos a `Dózsa` alakkal.
+Másrészt: az élőfej minden oldalon szerepel, tehát a rá illeszkedő találatok
+**nem a tartalomról szólnak** – csak arról, hogy a könyv címében ott a név.
+:::
+
+## 5. Az olvasófelület
+
+Egy találatot megnyitva a könyv **beszkennelt oldalképe** jelenik meg. A bal
+oldali panelnek három füle van: **oldalképek** (miniatűrök a lapozáshoz),
+**könyvjelzők**, és a **könyvön belüli találatok** listája – ez utóbbi végig
+látható marad, tehát a keresés eredményei között a köteten belül is lépkedhet.
+
+A felső eszköztáron lapozás és oldalszám-beírás, nagyítás, egy- vagy kétoldalas
+elrendezés és forgatás található.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A böngésző címsora hivatkozható.** Az olvasófelület URL-je tartalmazza a kötet
+azonosítóját, a lapszámot (`pg=`) és a keresőkérdést (`query=`). Ha egy konkrét
+oldalra akar visszatérni vagy azt megosztani egy szemináriumon, elég a címsort
+kimásolni.
+:::
+
+## 6. Hogyan hivatkozzon rá?
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A forrás a nyomtatott könyv, nem a Szaktárs.**
+
+Ez ugyanaz a szabály, amelyet a [Mi a forrás?](#mi-a-forras) fejezet a
+remediációról mond: a Szaktárs **közvetítő réteg**, nem maga a mű. A hivatkozás
+ezért a nyomtatott kötet adatait tartalmazza – szerző, cím, megjelenési hely,
+év, oldalszám –, és ehhez teszi hozzá az elérés útját.
+
+**Rossz:** Szaktárs, C. Tóth Norbert: Dózsa György, 79. o.
+
+**Jó:** C. Tóth Norbert: *Dózsa György. Kultusz és történelem.* Pécs, Kronosz
+Kiadó, 2024. 79. Elérhető: Szaktárs, <https://www.szaktars.hu/> (elérve: 2026. 08. 21.)
+:::
+
+Az oldalszám itt kivételesen problémamentes: mivel az olvasófelület a
+**beszkennelt oldalképet** mutatja, a látott oldalszám a nyomtatott kötet
+oldalszáma. (Ez nem magától értetődő – az e-könyveknél és a folyamatos szövegű
+digitális kiadásoknál éppen ez szokott hiányozni.)
+
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Amit a katalógus nem mond meg**
+
+Tegyük fel, hogy a filoxérajárvány társadalmi következményeit kutatja egy
+konkrét borvidéken, és összegyűjtötte a témába vágó monográfiákat a
+könyvtári katalógusból. A katalógus a **címek és a tárgyszavak** alapján dolgozik:
+azokat a könyveket adja, amelyek *a filoxéráról* szólnak.
+
+A Szaktárs viszont más kérdést enged feltenni: **mely könyvek említik** a
+filoxérát – akkor is, ha egészen másról szólnak? Egy agrártörténeti monográfia,
+egy megyei helytörténet, egy családtörténeti kötet vagy egy borászati
+szakkönyv néhány oldala pontosan az Ön kérdéséhez adhat adatot, miközben egyik
+sem szerepelne a tárgyszavas találati listán.
+
+**A módszertani különbség:** a katalógus a *könyv egészének* témájára kérdez, a
+teljes szövegű kereső a *könyv bármelyik oldalára*. A kettő nem helyettesíti,
+hanem kiegészíti egymást – és a szakirodalom feltárása akkor teljes, ha
+mindkettőt elvégezte.
+
+**Amire figyelnie kell:** ez a keresés sok fals találatot is hoz (bibliográfiák,
+lábjegyzetek, névazonosságok), és **rendszertelen** – nem tudja megmondani, hány
+releváns könyv maradt ki, mert a nem csatlakozott kiadók művei eleve nincsenek
+benne. A teljes szövegű keresés tehát **kiegészítő eszköz**, nem a szisztematikus
+irodalomkutatás helyettesítője.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Két keresés összevetése (30 perc)**
+
+Válasszon egy szűk témát (egy település, egy intézmény vagy egy személy a
+19–20. századból).
+
+a) Keressen rá egy könyvtári katalógusban (lásd a
+   [Szakirodalomkeresés](#szakirodalomkereses) fejezetet), és jegyezze fel, hány
+   releváns tételt talált.
+b) Keressen rá a Szaktárson, és jegyezze fel, hány **kötetet** ad (nem
+   oldalt – a listát olvasva számolja meg a különböző köteteket).
+c) Van-e olyan kötet a Szaktárs listáján, amely a katalógusban nem jött elő?
+   Miért nem?
+d) Fordítva: van-e olyan a katalógusban, ami a Szaktárson nincs? Mi lehet az oka?
+
+Az eredményt egy oldalban foglalja össze.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Keresőkérdés élesítése (20 perc)**
+
+Az alábbi három feladathoz írjon egy-egy keresőkérdést a fejezetben tanult
+operátorokkal. A megoldást indokolja.
+
+a) Olyan oldalak, ahol együtt szerepel két történelmi szereplő neve, legfeljebb
+   tíz szó távolságban, tetszőleges sorrendben.
+b) Egy településnév, amelynek régies és mai írásmódja is előfordulhat.
+c) Egy gyakori szó, amelyre keresve sok fals találatot kap egy hasonló, de más
+   jelentésű szó miatt – szűrje ki.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Találatkritika (25 perc)**
+
+Futtasson egy keresést egy személynévre valamelyik történelmi kiadó anyagában,
+és nézze meg az első húsz találatot. Osztályozza őket három csoportba:
+
+1. a törzsszövegben, érdemben szól róla;
+2. csak említi (lábjegyzet, felsorolás);
+3. bibliográfiai tétel vagy élőfej – tartalmilag üres találat.
+
+Adja meg a három csoport arányát, és írjon két mondatot arról, mit tanult ebből
+a teljes szövegű keresés természetéről.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a különbség a katalógusban és a Szaktárson végzett keresés között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A katalógus a metaadatokra keres: címre, szerzőre, tárgyszóra – vagyis arra,
+miről szól a könyv egésze. A Szaktárs a könyvek teljes szövegében keres, tehát
+megtalálja azokat a köteteket is, amelyek másról szólnak, de egy-egy oldalukon
+említik a keresett dolgot.</p>
+</details>
+
+**2. Mit jelent, hogy a keresés szabad, de a tartalom előfizetéses?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Bárki kereshet és láthatja a találati listát – a kötet adatait, az oldalszámot
+és a szövegkörnyezetet –, de a teljes oldal megjelenítéséhez intézményi
+előfizetés kell. Kutatásmódszertani haszna: előfizetés nélkül is eldönthető,
+hogy egy könyv releváns-e, és utána célzottan kikérhető könyvtárból.</p>
+</details>
+
+**3. Mire jó az `s!ket` alakú keresés?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A felkiáltójel pontosan egy karaktert helyettesít, így egyetlen kereséssel
+megtalálja a helyesírási változatokat (süket/siket) – és azokat az eseteket is,
+ahol az OCR egyetlen betűt rosszul ismert fel. A régi szövegek ingadozó
+helyesírása és az OCR-hibák miatt ez a digitalizált korpuszokkal való munka
+alapkészsége.</p>
+</details>
+
+**4. Miért nem bizonyíték a negatív találat?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a Szaktárs csak a csatlakozott kiadók műveit tartalmazza. Ha valamire
+nincs találat, az jelentheti azt is, hogy a kérdéses kötet kiadója nem tagja a
+társulásnak. A hiány tehát a gyűjtemény határáról szól, nem a szakirodalomról.</p>
+</details>
+
+**5. Honnan látszik, hogy egy találat a bibliográfiából származik?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A szövegkörnyezetből: a bibliográfiai oldalakon nevek, címtöredékek és
+évszámok sorjáznak összefüggő mondatok nélkül, és a fejezetcím is „Bibliográfia".
+Ezek formailag jó, tartalmilag üres találatok.</p>
+</details>
+
+**6. Hogyan hivatkozik egy Szaktárson olvasott könyvre?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A nyomtatott kötet adataival: szerző, cím, megjelenési hely, kiadó, év,
+oldalszám – és ehhez jelzi az elérés útját (Szaktárs, URL, elérés dátuma). A
+Szaktárs közvetítő réteg, nem maga a mű.</p>
+</details>
+
+**7. Miért nem okoz gondot itt az oldalszám, szemben sok e-könyvvel?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert az olvasófelület a beszkennelt oldalképet mutatja, tehát a látott
+oldalszám a nyomtatott kötet oldalszáma. A folyamatos szövegű digitális
+kiadásokban ez a rögzített oldalszám hiányzik, ezért ott nehezebb pontosan
+hivatkozni.</p>
+</details>
+
+## Összefoglalás
+
+A Szaktárs magyar szakkönyvkiadók műveit teszi teljes szövegében kereshetővé.
+Az ereje abban van, amit a katalógus nem tud: megtalálja azt a kötetet is,
+amelyik egyetlen oldalán említi a keresett dolgot. A gyengesége ugyanebből
+következik: sok a formailag jó, tartalmilag üres találat, és a gyűjtemény nem
+teljes – csak a csatlakozott kiadókat fedi le.
+
+Két készség tartozik hozzá. Az egyik a **keresőkérdés megfogalmazása**:
+csonkolással kezelni a helyesírási változatokat és az OCR-hibákat, távolsági
+operátorral megfogni a változó nevű intézményeket, `NOT`-tal kizárni a fals
+találatokat. A másik a **találatkritika**: minden találatnál eldönteni, hogy a
+törzsszövegből, egy lábjegyzetből vagy egy bibliográfiából származik-e.
+
+A kettő közül a második a fontosabb. Keresni könnyű; megítélni, hogy mit
+találtunk, nehéz.
+
+## Kulcsfogalmak
+
+**csonkolás** – Keresési technika, amelyben karakterhelyettesítő jelekkel
+(`*`, `?`, `!`) egyszerre több szóalakra keresünk; a helyesírási változatok és
+az OCR-hibák kezelésének fő eszköze.
+
+**oldalszintű találat** – Olyan keresési eredmény, amely nem egy dokumentumot,
+hanem egy dokumentum egy konkrét oldalát azonosítja.
+
+**Shibboleth** – Intézményi azonosítási rendszer, amely lehetővé teszi, hogy az
+előfizető intézmény hallgatói otthonról is elérjék az előfizetett
+adatbázisokat.
+
+**Szaktárs** – A Szakkiadók Társulása adatbázisportálja: magyar szakkönyvkiadók
+műveinek közös, teljes szövegben kereshető felülete.
+
+**távolsági operátor** – Keresési operátor (`nW`, `nN`), amely megadott
+szótávolságon belül, kötött vagy szabad sorrendben keresi a kifejezéseket.
+
+**teljes szövegű keresés** – A dokumentum teljes szövegében végzett keresés, a
+metaadatoktól (cím, szerző, tárgyszó) függetlenül.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Szaktárs – a portál saját ismertetője és „Felhasználói útmutató a kereséshez"
+  című súgóoldala. <https://www.szaktars.hu/felhasznaloi-utmutato/> – elérve: 2026. 08. 21.
+- A fejezetben szereplő találati példák a szerkesztő próbakereséseiből
+  származnak (Kronosz Kiadó, `"Dózsa György"`, 2026. 08. 21.).
+
+### Ajánlott irodalom {-}
+
+- Ring Orsolya: Történeti források kiadása a digitális világban – lehetőségek és
+  gyakorlat. *Magyar Tudomány* 186. (2025) 10. sz. 2039–2050.
+  <https://www.akjournals.com/view/journals/2065/186/10/article-p2039.xml>
+
+## Linkek és eszközök
+
+- Szaktárs – <https://www.szaktars.hu/> – elérve: 2026. 08. 21.
+- Szaktárs – felhasználói útmutató a kereséshez – <https://www.szaktars.hu/felhasznaloi-utmutato/> – elérve: 2026. 08. 21.
+- Szaktárs – Open access tartalmak – <https://www.szaktars.hu/open-access/> – elérve: 2026. 08. 21.
+- Szaktárs – kiadók listája – <https://www.szaktars.hu/kiadok/> – elérve: 2026. 08. 21.

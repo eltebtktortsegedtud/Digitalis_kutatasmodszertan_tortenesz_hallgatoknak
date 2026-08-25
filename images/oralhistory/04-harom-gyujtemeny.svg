@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 600" width="920" height="600" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="Három oral history gyűjtemény összehasonlítása: a 20. Század Hangja Archívum, az OSZK Történeti Interjúk Tára és a Centropa életrajzai – mit őriznek, mi látszik belőlük otthonról, mi kell a teljes anyaghoz, és mire használhatók egy alapszakos dolgozatban.">
+<title>Három oral history gyűjtemény – mit kap, és milyen feltétellel</title>
+
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="1.76">HÁROM GYŰJTEMÉNY, HÁROM HOZZÁFÉRÉSI MODELL</text>
+
+<rect x="162" y="46" width="246" height="40" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="176" y="64" font-size="16.2" font-weight="bold" fill="#2b6cb0">20. Század Hangja</text>
+<text x="176" y="79" font-size="13.5" fill="#5c6b7a">voices.tk.mta.hu (TK, Budapest)</text>
+
+<rect x="416" y="46" width="246" height="40" rx="4" fill="#fdf0e7" stroke="#c05621" stroke-width="1.6"/>
+<text x="430" y="64" font-size="16.2" font-weight="bold" fill="#c05621">OSZK Történeti Interjúk Tára</text>
+<text x="430" y="79" font-size="13.5" fill="#5c6b7a">és a Magyar Október / SZER</text>
+
+<rect x="670" y="46" width="246" height="40" rx="4" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="684" y="64" font-size="16.2" font-weight="bold" fill="#2f855a">Centropa – Életrajzok</text>
+<text x="684" y="79" font-size="13.5" fill="#5c6b7a">centropa.org/hu/biographies</text>
+
+<text x="24" y="112" font-size="14.9" font-weight="bold" fill="#1f2933">MIT ŐRIZ?</text>
+<rect x="162" y="90" width="246" height="100" rx="4" fill="#f7f9fb" stroke="#d7dee5"/>
+<text x="176" y="110" font-size="14.2" fill="#1f2933">Magyar szociológiai és társadalom-</text>
+<text x="176" y="126" font-size="14.2" fill="#1f2933">kutatások teljes anyaga az 1960-as</text>
+<text x="176" y="142" font-size="14.2" fill="#1f2933">évektől: interjú, átirat, adatlap,</text>
+<text x="176" y="158" font-size="14.2" fill="#1f2933">kérdőív, fotó, kutatási jelentés.</text>
+<text x="176" y="178" font-size="13.5" font-style="italic" fill="#2b6cb0">Kutatásonként rendezve.</text>
+
+<rect x="416" y="90" width="246" height="100" rx="4" fill="#f7f9fb" stroke="#d7dee5"/>
+<text x="430" y="110" font-size="14.2" fill="#1f2933">Mintegy 1500 filmes és videós</text>
+<text x="430" y="126" font-size="14.2" fill="#1f2933">életútinterjú a 20. század tanúival,</text>
+<text x="430" y="142" font-size="14.2" fill="#1f2933">1 órástól 40 óráig; mellette film-,</text>
+<text x="430" y="158" font-size="14.2" fill="#1f2933">rádió- és médiagyűjtemények.</text>
+<text x="430" y="178" font-size="13.5" font-style="italic" fill="#c05621">A tár 1985 óta gyűjt.</text>
+
+<rect x="670" y="90" width="246" height="100" rx="4" fill="#f7f9fb" stroke="#d7dee5"/>
+<text x="684" y="110" font-size="14.2" fill="#1f2933">Közép- és kelet-európai zsidó</text>
+<text x="684" y="126" font-size="14.2" fill="#1f2933">családok 20. századi élettörténetei,</text>
+<text x="684" y="142" font-size="14.2" fill="#1f2933">szerkesztett elbeszélés formájában,</text>
+<text x="684" y="158" font-size="14.2" fill="#1f2933">családi fényképekkel.</text>
+<text x="684" y="178" font-size="13.5" font-style="italic" fill="#2f855a">Nem szó szerinti átirat.</text>
+
+<text x="24" y="216" font-size="14.9" font-weight="bold" fill="#1f2933">MIT LÁT BELŐLE</text>
+<text x="24" y="231" font-size="14.9" font-weight="bold" fill="#1f2933">OTTHONRÓL?</text>
+<rect x="162" y="194" width="246" height="106" rx="4" fill="#ffffff" stroke="#d7dee5"/>
+<text x="176" y="214" font-size="14.2" fill="#1f2933">A gyűjtemények leírását és minden</text>
+<text x="176" y="230" font-size="14.2" fill="#1f2933">tétel teljes metaadatlapját –</text>
+<text x="176" y="246" font-size="14.2" fill="#1f2933">köztük a hozzáférési szintet.</text>
+<text x="176" y="266" font-size="14.2" font-weight="bold" fill="#1f2933">A fájlok megnyitásához</text>
+<text x="176" y="282" font-size="14.2" font-weight="bold" fill="#1f2933">nyilatkozat kell.</text>
+
+<rect x="416" y="194" width="246" height="106" rx="4" fill="#ffffff" stroke="#d7dee5"/>
+<text x="430" y="214" font-size="14.2" fill="#1f2933">Az interjúkat nem – azok helyben</text>
+<text x="430" y="230" font-size="14.2" fill="#1f2933">kutathatók. Szabadon elérhető</text>
+<text x="430" y="246" font-size="14.2" fill="#1f2933">viszont a magyaroktober.hu:</text>
+<text x="430" y="266" font-size="14.2" font-weight="bold" fill="#1f2933">a SZER 1956-os adásainak</text>
+<text x="430" y="282" font-size="14.2" font-weight="bold" fill="#1f2933">hangja és szó szerinti leirata.</text>
+
+<rect x="670" y="194" width="246" height="106" rx="4" fill="#ffffff" stroke="#d7dee5"/>
+<text x="684" y="214" font-size="14.2" fill="#1f2933">Gyakorlatilag mindent: a teljes</text>
+<text x="684" y="230" font-size="14.2" fill="#1f2933">szerkesztett életrajzot, a fotókat</text>
+<text x="684" y="246" font-size="14.2" fill="#1f2933">és a képaláírásokat, regisztráció</text>
+<text x="684" y="262" font-size="14.2" fill="#1f2933">nélkül, magyarul is.</text>
+<text x="684" y="284" font-size="13.5" font-style="italic" fill="#2f855a">Ez a legkönnyebben induló felület.</text>
+
+<text x="24" y="326" font-size="14.9" font-weight="bold" fill="#1f2933">MI KELL A TELJES</text>
+<text x="24" y="341" font-size="14.9" font-weight="bold" fill="#1f2933">ANYAGHOZ?</text>
+<rect x="162" y="304" width="246" height="106" rx="4" fill="#f7f9fb" stroke="#d7dee5"/>
+<text x="176" y="324" font-size="14.2" fill="#1f2933">Kitöltött és aláírt <tspan font-weight="bold">felhasználói</tspan></text>
+<text x="176" y="340" font-size="14.2" fill="#1f2933"><tspan font-weight="bold">nyilatkozat</tspan>, e-mailben vagy postán</text>
+<text x="176" y="356" font-size="14.2" fill="#1f2933">beküldve. A hozzáférés gyűjtemé-</text>
+<text x="176" y="372" font-size="14.2" fill="#1f2933">nyenként külön kérendő, és tételen-</text>
+<text x="176" y="388" font-size="14.2" fill="#1f2933">ként is eltérhet.</text>
+
+<rect x="416" y="304" width="246" height="106" rx="4" fill="#f7f9fb" stroke="#d7dee5"/>
+<text x="430" y="324" font-size="14.2" font-weight="bold" fill="#1f2933">Hármas engedély:</text>
+<text x="430" y="340" font-size="14.2" fill="#1f2933">az interjúalany, az interjú készítője</text>
+<text x="430" y="356" font-size="14.2" fill="#1f2933">és a tár vezetője. Ezen felül kutatói</text>
+<text x="430" y="372" font-size="14.2" fill="#1f2933">nyilatkozat, és a kutatás <tspan font-weight="bold">helyben</tspan>,</text>
+<text x="430" y="388" font-size="14.2" fill="#1f2933">az olvasóteremben történik.</text>
+
+<rect x="670" y="304" width="246" height="106" rx="4" fill="#f7f9fb" stroke="#d7dee5"/>
+<text x="684" y="324" font-size="14.2" fill="#1f2933">Az eredeti nyelvű, szó szerinti</text>
+<text x="684" y="340" font-size="14.2" fill="#1f2933">átiratokat és a nagy felbontású</text>
+<text x="684" y="356" font-size="14.2" fill="#1f2933">képeket a washingtoni Holokauszt</text>
+<text x="684" y="372" font-size="14.2" fill="#1f2933">Emlékmúzeum (USHMM) adja ki,</text>
+<text x="684" y="388" font-size="14.2" fill="#1f2933">amely megvette a gyűjteményt.</text>
+
+<text x="24" y="440" font-size="14.9" font-weight="bold" fill="#1f2933">MIRE JÓ EGY</text>
+<text x="24" y="455" font-size="14.9" font-weight="bold" fill="#1f2933">BA-DOLGOZATBAN?</text>
+<rect x="162" y="414" width="246" height="90" rx="4" fill="#ffffff" stroke="#d7dee5"/>
+<text x="176" y="434" font-size="14.2" fill="#1f2933">Annak megmutatására, hogyan néz</text>
+<text x="176" y="450" font-size="14.2" fill="#1f2933">ki egy kutatás teljes forrásanyaga –</text>
+<text x="176" y="466" font-size="14.2" fill="#1f2933">és hogy egy interjú sosem áll</text>
+<text x="176" y="482" font-size="14.2" fill="#1f2933">egyedül.</text>
+
+<rect x="416" y="414" width="246" height="90" rx="4" fill="#ffffff" stroke="#d7dee5"/>
+<text x="430" y="434" font-size="14.2" fill="#1f2933">1956-os témához azonnal</text>
+<text x="430" y="450" font-size="14.2" fill="#1f2933">használható, idézhető szövegforrás</text>
+<text x="430" y="466" font-size="14.2" fill="#1f2933">– napra és percre pontos</text>
+<text x="430" y="482" font-size="14.2" fill="#1f2933">időbélyeggel.</text>
+
+<rect x="670" y="414" width="246" height="90" rx="4" fill="#ffffff" stroke="#d7dee5"/>
+<text x="684" y="434" font-size="14.2" fill="#1f2933">Családtörténet, mindennapok,</text>
+<text x="684" y="450" font-size="14.2" fill="#1f2933">vidéki zsidó közösségek. Idézni</text>
+<text x="684" y="466" font-size="14.2" fill="#1f2933">csak a szerkesztettség jelzésével</text>
+<text x="684" y="482" font-size="14.2" fill="#1f2933">szabad.</text>
+
+<rect x="24" y="518" width="892" height="56" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.6"/>
+<text x="40" y="540" font-size="15.5" fill="#1f2933">Mindhárom gyűjtemény <tspan font-weight="bold">élő vagy nemrég élt emberek személyes adatait</tspan> kezeli. A hozzáférési feltétel nem</text>
+<text x="40" y="558" font-size="15.5" fill="#1f2933">formaság: az interjúalany hozzájárulásából következik, és a kutatóra is kötelező.</text>
+</svg>

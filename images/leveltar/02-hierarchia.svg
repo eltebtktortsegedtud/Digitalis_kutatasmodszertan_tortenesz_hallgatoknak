@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A levéltári hierarchia öt szintje: fond, állag, sorozat, tétel, darab, és hogyan épül fel ebből a levéltári jelzet.">
+<title>A levéltári hierarchia és a jelzet</title>
+
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="1.89">A LEVÉLTÁRI REND: NEM TÉMA SZERINT, HANEM IRATKÉPZŐ SZERINT</text>
+
+<rect x="24" y="46" width="500" height="52" rx="6" fill="#e6eef7" stroke="#2b6cb0" stroke-width="2"/>
+<text x="42" y="70" font-size="17.6" font-weight="bold" fill="#2b6cb0">FOND</text>
+<text x="140" y="70" font-size="16.9" fill="#1f2933">egy iratképző szerv teljes iratanyaga</text>
+<text x="140" y="88" font-size="15.5" font-style="italic" fill="#5c6b7a">például: Zala Vármegye Törvényhatósági Bizottsága</text>
+
+<rect x="60" y="106" width="464" height="52" rx="6" fill="#edf3fa" stroke="#4a7fb5" stroke-width="1.6"/>
+<text x="78" y="130" font-size="17.6" font-weight="bold" fill="#4a7fb5">ÁLLAG</text>
+<text x="176" y="130" font-size="16.9" fill="#1f2933">a fondon belüli nagyobb szervezeti egység</text>
+<text x="176" y="148" font-size="15.5" font-style="italic" fill="#5c6b7a">például: a bizottság közgyűlési iratai</text>
+
+<rect x="96" y="166" width="428" height="52" rx="6" fill="#f3f7fb" stroke="#6b96c4" stroke-width="1.4"/>
+<text x="114" y="190" font-size="17.6" font-weight="bold" fill="#6b96c4">SOROZAT</text>
+<text x="212" y="190" font-size="16.9" fill="#1f2933">azonos típusú iratok folyama</text>
+<text x="212" y="208" font-size="15.5" font-style="italic" fill="#5c6b7a">például: közgyűlési jegyzőkönyvek</text>
+
+<rect x="132" y="226" width="392" height="52" rx="6" fill="#f8fafc" stroke="#8badd0" stroke-width="1.2"/>
+<text x="150" y="250" font-size="17.6" font-weight="bold" fill="#7a9cc0">TÉTEL</text>
+<text x="248" y="250" font-size="16.9" fill="#1f2933">egy ügy iratai együtt</text>
+<text x="248" y="268" font-size="15.5" font-style="italic" fill="#5c6b7a">például: az 1873. évi kolerajárvány iratai</text>
+
+<rect x="168" y="286" width="356" height="52" rx="6" fill="#ffffff" stroke="#a8c2da" stroke-width="1.2"/>
+<text x="186" y="310" font-size="17.6" font-weight="bold" fill="#8badd0">DARAB</text>
+<text x="284" y="310" font-size="16.9" fill="#1f2933">egyetlen irat</text>
+<text x="284" y="328" font-size="15.5" font-style="italic" fill="#5c6b7a">például: a főorvos egyik jelentése</text>
+
+<rect x="556" y="46" width="340" height="292" rx="6" fill="#fdf6e7" stroke="#b7791f" stroke-width="2"/>
+<text x="726" y="72" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#b7791f" letter-spacing="0.81">EBBŐL ÁLL A JELZET</text>
+<text x="574" y="100" font-size="15.5" fill="#1f2933">A hivatkozás nem oldalszám, hanem</text>
+<text x="574" y="116" font-size="15.5" fill="#1f2933">a hierarchia szintjeinek felsorolása:</text>
+
+<rect x="574" y="132" width="304" height="86" rx="5" fill="#ffffff" stroke="#d8c08a"/>
+<text x="590" y="156" font-size="16.2" font-family="'Courier New', monospace" fill="#1f2933">HU-MNL-ZML-IV.1.a.</text>
+<text x="590" y="180" font-size="14.2" fill="#5c6b7a">ország – intézmény – tagintézmény –</text>
+<text x="590" y="196" font-size="14.2" fill="#5c6b7a">fond – állag – sorozat</text>
+<text x="590" y="212" font-size="14.2" font-style="italic" fill="#b7791f">(a példa a szerkezetet mutatja, nem valós tétel)</text>
+
+<text x="574" y="244" font-size="16.2" font-weight="bold" fill="#1f2933">Miért fontos ez a hallgatónak?</text>
+<text x="574" y="266" font-size="15.5" fill="#1f2933">Mert a jelzet az egyetlen módja annak,</text>
+<text x="574" y="282" font-size="15.5" fill="#1f2933">hogy egy másik kutató ugyanazt az</text>
+<text x="574" y="298" font-size="15.5" fill="#1f2933">iratot megtalálja. Cím és dátum nem</text>
+<text x="574" y="314" font-size="15.5" fill="#1f2933">elég: <tspan font-weight="bold">a jelzet a hivatkozás.</tspan></text>
+
+<line x1="24" y1="362" x2="896" y2="362" stroke="#d7dee5"/>
+<text x="24" y="386" font-size="17.6" font-weight="bold" fill="#1f2933">A proveniencia elve – amiért ez a rend így néz ki</text>
+<text x="24" y="412" font-size="16.9" fill="#1f2933">A levéltár <tspan font-style="italic">nem téma szerint</tspan> rendezi az iratokat, hanem aszerint, <tspan font-weight="bold">melyik szerv termelte őket</tspan>,</text>
+<text x="24" y="430" font-size="16.9" fill="#1f2933">és megőrzi azt a rendet, amelyben az a szerv tartotta. Ezért nincs „kolera” nevű fond.</text>
+<text x="24" y="456" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">A gyakorlati következmény:</tspan> a témára keresés önmagában kevés. Előbb azt kell kitalálni,</text>
+<text x="24" y="474" font-size="16.9" fill="#1f2933"><tspan font-style="italic">melyik hivatal járhatott el az ügyben</tspan> – aztán annak a fondjában kell keresni.</text>
+<text x="24" y="502" font-size="16.2" font-style="italic" fill="#c53030">Ez a legfontosabb különbség a könyvtári és a levéltári kereséshez képest.</text>
+</svg>

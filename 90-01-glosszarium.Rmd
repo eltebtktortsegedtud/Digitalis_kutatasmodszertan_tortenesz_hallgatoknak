@@ -1,0 +1,1020 @@
+# Szószedet {#szoszedet}
+
+A szószedet a fejezetek „Kulcsfogalmak” szakaszaiból épül fel, automatikusan. Minden tétel mellett feltüntetjük, melyik fejezetben vezettük be.
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés. Ahol ugyanaz a fogalom több fejezetben is szerepel, a definíciók egymás alatt olvashatók – ezek egységesítése a szerkesztés következő körének feladata.
+:::
+
+
+## A {-}
+
+**a pontosság látszata**
+
+: Az a jelenség, amikor a koordináta több tizedesjeggyel méteres pontosságot sugall, holott a forrásban csak nagyvonalú helymegjelölés szerepelt. *(→ [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok))*
+
+**academic social network (tudományos közösségi háló)**
+
+: Kereskedelmi online platform kutatók kapcsolatépítésére és publikációmegosztásra; nem repozitórium. *(→ [Academia.edu és ResearchGate](#academia))*
+
+**adat (data)**
+
+: Strukturált információ, amelyet a kutató a forrásból nyer ki a kutatási kérdései és elméleti keretei alapján; mindig interpretáció eredménye. *(→ [Adat a történettudományban](#adat))*
+
+**adatbázis**
+
+: Strukturáltan tárolt, egymással kapcsolatban lévő adatok összessége, amelyek egy meghatározott célra szervezve, elektronikusan vannak tárolva. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**AdatbázisokOnline (AOL)**
+
+: A Magyar Nemzeti Levéltár adatbázis-gyűjtő felülete: a levéltári iratokból feldolgozott, tételes és kereshető adat. *(→ [AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol))*
+
+**adatintegritás**
+
+: Az az állapot, amelyben az adatok pontosak, konzisztensek és megbízhatóak; az adatbázis-kezelő típusellenőrzéssel, kötelező mezőkkel, egyedi kulcsokkal és referenciális integritással tartja fenn. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**adatlap (interjúé)**
+
+: Az interjú alapadatait rögzítő dokumentum: ki, mikor, hol, milyen kutatás keretében készítette, kivel. Enélkül az interjú nem datálható és nem kritizálható forrásként. *(→ [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory))*
+
+**adatszegény oldal**
+
+: A gépi feldolgozás jelzése arról, hogy egy oldalról kevés adatot sikerült kinyerni. *(→ [AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol))*
+
+**adattisztítás (harmonizálás)**
+
+: Az adatbevitel utáni szakasz, amelyben az írásmódbeli, rövidítésbeli és kategorikus eltéréseket egységesítjük, az eredeti értékek megőrzése mellett. *(→ [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites))*
+
+**adatvalidáció**
+
+: A bevihető értékek előzetes korlátozása (legördülő lista, értéktartomány, típuskényszer), amely megelőzi az elgépelést és a következetlen kódolást. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+
+**aggregátor**
+
+: Nemzeti vagy szakmai gyűjtőpont, amely intézmények digitalizált anyagának leíró adatait összegyűjti, ellenőrzi, gazdagítja és továbbadja egy közös portálnak. *(→ [Europeana: európai közgyűjtemények egy felületen](#europeana))*
+
+**algyűjtemény**
+
+: Gyűjteményen belüli mappa a Zoteróban, a tételek finomabb tematikus bontására. *(→ [Hivatkozáskezelés: a Zotero](#zotero))*
+
+**állami anyakönyvezés**
+
+: 1895. október 1-jétől kötelező, állami anyakönyvvezetők által, egységes űrlapokon vezetett nyilvántartás. *(→ [Családfakutatás: felületek és forráskritika](#csaladfakutatas))*
+
+**álnevesítés (pszeudonimizálás)**
+
+: Olyan eljárás, amelynek során a személyes azonosítókat azonosítóra cseréljük, és a feloldókulcsot elkülönítve, védetten tároljuk. *(→ [Adatok publikálása, dokumentáció, etika](#adatpublikalas))*
+
+**Arcanum Kézikönyvtár**
+
+: Az Arcanum ingyenes online gyűjteménye lexikonokból, szótárakból, helységnévtárakból és történeti alapművekből; szövege kézi szedésű és korrektúrázott. *(→ [Az Arcanum tudományos gyűjteményei](#arcanum))*
+
+**Arcanum Újságok (ADT)**
+
+: Magyarország legnagyobb digitális periodika-adatbázisa; a keresés díjtalan, a megjelenítés előfizetéses. Napilapok mellett tudományos folyóiratokat is tartalmaz. *(→ [Az Arcanum tudományos gyűjteményei](#arcanum))*
+
+**archontológia**
+
+: Hivatalviselők, tisztségek és adminisztratív pozíciók adatbázisa; célja intézményi struktúrák és hatalmi viszonyok feltérképezése. *(→ [Adat a történettudományban](#adat))*
+
+: A történelem azon segédtudománya, amely a tisztségviselők, hivatalnokok hivatali névsorának összeállításával és életpályájuk kutatásával foglalkozik. *(→ [Állambiztonsági archontológia](#archontologia))*
+
+**arckeresés**
+
+: Gépi arcfelismerésen alapuló keresés sajtófotókon és illusztrációkon. *(→ [Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei](#arcanum-forras))*
+
+**atomicitás**
+
+: Az az elv, amely szerint minden mező egyetlen, tovább nem bontható értéket tartalmaz; az 1. normálforma követelménye. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**attribútum**
+
+: Egy entitás jellemzője, az adatbázis egy mezője (például születési év). *(→ [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites))*
+
+**autopszia**
+
+: A forráskritika elve, amely szerint a kutató lehetőleg eredetiben, és nem közvetítésen keresztül vizsgálja a forrást. *(→ [Mi a forrás?](#mi-a-forras))*
+
+
+## B {-}
+
+**bejátszás**
+
+: Egy filmhíradó-számon belüli önálló híradás; a Filmhíradók Online-on ez az adatbázis rekordegysége. *(→ [Filmhíradók Online: a mozgókép mint forrás](#filmhiradok))*
+
+**belső kritika**
+
+: A forráskritika része, amely a forrás tartalmi hitelességét és megbízhatóságát vizsgálja: mit állít, honnan tudhatta a szerző, milyen érdek vagy nézőpont torzíthatja. *(→ [Mi a forrás?](#mi-a-forras))*
+
+**bibliográfia**
+
+: Egy adott témához köthető szakszerű irodalomjegyzék. *(→ [Magyar Tudományos Művek Tára (MTMT)](#mtmt))*
+
+**born-digital forrás**
+
+: Olyan forrás, amely eleve digitális formában jött létre, és nem volt korábbi analóg verziója. *(→ [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr))*
+
+: Olyan forrás, amely már eleve digitális formában jött létre, és nem volt korábbi analóg verziója (pl. e-mail, közösségimédia-bejegyzés). *(→ [Mi a forrás?](#mi-a-forras))*
+
+**bűnügyi adat**
+
+: A személyes adatok egyik alcsoportja. *(→ [Adatkezelés és adatvédelem](#adatvedelem))*
+
+
+## C {-}
+
+**capta**
+
+: Drucker fogalma az adat pontosabb megnevezésére: hangsúlyozza, hogy az adatot a kutató konstruálja, nem pedig „adott”. *(→ [Adat a történettudományban](#adat))*
+
+**CC BY-SA**
+
+: Creative Commons „Nevezd meg! – Így add tovább!" licenc: szabad felhasználás a forrás megnevezésével, az átdolgozás pedig azonos licenc alatt adható tovább. *(→ [Fortepan: közösségi fotóarchívum](#fortepan))*
+
+**choropleth térkép**
+
+: Területszínezéses térkép, amely egy mennyiséget földrajzi egységenként színárnyalattal jelenít meg. *(→ [Kutatási eredmények vizualizálása](#vizualizacio))*
+
+**cikkszegmentálás**
+
+: A beszkennelt újságoldal cikkekre bontása: az olvasási sorrend helyreállítása, a címek és képaláírások felismerése. *(→ [Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei](#arcanum-forras))*
+
+**cikkszintű index**
+
+: Olyan adatbázis, amely nem a kiadvány egészét, hanem az egyes cikkeket írja le; a MATARKA a folyóiratok tartalomjegyzékéből építi. *(→ [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses))*
+
+**Copyright Not Evaluated**
+
+: Jogállapot-jelzés, amely azt közli, hogy a szolgáltató nem vizsgálta meg a szerzői jogi helyzetet; nem tiltás, hanem a bizonytalanság jelzése. *(→ [Europeana: európai közgyűjtemények egy felületen](#europeana))*
+
+**Creative Commons licenc**
+
+: Szabványos felhasználási engedélycsalád (CC0, CC BY, CC BY-SA, CC BY-NC), amely előre rögzíti, mit tehet a felhasználó a művel. *(→ [Europeana: európai közgyűjtemények egy felületen](#europeana))*
+
+**csillagos ház**
+
+: Az 1944. június 16-i fővárosi rendelettel kényszerlakhelyül kijelölt budapesti épület, amelynek bejárata fölé sárga Dávid-csillagot kellett elhelyezni; a beköltözés határideje 1944. június 21. volt. *(→ [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok))*
+
+**csonkolás**
+
+: Keresési technika, amelyben karakterhelyettesítő jelekkel (`*`, `?`, `!`) egyszerre több szóalakra keresünk; a helyesírási változatok és az OCR-hibák kezelésének fő eszköze. *(→ [Szaktárs: magyar szakkönyvek egy felületen](#szaktars))*
+
+: Keresési fogás, amellyel a szótő után tetszőleges karakterek állhatnak (`*`); magyar szövegben a toldalékolás miatt szinte mindig szükséges. *(→ [Az Arcanum tudományos gyűjteményei](#arcanum))*
+
+**csonkolt tengely**
+
+: Nem nullától induló értéktengely; a különbségeket felnagyítja, ezért gyakori félrevezetési forma. *(→ [Kutatási eredmények vizualizálása](#vizualizacio))*
+
+
+## D {-}
+
+**data-ink ratio**
+
+: Tufte fogalma: a valódi adatot hordozó és az összes felhasznált grafikai elem aránya; minél magasabb, annál tisztább az ábra. *(→ [Kutatási eredmények vizualizálása](#vizualizacio))*
+
+**digitális bölcsészet**
+
+: Interdiszciplináris terület, amely a digitális eszközök és technikák használatát jelenti a bölcsészettudományi kutatásokban. *(→ [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet))*
+
+**digitális forráskiadás**
+
+: Történeti dokumentumok tudományos igényű, kritikai jegyzetekkel és metaadatokkal ellátott, kereshető digitális közzététele. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+**digitális kulturális örökség**
+
+: A kulturális örökség digitális formában megőrzött és hozzáférhetővé tett része, illetve az ezt célzó tevékenység. *(→ [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet))*
+
+**digitális történettudomány**
+
+: A digitális bölcsészet történeti kutatásra szakosodott ága; eredményei többek között digitális archívumok, adatvizualizációk, interaktív térképek. *(→ [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet))*
+
+**digitalizált forrás**
+
+: Olyan forrás, amelyet eredetileg analóg formában (papíron, tárgyként) hoztak létre, és utólag digitalizáltak (szkennelés, OCR, metaadatozás). *(→ [Mi a forrás?](#mi-a-forras))*
+
+**digitalizált kiadás vs. digitális kiadás**
+
+: A digitalizált kiadás egy nyomtatott kiadvány elektronikus másolata; a digitális kiadás a digitális közeg logikája szerint készül, és nem reprodukálható maradéktalanul nyomtatásban. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+**dinamikus szűrő**
+
+: Olyan találati listaszűrő, amely csak az adott találathalmazban ténylegesen előforduló szűrési feltételeket ajánlja fel. *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
+
+**distant reading (távoli olvasás)**
+
+: Nagy szövegmennyiségben statisztikai módszerekkel mintázatokat kereső megközelítés, a szoros olvasás ellenpárja. *(→ [Adat a történettudományban](#adat))*
+
+**DOI**
+
+: Digitális objektumazonosító; az adatpublikáció állandó, hivatkozható címe (lásd az [ORCID és DOI](#orcid-doi) fejezetet). *(→ [Adatok publikálása, dokumentáció, etika](#adatpublikalas))*
+
+**DOI (Digital Object Identifier)**
+
+: Digitális objektumazonosító: egyedi hivatkozás, amely információkat tartalmaz egy objektumról (pl. online dokumentumról vagy adatkészletről) és annak eléréséről. Biztosítja az online megjelenő közlemények egyértelmű azonosítását és hosszú távú elérhetőségét. *(→ [Szerzői és dokumentumazonosítók: ORCID és DOI](#orcid-doi))*
+
+**Dublin Core**
+
+: Egyszerű, széles körben elfogadott metaadat-szabvány alapadatok tárolására. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+
+## E {-}
+
+**egyházi anyakönyv**
+
+: 1895 előtt a felekezetek által vezetett keresztelési, házassági és temetési nyilvántartás; nyelve gyakran latin vagy német. *(→ [Családfakutatás: felületek és forráskritika](#csaladfakutatas))*
+
+**elektronikus levéltári nyilvántartó rendszer**
+
+: Egy levéltár hivatalos nyilvántartását tartalmazó, jogszabályok és szabványok szerint vezetett rendszer. *(→ [Elektronikus Levéltári Portál (ELP)](#elp))*
+
+**elektronikus levéltári segédadatbázis**
+
+: A levéltári anyag valamilyen szempontú, a hivatalos nyilvántartáson kívüli csoportosítása, tematikus vagy időrendi gyűjteményekbe rendezve. *(→ [Elektronikus Levéltári Portál (ELP)](#elp))*
+
+**elhangzó szöveg**
+
+: A hangos híradók narrációjának átirata; a korabeli nyilvánosság nyelvének közvetlen forrása. *(→ [Filmhíradók Online: a mozgókép mint forrás](#filmhiradok))*
+
+**elsődleges forrás**
+
+: Olyan forrás, amely közvetlenül a vizsgált korszakból vagy eseményből származik, és nem rétegződik közé egy későbbi értelmezés. *(→ [Mi a forrás?](#mi-a-forras))*
+
+**elsődleges kulcs (primary key)**
+
+: A táblán belül minden rekordot egyedileg azonosító mező; nem lehet üres, és nem változik. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**entitás**
+
+: Az adatmodell egy önálló objektumtípusa (személy, intézmény, esemény, hely). *(→ [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites))*
+
+**entitástár**
+
+: A kiadásban azonosított személyek, helyek, intézmények és művek nyilvántartása, amelyhez a szövegben szereplő említések hozzákapcsolódnak. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+**eszközkritika**
+
+: Annak módszeres vizsgálata, hogy egy digitális eszköz felépítése és tartalmi lefedettsége miként befolyásolja a kutatás eredményét. *(→ [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet))*
+
+**Europeana**
+
+: Az Európai Unió támogatásával működő közös hozzáférési pont Európa digitalizált kulturális örökségéhez; több mint kétezer intézmény anyagát aggregálja. *(→ [Europeana: európai közgyűjtemények egy felületen](#europeana))*
+
+
+## F {-}
+
+**FAIR alapelvek**
+
+: Megtalálható, hozzáférhető, interoperábilis, újrahasználható – a nyílt adatpublikálás négy követelménye. *(→ [Adatok publikálása, dokumentáció, etika](#adatpublikalas))*
+
+**fakszimile kiadás**
+
+: Az eredeti dokumentum képi megjelenítése digitalizált formában, az eredeti külalak megőrzésével. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+**fazetta**
+
+: A rendszer által felkínált, előre paraméterezett szűrési lehetőség a találati listán. *(→ [Elektronikus Levéltári Portál (ELP)](#elp))*
+
+**felbontás (dpi)**
+
+: A digitalizált kép részletgazdagságának mértéke; szöveghez legalább 300 dpi, kézirathoz 600 dpi ajánlott. *(→ [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr))*
+
+**felhőalapú tárhely**
+
+: Interneten keresztül elérhető tárolószolgáltatás, amely helyfüggetlen hozzáférést, verziókövetést és közös munkát tesz lehetővé. *(→ [Adatkezelés és adatvédelem](#adatvedelem))*
+
+**feltételesen megengedett használat**
+
+: Olyan MI-használat, amely csak meghatározott feltételek – BA szinten az oktató előzetes írásbeli engedélye, teljes dokumentáció és kritikai értékelés – mellett engedélyezett. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**filmhíradó**
+
+: Rendszeresen készülő, mozikban a főfilm előtt vetített összeállítás önálló híradásokból; a televízió elterjedése előtt az egyetlen mozgóképes hírműfaj. *(→ [Filmhíradók Online: a mozgókép mint forrás](#filmhiradok))*
+
+**FKERES (VLOOKUP)**
+
+: Táblázatkezelő függvény, amely egy azonosító alapján egy másik tartományból hoz be értéket; két munkalap összekapcsolására használják, de oszlopbeszúrásra törékeny. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+
+**fond**
+
+: Egy iratképző szerv szervesen összetartozó iratanyaga; a levéltári rendszerezés legfelső szintje. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+: Levéltári alapfogalom: egy iratképző szerv (például egy minisztérium, egy megyei közgyűlés) iratainak szervesen összetartozó egysége; a levéltári rendszerezés legfelső szintje. A teljes hivatkozáshoz a fond mellett az állag, a sorozat és a tétel is szükséges. *(→ [Hungaricana Közgyűjteményi Portál](#hungaricana))*
+
+**forrás**
+
+: Minden olyan dokumentum, tárgy vagy emlék, amely a múltról közvetlen vagy közvetett információt hordoz, és amelynek alapján a történész következtetéseket vonhat le. A forrásként való azonosítás kérdésfüggő. *(→ [Mi a forrás?](#mi-a-forras))*
+
+**forrásközlő oldal**
+
+: Olyan digitális felület, amely nem kereshető adatbázis, hanem szerkesztői válogatásban, böngészhető szerkezetben tesz közzé forrásokat. *(→ [Tüntetések, demonstrációk 1988–1989](#tuntetesek))*
+
+**forráskritika**
+
+: A források megbízhatóságának, keletkezési körülményeinek és torzításainak módszeres vizsgálata; külső és belső kritikára osztható. *(→ [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas))*
+
+: Az a módszertani eljárás, amellyel a történész a forrásokhoz kapcsolódó kérdéseket szisztematikusan felteszi (mikor, ki, miért, mit állít, milyen torzítással). *(→ [Mi a forrás?](#mi-a-forras))*
+
+**Fortepan**
+
+: Szabad felhasználású, közösségi fotóarchívum; anyaga adományokból áll, a leírásokat önkéntes szerkesztők írják. *(→ [Fortepan: közösségi fotóarchívum](#fortepan))*
+
+**fotóhagyaték**
+
+: Egy fotós vagy egy család teljes fennmaradt képanyaga; korpuszként elemezve többet mond, mint az egyes képek külön-külön. *(→ [Fortepan: közösségi fotóarchívum](#fortepan))*
+
+
+## G {-}
+
+**geokódolás**
+
+: Az a folyamat, amely során a történeti adatokhoz földrajzi koordinátákat rendelünk hozzá, lehetővé téve azok térbeli megjelenítését. *(→ [Budapest Időgép](#idogep))*
+
+: Szöveges helymegjelölés (cím, településnév, helyrajzi szám) átalakítása koordinátává; kiindulópontja egy adat. *(→ [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok))*
+
+**georeferálás**
+
+: Digitalizált térkép pontjainak valós koordináta-rendszerhez rendelése (részletesen lásd a [Budapest Időgép](#idogep) fejezetben). *(→ [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet))*
+
+: Történeti térkép mai koordinátarendszerbe illesztése, amelynek révén a lapok egymásra fektethetők és összehasonlíthatók. *(→ [Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei](#arcanum-forras))*
+
+: Digitalizált térkép pontjainak valós koordináta-rendszerhez illesztése; kiindulópontja egy kép. *(→ [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok))*
+
+**georeferált térkép**
+
+: Olyan digitális vagy digitalizált térkép, amelynek minden pontja hozzá van rendelve a Föld egy valós koordináta-rendszeréhez (pl. EOV vagy WGS 84). A beszkennelt raszteres képet néhány jól azonosítható pont vagy objektum segítségével kell ráilleszteni egy georeferált alaptérképre. *(→ [Budapest Időgép](#idogep))*
+
+**gráfadatbázis**
+
+: Csomópontokból (entitások) és élekből (kapcsolatok) álló adatbázis; a hálós modell mai megfelelője, prozopográfiai kapcsolathálók tárolására alkalmas. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**gyűjtemény (collection)**
+
+: Tematikus mappa a Zoteróban a bibliográfiai tételek rendszerezésére. *(→ [Hivatkozáskezelés: a Zotero](#zotero))*
+
+**gyűjtőkör**
+
+: Annak meghatározása, hogy egy adatbázis mit vesz fel és mit nem; ismerete nélkül egy hiányzó találat nem értelmezhető. *(→ [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok))*
+
+
+## H {-}
+
+**hallucináció**
+
+: Az a jelenség, amikor az MI valósnak látszó, de nem létező információt (például bibliográfiai tételt vagy levéltári jelzetet) állít elő. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**hálózatelemzés**
+
+: Kapcsolatok rendszerének (személyek, intézmények, szövegek közötti kötések) kvantitatív vizsgálata. *(→ [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet))*
+
+**hálózati személy**
+
+: Az a személy, aki az állambiztonsági szervezetek számára titokban, fedéssel és fedőnévvel jelentést adott, vagy ilyen jellegű beszervezési nyilatkozatot írt alá, vagy ilyen tevékenységért előnyben részesült. *(→ [Állambiztonsági archontológia](#archontologia))*
+
+**harmadlagos forrás**
+
+: Olyan forrás, amely a másodlagos irodalmat foglalja össze (kézikönyv, lexikon, Wikipédia-szócikk). Tudományos hivatkozásra ritkán használjuk. *(→ [Mi a forrás?](#mi-a-forras))*
+
+**helyrajzi szám**
+
+: Az ingatlan hivatalos, közigazgatási azonosítója; történeti anyagon stabilabb hivatkozási alap, mint a házszám. *(→ [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok))*
+
+**helységnévtár**
+
+: Segédkönyv, amely rögzíti, hogy egy település mikor milyen néven és melyik közigazgatási egységben szerepelt; nélküle a történeti földrajzi adat értelmezhetetlen. *(→ [Az Arcanum tudományos gyűjteményei](#arcanum))*
+
+**hiányzó kópia**
+
+: Olyan rekord, amelynek adatai ismertek, de a filmfelvétel nem maradt fenn; negatív bizonyítékként hivatkozható. *(→ [Filmhíradók Online: a mozgókép mint forrás](#filmhiradok))*
+
+**hierarchikus adatbázis**
+
+: Fa struktúrájú adatmodell, amelyben minden elemnek egy szülője van; ma XML-alapú formában (EAD, TEI) él tovább. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**historiográfia**
+
+: A történetírás története; egy téma kutatástörténete, a korábbi értelmezések és viták számbavétele. *(→ [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas))*
+
+**hivatásos alkalmazott**
+
+: Az a személy, aki az állambiztonsági szervezetekkel hivatásos szolgálati viszonyban állt, ideértve a „titkos” és a „szigorúan titkos” állományú munkatársakat is (2003. évi III. törvény 1. § (2) 4.). *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
+
+: Az a személy, aki az állambiztonsági szervezetekkel hivatásos szolgálati viszonyban állt, ideértve a „titkos” és a „szigorúan titkos” állományú munkatársakat is. *(→ [Állambiztonsági archontológia](#archontologia))*
+
+**hivatkozási stílus**
+
+: Formai szabályrendszer, amely meghatározza a hivatkozások és az irodalomjegyzék felépítését (pl. *Korall*, APA, Chicago). *(→ [Hivatkozáskezelés: a Zotero](#zotero))*
+
+**hivatkozáskezelő rendszer**
+
+: Szoftver, amely bibliográfiai adatokat gyűjt és rendszerez, és a szövegszerkesztővel együttműködve automatikusan generálja a hivatkozásokat és az irodalomjegyzéket. *(→ [Hivatkozáskezelés: a Zotero](#zotero))*
+
+**hozzájárulási nyilatkozat**
+
+: Az interjúalany által aláírt dokumentum, amelyben meghatározza, milyen feltételekkel használható fel később az elbeszélése: megnevezhető-e, archiválható-e, felhasználható-e másodelemzéshez. *(→ [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory))*
+
+**HTR (handwritten text recognition)**
+
+: Kézírás-felismerés: a kézzel írt szövegek gépi olvasására szolgáló, betanítást igénylő eljárás (pl. Transkribus). *(→ [Digitális forráskiadás](#forraskiadas))*
+
+**HTR (kézírás-felismerés)**
+
+: Kézzel írt szövegek gépi olvasása; eredménye nem biztos átirat, hanem valószínűségi becslés. *(→ [AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol))*
+
+**HTR (kézírásfelismerés)**
+
+: Kifejezetten kézírásos szövegek gépi felismerésére szolgáló technológia (pl. Transkribus). *(→ [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr))*
+
+
+## I {-}
+
+**idegen kulcs (foreign key)**
+
+: Egy másik tábla elsődleges kulcsára hivatkozó mező, amely kapcsolatot teremt a két tábla között. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**idézettség**
+
+: Annak mérőszáma, hányszor hivatkoztak egy műre; a téma feltárásában a hivatkozó munkák gyakran fontosabbak, mint a kiindulási mű. *(→ [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses))*
+
+: Annak mutatója, hogy egy publikációra hány másik tudományos munka hivatkozik. *(→ [Magyar Tudományos Művek Tára (MTMT)](#mtmt))*
+
+**időmetszet (állapotfelvétel)**
+
+: Olyan adatmodell, amely nem folyamatot, hanem egyetlen időpont állapotát rögzíti; rekordjai közvetlenül összevethetők, de a változásról nem tud beszámolni. *(→ [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok))*
+
+**idővonal**
+
+: Olyan felhasználói felület, amely az eseményeket időrendi sorrendben jeleníti meg. *(→ [Tüntetések, demonstrációk 1988–1989](#tuntetesek))*
+
+**index**
+
+: Egy forrás adatainak kereshetővé tett kivonata; megtaláló eszköz, nem forrás. *(→ [Családfakutatás: felületek és forráskritika](#csaladfakutatas))*
+
+**intézményi hozzáférés**
+
+: Az egyetem előfizetése révén elérhető tartalom; belépés nélkül ugyanaz a felület mást mutat. *(→ [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses))*
+
+**inzert (inzertszöveg)**
+
+: A néma filmhíradókban a képre írt felirat; a felületen betűhív átiratban szerepel, és kereshető. *(→ [Filmhíradók Online: a mozgókép mint forrás](#filmhiradok))*
+
+**ISBN**
+
+: Nemzetközi Szabványos Könyvazonosító: 13 (2007 előtt 10) számjegyű kód könyvek és önálló kiadványok azonosítására. *(→ [Szerzői és dokumentumazonosítók: ORCID és DOI](#orcid-doi))*
+
+
+## J {-}
+
+**jelszókezelő**
+
+: Alkalmazás, amely titkosított formában tárolja a jelszavainkat; egyetlen mesterjelszóval nyitható. *(→ [Adatkezelés és adatvédelem](#adatvedelem))*
+
+**jogállapot-jelzés (rights statement)**
+
+: A szolgáltató intézmény nyilatkozata a digitális másolat jogi helyzetéről; nem azonos a mű tényleges jogi státuszával. *(→ [Europeana: európai közgyűjtemények egy felületen](#europeana))*
+
+**JOIN (összekapcsolás)**
+
+: Adatbázis-művelet, amely két táblát a közös kulcsmező mentén kapcsol össze; az FKERES tartós, karbantartást nem igénylő megfelelője. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+
+
+## K {-}
+
+**kapcsolótábla**
+
+: Két tábla közé iktatott harmadik tábla, amely az N:M kapcsolatot azonosítópárokra bontja. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**kegyeleti jog**
+
+: A Ptk. által védett jog, amely alapján a hozzátartozók felléphetnek elhunyt személy személyhez fűződő jogának sérelme esetén. *(→ [Adatok publikálása, dokumentáció, etika](#adatpublikalas))*
+
+**képaláírás**
+
+: A képhez utólag rendelt leíró szöveg; nem a forrás része, hanem megállapítás, amely több tudásréteget kever. *(→ [Fortepan: közösségi fotóarchívum](#fortepan))*
+
+**kétfaktoros azonosítás**
+
+: A jelszó mellé második védelmi vonalat állító eljárás, jellemzően hitelesítő alkalmazás által generált kóddal. *(→ [Adatkezelés és adatvédelem](#adatvedelem))*
+
+**kétrétegű PDF**
+
+: Olyan PDF-fájl, amely a dokumentum grafikai megjelenítése mellett egy szövegként azonosítható réteget is tartalmaz. *(→ [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr))*
+
+**kettős datálás**
+
+: Az az elv, hogy egy visszaemlékező forrásnál mindig két időpontot kell megadni és figyelembe venni: az elbeszélt eseményét és az elbeszélés keletkezéséét. *(→ [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory))*
+
+**kifejezéskeresés (idézőjeles keresés)**
+
+: Több szóból álló kifejezés keresése egyetlen egységként, idézőjelek közé zárva; enélkül a kereső a szavak külön-külön előfordulását is elfogadja. *(→ [Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei](#arcanum-forras))*
+
+**kliometria**
+
+: Közgazdasági modellek tesztelése történeti anyagon. *(→ [Adat a történettudományban](#adat))*
+
+**kódkönyv (data dictionary)**
+
+: Az adatbázis oszlopainak leírása: típus, lehetséges értékek, jelentés. *(→ [Adatok publikálása, dokumentáció, etika](#adatpublikalas))*
+
+**kódtábla**
+
+: Feloldó tábla, amely a szabad szöveges értékeket szabványosított kategóriákhoz rendeli. *(→ [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites))*
+
+**kontrollforrás**
+
+: Olyan további forrás, amellyel egy adat hitelessége ellenőrizhető (például parancsgyűjtemények aláírás–beosztás párjai az önéletrajzi adatok mellett). *(→ [Állambiztonsági archontológia](#archontologia))*
+
+**könyvtári katalógus**
+
+: Egy vagy több könyvtár állományának nyilvántartása; arról ad választ, hogy egy mű fizikailag hol érhető el és kölcsönözhető-e. *(→ [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses))*
+
+**korrektúrázott szöveg**
+
+: Kézi szedéssel vagy utólagos emberi javítással készült digitális szöveg, szemben az OCR nyers kimenetével; itt a negatív találat erős bizonyíték. *(→ [Az Arcanum tudományos gyűjteményei](#arcanum))*
+
+**kötelespéldány**
+
+: Jogszabályi kötelezettség, amelynek alapján minden Magyarországon megjelent kiadványból ingyenes példányt kell beszolgáltatni; ezért teljes a nemzeti könyvtár katalógusa. *(→ [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses))*
+
+**közgyűjtemény**
+
+: Olyan intézmény (levéltár, könyvtár, múzeum), amely közfeladatként őriz és tesz hozzáférhetővé kulturális javakat. *(→ [Hungaricana Közgyűjteményi Portál](#hungaricana))*
+
+**közirat**
+
+: Minden olyan irat, amely közfeladatot ellátó szerv irattári anyagába tartozik vagy tartozott, a keletkezés idejétől és az őrzés helyétől függetlenül. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+**közkincs (public domain)**
+
+: Olyan mű, amelynek szerzői jogi védelmi ideje lejárt (Magyarországon a szerző halálától számított 70 év után), és így szabadon felhasználható. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+**közlevéltár**
+
+: A nem selejtezhető köziratokkal kapcsolatos levéltári feladatokat végző, közfeladatot ellátó szerv által fenntartott levéltár. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+**közös kereső (discovery)**
+
+: Olyan keresőfelület, amely több független adatbázist szólít meg egyetlen űrlapról, és a válaszokat egységes formában jeleníti meg. *(→ [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses))*
+
+**kritikai kiadás**
+
+: A szöveg átírása jegyzetekkel, kritikai megjegyzésekkel és a szövegváltozatok bemutatásával. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+**különleges adat**
+
+: Szenzitív személyes adat: etnikai, faji származásra, politikai, vallási vagy világnézeti meggyőződésre utaló, illetve genetikai, biometrikus és egészségügyi adat. *(→ [Adatkezelés és adatvédelem](#adatvedelem))*
+
+**külső kritika**
+
+: A forráskritika része, amely a forrás formai és anyagi sajátosságait vizsgálja: valódi-e, mikor keletkezett, ki készítette. *(→ [Mi a forrás?](#mi-a-forras))*
+
+**kutatási kérdés**
+
+: A kutatás vezérkérdése, amely időben és térben behatárolt, a források alapján megválaszolható, releváns és elemzésre ösztönző. *(→ [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas))*
+
+
+## L {-}
+
+**lapos (flat file) adatbázis**
+
+: Egyetlen táblából álló adatbázis kapcsolatok nélkül; kis, egyszerű listákhoz alkalmas. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**leírási egység**
+
+: A levéltári nyilvántartás egy rekordja, amely egy adott szintű iratanyagot (fond, állag, sorozat, tétel, darab) ír le. *(→ [Elektronikus Levéltári Portál (ELP)](#elp))*
+
+: A levéltári nyilvántartás egy rekordja, amely egy adott szintű iratanyagot ír le (fond, állag, sorozat, tétel, darab). *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
+
+**levéltári anyag**
+
+: Az irattári anyagnak, továbbá a természetes személyek iratainak levéltárban őrzött maradandó értékű része, valamint a védetté nyilvánított maradandó értékű magánirat. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+**levéltári jelzet**
+
+: Az iratanyag szabványos azonosítója, amely az országkódot, az intézmény azonosítóját és a hierarchia szintjeit tartalmazza; levéltári forrásra ezzel kell hivatkozni. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+: Az iratanyag szabványos azonosítója, amely az országkódot, az intézmény azonosítóját és a hierarchia szintjeit tartalmazza. *(→ [Elektronikus Levéltári Portál (ELP)](#elp))*
+
+**levéltári struktúra**
+
+: A levéltári anyag hierarchikus rendje, amely a fondtól az egyes iratokig tagolja az állományt. *(→ [Elektronikus Levéltári Portál (ELP)](#elp))*
+
+**LOCKSS**
+
+: *Lots of Copies Keep Stuff Safe*: a több helyen tárolás megőrzési elve. *(→ [Adatok publikálása, dokumentáció, etika](#adatpublikalas))*
+
+
+## M {-}
+
+**MACSE**
+
+: Magyar Családtörténet-kutató Egyesület; amatőr kutatók önkéntes adatfelajánlásaiból épített adattárakat működtet. *(→ [Családfakutatás: felületek és forráskritika](#csaladfakutatas))*
+
+**magabiztossági küszöb**
+
+: Beállítható érték, amely megszabja, mennyire legyen biztos a gépi felismerés ahhoz, hogy a találat megjelenjen; a kutatásban dokumentálandó paraméter. *(→ [AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol))*
+
+**maradandó értékű irat**
+
+: Olyan irat, amely a történelmi múlt kutatásához, a közfeladatok ellátásához vagy az állampolgári jogok érvényesítéséhez nélkülözhetetlen, más forrásból nem vagy csak részlegesen megismerhető adatot tartalmaz. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+**másodelemzés**
+
+: Egy korábbi kutatás céljára felvett anyag újraolvasása egy másik kutatási kérdés szempontjából; a kvalitatív kutatási archívumok egyik fő célja, hogy ezt lehetővé tegyék. *(→ [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory))*
+
+**másodlagos forrás**
+
+: Olyan forrás, amelyet egy későbbi szerző készített az elsődleges források alapján, és amely már értelmezést is tartalmaz (monográfia, szakcikk, tankönyv). *(→ [Mi a forrás?](#mi-a-forras))*
+
+**MATARKA**
+
+: Magyar folyóiratok tartalomjegyzékeinek kereshető adatbázisa; a Miskolci Egyetem Könyvtár, Levéltár, Múzeum üzemelteti, ingyenes. *(→ [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses))*
+
+**megbízható MI-szolgáltatás**
+
+: Az egyetem szerződéses keretében, egyetemi fiókkal használt MI-környezet (a dékáni utasítás példája: az egyetemi Teams, Copilot). Csak a szerzői jogvédett tartalom bemenetként való használatát oldja fel; a személyes adatokra és a képzési szintű tiltásokra vonatkozó szabályokat nem érinti. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**mesterjelszó**
+
+: Az a jelszó, amellyel a jelszókezelő tartalmához hozzáférünk. *(→ [Adatkezelés és adatvédelem](#adatvedelem))*
+
+**metaadat**
+
+: A digitális dokumentumot leíró, rendszerező és kontextusba helyező információ; lehet deskriptív vagy technikai. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+: Egy dokumentumról szóló, strukturált leíró adat (szerző, cím, dátum, jelzet, terjedelem); a katalogizálás alapja. *(→ [Hungaricana Közgyűjteményi Portál](#hungaricana))*
+
+**MI-használati nyilatkozat**
+
+: A beadott írásműhöz csatolt, aláírt dokumentum, amelyben a hallgató számot ad arról, használt-e MI-eszközt, és ha igen, milyen céllal, milyen módon, melyiket és a dolgozat mely részében. A szakdolgozat kötelező eleme; a valótlan tartalmú nyilatkozat a plágiummal azonos megítélés alá esik. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**mikrotörténet**
+
+: Olyan történetírási irányzat és módszer, amely a makroszintű folyamatok helyett egy kisebb, jól behatárolható egységet – egyetlen eseményt, személyt, családot vagy közösséget – vizsgál nagy alapossággal. *(→ [Budapest Időgép](#idogep))*
+
+: Olyan történetírási irányzat és módszer, amely a makroszintű folyamatok helyett egy kisebb, jól behatárolható egységet vizsgál nagy alapossággal. *(→ [Állambiztonsági archontológia](#archontologia))*
+
+**munkafüzet és munkalap**
+
+: A táblázatkezelő fájlja (munkafüzet) és annak egy-egy lapja (munkalap); ökölszabály: egy munkalap egy jól körülhatárolt téma. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+
+
+## N {-}
+
+**nagy nyelvi modell**
+
+: Statisztikai mintafelismerő rendszer, amely nagy szövegmennyiségen tanult, és valószínűségeket számol a következő szó előrejelzésére. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**névtér**
+
+: Azonosított entitások (személy, testület, hely) nyilvántartása, amelyre betűsor helyett lehet keresni. *(→ [AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol))*
+
+**névtéradatbázis**
+
+: Szabványosított névazonosítókat tartalmazó adatbázis, amely lehetővé teszi, hogy különböző gyűjtemények ugyanarra a személyre ugyanazzal az azonosítóval hivatkozzanak. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+**névváltoztatás (névmagyarosítás)**
+
+: Hivatalos családnév-változtatás; ha a kutató nem tud róla, ugyanaz a család két néven, egymástól elszakadva jelenik meg a forrásokban. *(→ [Családfakutatás: felületek és forráskritika](#csaladfakutatas))*
+
+**nézői címke**
+
+: Regisztrált felhasználó által megadott címke; keresési segédlet, de nem forrásértékű állítás. *(→ [Filmhíradók Online: a mozgókép mint forrás](#filmhiradok))*
+
+**normalizálás**
+
+: Az adatbázis szerkezetének olyan átalakítása, amely minimalizálja a redundanciát és maximalizálja az adatintegritást. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**NoSQL**
+
+: Gyűjtőfogalom a nem relációs adatbázis-modellekre (*Not Only SQL*); rugalmas szerkezet és vízszintes skálázhatóság jellemzi. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**nyilvános magánlevéltár**
+
+: Nem közfeladatot ellátó szerv vagy természetes személy által fenntartott, nyilvánosan kutatható levéltár; legfontosabb csoportjuk az egyházi levéltáraké. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+
+## O {-}
+
+**OAI-PMH**
+
+: Nyílt szabvány, amely a repozitóriumok metaadatainak gépi begyűjtését és más rendszerekbe való áttöltését teszi lehetővé. *(→ [Repozitóriumok és nyílt hozzáférés](#repozitoriumok))*
+
+**OCR (optikai karakterfelismerés)**
+
+: Kép típusú dokumentumból automatikusan előállított gépi szöveg; minősége a forrás állapotától, a betűtípustól és a szkennelési minőségtől függ. *(→ [Hungaricana Közgyűjteményi Portál](#hungaricana))*
+
+**oldalszintű találat**
+
+: Olyan keresési eredmény, amely nem egy dokumentumot, hanem egy dokumentum egy konkrét oldalát azonosítja. *(→ [Szaktárs: magyar szakkönyvek egy felületen](#szaktars))*
+
+: Olyan keresési eredmény, amely nem egy megnevezett cikkre, hanem egy teljes újságoldalra mutat. *(→ [Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei](#arcanum-forras))*
+
+**online repozitórium**
+
+: Digitális archívum, amely tudományos publikációkat és forrásokat tesz szabadon vagy korlátozott hozzáféréssel elérhetővé. *(→ [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses))*
+
+: Digitális archívum, amely tudományos publikációkat és kutatási anyagokat tesz szabadon vagy korlátozott hozzáféréssel elérhetővé. *(→ [Magyar Tudományos Művek Tára (MTMT)](#mtmt))*
+
+: Digitális archívum, amely tudományos publikációkat és kutatási anyagokat tesz szabadon vagy korlátozott hozzáféréssel elérhetővé. *(→ [Repozitóriumok és nyílt hozzáférés](#repozitoriumok))*
+
+: Non-profit, intézményi hátterű digitális archívum, amely nyílt szabványok szerint teszi elérhetővé a tudományos publikációkat. *(→ [Academia.edu és ResearchGate](#academia))*
+
+**Open Access (nyílt hozzáférés)**
+
+: A tudományos publikációk ingyenes, akadálymentes online elérhetősége. *(→ [Repozitóriumok és nyílt hozzáférés](#repozitoriumok))*
+
+: A tudományos publikációk ingyenes, akadálymentes online elérhetősége. *(→ [Academia.edu és ResearchGate](#academia))*
+
+**operatív kapcsolat**
+
+: Az a személy, akit az állambiztonsági szervezetek „társadalmi kapcsolatként” vagy „alkalmi kapcsolatként” tartottak nyilván. *(→ [Állambiztonsági archontológia](#archontologia))*
+
+**optikai karakterfelismerés (OCR)**
+
+: Technológia, amely a beszkennelt papírokat, PDF-fájlokat vagy digitális fényképeket szerkeszthető és kereshető szöveges adatokká alakítja át. *(→ [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr))*
+
+**oral history**
+
+: Kutatási módszer és forrástípus: kutatási céllal készített, rögzített és archivált visszaemlékező interjú egy esemény, folyamat vagy élethelyzet részesével vagy tanújával. *(→ [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory))*
+
+**ORCID (Open Researcher and Contributor ID)**
+
+: Ingyenesen létrehozható, egyedi és tartós, 16 karakterből álló kutatói azonosító. Egyértelműen összekapcsolja a kutatót tudományos munkásságával, függetlenül attól, hogy a neve milyen formában jelenik meg, vagy hogy pályafutása során mely intézményben, országban vagy tudományterületen dolgozik. *(→ [Szerzői és dokumentumazonosítók: ORCID és DOI](#orcid-doi))*
+
+
+## P {-}
+
+**paradigma**
+
+: Értelmezési minta, amelyen belül egy adott korszak történészei a kérdéseiket megfogalmazzák; folyamatosan változik. *(→ [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas))*
+
+**PDF/A**
+
+: Archiválási célra optimalizált PDF-formátum, amely a hosszú távú olvashatóságot biztosítja, és tartalmazhat OCR-szövegréteget. *(→ [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr))*
+
+**pertinencia elve**
+
+: A proveniencia ellentéte: az iratok tárgy, hely vagy idő szerinti rendezése. Ma kivételes; jellemzően a középkori oklevélgyűjteményeknél és a tervtáraknál találkozni vele. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+**perzisztens link**
+
+: Egy digitális dokumentum stabil, hosszú távon érvényes webcíme. A keresési vagy böngészési URL gyakran változó, a perzisztens link nem. *(→ [Hungaricana Közgyűjteményi Portál](#hungaricana))*
+
+**pontadat**
+
+: Egyetlen koordinátával azonosított hely az adatbázisban; sűrűség és elhelyezkedés vizsgálatára jó, területi állításra nem. *(→ [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok))*
+
+**possessor**
+
+: Egy régi könyv vagy kézirat korábbi tulajdonosa; a nemzeti könyvtár katalógusában önálló keresőmező. *(→ [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses))*
+
+**prompt**
+
+: Az MI-nek adott utasítás vagy kérdés, amely meghatározza a kívánt kimenetet. Ahol a szakos szabályozás előírja, a nyilatkozatban a promptolást is pontosan dokumentálni kell. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**prompt engineering**
+
+: Az utasítás olyan megszerkesztése, amelyet a generatív modell értelmezni és végrehajtani tud; jellemzői: világos, specifikus, strukturált. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**protokoll (interjúé)**
+
+: A kérdező feljegyzése magáról az interjúhelyzetről – körülmények, jelenlévők, a felvételen kívül elhangzottak –, rendszerint rövid életrajzi összefoglalóval együtt. *(→ [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory))*
+
+**proveniencia elve**
+
+: A levéltári rendezés alapelve: egy iratképző szerv anyagát nem szabad más szervek irataival összekeverni, és meg kell őrizni a szerv saját belső rendjét. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+**prozopográfia**
+
+: Módszer, amely személyek egy csoportjának közös életrajzi jellemzőit vizsgálja a csoportra vonatkozó következtetések levonása érdekében. *(→ [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas))*
+
+: Kollektív életrajz: sok személy strukturált adatainak gyűjtése és elemzése egy csoport, hálózat vagy társadalmi réteg megismerése céljából. *(→ [Adat a történettudományban](#adat))*
+
+**publikációs lista**
+
+: Egy szerző műveinek rendezett jegyzéke, az MTMT-ben automatikusan generált és karbantartott formában. *(→ [Magyar Tudományos Művek Tára (MTMT)](#mtmt))*
+
+**publikus rekord**
+
+: A LIR-ben olyan leírási egység vagy személyrekord, amelyet a levéltár bejelentkezés nélküli felhasználók számára is megjeleníthetőnek minősített. *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
+
+
+## R {-}
+
+**RAG (visszakeresés-alapú generálás)**
+
+: Olyan MI-megoldás, amely előbb egy megadott dokumentumgyűjteményben keres, és csak azután fogalmaz választ a megtalált szövegekből; ezért kevesebbet hallucinál és hivatkozni is tud a forrásaira. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**README**
+
+: A repozitórium gyökerében álló dokumentáció, amely nélkül az adat nem értelmezhető. *(→ [Adatok publikálása, dokumentáció, etika](#adatpublikalas))*
+
+**redundancia**
+
+: Ugyanannak az adatnak a többszöri, felesleges tárolása; helypazarláshoz, nehézkes frissítéshez és inkonzisztenciához vezet. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**referenciális integritás**
+
+: Az a szabály, amely garantálja, hogy az idegen kulcs mindig létező elsődleges kulcsra hivatkozik. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**referenciatábla (segédtábla)**
+
+: A kódolt értékek külön tárolt listája, amelyből a legördülő menü és a hivatkozás dolgozik. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+
+**regeszta**
+
+: A forrás tartalmi kivonata, amely a teljes szöveg közlése helyett a lényegi információt rögzíti. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+**reláció**
+
+: Két entitás közötti kapcsolat (például személy–intézmény, személy–személy). *(→ [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites))*
+
+**relációs adatbázis**
+
+: Edgar F. Codd 1970-es modelljére épülő adatbázis, amelyben az adatok táblákban állnak, a táblák kulcsokkal kapcsolódnak, a lekérdezés pedig SQL-lel történik. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
+
+**relációs adatmodell**
+
+: Több, egymással kapcsolatban álló táblába rendezett adatszerkezet. *(→ [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites))*
+
+**remediáció**
+
+: Az a folyamat, amelynek során egy közeg tartalma egy másik közegbe kerül át (pl. papír → digitális kép → OCR-szöveg), és amelynek során az eredeti és az új közeg sajátosságai egyaránt nyomot hagynak a forráson. *(→ [Mi a forrás?](#mi-a-forras))*
+
+**repozitórium (adatrepozitórium)**
+
+: Kutatási adatok tartós megőrzésére és közzétételére szolgáló szolgáltatás (pl. Zenodo, Dataverse, CLARIN). *(→ [Adatok publikálása, dokumentáció, etika](#adatpublikalas))*
+
+**reprezentativitás**
+
+: Annak kérdése, hogy a fennmaradt és vizsgált források mennyire tükrözik a vizsgált jelenség egészét. *(→ [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas))*
+
+: A forráskritika része, amely arra kérdez rá, hogy a fennmaradt forráshalmaz mit reprezentál a múltból, és mit hagy ki. *(→ [Mi a forrás?](#mi-a-forras))*
+
+
+## S {-}
+
+**Sankey-diagram**
+
+: Áramlást ábrázoló ábratípus: azt mutatja, hogy egy kategóriából mennyi kerül át egy másikba. *(→ [Kutatási eredmények vizualizálása](#vizualizacio))*
+
+**scrollytelling**
+
+: Görgetéssel vezetett, lépésenként épülő vizuális narratíva. *(→ [Kutatási eredmények vizualizálása](#vizualizacio))*
+
+**selejtezés**
+
+: Az iratok meghatározott rend szerinti kiválogatása és megsemmisítése; a kutatható forrásbázis határa itt dől el. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+**Shibboleth**
+
+: Intézményi azonosítási rendszer, amely lehetővé teszi, hogy az előfizető intézmény hallgatói otthonról is elérjék az előfizetett adatbázisokat. *(→ [Szaktárs: magyar szakkönyvek egy felületen](#szaktars))*
+
+**strukturálatlan adat**
+
+: Szöveg, kép vagy hang formájában létező, előre definiált struktúra nélküli információ. *(→ [Adat a történettudományban](#adat))*
+
+**strukturált adat**
+
+: Táblázatos formában, előre definiált mezőkkel létező adat. *(→ [Adat a történettudományban](#adat))*
+
+**szakmai címke**
+
+: Az archívum feldolgozói által adott tárgyszó; az intézmény állítása, hivatkozható. *(→ [Filmhíradók Online: a mozgókép mint forrás](#filmhiradok))*
+
+**Szaktárs**
+
+: A Szakkiadók Társulása adatbázisportálja: magyar szakkönyvkiadók műveinek közös, teljes szövegben kereshető felülete. *(→ [Szaktárs: magyar szakkönyvek egy felületen](#szaktars))*
+
+**személyes adat**
+
+: Természetes személlyel kapcsolatba hozható minden adat, valamint az adatból levonható, az érintettre vonatkozó következtetés. *(→ [Adatkezelés és adatvédelem](#adatvedelem))*
+
+**személyiségi jog**
+
+: A képen szereplő ember joga a képmásához; független attól, hogy a fotós szerzői jogi értelemben hozzájárult-e a felhasználáshoz. *(→ [Fortepan: közösségi fotóarchívum](#fortepan))*
+
+**szerkesztett életrajz**
+
+: Interjúból készült, folyamatos elbeszéléssé formált szöveg, amely nem azonos a szó szerinti átirattal; a szerkesztés maga is értelmezői döntések sora. *(→ [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory))*
+
+**szervezettörténet**
+
+: Egy adott intézmény, hivatal, vállalat vagy fegyveres testület belső struktúrájának, működési mechanizmusainak és felépítésének időbeli változását vizsgáló tudományterület. *(→ [Állambiztonsági archontológia](#archontologia))*
+
+**szolgáltató intézmény (providing institution)**
+
+: Az a közgyűjtemény, amely a tárgyat őrzi és a digitális másolatot előállította; a hivatkozás mindig rá mutat. *(→ [Europeana: európai közgyűjtemények egy felületen](#europeana))*
+
+**szövegbányászat**
+
+: Nagy szövegmennyiségből automatizált módszerekkel mintázatok, összefüggések kinyerése. *(→ [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet))*
+
+**szuffix (DOI-utótag)**
+
+: A DOI pont utáni része, amelyet a kiadó vagy szerkesztőség állít össze saját séma szerint. *(→ [Szerzői és dokumentumazonosítók: ORCID és DOI](#orcid-doi))*
+
+
+## T {-}
+
+**táblázatkezelő**
+
+: Számolásra, elemzésre és vizualizációra tervezett program (Excel, Google Sheets, LibreOffice Calc); rugalmas, de nem kényszeríti ki az adatintegritást. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+
+**takedown notice**
+
+: Szerzői jogi jogosult által küldött felszólítás jogsértő tartalom eltávolítására. *(→ [Academia.edu és ResearchGate](#academia))*
+
+**tárgyszó**
+
+: Ellenőrzött mező, amely azt rögzíti, miről szól a mű – szemben a szabad szavas kereséssel, amely csak a szó előfordulását keresi. *(→ [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses))*
+
+**távolsági operátor**
+
+: Keresési operátor (`nW`, `nN`), amely megadott szótávolságon belül, kötött vagy szabad sorrendben keresi a kifejezéseket. *(→ [Szaktárs: magyar szakkönyvek egy felületen](#szaktars))*
+
+: Olyan keresőoperátor, amely két szó közötti legnagyobb távolságot szabja meg (`nW` kötött, `nN` szabad sorrenddel). *(→ [Az Arcanum tudományos gyűjteményei](#arcanum))*
+
+**TEI (Text Encoding Initiative)**
+
+: Nemzetközi, XML-alapú kódolási szabvány történeti és irodalmi szövegek digitális kiadásához. *(→ [Digitális forráskiadás](#forraskiadas))*
+
+**teljes jelzet**
+
+: Az iratanyag szabványos azonosítója, amely tartalmazza az országkódot, az intézmény azonosítóját, a levéltári törzsszámot, és szükség szerint a sorozat-, tétel- és iktatószámot. *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
+
+**teljes szöveges keresés**
+
+: Olyan keresési mód, amely a dokumentum teljes szövegében (és nem csak a metaadatokban) keres. A Hungaricana esetében az OCR-szövegen alapul, ami egyúttal a hibaforrás is. *(→ [Hungaricana Közgyűjteményi Portál](#hungaricana))*
+
+**teljes szövegű keresés**
+
+: A dokumentum teljes szövegében végzett keresés, a metaadatoktól (cím, szerző, tárgyszó) függetlenül. *(→ [Szaktárs: magyar szakkönyvek egy felületen](#szaktars))*
+
+**térinformatika (GIS)**
+
+: Interdiszciplináris tudományterület és informatikai eszközrendszer, amely a földrajzi helyhez kötött térbeli és leíró adatokat gyűjti, tárolja és elemzi. *(→ [Budapest Időgép](#idogep))*
+
+**tiltott használat**
+
+: A szabályzat által kifejezetten megtiltott MI-használat, amely a plágiummal azonos megítélés alá esik. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**transzparencia (MI-használatban)**
+
+: Annak dokumentálása, hogy a kutató melyik eszközt mire és hogyan használta, és miként ellenőrizte az eredményt. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**tréningadat-torzítás (bias)**
+
+: Az a jelenség, hogy az MI a tanítóadatok egyenetlenségeit (nyelvi, kulturális, perspektivikus túlsúlyokat) tükrözi és felerősíti. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**tudománymetria**
+
+: Kvantitatív módszerekkel méri és elemzi kutatók, intézmények és kiadványok tudományos tevékenységét. *(→ [Magyar Tudományos Művek Tára (MTMT)](#mtmt))*
+
+**tudományos keresőmotor**
+
+: Olyan kereső, amely tudományos publikációk között keres, és rendszerint idézettségi adatokat is közöl (például Google Scholar). *(→ [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses))*
+
+**tulajdonnév-index (entitáskeresés)**
+
+: Olyan keresőmező, amely nem betűsorra, hanem a gép által személynek, helynek, intézménynek vagy eseménynek minősített névre keres. *(→ [Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei](#arcanum-forras))*
+
+
+## V {-}
+
+**validálás (validáció)**
+
+: Az MI által generált eredmény emberi ellenőrzése és hitelesítése független, megbízható forrásból; az MI-használat kötelező kísérőlépése. *(→ [Mesterséges intelligencia a történeti kutatásban](#mi))*
+
+**válogatott forrás**
+
+: Az adott eseményhez a szerkesztők által kiemelt forrásanyag; megkülönböztetendő az „összes forrás” nézettől. *(→ [Tüntetések, demonstrációk 1988–1989](#tuntetesek))*
+
+**várostörténet**
+
+: A történettudomány és az urbanisztika interdiszciplináris ága, amely a városok keletkezését, fejlődését, térbeli szerkezetének változását, valamint a városi társadalom, gazdaság és igazgatás alakulását kutatja. *(→ [Budapest Időgép](#idogep))*
+
+**védelmi idő**
+
+: A személyes adatot tartalmazó levéltári anyag kutatási korlátozása: az érintett halálozási évét követő 30 év, illetve – ha a halálozás nem ismert – a születéstől számított 90 év, ha egyik sem ismert, az irat keletkezésétől számított 60 év. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+**vektorizálás**
+
+: Térképi tartalom (utcavonalak, telekhatárok) rajzi elemekké alakítása, amelynek révén a térkép szövege és geometriája kereshetővé válik. *(→ [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok))*
+
+**vektorizált térkép**
+
+: Olyan digitális térkép, amely pontokból, vonalakból és geometriai formákból épül fel; elemei kereshetők és szűrhetők. *(→ [Budapest Időgép](#idogep))*
+
+**verziózás**
+
+: Az eredeti és a feldolgozott adat párhuzamos megőrzése a visszakövethetőség érdekében. *(→ [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites))*
+
+
+## Z {-}
+
+**Zotero Connector**
+
+: A Zotero böngészőbővítménye, amellyel egy kattintással menthetők a webes felületeken talált tételek bibliográfiai adatai. *(→ [Hivatkozáskezelés: a Zotero](#zotero))*
+

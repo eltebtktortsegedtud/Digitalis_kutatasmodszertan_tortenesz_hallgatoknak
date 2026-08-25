@@ -1,0 +1,1333 @@
+# Mi honnan származik? – forrásjegyzék {#forrasjegyzek}
+
+Ez a függelék azt rögzíti, hogy a tankönyv v0.1-es változatának egyes fejezetei
+**milyen leadott anyagból** készültek. A célja kettős: egyrészt átláthatóvá teszi
+a szerkesztői munkát, másrészt megmutatja, hol tart a kötet, és mi hiányzik még.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A kötet **nem tartalmaz kitalált tartalmat**. Ahol nem állt rendelkezésre
+kidolgozott anyag, ott a fejezet vázlata és a felhasználható, ellenőrzött
+források listája szerepel, „Szerkesztői megjegyzés” dobozban jelölve.
+:::
+
+## A felhasznált anyagok
+
+| Anyag | Típus | Mely fejezetekbe került |
+|---|---|---|
+| `Digitális kutatásmódszertan történészeknek tankönyv (2).docx` | Tervezett tartalomjegyzék | A kötet szerkezete, a részek beosztása |
+| `sablon/Szerzokalauz.docx` | Szerkesztési útmutató | [Használati útmutató](#hasznalati-utmutato), [Szerzőknek](#szerzoknek), a callout-rendszer |
+| `sablon/Fejezetsablon_fogalmi.docx` | Sablon | Fejezetszerkezet (fogalmi fejezetek) |
+| `sablon/Fejezetsablon_gyakorlati.docx` | Sablon | Fejezetszerkezet (gyakorlati fejezetek) |
+| `sablon/Mintafejezet_MiAForras.docx` | Kitöltött mintafejezet | [Mi a forrás?](#mi-a-forras) |
+| `sablon/Mintafejezet_Hungaricana.docx` | Kitöltött mintafejezet | [Hungaricana](#hungaricana) |
+| `MTMT-fejezet_Selmeczi Péter.docx` | Kész kézirat | [MTMT](#mtmt) |
+| `Academia.edu és Researchgate (al)fejezet_Selmeczi Péter.docx` | Kész kézirat | [Academia.edu és ResearchGate](#academia) |
+| `ORCID és DOI (al)fejezet_Selmeczi Péter.docx` | Kész kézirat | [ORCID és DOI](#orcid-doi) |
+| `Optikai karakterfelismerés_Selmeczi Péter.docx` | Kész kézirat | [Digitalizálás és OCR](#ocr) |
+| `Budapest_idogep_fejezet_Kulcsár Anna.docx` | Kész kézirat | [Budapest Időgép](#idogep) |
+| `Archontológia adatbázis fejezet_Kulcsár Anna.docx` | Kész kézirat | [Állambiztonsági archontológia](#archontologia) |
+| `Archontológia adatbázis fejezet_Gyulai Kata.docx` | **Duplikátum** (tartalmilag azonos az előzővel) | – |
+| `Fejezet_tuntetes_archivum.docx` | Kész kézirat | [Tüntetések, demonstrációk](#tuntetesek) |
+| `Fejezet_LIR.docx` | **Részben téves kézirat** (csak az adatlap és a bevezető LIR-specifikus) | [LIR](#lir) – adatlap és bevezető |
+| `LIROnline – cikk_Levéltári_szemle_2025_2_HMD.pdf` | Megjelent tanulmány | [LIR](#lir) – törzsszöveg |
+| Canvas-export (`.imscc`) | Kurzusanyag | Lásd alább |
+
+### A szerkesztő másik online tankönyve {-}
+
+A v0.1 összeállítása után több hiányzó, illetve hiányos fejezet anyagát a
+szerkesztő másik, nyilvánosan elérhető online tankönyvéből emeltük át:
+
+> Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+> Segédtudományai Tanszék, 2026. <https://ringorsolya.github.io/adat_tortenettudomany/>
+
+| Forrásfejezet | Hova került |
+|---|---|
+| 2. Adat a történettudományban (2.1–2.5) | [Adat a történettudományban](#adat) – új ernyőfejezet |
+| 2.6. AI használata a történeti kutatásban | [Mesterséges intelligencia](#mi) |
+| 4. Digitális forráskiadás | [Digitális forráskiadás](#forraskiadas) – meglévő fejezet bővítése: 2. szakasz (adatbázis ≠ forráskiadás, papíralapú típusok, internetes forrásközlés), 3.4 (Transkribus/HTR), 6.4 (Móricz-levelezés, entitástár, verziók), Összefoglalás (előnyök/nehézségek), bővített irodalomjegyzék |
+| 5. TEI-annotáló demóeszköz | [Digitális forráskiadás](#forraskiadas) 6.4 – „Mélyebben” doboz |
+| 9. Prozopográfiai adatbázis építése | [Adatbázisépítés saját adatokon](#adatbazisepites) |
+| 14. Adatvizualizáció – Flourish, Datawrapper | [Kutatási eredmények vizualizálása](#vizualizacio) |
+| 15. Adatok publikálása és megőrzése | [Adatpublikálás és megőrzés](#adatpublikalas) – új fejezet |
+
+A forráskötet MA/PhD-szintű; a jelen változatok BA-hallgatóknak rövidítve és a
+tankönyv sablonja szerint átszerkesztve készültek. **A két kötet közötti
+munkamegosztást tisztázni kell:** ez a tankönyv a fogalmi keretet és a
+gyakorlati alapokat adja, a részletes módszertan (TEI-annotálás, prozopográfiai
+esettanulmányok, kattintásszintű vizualizációs munkamenetek) a másik kötetben
+marad.
+
+A forráskötet többi fejezetéből nem volt mit átemelni: a 3. (bibliográfiai
+adat, Zotero), a 6., a 7. és a 12. fejezet **a forráskötetben is
+készülőben van**, csak a „[Ez a fejezet még készülőben van]” jelzést
+tartalmazza. Ezeknél tehát nem elmaradt az átemelés, hanem nincs mit átemelni.
+
+Az átfedést a szerkesztő kifejezett döntése alapján nem szüntettük meg: a két
+kötet önállóan is használható, ezért a közös fogalmi alapok mindkettőben
+szerepelnek.
+
+### A szerkesztő adatbázis-tankönyve {-}
+
+Az adatbázis-alapfogalmakhoz és az Excel/Access gyakorlathoz a szerkesztő
+harmadik online tankönyvét használtuk:
+
+> Ring Orsolya: *Adatbázisépítés Excelben és Accessben.* ELTE BTK, levéltár
+> mesterszakos hallgatóknak, 2026.
+> <https://ringorsolya.github.io/adatbazis_tankonyv_01/>
+
+| Forrásfejezet | Hova került |
+|---|---|
+| 1. Mi az adatbázis? | [Mi az adatbázis?](#mi-az-adatbazis) – új fejezet, 1. szakasz |
+| 2. Adatbázis típusok részletesen | [Mi az adatbázis?](#mi-az-adatbazis) – 2. szakasz |
+| 3. Excel vs Access – döntés a gyakorlatban | [A táblázattól az adatbázisig](#tablazattol-adatbazisig) – 2–3. szakasz |
+| 4. Excel alapok I – Adatstruktúrák | [A táblázattól az adatbázisig](#tablazattol-adatbazisig) – 1. szakasz és Esettanulmány |
+
+A forráskötet levéltár **mesterszakos** hallgatóknak készült, ezért BA-szintre
+rövidítettük. Elhagytuk: a NoSQL-fejezet technikai részleteit (sharding, ACID,
+a dokumentum-adatbázisok belső működése), a 2. normálforma félbemaradt
+tárgyalását, valamint az Access űrlap- és jelentéskészítés, illetve a
+többfelhasználós üzemeltetés lépésenkénti leírását (a forráskötet 5–14.
+fejezete). Ezek MA-szintű, géptermi gyakorlathoz kötött anyagok.
+
+A levéltári példákat (fondnyilvántartás, kutatószolgálat) **megtartottuk**,
+mert konkrétak és ellenőrzöttek; a BA-hallgatóknak szóló feladatokat viszont
+történészi kutatási helyzetekre írtuk át.
+
+### Jogszabályi és intézményi forrásból készült fejezet {-}
+
+A **[magyar levéltári rendszer](#leveltari-rendszer)** áttekintő fejezethez nem
+volt sem projektmappa-, sem Canvas-anyag. A fejezet két, közvetlenül ellenőrzött
+forrásra épül:
+
+| Forrás | Mikor? | Mit vettünk át? |
+|---|---|---|
+| **1995. évi LXVI. törvény** a köziratokról, a közlevéltárakról és a magánlevéltári anyag védelméről (Nemzeti Jogszabálytár) | 2026. 08. 22. | a fogalommeghatározások (3. § c, d, f, j, k, m, n, v), a levéltárba adás határideje (12. § (1)), a levéltártípusok (16. §, 17. §, 19. §, 19/A. §, 20. §, 21. §, 30. §), a kutatás szabályai (22. § (1), 23. §, 24. §, 25. §) |
+| **MNL Kutatószolgálat**: *Közlemény a mesterséges intelligencia használatáról a kutatás során* | 2026. 08. 22. (a közlemény kelte: 2026. 08. 19.) | a nyelvi modellek megbízhatatlanságáról szóló idézet és az ajánlott hivatalos felületek listája |
+
+**A fejezet levéltártani lektorálása hátravan.** A jogszabályi rész ellenőrzött,
+de a levéltári gyakorlatra vonatkozó megfogalmazások (rendezés, segédletek,
+kutatószolgálati menet) szakmai átnézést igényelnek. Hiányzik továbbá egy **valós
+levéltári jelzet** végigvezetése: a 2. ábra jelzetpéldája a szerkezetet mutatja,
+nem létező tételt.
+
+### Szerkezeti átalakítás (2026. augusztus) {-}
+
+A v0.1 összeállítása utáni átnézés öt ponton változtatott a kötet szerkezetén.
+Mindegyik a szerkesztő döntése alapján történt.
+
+| Mi változott? | Miért? |
+|---|---|
+| **Az Arcanum-fejezet kettévált.** A II. részben [Az Arcanum tudományos gyűjteményei](#arcanum) (Kézikönyvtár, folyóiratcikkek, keresőnyelv), a III. részben [Digitalizált sajtó és térkép](#arcanum-forras) (korabeli sajtó, cikkszegmentálás, arckeresés, térképek). | Ugyanaz a szolgáltató szakirodalmat **és** forrást is kínál; a hallgatók tipikus hibája, hogy nem különböztetik meg. A két fejezet kölcsönösen hivatkozik egymásra. |
+| **Az [Europeana](#europeana) és a [Fortepan](#fortepan) átkerült a IV. részből a III.-ba.** | Forrásgyűjtemények, nem „adat" az adatbázis értelmében. |
+| **A [Digitalizálás és OCR](#ocr) fejezet a III. részből az I.-be került.** | Négy másik fejezet épít rá (Arcanum, AdatbázisokOnline, Hungaricana, forráskiadás), ezért alapozó fejezet. |
+| **A Szakirodalomkeresés-fejezet kettévált**: [Könyvtári keresőfelületek](#szakirodalomkereses) és [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses). | Az OSZK- és az ELTE-alfejezet megírása után a fejezet nyolcezer szónál is hosszabb lett. |
+| **A [Zotero](#zotero) a II. rész végére került** a III. részből. | Hivatkozáskezelés: a szakirodalmi munkafolyamat zárólépése. |
+
+**Az előfeltétel-hivatkozásokat is átnéztük.** Három fejezet olyan fejezetre
+hivatkozott előfeltételként, amely csak később következik; ezeket **„Ajánlott
+utána"** sorrá alakítottuk (Szaktárs → Mi a forrás?, Arcanum → OCR,
+Családfakutatás → Adatkezelés és adatvédelem).
+
+**Pótolt esettanulmányok.** A Szerzőkalauz szerint minden fejezetben van
+esettanulmány; öt fejezetből hiányzott. Pótoltuk a
+[Repozitóriumok](#repozitoriumok), az [Adat a történettudományban](#adat), az
+[Adatkezelés és adatvédelem](#adatvedelem) és az
+[Adatpublikálás](#adatpublikalas) fejezetben; az [Europeana](#europeana)
+meglévő esettanulmány-doboza önálló szakaszba került.
+
+### Az eszköz-adatlapok egységesítése {-}
+
+A Szerzőkalauz szerint minden **eszközt vagy felületet bemutató** fejezet elején
+adatlap áll (eszköz neve, URL, üzemeltető, hozzáférés, regisztráció,
+tartalomtípus, időkörök). A v0.1-ben ez több fejezetből hiányzott; pótoltuk
+őket. Az adatlapok adatai **a fejezet saját, korábban ellenőrzött szövegéből**
+származnak – ahol ez nem volt elég, a felület saját ismertetőjét néztük meg
+2026. 08. 22-én: **Transkribus** (READ-COOP SCE, kreditalapú hozzáférés),
+**Datawrapper** és **Flourish** (üzemeltető és regisztráció).
+
+Adatlapot kapott: [Repozitóriumok](#repozitoriumok) (REAL),
+[ORCID és DOI](#orcid-doi), [Szaktárs](#szaktars),
+[Az Arcanum adatbázisai](#arcanum), [OCR](#ocr) (Transkribus),
+[Europeana](#europeana), [Fortepan](#fortepan), [AdatbázisokOnline](#aol),
+[Családfakutatás](#csaladfakutatas) (MACSE, MyHeritage, MNL) és a
+[Vizualizáció](#vizualizacio) (Datawrapper, Flourish); a
+[Szakirodalomkeresés](#szakirodalomkereses) fejezetben pedig a négy bemutatott
+felület (Széchényi Híd, ELTEfind, EDIT, MATARKA) kapott sajátot.
+
+**Egy javítás menet közben.** A Szaktárs adatlapjába először tévesen a Typotex
+Kiadó került üzemeltetőként; a fejezet saját, ellenőrzött definíciója szerint a
+portált az **Arcanum Adatbázis Kiadó** üzemelteti. Javítva.
+
+**Adatlap nélkül maradtak** a fogalmi fejezetek (Hogyan épül fel egy történeti
+kutatás?, Digitális bölcsészet, Mi a forrás?, A magyar levéltári rendszer,
+Digitális forráskiadás, Adat a történettudományban, Mi az adatbázis?,
+Adatbázisépítés, A táblázattól az adatbázisig, Mesterséges intelligencia,
+Adatkezelés és adatvédelem, Adatpublikálás), mert ezek nem egy eszközt mutatnak
+be – valamint a szándékosan csonkban hagyott
+[További történeti adatbázisok](#tovabbi-adatbazisok) fejezet.
+
+### Felületen végzett saját feltárás {-}
+
+Több fejezethez, illetve alfejezethez nem volt sem projektmappa-, sem
+Canvas-anyag, és a szerkesztő másik három tankönyvében sem szerepelnek. Ezek a
+**felületek saját dokumentációja és a szerkesztő által elvégzett, dokumentált
+próbakeresések** alapján készültek, ELTE-s intézményi hozzáféréssel:
+
+| Fejezet | Mikor? | Mit néztünk meg? |
+|---|---|---|
+| [Szaktárs](#szaktars) | 2026. 08. 21. | főoldal és kiadólista, „Felhasználói útmutató a kereséshez", Kronosz Kiadó aloldala, egy `"Dózsa György"` próbakeresés (193 találat) és annak találati listája, az olvasófelület |
+| [Az Arcanum adatbázisai](#arcanum) | 2026. 08. 21. | arcanum.com szolgáltatás- és technológiaismertető, Arcanum Újságok kereső- és részletes keresőfelülete, egy `"filoxéra"` próbakeresés (22 092 találat), Kézikönyvtár tartalomjegyzéke, Arcanum Térképek |
+| [Fortepan](#fortepan) | 2026. 08. 21., a térképes felület: 2026. 08. 22. | a honlap saját ismertetője, licencjelzés, idővonal- és sorozatböngészés, képaláírások (köztük a kért hivatkozási formula); a **Térkép** menüpont (`fortepan.hu/hu/map/`) megnyitáskor felugró ismertetőjének teljes szövege, a nézetet rögzítő címparaméterek (`?gc=…&gz=…`), valamint egy fényképrekord mezőszerkezete (`photos/?id=27718`: Leírás, Év, Képszám, Fotó adományozó, Kulcsszavak, „Kulcsszó hozzáadása”) |
+| [AdatbázisokOnline](#aol) | 2026. 08. 21. | nyitóoldal (148 adatbázis, 6 610 651 rekord), A–Z lista és kategóriák, keresési súgó, az „Állami anyakönyvek kézírásfelismeréssel" adatbázis szűkítői; **végigvezetett próbakeresés** az 1715. évi országos összeírásban: `Szabó` → 1129, `Szab*` → 1394 találat, a fazetták és két konkrét rekord mezőszerkezetével |
+| [Családfakutatás](#csaladfakutatas) | 2026. 08. 21. | MACSE adattárak és Gudenus-adattár (106 030 személy), MyHeritage nyilvános ismertetője (előfizetés és regisztráció nélkül), MNL anyakönyvi adatbázisok |
+| [Europeana](#europeana) | 2026. 08. 21. | „About us" oldal (tételszámok médiatípusonként), keresőfelület mezői és szűrői, egy `1848 Hungary` próbakeresés (4327 találat) és annak találati listája, egy OSZK-tétel részletes oldala |
+| [Az OSZK és a Széchényi Híd](#oszk) (a Szakirodalomkeresés-fejezet 2.1. alfejezete) | 2026. 08. 22. | a szechenyihid.oszk.hu egyszerű és összetett keresőűrlapja (mezőlisták, fazetták), a szolgáltatás saját „Ismertetés” és „Segítség a kereséshez” oldala, az oszk.hu „Katalógusok, adatbázisok” oldala a gyűjtemények leírásával, az OSZK 2026. július 20-i közleménye a 15 millió oldalnyi tartalombővítésről; **próbakeresések**: `Dózsa György` → **463**, `"Dózsa György"` → **400**, Tárgyszó = `"Dózsa György"` → **218** (és ennek első tétele, a román nyelvű *Gheorghe Doja* teljes rekordja), valamint `Apponyi` a Possessor mezőben → **14** |
+| [ELTEfind és EDIT](#eltefind) (a Szakirodalomkeresés-fejezet 2.3. alfejezete) | 2026. 08. 22. | az opac.elte.hu keresőűrlapjai (a három fül mezőlistái), az összetett keresés négy szűkítője a teljes értékkészlettel (kb. 100 nyelv, 18 dokumentumtípus, 17 különgyűjtemény, 41 lelőhely), a felület két súgóoldala (operátorok, összetett keresés); az EDIT nyitóoldala a tíz kategória tételszámaival és a böngészőfazettákkal, valamint egy **háromlépcsős próbakeresés**: `Dózsa György` → **594**, `"Dózsa György"` → **252**, Tárgyszó = `Dózsa György` → **0** |
+| [MATARKA](#matarka) (a Szakirodalomkeresés-fejezet 2/A. alfejezete) | 2026. 08. 21. | a felület saját ismertetője (2002 óta, Miskolci Egyetem Könyvtár, Levéltár, Múzeum; 2,5 millió cikk, 1800+ folyóirat, az adatgyarapítás három módja), az egyszerű és a részletes keresőfelület, a szűkítők és a böngészési módok; egy `filoxéra` próbakeresés: **36 cikk**, mezőnkénti bontásban **0 szerzőnév + 36 cikkcím**, és ebből két tétel teljes mezőszerkezete |
+| [Topotéma](#topotema) (a Térbeli adatbázisok-fejezet 3. szakasza) | 2026. 08. 22. | a `topotema.hu` nyitófelülete (a hat réteg és aktív/előkészületben lévő állapotuk képernyőn ellenőrizve), az időcsúszka határai (1944–1990) és az öt szűrő, az „A honlapról” és az impresszum teljes szövege, a `Cím` szűrő autocomplete-viselkedése (`Andrássy` → mai, irányítószámos címek), valamint egy teljes helyszín-adatlap: `topotema.hu/object/525` (Andrássy út 60.) a szócikkel, a Dosszié dokumentum- és visszaemlékezés-listájával és két videótételével; ehhez az ÁBTL saját ismertetője (`abtl.hu/topotema`), amelynek menüpont-felsorolása **eltér a felület aktuális állapotától** |
+| [Csillagos házak](#csillagoshazak) (a Térbeli adatbázisok-fejezet 4. szakasza) | 2026. 08. 22. | a nyitóoldal rétegei a darabszámokkal (ma is álló épület **1445**, lebontott **388**, csillagos és „védett” ház **98**, „védett ház” **21**, Június 21 **113**), a licencjelzés (**CC BY-NC-ND 4.0**), a „Mi ez?” oldal teljes szövege (1941-es népszámlálási adatok, a három 1944-es dátum), a **Házlista** módszertani bevezetője (a Fővárosi Közlöny 1944. 06. 16-i és a Budapesti Közlöny 06. 24-i száma; a mai kerületbeosztás alkalmazása; a beismert pontatlanságok; „1944 csillagos ház”, ebből „kb. 1600 épület áll”), a VI. és VII. kerületi listák a mai és 1944-es címpárokkal, valamint egy teljes házadatlap (VII., Akácfa utca 43.) |
+| [Filmhíradók Online](#filmhiradok) | 2026. 08. 22. | a főoldal idővonala (a teljes évsor a lapból kiolvasva: **1913–1991**, hiányzó évek: **1915, 1917, 1920**), a menüszerkezet, a „Mi ez?” (`intro.php`) és a „Segítség” (`help.php`) oldal teljes szövege, a Címkék-doboz **Szakmai/Nézői** füle, egy teljes filmhír-adatlap (`watch.php?id=5250`, *Május elsejei futóverseny az Andrássy úton*, 1919. május, Vörös Riport Film 5/3.) minden mezőjével; **próbakeresések**: `Andrássy` → **81**, `Andrássy út 60` → **2**, `Mafirt` → **34**, `1956` → **636**, `Rákosi` → **764**, `csillagos ház` → **0**; a találati listán megfigyelt „Az eredeti kópia hiányzik” jelzés |
+
+**Ezek a fejezetek ezért másképp ellenőrizendők, mint a többi.** A számadatok
+(oldalszám, kiadószám, találatszám) egy adott nap állapotát rögzítik, és a
+felületek folyamatosan bővülnek – **félévente frissítendők**. A képernyőképek
+ezekből a fejezetekből hiányoznak, mert a felületek bejelentkezést igényelnek; ezeket
+a fejezetek szerzőjének kell elkészítenie.
+
+**Friss szolgáltatás.** A **Széchényi Híd 2026 nyarán indult**, tehát a
+könyv írásakor néhány hetes volt. A gyűjteménylista, a mezőkészlet és a
+rekordszám ezért a szokásosnál is gyorsabban változhat; a 2.1. alfejezet
+adatait **minden félév elején ellenőrizni kell**.
+
+**Egy dokumentált üzemzavar.** 2026. augusztus 22-én az ELTEfind keresője
+(`opac.elte.hu/Search/Results`) órákon át `Connection error – Too many
+connections` hibával válaszolt; a nyitólap, az összetett keresés űrlapja és a
+súgó ugyanakkor működött. Ezért került az ELTEfind-alfejezet találatszámos
+esettanulmánya az EDIT-be. **A fejezetbe szánt ELTEfind-es próbakeresés
+pótlása hátravan** – a felület helyreállása után érdemes ugyanazt a három
+keresést lefuttatni és a számokat beírni.
+
+Ahol a fejezet a felület viselkedéséről állít valamit (például hogy a találatok
+oldalszintűek, hogy a bibliográfiai oldalak felülreprezentáltak, vagy hogy
+ugyanannak a műnek négyféle jogállapota van), ott az állítás egy konkrét,
+megismételhető keresésen alapul – ezeket a fejezetek szövege meg is nevezi.
+
+**Három fejezet jogi vagy etikai része külön ellenőrzést kíván.** Az
+Europeana jogállapot-táblázata, a Fortepan-fejezet személyiségi jogi szakasza,
+valamint a Családfakutatás-fejezet adatvédelmi és DNS-teszttel foglalkozó
+része. Mindhárom kifejezetten kimondja, hogy nem ad jogi tanácsot, de a
+megfogalmazást érdemes szakértővel átnézetni.
+
+A **Családfakutatás-fejezet** külön megjegyzést érdemel: a tartalomjegyzék
+szerint felelőse Selmeczi Péter. A jelenlegi szöveg **szerkesztői vázlat**,
+azért készült, hogy legyen mihez képest javítani – nem a szerző munkája. Az
+egyházi anyakönyvi portálok lefedettsége a fejezet leggyengébb pontja,
+tételes ellenőrzést igényel.
+
+**Két intézményi leírás, amely elmarad a saját szolgáltatásától.** A feltárás
+során két esetben is kiderült, hogy a szolgáltatásról szóló ismertető korábbi
+állapotot rögzít, mint maga a felület. Az ÁBTL `abtl.hu/topotema` oldala három
+menüpontot „a közeljövőben várható” tételként sorol fel, miközben ezek közül
+kettő a Topotémán már aktív réteg; a Filmhíradók Online „Mi ez?” oldala pedig
+azt ígéri, hogy „a közeljövőben az 1948 utáni időszak filmhíradóit is
+digitalizáljuk”, holott a felületen 1950-es, 1970-es és 1980-as évekbeli
+híradók is elérhetők. **Mindkét esetben a felületet tekintettük elsődlegesnek,
+és mindkettőnél rögzítettük a megtekintés dátumát.** A jelenség maga is
+tananyag lett: a Térbeli adatbázisok-fejezet 3.4. és a Filmhíradók-fejezet
+vonatkozó szakasza tárgyalja.
+
+**Egy sajtóhír, amelyet nem használtunk fel.** A Fortepan térképes felületéről
+2026. augusztus 22-én egy hírportál cikke hívta fel a szerkesztő figyelmét. A
+cikk szövegét a kötet **nem tudta lekérni** (a lekérő 403-mal utasította el a
+domaint), ezért a fejezetrész **kizárólag a felület saját, ellenőrizhető
+tartalmára** épül: a `fortepan.hu/hu/map/` megnyitásakor felugró ismertetőre, a
+címparaméterekre és egy fényképrekord mezőszerkezetére. A cikkre a kötet nem
+hivatkozik, és nem vesz át belőle adatot. **Ha a térképes felület indulásának
+dátumára vagy hivatalos közleményére szükség lesz, azt külön kell dokumentálni.**
+
+**Amit tudatosan nem írtunk meg.** A Filmhíradók Online idővonaláról hiányzó
+három év (1915, 1917, 1920) **okát a kötet nem magyarázza meg**, mert ehhez
+filmtörténeti szakirodalom kellene; a fejezet csak a tényt rögzíti, és a
+lehetséges magyarázatokat kérdésként teszi fel. Ugyanígy: a Csillagos házak
+bevezetőjében szereplő „1944 csillagos ház / kb. 1600 áll” és a térképrétegek
+mai számai (1445 + 388) közötti eltérést **nem simítottuk el**, hanem
+feladatként adtuk ki.
+
+**A Csillagos házak szakasz szakmai lektorálást kíván.** A téma a budapesti
+holokauszt története. A szöveg tudatosan **nem közöl** a felületről
+személynevet és e-mail-címet, noha ezek egyes házadatlapokon szerepelnek; a
+szakasz ezt az „elérhető ≠ szabadon felhasználható” elv példájaként tárgyalja.
+
+**Az Europeana-fejezet jogi része külön ellenőrzést kíván.** A 4. szakasz a
+jogállapot-jelzések *olvasásáról* szól, és kifejezetten kimondja, hogy nem ad
+jogi tanácsot. A táblázatot és a védelmi időre vonatkozó utalást érdemes jogi
+szakértővel átnézetni, mielőtt a tankönyv nyilvánossá válik.
+
+## A Canvas-export felhasználása
+
+A kurzus Canvas-exportja 50 tananyagoldalt tartalmaz, ebből **37 oldalon van
+tartalom**, 13 üres (`unpublished`, tartalom nélküli oldal).
+
+| Canvas-modul | Állapot | Hova került |
+|---|---|---|
+| A digitális kutatásmódszertan szerepe (`01_01`–`01_06`) | Tartalmas | [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas), [Digitális bölcsészet](#digitalis-bolcseszet) |
+| Online repozitóriumok, keresőfelületek (`02_01`–`02_08`) | Tartalmas | [Szakirodalomkeresés](#szakirodalomkereses), [MTMT](#mtmt), [Repozitóriumok](#repozitoriumok), [ORCID és DOI](#orcid-doi) |
+| Zotero (`03_01`–`03_04`) | Tartalmas, képek hiányoznak | [Zotero](#zotero) |
+| E-levéltári ismeretek | Tartalmas, képekkel | [ELP](#elp) |
+| Felhőalapú munka, fájlformátumok | Részben üres | [Adatkezelés és adatvédelem](#adatvedelem) |
+| Történeti adatbázisok | **Üres modul** | – |
+| Adatbázis-építési alapok | **Mind az 5 oldal üres** | [Adatbázisépítés](#adatbazisepites) – csak vázlat |
+| Digitális forráskiadás (`06_01`–`06_07`) | Tartalmas | [Digitális forráskiadás](#forraskiadas), [OCR](#ocr) |
+| Mesterséges intelligencia és kutatás | **Mind a 3 oldal üres** | [Mesterséges intelligencia](#mi) – csak vázlat |
+| Prezentációkészítés | **Üres modul** | – |
+
+A Canvas-export **feladatai és kvízei** is felhasználásra kerültek: az öt házi
+feladat és a négy kvíz kérdései a fejezetek „Gyakorlati feladat” és „Önellenőrző
+kérdések” szakaszaiba épültek be.
+
+## Szerkesztői beavatkozások jegyzéke
+
+A következő helyeken történt érdemi szerkesztői döntés – ezek mindegyike a
+fejezetben is jelölve van „Szerkesztői megjegyzés” dobozban:
+
+1. **LIR-fejezet.** A leadott kézirat törzsszövege a Tüntetések-fejezet szövegével
+   azonos volt; a LIR-fejezet törzsét a szerző megjelent tanulmányából
+   állítottuk össze, lábjegyzetes hivatkozásokkal.
+2. **Archontológia-fejezet.** Két, tartalmilag azonos kéziratból egyet
+   használtunk; a szerzőség tisztázandó.
+3. **Mintafejezetek.** A „Mi a forrás?” és a „Hungaricana” fejezet a
+   szerzőtársaknak készült mintafejezetekből származik; a szerzőség tisztázandó.
+4. **Fiktív hivatkozások eltávolítása.** A mintafejezetekben szereplő „Példa
+   Anna” nevű szerzőhöz kötött két hivatkozást töröltük.
+5. **Nem ellenőrzött hivatkozások.** A Hungaricana-mintafejezet két ajánlott
+   irodalmi tételét az ellenőrzésig kivettük (a fejezet szerkesztői dobozában
+   felsorolva).
+6. **Megoldókulcs eltávolítása.** A Tüntetések-fejezet kéziratában szereplő
+   megoldókulcsot a Szerzőkalauz előírása szerint kivettük a tankönyvi szövegből,
+   és külön oktatói segédletbe helyeztük.
+7. **MI-generált ábra jelölése.** Az OCR-fejezet 1. ábrájának forrása a
+   kéziratban egy MI-beszélgetés URL-je volt; ezt a fejezetben jelöltük, és a
+   jogi státusz tisztázását javasoltuk.
+8. **Tanulási célok átfogalmazása.** A Tüntetések-fejezet tanulási céljai a
+   tartalomhoz képest túl tágak voltak; a gyakorlati sablon szerint
+   átfogalmaztuk, az eredetit a fejezetben jelöltük.
+9. **Névelírás javítása.** A `Szerzokalauz.docx` három helyen a szerkesztő nevét
+   „Ringer Orsolya” alakban tartalmazza; a helyes névalak **Ring Orsolya** (ahogy
+   az az OCR-fejezet irodalomjegyzékében hivatkozott tanulmányban és az
+   e-mail-címben is szerepel). A kötetben mindenütt a helyes alakot használjuk.
+   **Az eredeti `Szerzokalauz.docx` fájlban a javítás még hátravan** – érdemes
+   megtenni, mielőtt a szerzőtársak újabb példányt kapnak belőle.
+10. **Sablonszöveg-maradványok törlése.** A kéziratokban több helyen bennmaradtak a
+   sablon szerzőknek szóló, zárójeles utasításai; ezeket eltávolítottuk. Ahol egy
+   szekció így üresen maradt (esettanulmány, kulcsfogalmak, irodalom), azt
+   szerkesztői dobozban jelöltük.
+
+## A 2026. 08. 23-i korrektúra átvezetése
+
+A szerkesztő a v0.1 Word-változatának I–II. részét (és a III. rész elejét)
+korrektúrázta: **131 javított bekezdés és 16 megjegyzés**. Ezeket átvezettük.
+A rendszerszintű döntések:
+
+| Döntés | Hogyan valósult meg? |
+|---|---|
+| A **szerkesztői megjegyzések** ne legyenek a kötetben | A `.szerkesztoi` dobozok a forrásban maradnak, de a **build alapértelmezés szerint kiszűri őket**. A munkapéldány a `bash eszkozok/build.sh --szerkesztoi` paranccsal állítható elő. |
+| A csak szerkesztőnek szóló fejezetek ne legyenek a kötetben | Az olvasói változatból kimarad a *További történeti adatbázisok*, a *Mi honnan származik?*, a *Szerzőknek* és az *Állapotjelentés*; a szerkesztői változat mindet tartalmazza. |
+| A **Canvas-tananyagra** ne hivatkozzunk | Mind a tizenegy előfordulást töröltük. Ahol emiatt a „Felhasznált irodalom” üresen maradt, ott vagy összevontuk a szakaszt, vagy a felület saját, ellenőrzött dokumentációját vettük fel helyette (Széchényi Híd, ELTEfind, EDIT, MATARKA, Zotero). |
+| A megoldókulcsra utaló mondat ne szerepeljen a tankönyvben | „A megoldókulcs az oktatói segédletben található.” – mind a hét előfordulás törölve; a megoldókulcsok az `oktatoi-segedlet.md`-ben maradnak. |
+| Hivatkozási rend | *Korall* helyett **Századok**; a Zotero-fejezetben a megfogalmazás általánosítva (magyar történettudományi gyakorlat, nem egy konkrét folyóirat). |
+
+**Szerkezeti javítások a megjegyzések nyomán.** A Széchényi Híd-alfejezetben a
+2.1.3 már nem hivatkozik előre az EDIT-re úgy, mintha korábban tárgyaltuk volna;
+a felülethasználati rész (korábbi 2.1.4) a 2.1 alfejezet **végére** került
+(új számozás: 2.1.6). Az 1. fejezet 1. ábráján frissült a fejezet–rész
+megfeleltetés: a könyvtári keresőfelületek és a Zotero a II. részbe, az OCR az
+I. részbe, a *Kép és mozgókép*, illetve a *Térbeli adatbázisok* a helyükre került.
+
+**Amit a korrektúra nyomán fel kell venni, de még nincs meg:**
+
+| Megjegyzés | Mi kell hozzá? |
+|---|---|
+| „kellene egy oral history fejezet is” | Új fejezet az I. vagy a III. részbe: interjúkészítés, átirat, jogi és etikai keret, magyar oral history gyűjtemények. **Szerzőt kell hozzá találni.** |
+| „ki kellene egészíteni esetleg a Budapest Gyűjtemény valamely adatbázisával” (FSZEK) | A FSZEK Budapest Gyűjteményének egy konkrét adatbázisát kell **élőben feltárni és dokumentálni**, mielőtt bekerül. |
+| „REAL modulokról kell a leírás” | A REAL-d, REAL-PhD, REAL-EOD és REAL-J tartalmának **ellenőrzött** leírása; a felület nyitóoldala nem közli, az MTA KIK tájékoztatása szükséges. |
+| „az ocr fejezet végleges helyét is ellenőrizni kell” | Az OCR jelenleg az I. részben (01-03) áll; az ábrán is így szerepel. **Megerősítés szükséges.** |
+
+**Két új irodalmi tétel a megjegyzések nyomán.** A megjegyzések két művet
+neveztek meg („ide inkább Babbie kell”, „Maróthy Szilvia könyve”); mindkettő
+bibliográfiai adatait ellenőriztük, mielőtt felvettük:
+
+- Babbie, Earl: *A társadalomtudományi kutatás gyakorlata.* Hatodik, átdolgozott
+  kiadás. Budapest, Balassi Kiadó, 2003. (A Szaktárs felületén teljes szöveggel.)
+- Maróthy Szilvia: *Digitális bölcsészet. A szövegtől az adatig.* (Betekintés)
+  Budapest, Akadémiai Kiadó, 2020. – **a megjelenés éve a MeRSZ katalógustételéből
+  származik, nyomtatott példányon még nem ellenőriztük.**
+
+## Ábrák és képernyőképek (2026. 08. 23.)
+
+**Kilenc új ábra** készült azokba a fejezetekbe, amelyekben addig egy sem volt.
+Mindegyik saját rajzú SVG, a kötet meglévő ábráinak formanyelvében, és
+kizárólag az adott fejezet **saját, ellenőrzött tartalmára** épül:
+
+| Fejezet | Az ábra tárgya |
+|---|---|
+| [Digitális bölcsészet](#digitalis-bolcseszet) | a három fogalom egymáshoz való viszonya |
+| [Digitalizálás és OCR](#ocr) | a papírtól a kereshető szövegig; a kétrétegű PDF; a hiba három belépési pontja |
+| [ORCID és DOI](#orcid-doi) | az ORCID, a DOI és az MTMT viszonya (az MTMT-fejezet erre hivatkozik) |
+| [Repozitóriumok](#repozitoriumok) | a fizetőfal négylépéses megkerülése |
+| [ELP](#elp) | melyik levéltári felületen mit keresünk (a LIR-fejezet erre hivatkozik) |
+| [Fortepan](#fortepan) | – (képernyőkép, lásd lent) |
+| [Digitális forráskiadás](#forraskiadas) | a kiadás négy típusa: mit ad, mire jó, mit veszít |
+| [Adat a történettudományban](#adat) | a forrástól az adatig vezető öt lépés és a kritikai kérdések |
+| [Adatkezelés és adatvédelem](#adatvedelem) | mikor személyes adat egy adat, mikor különleges |
+| [Adatpublikálás](#adatpublikalas) | a FAIR négy alapelve és a repozitóriumválasztás |
+
+**Kilenc képernyőkép** készült a **nyilvánosan elérhető** felületekről, egységes
+formában: kivágás, számozott jelölők a bal margóban, jelmagyarázat és
+**forrássor a felület nevével és a megtekintés dátumával**. A jelölés és a
+tördelés az `eszkozok/kepernyokep.py` segédprogrammal készül, hogy a pótlólag
+készülő képek is ugyanígy nézzenek ki.
+
+| Fejezet | Mit mutat a kép? |
+|---|---|
+| [Könyvtári keresőfelületek](#szakirodalomkereses) | a Széchényi Híd nyitóoldala; az ELTEfind összetett keresője |
+| [Cikkszintű keresés](#cikkszintu-kereses) | a MATARKA nyitóoldala |
+| [MTMT](#mtmt) | a nyilvános felület |
+| [Repozitóriumok](#repozitoriumok) | a REAL nyitóoldala |
+| [ELP](#elp) | az Elektronikus Levéltári Portál nyitóoldala |
+| [AdatbázisokOnline](#aol) | a nyitóoldal a méretadatokkal |
+| [Fortepan](#fortepan) | egy fényképrekord mezőszerkezete |
+| [Filmhíradók Online](#filmhiradok) | a két találat az „Andrássy út 60” keresésre |
+
+**Amit nem tudtunk elkészíteni, és `[KÉP HELYE: …]` jelöléssel vár pótlásra:**
+
+| Fejezet | Miért nem? |
+|---|---|
+| [Hungaricana](#hungaricana), [Budapest Időgép](#idogep) | a szerkesztéshez használt böngészőeszköz nem éri el a domaint |
+| [Szaktárs](#szaktars), [Arcanum forrásgyűjteményei](#arcanum-forras) | **bejelentkezést igényelnek** – intézményi hozzáféréssel a szerzőnek kell elkészítenie |
+| [Zotero](#zotero) | **asztali alkalmazás**, nem böngészőben fut; a 15 kép pótlása a szerzőre vár |
+| [Europeana](#europeana), [ORCID](#orcid-doi), [Archontológia](#archontologia), [Tüntetések](#tuntetesek), [Térbeli adatbázisok](#terbeli-adatbazisok) | nyilvánosak, csak nem fértek bele ebbe a munkamenetbe – ugyanezzel a módszerrel pótolhatók |
+
+**A képállomány újratömörítése.** Az ábrák bekerülésével a Word-változat mérete
+megnőtt, ezért a képanyagot egységesítettük: a rajzolt ábrák mostantól az
+SVG-forrásból, **1,6-szoros nagyításban, indexelt színnel** készülnek, a
+képernyőképek pedig **JPEG**-ként (minőség 88). Ezzel a Word-fájl mérete
+**20,8 MB-ról 12,9 MB-ra csökkent** – úgy, hogy közben tizennyolc új képpel
+bővült. A képek újragenerálhatók: `python3 eszkozok/kepernyokep.py` (képernyőkép)
+és a `build.sh` előtti SVG→PNG lépés.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A képernyőképek idegen felületeket ábrázolnak.** Oktatási célú idézésként ez
+bevett gyakorlat, de a kötetnek minden képnél meg kell neveznie a **forrást és a
+megtekintés dátumát** – ezt a segédprogram automatikusan ráírja a képre. A
+felületek változnak: a képeket **félévente érdemes újra elkészíteni**, ugyanazzal
+a beállítással.
+:::
+
+## Az MI-szabályozás beépítése (2026. 08. 23.)
+
+A szerkesztő 2026. 08. 23-án három hivatalos dokumentumot adott át azzal, hogy
+kerüljenek be az MI-fejezetbe. Ezek alapján készült a
+[Mesterséges intelligencia](#mi) fejezet új 4. szakasza, az
+[Adatkezelés és adatvédelem](#adatvedelem) fejezet új 5. szakasza és a
+[Használati útmutató](#hasznalati-utmutato) záró figyelmeztetése.
+
+| Dokumentum | Mit vettünk át belőle |
+|---|---|
+| **4/2025. (X. 28.) rektori utasítás** a mesterséges intelligencia oktatásban történő használatáról az ELTE-n (PDF, a szerkesztőtől) | 2.3–2.4., 3.1–3.3., 3.6., 3.8., 3.12., 4.1., 4.3., 5.2., 6.2., 6.4., 7.1. pont; a II. és a III. sz. melléklet |
+| **II/2025 (XII. 12.) sz. dékáni utasítás** – az ELTE BTK hallgatói MI-használatra vonatkozó szabályozása, 1. sz. melléklettel (PDF, a szerkesztőtől) | a nyilatkozat kötelező volta és tartalmi elemei; a szerzői jogvédett és érzékeny tartalom bemenetként való tilalma; a „megbízható MI-szolgáltatás” fogalma; a szóbeli védhetőség; az értékelhetetlenség; a hallgatói írásmű mint érzékeny adat |
+| **MI használati szabályzat** – ELTE BTK Történeti Intézet, történelem szakos graduális képzések (DOCX, a szerkesztőtől) | alapelvek; 2.1. (mi nem MI-eszköz); 3.1–3.6.; 4.1–4.5. (BA/OT); 5.1–5.5. (MA); 6.1–6.2. (nyilatkozat); 7.2–7.3. (detektorok); 8.1–8.3. (súlyossági fokozatok) |
+
+Két ELTE-oldalt ellenőrzésként használtunk, idézet nem került át belőlük:
+<https://www.btk.elte.hu/MI-eszkoz-felhasznalasanak-szabalyozasa-a-BTK-n>
+(innen tölthető le mindhárom dokumentum) és
+<https://www.elte.hu/szabalyozta-az-elte-a-mesterseges-intelligencia-hasznalatat-az-oktatasban>
+(egyetemi hír, 2025. 11. 20.) – mindkettő elérve: 2026. 08. 23.
+
+Az MI-fejezet szerkesztői megjegyzéséből ezzel törölhető volt a korábbi
+„Kiegészítendő (1)” pont, amely épp az intézményi szabályzat hiányát rögzítette.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Két dolgot ellenőrizni kell a megjelenés előtt.**
+
+1. Az átadott intézeti szabályzat **hatálybalépési rovata kitöltetlen** („E
+   szabályzat ………… napján lép hatályba”), ezért a tankönyvi szöveg
+   szándékosan nem ír dátumot mellé, és „a Történeti Intézet szabályzata”
+   megnevezést használja. A végleges dátumot pótolni kell.
+2. A rektori utasítás 8.7. pontja szerint a szabályozást **évente
+   felülvizsgálják**; ugyanezt mondja ki az intézeti szabályzat 9. pontja. A
+   fejezet 4. szakaszát ezért minden tanév elején össze kell vetni a kari
+   honlapon közzétett hatályos változattal.
+
+Új ábra készült hozzá: `images/mi2/02-szabalyozas.svg` – a három szabályozási
+szint és a BA-s besorolás. Forrása ugyanez a három dokumentum, a képen fel is
+van tüntetve.
+:::
+
+## Az oral history fejezet (2026. 08. 24.)
+
+A Canvas-exportban nincs oral history modul, és a `konyvfejezetek` mappában sem
+található hozzá anyag. A [Oral history](#oralhistory) fejezet ezért kizárólag a
+felületek saját ismertetőiből, a szerkesztő által megadott három gyűjteményből,
+valamint két szabadon elérhető, hivatkozott magyar módszertani tanulmányból
+készült.
+
+| Amit a fejezet állít | Honnan |
+|---|---|
+| Az archívum 2009-es alapítása, 2019 óta a TK KDK része; a gyűjteményismertetők, a bennük szereplő darabszámok és időhatárok | `20szazadhangja.tk.hu` – *Kutatható gyűjtemények*, és `voices.tk.mta.hu` |
+| A böngészési szempontok, a metaadatmezők (`dc.rights`, `dc.contributor.author`, `voices.interviewee.public`, `voices.pi`, `voices.title.research`), az 1. ábra | `voices.tk.mta.hu` – gyűjtemény- és tételoldalak, 2026. 08. 24. |
+| A háromféle nyilatkozat (felhasználói, letéti, hozzájárulási), az EQUALAN-tagság, a TK adatkezelési szabályzata | `20szazadhangja.tk.hu/letoltheto-dokumentumok` |
+| A Történeti Interjúk Tára előtörténete, az ~1500 interjú, a hordozók, a **hármas engedély**, a helyben kutathatóság, a 2020-as program; a SZER-archívum 311 hangszalagja és a leiratok elkészítése | `oszk.hu/av_dokumentumok` |
+| A 2. ábra és a `Corvin köz` keresés hat találata, köztük a három október 20–22-i; hogy az október 20-i *Ifjúság hangja* leiratában a „Corvin” egy mozi neve | `szer.oszk.hu`, saját próbakeresés és a teljes leirat elolvasása, 2026. 08. 24. |
+| Az USHMM-vásárlás, a kötelező hivatkozási formula, a 227 magyar nyelvű tétel és az előre beállított nyelvi szűrő, a rekordmezők, a 3. ábra | `centropa.org/hu/biographies` |
+| A módszertani rész: a forrás „teremtése”, a kölcsönös forrásellenőrzés | Vértesi Lázár: Oral history. *Aetas*, 2004/1. 158–172. |
+| A „hogyan kérdezzünk” → „hogyan hallgassunk” fordulat, az interjúpartner fogalma, Gyáni Gábor és Portelli tétele az emlékezetről, az etikai „kirablás” kérdése | Horváth Sándor: Muszáj interjúzni? *Forrás*, 2011/7–8. 21–38. |
+| A gépi leiratozás korlátja; az Alrite tényszerű leírása | ELTE BTK Történeti Intézet MI-szabályzata 3.6. és 8.1. pont; 4/2025. (X. 28.) rektori utasítás 4.3. és 6.4. pont; `alrite.io` nyilvános oldalai |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Amit szándékosan nem állítunk.**
+
+- Az Alrite csomagjait és árait a fejezet **nem sorolja fel**, mert azok a
+  bejelentkezés mögött vannak, és változnak; a szöveg a felhasználót az oldalra
+  irányítja.
+- A 20. Század Hangja tételeinek **fájljait nem nyitottuk meg** – ehhez aláírt
+  felhasználói nyilatkozat kell, és a kötet készítése során ilyet nem küldtünk
+  be. A fejezet ezért csak a nyilvánosan látható metaadatokról állít bármit.
+- A Centropa **teljes tételszámát nem adjuk meg**, mert a nyelvi szűrő számai
+  nem adhatók össze (ugyanaz az életrajz több nyelven is szerepel).
+- A Centropa *Ország* mezőjének jelentéséről csak azt írjuk le, amit
+  megfigyeltünk (a helyszín Kolozsvár, az ország mégis Magyarország) –
+  magyarázatot nem adunk rá, mert nem találtunk hozzá forrást.
+
+**Lektorálandó:** a 6. szakasz interjúmódszertani része két tanulmány
+összefoglalásán nyugszik; oral historyval foglalkozó szakmai lektort igényel.
+:::
+
+Új ábrák: `images/oralhistory/01-voices-rekord.jpg`,
+`02-szer-kereses.jpg`, `03-centropa-szurok.jpg` (jelölt képernyőképek),
+valamint `04-harom-gyujtemeny.svg` és `05-interju-dokumentumai.svg`
+(saját szerkesztésű ábrák).
+
+## Az MI-fejezet bővítése a szerkesztő előadásából (2026. 08. 24.)
+
+A szerkesztő átadta saját, oktatóknak tartott előadását:
+
+> Ring Orsolya: *Hatékony segédeszköz vagy a félreértelmezések forrása?
+> AI-eszközök lehetőségei és korlátai a kutatásban.* ELTE BTK Történelem
+> Segédtudományai Tanszék, 2026. 03. 11.
+
+Ebből a [Mesterséges intelligencia](#mi) fejezetbe a következők kerültek át:
+
+| Hova | Mi |
+|---|---|
+| 1. szakasz | a tanulás/válaszadás kétlépéses leírása; a „szuper könyvtáros” hasonlat; a „nem Google kereső és nem Wikipédia” doboz, a beszélgetésen belüli önellentmondással |
+| **2.3 (új)** | a kutatás hét lépése szerinti előny–korlát táblázat; a hibatípusok teljes listája (anakronizmus, ideológiai torzítás, narratívák homogenizálása, a disszonáns hangok elsimítása); a RAG-rendszerek doboza; a modellválasztás és a digitális egyenlőtlenségek doboza |
+| 4.6 | az MI-detektorok 20–30 százalékos hamis pozitív aránya; hogy a formális stílusú saját szöveget jelzik MI-nek; hogy nem tudnak különbséget tenni MI-segített és MI-generált között |
+| **6.1 (új)** | a *prompt* és a *prompt engineering* definíciója; a világos–specifikus–strukturált hármas; a hét promptolási technika; a Descartes-példa három promptváltozata |
+| Feladatok | az 5. („Találd meg a hibát az MI összefoglalójában”) és a 6. feladat (ugyanaz a kérdés négy technikával) az előadás óratervi javaslataiból |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Az előadás konkrét termékneveket is összehasonlít. A tankönyvbe ezek
+**névtelenítve**, funkció szerint kerültek be (összefoglalásra alkalmas /
+forrást is mellékel / esszészerű), mert a modellkínálat félévente változik, és
+egy tankönyv nem tud vele lépést tartani. Ha a szerkesztő mégis a
+márkaneveket szeretné, azt a 2.3 szakasz utolsó *Mélyebben* dobozában kell
+átírni – dátummal együtt.
+
+Az előadás „Dékáni utasítás (tervezet)” néven hivatkozik a kari szabályozásra:
+az előadás 2026. márciusi, a dékáni utasítás azóta hatályba lépett. A tankönyv
+ezért mindenütt a **végleges** dokumentumok szövegét követi, nem az előadásét.
+:::
+
+## Két új gyakorló és egy megtalált hiba (2026. 08. 24.)
+
+**Új interaktív gyakorlók.** Az [Oral history](#oh-gyakorlo) fejezet 5.1
+szakaszába („Melyik gyűjteményhez fordulna?”, 8 eset, 5 válaszlehetőség) és a
+[Mesterséges intelligencia](#mi-gyakorlo) fejezet 4.3 szakaszába („Tiltott,
+feltételes vagy megengedett?”, 10 eset, 3 kategória) a kötetben már használt
+minta szerint készült kattintható gyakorló: azonnali visszajelzés esetenkénti
+magyarázattal, futó pontszám, záró eredmény és újrakezdés. Ezzel a kötetben
+**11** ilyen gyakorló van. Mindkettőhöz tartozik `.statikus` változat, amely a
+Word-kimenetben jelenik meg felfedett válaszokkal.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Javított hiba: a videó elnyelte a könyv felét.**
+
+Az új gyakorlók böngészős próbája során kiderült, hogy a
+[Digitalizálás és OCR](#ocr) fejezet beágyazott videója **nem záródott le** a
+generált HTML-ben, és a dokumentum további részét – 3541 elemet, vagyis a könyv
+nagyobbik felét – a `<video>` elem tartalmi (fallback) részévé tette. Ezek az
+elemek a HTML-ben ott voltak, de a böngésző **nem jelenítette meg őket**.
+
+*Az ok.* A videó tartalmi szövege címke nélküli sorként állt a nyers HTML-ben,
+ezért a pandoc `<p>` elemet nyitott köré, és a `</video>` záró címke ebbe a
+bekezdésbe került. A HTML-elemző a nyitott `<p>`-n belüli `</video>`-t figyelmen
+kívül hagyja – a videó tehát nyitva maradt.
+
+*A javítás.* A tartalmi szöveg a forrásban is `<p>…</p>` közé került, így a
+`</video>` önálló sorban, zárt bekezdés után áll.
+
+*Ami ebből tanulság.* A hiba **hónapok óta benne volt**, és az ellenőrzés nem
+vette észre, mert csak azt nézte, hogy az elemek jelen vannak-e a DOM-ban – azt
+nem, hogy meg is jelennek-e. Az `eszkozok`-höz tartozó QA-szkript ezért
+kibővült: mostantól ellenőrzi a gyakorlók és a fejezetcímek **megjelenített
+magasságát**, valamint azt, hogy egyetlen `<video>` vagy `<audio>` elem sem
+nyelt-e el dokumentumrészletet.
+:::
+
+## Az adatbázis-fejezetek példaanyagának cseréje (2026. 08. 24.)
+
+A szerkesztő átadta a **`MTA_alapitok_es_elso_nemzedek_18251850.xlsx`** fájlt
+azzal, hogy az önálló adatbázisépítést ne kutatókkal mutassuk be, mert a kötet
+olvasói nem levéltárosnak, hanem történésznek készülnek. A fájl bekerült a
+kötetbe `adatok/mta-alapitok-1825-1850.xlsx` néven.
+
+**Az adatsor.** 50 rekord, 12 oszlop, 1825–1850; forrása az adatsor saját
+megjelölése szerint `akademikus.mtak.hu`, `mta200.hu` és `hu.wikipedia.org`.
+Szándékosan tisztítatlan: a felekezet 10 írásmódban, a foglalkozás 26
+megnevezéssel szerepel benne. A harmonizálási kulcs a fájl *Áttekintés*
+munkalapján van – ez **tanári segédlet**, a hallgatói feladatok nem hivatkoznak
+rá.
+
+**Amit lecseréltünk:**
+
+| Fejezet | Eltávolított példa | Helyette |
+|---|---|---|
+| [Adatbázisépítés](#adatbazisepites) 4.1 | `FÖLDMŰVES / Földmives / HTB / háztartásbeli / tanitó` – anyakönyvi foglalkozásnevek | a minta-adatsor valódi *Vallás*-értékei, gyakorisággal |
+| [Adatbázisépítés](#adatbazisepites) esettanulmány | hiányzott (szerkesztői megjegyzés jelölte) | végigvezetett elemzés: a tisztítatlan felekezeti oszlop az ellenkezőjét sugallja a tisztítottnak |
+| [Adatbázisépítés](#adatbazisepites) 1–2. feladat | absztrakt „válasszon egy csoportot” | a minta-adatsoron végzendő tisztítás és modellezés, plusz egy új 3. feladat az adatsor bővítéséről |
+| [A táblázattól az adatbázisig](#tablazattol-adatbazisig) 1.6, 2.3, 3.2 | `Kutatók / Iratok / Látogatások` – levéltári kutatószolgálati nyilvántartás | `Szemelyek / Szerepek / Osztalyok` az MTA-adatsorból |
+| [A táblázattól az adatbázisig](#tablazattol-adatbazisig) esettanulmány, 2. feladat | fondjelzet, terjedelem ifm-ben, raktári épület | ugyanaz a hibatipológia az MTA-adatsor első sorain |
+
+**Megtartottuk** a 04-07 fejezet 1.5 pontjának levéltári hierarchia-példáját:
+ott a levéltári struktúra nem munkafeladat, hanem *forrástípus* – azt mutatja,
+hogyan ábrázolható hierarchikus rendszer lapos táblában. Megtartottuk továbbá
+az **ElitData** projekt tisztítási statisztikáját, de a fejezet nyitásából
+*Mélyebben* dobozba került: nagyságrendi összevetés az ötven soros gyakorlathoz.
+
+**Az esettanulmány számai** az átadott adatsorból számítva:
+
+- Vallás nyersen: `rk` 10, `katolikus` 9, `református` 8, `evangélikus` 8,
+  `r. kat.` 5, `római katolikus` 4, `r.k.` 2, `ref.` 2, `ev.` 1, `r.kat.` 1
+- Harmonizálva: római katolikus **31**, református **10**, evangélikus **9**
+- Foglalkozás harmonizálva: Tudós 18, Irodalmár 15, Politikus 6, Főnemes 4,
+  Egyházi 3, Orvos 2, Jogász 2
+- *Nem*: mind az 50 rekord `Férfi`; *Választás éve*: 28 rekord 1830;
+  *MTA osztály*: nyelvtudományi 18, és 5 rekordnál `—`
+- *MTA szerep*: 9 rekordban két szerep áll egy cellában (pl. „alapító,
+  igazgató tag”) – ez a 04-07 fejezet atomicitási példája
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Két dolgot a szerzőnek érdemes átnéznie.**
+
+1. Az adatsor forrásmegjelölésében szerepel a **Wikipédia**. A tankönyv ezt nem
+   hallgatja el: az [Adatbázisépítés](#adatbazis-mintaadat) fejezet *A
+   minta-adatsor* szakasza kifejezetten felhívja rá a figyelmet, és a
+   3. feladat az akadémiai adattárra való visszavezetést gyakoroltatja. Ha a
+   szerző a Wikipédia-alapú tételeket utólag ellenőrzi, a *Forrás* oszlop
+   frissíthető.
+2. Az esettanulmány történeti következtetése (**31 : 19** felekezeti arány)
+   ennek az ötven fős, szerkesztői válogatású adatsornak a belső aránya – nem
+   az Akadémia teljes korai tagságáé. A szöveg így is fogalmaz; ha a fejezet
+   erősebb állítást tenne, ahhoz teljes körű adat kellene.
+:::
+
+## A „megbízható MI-szolgáltatás" alszakasz (2026. 08. 24.)
+
+A [Mesterséges intelligencia](#mi) fejezet 4.2 szakasza új alszakasszal bővült
+(*Mi az a „megbízható MI-szolgáltatás"?*), mert a dékáni utasítás név szerint
+említi az egyetemi Teamset és a Copilotot, a könyv viszont eddig csak idézte ezt
+a mondatot, kibontani nem bontotta ki.
+
+**Az alszakasz forrása kizárólag a szabályozás:** a II/2025 (XII. 12.) dékáni
+utasítás vonatkozó bekezdése, a 4/2025. (X. 28.) rektori utasítás 4.3. pontja
+és az intézeti szabályzat 3.6., illetve 4.1. pontja. Azt, hogy a hallgatók az
+egyetemi Teamsen belül elérik a szolgáltatást, a szerkesztő erősítette meg.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Amit szándékosan nem állítunk.**
+
+A szöveg **nem mondja ki, hogy a hallgatóknak önálló Microsoft 365 Copilot
+licenc jár.** Ezt nyilvános ELTE-s forrásból nem sikerült megerősíteni: az IIG
+Microsoft-termékekről szóló oldala a Tisztaszoftver Programot ismerteti,
+Copilotot nem említ, és kifejezetten kimondja, hogy a program nem terjed ki a
+hallgatók otthoni használatára. Az alszakasz ezért **a Teamsen belüli
+elérésre** szorítkozik, amelyre a dékáni utasítás maga hivatkozik.
+
+Ha az IIG-től érkezik hivatalos tájékoztatás a hallgatói licencről, az
+alszakasz kiegészíthető – addig a jelen megfogalmazás nem állít többet, mint
+amennyit a szabályozás kimond.
+
+Szintén szándékosan **nincs benne képernyőkép és menüleírás**: a felület
+elnevezése és kezelőfelülete félévente változik, a fejezet saját elve pedig az,
+hogy nem eszközismertető.
+:::
+
+## Az Arcanum-forrásfejezet átvezetése (2026. 08. 24.)
+
+A szerkesztő átadta **Gyulai Katalin** gyakorlati fejezetét
+(*Fejezetsablon_gyakorlati_arcanum_gyk59.docx*, v0.1, 2026. május) és kilenc
+képernyőképet azzal, hogy ez kerüljön a
+[Digitalizált sajtó és térkép](#arcanum-forras) fejezet meglévő szövegének
+helyére, a hiányzó részek megtartásával. A fejezet így **v0.2** lett.
+
+**Amit az új szöveg adott** (1–6. szakasz): a felület felépítése és az eduID-s
+belépés; a Böngészés funkció; az egyszerű keresés és az idézőjel szerepe; a
+találati lista anatómiája; mind a hét szűkítő tételes leírása; a
+dokumentumnézet teljes eszköztára; a letöltési korlátok; a „találat nem azonos
+a forrással" elv; a Korall-hivatkozás példái; a Zseltvay Edit-esettanulmány; a
+Chorin-felvezetés; a „Ha elakad" tábla; négy önellenőrző kérdés.
+
+**Amit a korábbi változatból megtartottunk**, mert az új szöveg nem fedte le:
+az entitáskeresés (`Tulajdonnév – Személy`) és a hozzá tartozó *Mélyebben*
+doboz; a cikkszegmentálás; az **arckeresés etikai** tárgyalása; az OCR-alapú
+negatív találat kérdése; a **forrás kontra szakirodalom** megkülönböztetés és a
+filoxéra–MATARKA összevetés; az **Arcanum Térképek** szakasz; a 2–5. feladat.
+
+**Amit ellenőriztünk és javítottunk:**
+
+| Az átadott szövegben | Helyette |
+|---|---|
+| „több mint 68 milliónyi oldal" | **94 185 160 oldal** – a nyitóoldal saját adata, 2026. 08. 24. (a korábbi szerkesztői változat „több mint száz millió"-ja szintén téves volt) |
+| `newspapers.arcanum.com/hu/discover/`, illetve `ujsagok.arcanum.com` mint URL | Élő cím: `adt.arcanum.com/hu/discover/`. Az `ujsagok.arcanum.com` viszont megmaradt a fejezetben, mert a felhasználási feltételek szerint **ez a hivatalos hivatkozási forma** |
+| „Arcfelismerés" | A felületen **Arckeresés** áll |
+| „Arcanum Adatbázis Kft." | **Arcanum Adatbázis Kiadó**, 1989. január 1. óta működik |
+| „ingyenesen a feltöltött anyagok 10%-a elérhető" | Nem szerepel a fejezetben: a felület saját közlése szerint „a dokumentumok megtekintése előfizetést igényel". A keresés díjtalan, a megnyitás nem |
+| „egyszerre 50 oldal, napi limit 5000 oldal" | Pontosítva: az 5000 oldal a **magánelőfizetőre** vonatkozik; **intézményi** hozzáférésnél felhasználónként 50 oldal egyszerre, a napi limitet pedig az intézmény állapítja meg – ez az, ami egy ELTE-s hallgatóra érvényes |
+| „A' Kisfaludy Társaság Évlapjai I. 7. kötet. 1849. 38." | A képernyőkép morzsamenüje szerint *A Kisfaludy-Társaság Évlapjai* **7. (1845–1846)**, 38. oldal |
+
+A letöltési, idézési és szerzői jogi állítások forrása az Arcanum hatályos
+**felhasználási feltételei** (`arcanum.com/hu/adt/felhasznalasi-feltetelek/`,
+elérve: 2026. 08. 24.) – innen való az „egy cím összes száma, ill. teljes
+évfolyama" tilalma, a bot/script tilalma, a 7 napos felfüggesztés, és az a
+kikötés, hogy az előfizetés önmagában nem jelent szerzői jogi felhasználási
+engedélyt.
+
+**Az ábrák** a szerkesztő kilenc képernyőképéből készültek, jelölőkkel és
+forrássorral ellátva: `images/arcanum/01-nyitooldal.jpg`,
+`02-talalati-lista.jpg`, `03-gyujtemeny-szukito.jpg`,
+`04-szukitett-talalat.jpg`, `05-dokumentumnezet.jpg`,
+`06-idezes-eredetibol.jpg`, `07-megtalalt-oldal.jpg`. Ezzel a fejezet két
+korábbi `[KÉP HELYE]` jelölése megszűnt.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Két dolgot a szerzőnek kell lezárnia.**
+
+1. Az 5–6. szakasz **Korall-hivatkozási példái** (Ambrózy Migazzi Nóra 1942;
+   Sz. Solymos Bea 1943; Hausz Boriska 1941) Gyulai Katalin saját kutatásából
+   származnak; a bibliográfiai adataikat nem ellenőriztük tételesen. A
+   hivatkozás *formája* mintaértékű, az adatokat a szerzőnek kell igazolnia.
+2. Az átadott szöveg **„Feladat – Megoldás"** blokkja (építészeti szakértő /
+   tiszti cím- és névtár) nem került a hallgatói fejezetbe, mert a kötet
+   szerkesztési elve szerint megoldókulcs nem állhat a tananyagban. Átkerült az
+   `oktatoi-segedlet.md` fájlba, kiegészítve az értékelési szempontokkal – és
+   ugyanez a keresés a fejezetben *Példa* dobozként szerepel, megoldás nélkül.
+
+A **Kulcsfogalmak** közül az átadott szövegben négy cím szerepelt kifejtés
+nélkül (*forrás*, *hivatkozás*, *keresőszó*, *OCR*). Ezek közül az OCR és a
+forrás a kötet más fejezeteiben már definiálva van, ezért itt nem ismételtük
+meg; helyettük a fejezet saját fogalmai kerültek be
+(kifejezéskeresés, tulajdonnév-index, cikkszegmentálás, georeferálás,
+arckeresés, oldalszintű találat).
+:::
+
+## A 2026. 08. 24-i korrektúra átvezetése
+
+Forrás: `digitaliskutatasmodszertan_korr0824.docx` – a szerkesztő egy körben
+átolvasott Word-változata. A `eszkozok/visszaolvas.py` **78 tételt** olvasott ki
+belőle: 64 korrektúrát (beszúrás/törlés) és 14 megjegyzést.
+
+### Amit egy az egyben átvezettünk
+
+| Hely | Mi történt |
+|---|---|
+| `00-hasznalati-utmutato.Rmd` | A „Mielőtt az első dolgozatát beadja" bekezdés rövidítése; az „MI-használat" feloldva „Mesterséges Intelligencia (MI)"-re |
+| `01-01-tortenetiKutatas.Rmd` | 2.3 a) forrástípusok: „Levéltári források (…)" → „Hivatalos iratok, jegyzőkönyvek, személyes dokumentumok" |
+| `02-05`, `02-06` | Négy `[KÉP HELYE]` jelölés és egy odatévedt „Bejelentkezést igényel…" mondat törölve |
+| `03-03-elp.Rmd` | Szerző: **Bakó Zsigmond** (korábban *tisztázandó*) |
+| `04-01-hungaricana.Rmd` | Szerző: **Ring Orsolya** |
+| `04-04b-csaladfakutatas.Rmd` | Szerző: **Ring Orsolya** |
+| `03-05-arcanum-forras.Rmd` | Szerző: **Gyulai Katalin** (a szakaszfelosztás a szerzősorból kikerült); verzió v0.2 → **v0.1** |
+| `03-07c-oral-history.Rmd` | 2.4 EQUALAN-mondat, 3.1 „(a Kápolnatérben)", a 3.1 záró bekezdései és a 6.5 Alrite-üzemeltető zárójele törölve; a 3.1 és a 6. szakasz nyitómondata a korrektúra szerint átfogalmazva |
+
+### Amit a megjegyzés *nyomán*, de nem szó szerint
+
+**A hivatkozási következetesség (40. tétel).** A megjegyzés: *„ha ilyen van,
+mindig kell lábjegyzetes hivatkozás az egész könyvben következetesen"* – a
+korrektúra pedig több helyen kihúzta a szövegbe írt szerzőneveket
+(„Vértesi Lázár megfogalmazásában", „Horváth Sándor tanulmánya arról ír").
+A kettő együtt azt jelenti: nem az *állítás* nem kell, hanem a *szövegközi
+névemlítés*. Ezért az oral history fejezetben hat helyen **lábjegyzet** lépett a
+kihúzott mondatok helyére (`[^oh1]`–`[^oh6]`), a könyv többi részében már
+használt formában (első előfordulás: teljes bibliográfiai adat, utána
+rövidített alak). Az oldalszámokat a két tanulmány EPA-n elérhető PDF-jéből
+ellenőriztük:
+
+- Vértesi Lázár: Oral history. *Aetas*, 2004/1. 158–172. – a „részben teremti is"
+  és a „kölcsönösen ellenőrzik egymást" gondolat a **165.** oldalon;
+- Horváth Sándor: Muszáj interjúzni? *Forrás*, 2011/7–8. 21–38. – a Gyáni-idézet
+  a **22.**, a „hogyan hallgassunk" fordulat és az élettörténeti interjú
+  leírása a **36–37.**, az etikai „kirablás" a **38.** oldalon.
+
+Ugyanezen az elven kapott lábjegyzetet a `04-00b` Drucker-bekezdése is
+(66. tétel: *„hivatkozás"*).
+
+**Az ELP és a LIR viszonya (30–31. tétel).** A megjegyzés szerint *„A LIR nem
+kapcsolódik az ELP-hez, az ELP az MNL és a BFL, a LIR az ÁBTL nyilvántartása"* –
+és az ábra javítandó. Ez **tárgyi hiba** volt: az
+`images/leveltar/05-melyik-felulet.svg` ábrán a LIR alatt „az MNL
+nyilvántartása" állt. Javítva: a LIR most „az ÁBTL nyilvántartása", az ELP
+mellett ott van, hogy az MNL és a BFL közös felülete, az AdatbázisokOnline
+mellett, hogy az MNL adatbázisai; az ábra záró mondata pedig már nem azt
+állítja, hogy a négy felület „egymásra épül", hanem azt, hogy nem egyetlen
+rendszer részei. A `03-03-elp.Rmd` szakrendszer-felsorolása is kapott egy
+*Figyelem* dobozt erről, és kikerült belőle az a négy segédadatbázis, amelynek
+nincs fejezete a könyvben (Fotóadatbázis/spyOne; Budapest – a város és hídjai;
+Széttépett esztendők; 1956 képekben).
+
+**A „Mi az adatbázis?" fejezet példái (67–68. tétel).** A megjegyzések:
+*„még mindig a levéltári példák vannak itt és nem az MTA, amit kértem"* és
+*„itt is cserélendők a példák"*. A korábbi cserét csak a `04-06` és a `04-07`
+fejezetben végeztük el; most a `04-00c` is átállt a
+`adatok/mta-alapitok-1825-1850.xlsx` mintaadatsorra:
+
+- 1.1 a kutatószolgálati 500 dobozos fond helyett a mintaadatsor 50 rekordjából
+  indul, és onnan skálázódik fel;
+- 1.2 a „Kovács János – e-mail – látogatás" példa helyett Teleki József és
+  Döbrentei Gábor két-két tisztsége;
+- 1.3 az adatintegritási hibák **valódiak**: a *Vallás* oszlopban a római
+  katolikus felekezet hat írásmódban szerepel (10× „rk", 9× „katolikus",
+  5× „r. kat.", 4× „római katolikus", 2× „r.k.", 1× „r.kat." – összesen 31
+  rekord), az *MTA osztály* oszlopban öt `—`, az *MTA szerep* oszlopban pedig
+  vesszővel elválasztott kettős tisztségek állnak;
+- 2.1 a lapos tábla példája fondjegyzék helyett három akadémikus sora;
+- 2.2 a hierarchikus modell ábrája a fondhierarchia helyett az akadémiai
+  osztálybeosztás (`01-osztalyhierarchia.svg`, a korábbi
+  `01-fondhierarchia.svg` törölve), és új *Figyelem* doboz mutatja meg, hol
+  törik meg a modell (az alapítóknál, akiknek nincs osztályuk);
+- 2.4 a KUTATÓK/LÁTOGATÁSOK táblapár helyett SZEMÉLYEK/SZEREPEK, a
+  kapcsolattípusok N:M példája tag–folyóirat;
+- a `02-normalizalas.svg` és a `03-kapcsolattipusok.svg` ábra újrarajzolva;
+- a kattintható gyakorló 10. esete és a 3. feladat b) pontja átírva;
+- az önellenőrző kérdések 5. és 6. válasza a régi példákra hivatkozott, javítva.
+
+**Az MI ajánlott használati területei (78. tétel).** A megjegyzés:
+*„reflektálni kellene arra, hogy ők nem használhatják ezekre mindegyikre a
+szabályzat szerint"*. A 2.1 szakasz után új *Figyelem* doboz került be, amely
+pontról pontra összeveti a hat felsorolt használati területet a Történeti
+Intézet szabályzatának 4.1., 4.2., 4.3. és 3.6. pontjával. A doboz nem új
+szabályt fogalmaz meg, csak a fejezet 4. szakaszában már leírtakat vetíti vissza
+a 2.1-re.
+
+**FSZEK és dHUpla (15. és 63. tétel).** Mindkét megjegyzés bővebb, képernyőképes
+leírást kért. Mindkettő elkészült: a `02-01` FSZEK-alszakasza kapott
+eszköz-adatlapot, a katalógus (FSZEK Online) és az EDS ismertetését, a
+különgyűjtemények felsorolását, egy *Tipp* dobozt arról, mikor érdemes ide
+jönni az [ELTEfind](#eltefind) helyett, valamint **két annotált képernyőképet**
+(találati lista a szűkítőkkel; példányadatok a jelzettel). A `03-08`
+dHUpla-szakasza eszköz-adatlapot, a kiadások táblázatát, az entitástárról szóló
+*Tipp* dobozt és **egy annotált képernyőképet** kapott.
+
+### Képernyőképek és a hozzájuk tartozó tényjavítások (2026. 08. 24.)
+
+A képernyőképek a szerkesztő böngészőjében készültek, `eszkozok/kepernyokep.py`
+segítségével, jelölőkkel és forrássorral. Nyolc új ábra:
+`images/hungaricana/` (4), `images/fszek/` (2), `images/dhupla/` (1).
+
+A felületek megnézése **három tárgyi hibát** hozott felszínre, amelyek a
+képernyőkép nélkül írt szövegben maradtak benne:
+
+1. **Hungaricana 3.2 – a szűrők.** A fejezet „bal oldali szűrőpanelt" írt le
+   gyűjtemény-, időszak-, folyóirat- és helyszűrővel. Valójában **három**
+   szűkítő van (*Adatbázisok*, *Tartalomgazda*, *Miben keresi?*), mindegyik
+   külön ablakot nyit, és **időszak- vagy helyszűrő a közös találati listán
+   nincs** – az a gyűjtemények saját felületén érhető el. A szakasz átírva, és
+   *Figyelem* doboz került bele erről.
+2. **Hungaricana 4. – a találat nézete.** A fejezet szerint „a jobb oldalon a
+   metaadatok és a műveletek" állnak. Valójában a találatra kattintva átkerülünk
+   a gyűjtemény saját olvasófelületére (`library.hungaricana.hu`); ott a bal
+   oldalon a kötet szerkezete, jobbra az oldalkép, felül a műveletek vannak, és
+   **külön metaadatpanel nincs** – a hivatkozás adatai a felső morzsamenüből
+   olvashatók ki. Az „i" gomb csak a tartalomgazdát és a felhasználási
+   feltételeket mutatja. Javítva.
+3. **A dHUpla kiadásainak listája.** Az első összeállításba bekerült egy
+   *Vershaza* nevű kiadás, amely a platform *Szövegkiadások* oldalán **nem
+   szerepel**. A táblázat a felület tényleges tartalmára cserélve (nyolc kiadás,
+   típusjelöléssel; a Móricz-levelezés 2.0 verziószámával együtt).
+
+A Hungaricana-példák a fejezet saját esettanulmányához illeszkedő
+`kolerajárvány` kereséssel készültek; az ábrákon látható találatszám (7038) és a
+gyűjteményenkénti bontás a 2026. 08. 24-i állapot, **félévente frissítendő**.
+
+### Ami a szerzőre vár
+
+1. **A `03-02` önellenőrző válaszblokkja** (23. tétel: *„ez biztos jó helyen van
+   itt?"*). A megjegyzés a teljes *Válaszok* dobozra esett, és nem
+   egyértelmű, hogy a doboz **helye** a kérdés (kell-e megoldókulcs a hallgatói
+   szövegbe), vagy valamelyik konkrét válasz tartalma. Változatlanul hagytuk.
+2. **Az üres „Esettanulmány" címsorok.** A korrektúra három helyen (`02-04`,
+   `02-08`, `03-08`) kihúzta a puszta *Esettanulmány* címsort, amely alatt csak
+   szerkesztői megjegyzés állt. A könyvben **tíz** ilyen hely volt; a
+   következetesség kedvéért mindegyiknél a címsor bekerült a `.szerkesztoi`
+   dobozba, így az olvasói változatból eltűnik, a szerkesztői példányban viszont
+   továbbra is látszik, hogy oda esettanulmány kívánkozik. Érintett fájlok:
+   `02-02`, `02-04`, `02-08`, `03-03`, `03-04`, `03-07c`, `03-08`, `04-04b`,
+   `05-01`, `05-02`.
+3. **A megmaradt `[KÉP HELYE]` jelölések.** A Hungaricana, a FSZEK és a dHUpla
+   képei elkészültek; hiányzik még a Zotero-fejezet 15 képe, az Europeana 2, a
+   Budapest Időgép 2, a Topotéma/Csillagos házak 2, az archontológia 2 és a
+   Tüntetések 2 képe, valamint a LIR összes képernyőképe.
+
+### Az adatbázis-fejezetek súlyozása (2026. 08. 24.)
+
+A szerkesztő kérdése: *„nem túlzás-e ebbe a könyvbe a saját adatbázis építés"*.
+A döntés: **marad, de a `04-06` haladó jelölést kap.** A két fejezet sorrendje a
+`_bookdown.yml`-ben megfordult – a `04-07` (A táblázattól az adatbázisig) lett
+az előbbi és kötelező, a `04-06` (Adatbázisépítés saját adatokon) a rákövetkező
+és választható. Indoklás: a fogalmi (`04-00c`) és a táblázatkezelő (`04-07`)
+anyag minden BA-s hallgatónak kell, az adatmodell nulláról való megtervezése
+viszont szakdolgozati léptékű feladat, amelyet az oktató a Moodle-kurzusban
+súlyozhat. Elvégzett módosítások: a `04-06` címébe bekerült a „(haladó)" jelölés
+és egy `Szint` sor az adatlapba; egy *Figyelem* doboz mondja meg, kinek szól; a
+`04-07` előfeltételéből kikerült a `04-06`; az `05-04` (Adatpublikálás)
+előfeltétele a `04-07`-re változott, a `04-06` csak *ajánlott*.
+
+## Az ábrafeliratok egységesítése (2026. 08. 25.)
+
+**Mi derült ki.** A könyv 135 ábrájából 70-nek volt a saját formátumában
+(`**N. ábra.** …`) írt felirata, 65-nek viszont nem. Ez a 65 kivétel nélkül a
+szerzők által Wordben leadott képernyőkép volt. **A felirat nem hiányzott:**
+a szerzők megírták, csak a kép *alatt*, önálló dőlt bekezdésként
+(`*3. ábra: … Forrás: …, letöltve: …*`). Az átemeléskor ez a forma megmaradt,
+így a kép és a szövege két különálló elem volt: a HTML-ben nem `figure` /
+`figcaption` párként, a Wordben pedig laza dőlt bekezdésként jelent meg.
+
+**Mit csináltunk.** A 65 feliratot a könyv saját formájába konvertáltuk, a
+szerzők szövegének megtartásával – tehát semmilyen új leírás nem született, csak
+a forma változott:
+
+| Előtte | Utána |
+|---|---|
+| `![](images/mtmt/image1.jpg)` + `*3. ábra: Egyszerű keresés a „Selmeczi György" kifejezésre. Forrás: [MTMT nyilvános kereső](…), letöltve: 2026. aug. 6.*` | `![**4. ábra.** Egyszerű keresés a „Selmeczi György" kifejezésre. *(Forrás: [MTMT nyilvános kereső](…) – letöltve: 2026. 08. 06.)*](images/mtmt/image1.jpg)` |
+
+Érintett fejezetek és ábraszám: `01-03-ocr` (4), `02-02-mtmt` (17),
+`02-04-academia-researchgate` (3), `02-05-orcid-doi` (7), `03-03-elp` (14),
+`04-02-budapest-idogep` (3), `04-03-archontologia` (8), `04-04-tuntetesek` (9).
+
+**Újraszámozás.** Öt fejezetben a szerzői és a szerkesztői ábrák számozása
+ütközött (mindkettő 1-től indult). Ezekben a fejezet **összes** ábráját
+újraszámoztuk dokumentumsorrendben. A szövegközi ábrahivatkozásokat
+ellenőriztük: mind a kilenc továbbra is a helyes ábrára mutat (köztük a
+`03-04-lir` → ELP 1. ábra és a `02-02-mtmt` → ORCID 1. ábra kereszthivatkozás,
+mert azokban a fejezetekben az 1. ábra változatlanul a szerkesztői SVG maradt).
+
+**Dátumformátum.** A feliratokban a letöltési dátum három alakban szerepelt
+(`2026. aug. 6.`, `2026. 06. 04.`, `2026. 08. 09.`). Mind az ötven feliratban
+egységesítve: `ÉÉÉÉ. HH. NN.`
+
+**Egy tartalmi tétel.** Az `01-03-ocr` 1. ábrájának feliratába bele volt írva,
+hogy „a kézirat szerint az ábra MI-vel generált; forrása és pontossága
+tisztázandó". Ez szerkesztői észrevétel, nem képaláírás – kikerült a
+feliratból. Az ábra sorsáról lásd a következő szakaszt.
+
+## Az OCR-fejezet 1. ábrájának kiváltása (2026. 08. 25.)
+
+**Miért kellett.** Az `ocr_abra01_ketretegu_pdf.png` a leadott kézirat szerint
+MI-vel generált infografika volt. Megnézve nem csak a *provenienciája* volt
+tisztázatlan, hanem a **tartalma is hibás**: a feliratok között értelmetlen,
+latinos álszöveg állt („telatsó oateg ólthatzo migno kódsorok, inalscilleható
+szösorok"), a szövegréteget pedig `image_1.png (Átlátszó, kódsorok)` néven
+jelölte, mintha az is képfájl volna. Egy tankönyvi ábrában ez nem tartható –
+különösen abban a fejezetben nem, amely éppen arról szól, hogy a gépi
+szövegfelismerés eredményét ellenőrizni kell.
+
+**Mi lépett a helyére.** Új, kézzel írt SVG: `images/ocr/02-ketretegu-pdf.svg`
+(PNG-változata a Word-kimenethez). Három hasáb – *alsó réteg: az oldal képe* +
+*felső réteg: a szövegréteg* = *kereshető PDF* –, alul piros dobozban a két
+gyakorlati következmény. Az ábra minden állítása a fejezet saját szövegére
+vezethető vissza:
+
+| Az ábra állítása | Hol áll a fejezetben |
+|---|---|
+| Az alsó réteg képpontokból áll, nem betűkből | 1. szakasz: „a telefonja vagy a számítógépe csak egy képpontokból álló fotót lát" |
+| A felső réteg az OCR eredménye: karakterkódok | 1.1 szakasz 3. pontja: „szerkeszthető karakterkódokká (pl. Unicode) alakítja" |
+| A képen belüli szöveg kimarad a szövegrétegből | a fejezet 5. ábrája (Tolnai Világlapja fejléce) és a hozzá tartozó szöveg |
+| A nulla találat nem bizonyíték | ugyanez az elv szerepel a [levéltári rendszer](#elp) 1. ábráján és az [Arcanum](#arcanum-forras) fejezetben is |
+| Idézni az oldalképről kell, nem a kimásolt szövegből | [Mi a forrás?](#mi-a-forras) – autopszia |
+
+**A régi fájl** megmaradt (`images/ocr/ocr_abra01_ketretegu_pdf.png`), de a könyv
+már nem hivatkozik rá, így a publikálásra készített csomagba sem kerül bele.
+
+**Általános tanulság a szerzőknek.** Érdemes a szerzői kalauzban rögzíteni, hogy
+MI-vel generált ábra csak akkor kerülhet a kötetbe, ha (1) a rajta szereplő
+minden állítás ellenőrzött, (2) nincs rajta értelmetlen szöveg, és (3) a
+képaláírás jelöli a keletkezés módját. A `90-04-szerzoknek` fejezet ezt egyelőre
+nem tárgyalja.
+
+**Ellenőrzés.** Böngészőben megnyitva mind a 135 ábra `figure` + `figcaption`
+párként jelenik meg, üres felirat nélkül, mind a 135 felirat a `N. ábra.`
+formával kezdődik.
+
+### Amit a képanyag átnézése még hozott
+
+**A LIR-fejezethez nem volt képanyag.** A leadott `Fejezet_LIR.docx` tartalmaz
+kilenc képernyőképet, de mind a kilenc a `tuntetes-archivum.hu`-ról való – azaz
+a Tüntetések-fejezethez tartozik, azzal együtt került a fájlba (lásd a
+`03-04-lir` szerkesztői megjegyzését a kéziratbeli keveredésről). Ugyanezek a
+képek külön, rendesen is le vannak adva a `Tüntetések-demonstrációk_HMD`
+mappában, és a Tüntetések-fejezetben szerepelnek. A másik LIR-forrás, a
+*Levéltári Szemle*-tanulmány PDF-je egyetlen képet tartalmaz: a folyóirat
+borítóját. **A LIR képernyőképei tehát ténylegesen hiányoznak.**
+
+**Hat fölösleges `[KÉP HELYE]` jelölés.** A `04-02-budapest-idogep`, a
+`04-03-archontologia` és a `04-04-tuntetesek` fejezetben 2-2 olyan jelölés
+maradt, amelyhez a kép **már benne volt** a fejezetben – a sablonból örökölt
+jelölést nem vettük ki a leadott képek mellől. (Ugyanez a hiba volt a
+`04-01-hungaricana` három jelölésénél.) Mind a hat törölve.
+
+**A megmaradt `[KÉP HELYE]` jelölések (20 db):** `02-08-zotero` 15,
+`03-06-europeana` 2, `04-02b-terbeli-adatbazisok` 2 (Topotéma, Csillagos házak),
+plusz a `02-08` bevezetőjének erre utaló mondata. A LIR-hez jelölés sincs, mert
+kép sem volt.
+
+## A 2026. 08. 25-i korrektúra átvezetése
+
+Forrás: `digitaliskutatasmodszertan.docx` (a szerkesztő második korrektúrakörös
+példánya). A `visszaolvas.py` **133 tételt** olvasott ki: 122 korrektúrát és 11
+megjegyzést. Ebből **öt tétel Word-műtermék** volt: teljes bekezdések
+„beszúrásként" jelöltek, amelyek szó szerint már benne álltak a szövegben (a
+Zotero-fejezet leírásai, négy ábrafelirat) – ezeknél nem kellett tenni semmit.
+
+**A visszaolvasó eszköz javítása.** Az első futáskor 18 fejezetet nem tudott
+fájlhoz rendelni, mert a Word-könyvjelzők nem egyeztek. A `visszaolvas.py`
+kapott egy **tartalék azonosítót**: ha a könyvjelző nem vezet eredményre, a
+fejezetcím szövege alapján keresi meg az `.Rmd` fájlt. Ezzel egyetlen fejezet
+maradt azonosítatlan (a *Használati útmutató*, amelynek nincs horgonya).
+
+### Szerkezeti változások
+
+| Hol | Mi történt | Miért |
+|---|---|---|
+| `03-03-elp.Rmd` | A **LIR** és az ÁBTL három segédadatbázisa (Topotéma, archontológia, Tüntetések) kikerült a fejezetből; a „melyik felület" ábra átkerült a `03-02`-be | 62–64. megjegyzés: *„még mindig idekeveredik a LIR. Ebből a fejezetből teljesen vegyük ki"* |
+| `03-04-lir.Rmd` | Új **7. szakasz**: „Az ÁBTL többi online felülete" – a három segédadatbázis táblázattal és *Figyelem* dobozzal; a szakaszszámozás eggyel tolódott | ugyanoda kerül a nyilvántartás és a hozzá tartozó segédadatbázisok |
+| `03-02-leveltari-rendszer.Rmd` | Ide került az **5. ábra** (melyik felületen mit keresünk), az 5. szakasz táblázata mellé | 64. megjegyzés: *„ezt az ábrát az előző levéltáras fejezetbe kellene átrakni"* |
+| `02-01-szakirodalomkereses.Rmd` | A két szakasz sorrendje megfordult: **1. Könyvtári keresőfelületek**, **2. Online repozitóriumok** | 10. megjegyzés: *„ha ez a felsorolás, akkor nem lenne logikusabb a részletes bemutatást is ehhez igazítani?"* – a bevezető felsorolás katalógussal kezd, és a fejezet címe is a könyvtári felületekről szól |
+| `03-02` Önellenőrző | A kiírt *Válaszok* doboz **lenyíló válaszokra** cserélve | 59. megjegyzés: *„ezek a válaszok miért itt vannak?"* – a könyv másik 37 fejezete mind a lenyíló formát használja, ez az egy lógott ki |
+| `04-04b-csaladfakutatas.Rmd` | A **4.3 A DNS-teszt külön kérdés** szakasz törölve; a rá hivatkozó tanulási cél, összefoglaló mondat és az *etnikai becslés* kulcsfogalom is | 104–109. korrektúra |
+| `05-01` 4.6 | Az **MI-detektorokról** szóló *Mélyebben* doboz teljes egészében törölve | 128–133. korrektúra. (A tartalma a hallgatóknak szóló 11. önellenőrző kérdésben megmarad.) |
+| `03-07c` Bevezetés | A *„leggyakoribb kezdő hiba"* doboz átkerült az **1.1 szakaszba** | 91. megjegyzés: *„ez miért van itt?"* – a doboz arra az állításra épül, amelyet csak az 1.1 táblázata vezet be |
+
+### Tartalmi bővítések a megjegyzések nyomán
+
+**Pertinencia elve (43. és 61. megjegyzés).** A `03-02` 2. szakasza új
+*Definíció* dobozt kapott a **pertinencia elvéről** – a proveniencia
+ellentétéről –, a kért két példával: a **középkori oklevelek** (Diplomatikai
+Levéltár: folyamatosan számozott oklevélsorozat, mert az oklevelek elszakadtak
+az eredeti őrzőjüktől) és az **építészeti tervek** (tervtárak: épület vagy
+helyrajzi szám szerinti rendezés). Bekerült a *Kulcsfogalmak* közé és új
+önellenőrző kérdésként is.
+
+**A kérdés újragondolása (5. megjegyzés).** A `01-01` 2.3 szakasza új *Figyelem*
+dobozt kapott: ha nincs elég forrás, nem a forrásokat kell erőltetni, hanem a
+kérdést a fennmaradt forrásbázishoz igazítani – két konkrét példával.
+
+**MATARKA és Arcanum (20. megjegyzés).** A `02-01b` 1.2 szakaszának *Figyelem*
+doboza megkapta a kért, kiélezett megfogalmazást, és a fordított irányt is: ha
+az Arcanum sok ezer találatot ad, a MATARKA szűkebb listája mondja meg, mely
+írások szólnak tényleg a témáról.
+
+**A dHUpla kreatív tartalmai (101. megjegyzés).** A `03-08` új **6.2 szakaszt**
+kapott (*A kreatív tartalmak: amikor a kiadásból adat lesz*), két új
+képernyőképpel. Tartalma a felület 2026. 08. 25-i állapota alapján: négy
+**kapcsolati háló** (Vas István, Széchényi Ferenc mintegy hétszáz autográf
+levélváltásból, Kiss József, Móricz Zsigmond 520 kéziratból, 136
+levelezőpartnerrel), a **Móricz-családfa** (négy család, öt generáció, 409
+személy), a térképes *Írói levélváltások térben és időben*, valamint a
+szófelhők és a stilometriai elemzések. A szakasz *Figyelem* dobozzal zárul
+arról, hogy a vizualizáció nem forrás: hivatkozni a mögötte álló kiadásra kell,
+és meg kell adni, melyik korpuszon készült.
+
+**BFL-fenntartó (44. megjegyzés).** A `03-02`-ben pontosítva: Budapest Főváros
+Levéltárának fenntartója **Budapest Főváros Önkormányzata**.
+
+### A haladó jelölés kiterjesztése
+
+A `04-07` fejléctáblájában a Word-korrektúra egy **„Szint: Haladó / választható"**
+sort szúrt be, majd ugyanott törléseket is tartalmazott (a „Becsült feldolgozási
+idő" sorral együtt) – a változások elfogadva félbemaradt táblasort adtak volna.
+A szerkesztő döntése alapján a jelölés **mindkét gyakorlati adatfejezetre**
+kiterjed:
+
+| Fejezet | Szint |
+|---|---|
+| `04-00b` Adat a történettudományban | kötelező (fogalmi) |
+| `04-00c` Mi az adatbázis? | kötelező (fogalmi) |
+| `04-07` A táblázattól az adatbázisig | **haladó / választható** (géptermi) |
+| `04-06` Adatbázisépítés saját adatokon | **haladó / választható** (géptermi) |
+
+Az elv: a IV. rész fogalmi fele minden történészhallgatónak kell, a
+szoftvert és géptermet igénylő fele viszont az oktató súlyozására marad. Mindkét
+fejezet fejléce `Szint` sort kapott, a címükben ott a „(haladó)" jelölés, és
+mindkettő elején *Figyelem* doboz mondja meg, kinek szól.
+
+### A letöltési dátum egységesítése
+
+A könyvben **három szóhasználat** és **három dátumalak** élt egymás mellett:
+`elérve` (194), `letöltve` (60), `megtekintés` (8), illetve `2026. 08. 20.`,
+`2026. aug. 6.`, `2026. augusztus 22.` és `utolsó elérés`. Mind a **251
+hivatkozás** egységes alakra került, 38 fájlban:
+
+> `elérve: ÉÉÉÉ. HH. NN.`
+
+Ez vonatkozik a képaláírásokra, a *Linkek és eszközök* táblázatokra, a
+*Felhasznált irodalom* online tételeire és a hivatkozási mintákra egyaránt. A
+`90-04-szerzoknek` fejezet hivatkozási szabálya kiegészült ezzel, hogy a további
+szerzők is ehhez igazodjanak. (A `90-03` forrásjegyzék kimaradt a cseréből, mert
+itt idézetek állnak a korábbi alakokból.)
+
+## Könyv alakú HTML-kimenet (2026. 08. 25.)
+
+**A probléma.** Az addigi HTML-előnézet egyetlen, végtelen görgetésű oldal volt:
+mind a 41 fejezet egymás alatt, a törzsszöveg pedig a képernyő teljes
+szélességében, sorkihagyás és szedéstükör nélkül. Tartalmilag helyes volt, de
+nem adta vissza, hogyan fog kinézni a kész tankönyv.
+
+**Amit csináltunk.** Új eszköz: `eszkozok/konyvnezet.py`. A pandoc
+`--section-divs` kimenetéből könyv alakú HTML-t állít elő, R és bookdown nélkül,
+a gitbook-elrendezést közelítve:
+
+- **bal oldali, rögzített tartalomjegyzék**, a `# (PART)` elválasztók
+  csoportcímkeként; az éppen olvasott fejezet kiemelve, alatta a fejezet
+  másodszintű címeivel;
+- **fejezetenkénti lapozás** – egyszerre egy fejezet látszik, alul
+  előző/következő gomb a szomszédos fejezet címével, és a `←` `→`
+  billentyűkkel is lehet lapozni;
+- **címoldal** a kötet címével, alcímével, szerkesztőjével és verziószámával;
+- **olvasható szedéstükör**: 44 rem széles hasáb, talpas betű, 1,75-ös sorköz;
+- **fejezetkereső** a tartalomjegyzék fölött;
+- széles táblázatok külön görgethető keretben, mobilon összecsukható oldalsáv,
+  nyomtatásnál minden fejezet új oldalon.
+
+A fejezetek közti hivatkozások működnek: ha a hivatkozott horgony másik
+fejezetben van, a lap előbb fejezetet vált, aztán ugrik a helyre. A beágyazott
+kvízek is működnek, mert a rejtett fejezetek a DOM-ban vannak.
+
+**Ami a build-be került.** A `build.sh` 2b) lépése két változatot állít elő:
+
+| Fájl | Mire való |
+|---|---|
+| `digitalis-kutatasmodszertan-konyv.html` | beágyazott képekkel, egyetlen fájlban megnyitható – ez a bemutatható előnézet |
+| `digitalis-kutatasmodszertan-konyv-konnyu.html` | külső képekkel, a honlapra – ez lett a `_publikalas/modszertan/index.html` |
+
+A korábbi, egybefüggő változat sem veszett el: a publikálási mappában
+`egyben.html` néven megmarad (kereséshez, nyomtatáshoz hasznos).
+
+**Ellenőrzés.** Az `eszkozok/konyv_qa.mjs` böngészőben végigpróbálja a
+működést: kvízkattintás, fejezetek közti ugrás, nyílbillentyűs lapozás,
+tartalomjegyzék-kereső. Mind a 137 kép betölt, 0 JS-hiba.
+
+**Két hiba, amit a fejlesztés közben javítani kellett.** (1) A pandoc a hosszú
+`<section>` nyitótageket sortöréssel írja ki, ezért a fejezetvágó minta eleinte
+hat fejezetet és minden másodszintű címet kihagyott – whitespace-tűrővé kellett
+tenni. (2) A pandoc alapstílusa a `<body>` elemet szűk hasábra állítja; ez az
+oldalsávos elrendezésben néhány száz képpontnyi oszlopra szorította a szöveget,
+ezért a saját stíluslap felülírja.
+
+## A Zotero-fejezet képei (2026. 08. 25.)
+
+A szerző a képernyőképeket beillesztette a korrektúrázott Word-változatba, a
+könyvbe mégsem kerültek be. Az ok a visszaolvasó eszközben volt: az
+`eszkozok/visszaolvas.py` a `w:ins`, `w:del` és `w:comment` elemeket olvassa ki
+a `.docx`-ből, vagyis a *követett változtatásokat és a megjegyzéseket* – a
+beágyazott képekre nem nézett rá. A képek végig ott voltak a fájl
+`word/media/` mappájában, csak nem jutottak át.
+
+A 20 kép közül egy a könyv saját, korábban készített 1. ábrája volt
+(visszamásolva a Wordbe), a maradék 19 pedig új képernyőkép. Ezek
+`images/zotero2/` alá kerültek, és a fejezet 15 `[KÉP HELYE: …]` jelölőjét
+váltották ki: három szakaszhoz két-két kép tartozik (Web Library,
+szövegszerkesztő-bővítmény, hivatkozáskeresés), egy pedig – a Word
+Zotero-menüszalagja – a hozzá tartozó mondat után került be. Az így kialakult
+számozás: 2–20. ábra.
+
+A képaláírásokat a képek tartalma alapján írtuk meg, a látható felületelemek
+megnevezésével (menüpontok, gombok, mezőnevek). **A képek a Zotero 6-os
+változatáról készültek** – a program adatlapjain látszó időbélyeg 2023. 04. 02.
+–, ezért a fejezet szerkesztői megjegyzése rögzíti, hogy újabb változat esetén a
+képeket és a lépésleírásokat frissíteni kell.
+
+## A `:::` dobozok nyers szövegként jelentek meg (2026. 08. 25.)
+
+Az oral history-fejezetben a színes dobozok kerítése (`::: {.box .figyelem}`)
+nem dobozzá alakult, hanem betű szerint kiíródott. A hiba a lábjegyzetek
+korábbi beillesztéséből származott: a pandoc a lábjegyzet-definíciót követő,
+nem behúzott sort a lábjegyzet folytatásának veszi, ha nincs köztük üres sor.
+Három ilyen hely volt; az egyik egy egész bekezdést is elnyelt. Két
+lábjegyzet-definíció a doboz utolsó elemeként állt (ezek a záró `:::` után
+kerültek), egy elé pedig üres sor került.
+
+Hogy ez a hibaosztály ne térhessen vissza némán, a fordítás elé
+`eszkozok/forras_ellenoriz.py` került. Két dolgot néz meg fejezetenként: a
+lábjegyzet-definíciót közvetlenül követő, nem behúzott sort, és azt, hogy a
+nyitó és záró `:::` kerítések kiegyenlítik-e egymást. Hibánál a `build.sh`
+megáll.
+
+## A képernyőképek dátumformátuma (2026. 08. 25.)
+
+A hozzáférési dátumok egységesítése (`elérve: ÉÉÉÉ. HH. NN.`) a képaláírásokban
+álló felvételi dátumokra nem terjedt ki: ott „2026. augusztus 24." és
+„2026. 08. 24." egyaránt előfordult. Mind a 14 betűvel írt hónapnév számjegyesre
+került, így a könyvben a képaláírások egységesen
+`*(Képernyőkép, ÉÉÉÉ. HH. NN.)*` alakúak.
+
+## Kolofon, Szószedet, hivatkozási rend (2026. 08. 25.)
+
+**Kolofon.** Új front-matter fejezet (`00-kolofon.Rmd`) a címadatokkal, a
+tanszékkel (ELTE BTK – Történelem Segédtudományai Tanszék), a kurzuskóddal
+(BBN-DIG-001/TÖR) és a fejezetenkénti szerzőlistával. A szerzőneveket nem
+kézzel gyűjtöttük, hanem a fejezetfejlécek **Szerző(k)** sorából; a hat szerző:
+Bakó Zsigmond, Gyulai Katalin, Havasi-Mészáros Dániel, Kulcsár Anna, Ring
+Orsolya, Selmeczi Péter. A kurzus hivatalos címe, a licenc és az esetleges ISBN
+szándékosan üresen maradt – ezeket szerkesztői megjegyzés jelöli.
+
+**Glosszárium → Szószedet.** A függelék címe, a horgonya (`#glosszarium` →
+`#szoszedet`), az összes rá mutató hivatkozás és a generátor
+(`eszkozok/glosszarium.py`) kimenete is átállt. A könyv eddig is „Szószedet"-ként
+hivatkozott rá két helyen, a fejezet címe viszont „Glosszárium" volt.
+
+**Hivatkozási rend: a *Korall* marad.** A korábbi korrektúrakörben a hivatkozási
+rend neve *Korall*ról *Századok*ra változott. Utánanéztünk mindkét folyóirat
+közlési szabályzatának, és kiderült, hogy a kötet apparátusa a *Korall* rendjét
+követi, nem a *Századok*ét:
+
+| | *Korall* (2022-es szabályzat) | *Századok* (2024. 03. 18.) | A kötet |
+|---|---|---|---|
+| Irodalomjegyzék | van, a cikk végén | **nincs** („A Századokban nem közlünk irodalomjegyzéket") | van, mind a 37 fejezet végén |
+| Rövid hivatkozás | `Nagy 1988: 23.` | `Berlász J.: A Thurzó-birtokok i. m. 54.` | `Havasi-Mészáros 2025: 44–45.` |
+| Elérés dátuma | „utolsó letöltés: 2019. március 9." | „letöltés 2006. aug. 30." | `elérve: 2026. 08. 25.` |
+
+A szerkesztő döntése alapján az apparátus marad, a megnevezés pedig
+mindenhol visszaáll *Korall*ra. Két következménye volt:
+
+1. A Szerzőkalauzban az ismételt hivatkozás szabálya eddig „Szerző (év) i. m.
+   oldalszám" volt – ez egyik folyóiratnak sem felelt meg. A *Korall* (és a
+   könyv lábjegyzeteinek tényleges) alakjára javítottuk: `Nagy 1988: 23.`
+2. Az `elérve:` szóhasználat eltér a *Korall*étól; ezt a Szerzőkalauz mostantól
+   tudatos, indokolt eltérésként rögzíti, nem hallgatja el.
+
+**Lógó hivatkozás a szerkesztői függelékre.** A kötet két helyen olyasmit
+ígért az olvasónak, ami az olvasói változatban nincs benne: az Előszó „a
+felhasznált anyagok jegyzéké"-t sorolta a függelék részei közé, a Kolofon pedig
+erre a forrásjegyzékre utalt. Mindkettő a fejezetvégi *Felhasznált és ajánlott
+irodalom* szakaszokra hivatkozik mostantól – ezek a hallgató számára is
+elérhetők. A `forras_ellenoriz.py` új ellenőrzést kapott: ha az olvasónak látszó
+szöveg (tehát nem `.szerkesztoi` dobozon belüli) olyan horgonyra hivatkozik,
+amely csak a szerkesztői változat fejezetében van, a fordítás megáll.
+
+**Megszólítás.** Az olvasónak szóló utasítás mindenütt neki címezve szól: „a
+záró sort **Ön** tölti ki", nem „a hallgató tölti ki". A cikkszintű keresés
+fejezetében három ilyen mondat került át egyes szám második személybe, és a
+szabály bekerült a Szerzőkalauzba.
+
+**Visszaellenőrzés.** A két korrektúrakör (08-24: 64 korrektúra + 14 megjegyzés;
+08-25: 122 korrektúra + 11 megjegyzés) minden tételét gépi összevetéssel
+átnéztük a jelenlegi forráson, a nem egyértelmű 42 esetet pedig egyenként. Mind
+átment. Egyetlen mondat maradt, amely elgondolkodtató: a levéltári fejezetben a
+„személyes" szó törlése után a mondat „Ez ingyenes, de **ügyintézést igényel**"
+alakú lett – tartalmilag üresebb, mint volt.
+
+## Szedéstükör és ábraméret (2026. 08. 25.)
+
+**A bal margó.** A könyvnézetben a szövegoszlop `margin:0 auto`-val, vagyis a
+maradék helyre kicentrizálva állt: széles ablakon így az oldalsáv és a szöveg
+közé nagy üres sáv került. A hasáb mostantól balra igazodik (`margin:0 auto 0 0`),
+az oldalsáv és a szöveg között rögzített, kis (3,5 rem) sáv marad, a fennmaradó
+hely pedig jobbra kerül. A hasáb egyben szélesebb is lett: 44 → 52 rem.
+
+**Az ábrák betűmérete.** A sematikus ábrák a hasáb szélességére szorultak, és a
+feliratok 11–12 képpontos betűmérettel jelentek meg a 18 képpontos törzsszöveg
+mellett – olvashatatlanul kicsik voltak. Két beavatkozás:
+
+1. **A vektoros ábrák kilóghatnak a szedéstükörből** jobbra, és ki is töltik a
+   rendelkezésre álló szélességet (`figure` szélessége a nézetablakhoz igazodik,
+   felső korláttal). A raszteres képernyőképekre ez nem vonatkozik: azok a natív
+   méretük fölé nagyítva elmosódnának.
+2. **A feliratok betűmérete fájlonként a lehető legnagyobbra nőtt.** Nem
+   egységes szorzót alkalmaztunk, mert a sűrűbb ábrákon a szöveg kifolyt volna a
+   dobozból. Az `eszkozok/`-ön kívüli, egyszeri mérőeszköz fejlécenként
+   végigpróbálta az 1,05–1,35 közötti szorzókat, és fejlécenként a legnagyobbat
+   választotta, amelynél még *egyetlen* szövegdoboz sem lóg ki, a viewBoxból sem
+   csúszik ki semmi, és két sor sem fedi egymást. Az eredmény: 19 ábra 1,35-ös,
+   9 ábra 1,30-as, 8 ábra 1,25-ös szorzót kapott; tíz sűrű ábra ennél kevesebbet
+   (kettő semennyit – ezeken a doboz szélessége a korlát). Ezeken az ábrákon a
+   szélesebb megjelenítés önmagában is ~27%-kal nagyobb feliratot eredményez.
+
+A 46 PNG-változat (a Word-kiadás tartalékja) újragenerálódott a módosított
+SVG-kből.
+
+## GitHub-repó, Pages és DOI (2026. 08. 25.)
+
+A kötet verziókövetett repóba került, hogy legyen állandó címe és követhető
+változástörténete. A döntések:
+
+**Csak az olvasói kiadás publikus.** A szerkesztői változat (belső
+megjegyzésekkel, ezzel a forrásjegyzékkel, a Szerzőkalauzzal és az
+állapotjelentéssel) helyben fordul, de nem kerül fel az oldalra. Az
+`eszkozok/oldal.py` ezt ellenőrzi is: ha a publikálandó HTML-ben szerkesztői
+doboz maradt, hibával leáll. Kipróbálva a szerkesztői kiadáson – elkapja.
+
+**A megoldókulcs nem került a repóba.** Az `oktatoi-segedlet.md` maga írja elő,
+hogy nem osztható meg a hallgatókkal; nyilvános repóban viszont bárki
+megtalálná. A `.gitignore` kizárja, a fájl helyben megmarad, az oktatóknak
+külön kell eljuttatni.
+
+**Licenc: CC BY-NC-SA 4.0** a kötet szövegére és a hozzá készült ábrákra. A
+`LICENSE` fájl külön kimondja, hogy **a mások felületeiről készült
+képernyőképekre ez nem terjed ki**, mert azok nem a kötet szerzőinek a jogai:
+oktatási célú idézésként szerepelnek, és az újrafelhasználásukhoz külön
+engedély kell. Ugyanez a kitétel bekerült a kolofonba is.
+
+**Automatikus fordítás.** A `.github/workflows/pages.yml` minden `main`-ági
+változtatásnál lefordítja az olvasói kiadást (`build.sh --web`), összeállítja
+az oldalt (`oldal.py`), lefuttatja a böngészős füsttesztet, és közzéteszi. A
+teszt mostantól nem nulla kilépési kóddal áll meg, ha a kvíz, a fejezetugrás, a
+lapozás vagy a kereső elromlik – korábban csak kiírta az eredményt. A
+Playwright böngészőútvonala is hordozhatóvá vált (`PW_CHROMIUM`), hogy a CI a
+saját letöltését használhassa.
+
+**DOI: Zenodo, a GitHubhoz kötve.** A `.zenodo.json` előre megadja a rekord
+metaadatait (típus: könyv, nyelv: magyar, licenc, szerzők, kulcsszavak), a
+`CITATION.cff` pedig a hivatkozási adatokat – ez utóbbit a GitHub „Cite this
+repository" gombja is használja. A DOI az első kiadás (release) után jön létre:
+minden verzió kap sajátot, és van egy „concept DOI", amely mindig a legfrissebb
+változatra mutat. A tantárgyleírásba ez utóbbi való.
+
+## Mi hiányzik a v0.1-ből?
+
+**Teljes fejezetek:** AdatbázisokOnline, Arcanum Digitális Tudománytár,
+Europeana, családfakutatás. (Az adatbázisépítés, a mesterséges intelligencia és a
+vizualizáció fejezete a v0.1 összeállítása után elkészült – lásd fent.)
+
+**Ernyőfejezet:** a tartalomjegyzék „III. Mi a szakirodalom” tétele önálló
+fejezetként még hiányzik; jelenleg csak részcímként szerepel. (Az „V. Adat a
+történettudományban” ernyőfejezet elkészült.)
+
+**Fejezetrészek:** esettanulmány az MTMT-, az Academia-, az ELP-, a Zotero- és a
+Digitális forráskiadás-fejezetben; kulcsfogalmak és irodalom a
+Tüntetések-fejezetben.
+
+**Képanyag:** a LIR-fejezet összes képe (az előkészítő anyagban sem volt hozzá
+kép), a Topotéma/Csillagos házak fejezet két képe. A Zotero-fejezet
+képernyőképei pótolva, de a Zotero 6-os változatáról készültek, ezért
+frissítendők.
+
+**Egyéb:** a *Korall*-stílushoz készített Zotero-stílusfájl; a hivatkozások
+egységesítése; a szószedet definícióinak összefésülése.

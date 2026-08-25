@@ -1,0 +1,407 @@
+# Adatkezelés és adatvédelem {#adatvedelem}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 45 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet a Canvas-tananyag `03_Adatvédelem, jelszókezelés` és
+`04_Felhő alapú tárhelyek` oldalain alapul. A tartalomjegyzék VII. tétele
+(„Adatkezelés/adatvédelem”) ennél tágabb: a kutatási adatkezelés (data
+management) és a GDPR kutatási vonatkozásai még hiányoznak. A Canvas
+`04_01 Google Drive` és `04_02 OneDrive` oldalai üresek az exportban, ezért a
+konkrét lépéssorok nem kerültek be.
+:::
+
+## Miről szól ez a fejezet?
+
+A kutatás során személyes adatokkal is dolgozunk – levéltári iratokban,
+adatbázisokban, saját jegyzeteinkben. Ez a fejezet tisztázza, mi minősül
+személyes adatnak, hogyan védi ezt a magyar jog, és milyen gyakorlati eszközökkel
+óvhatja saját és mások adatait: jelszókezeléssel, kétfaktoros azonosítással,
+valamint a felhőalapú munka tudatos használatával.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. meghatározza a személyes adat fogalmát, és megkülönbözteti tőle a különleges
+   és a bűnügyi adatot;
+2. megnevezi a személyes adatok védelmének magyar jogi alapjait;
+3. beállít egy jelszókezelőt és a kétfaktoros azonosítást a kutatáshoz használt
+   fiókjain;
+4. felsorolja a felhőalapú munka előnyeit a kutatásban, és megnevez legalább két
+   kockázatot;
+5. eldönti egy konkrét kutatási helyzetről, hogy a kezelt adat védelmet igényel-e.
+:::
+
+## Bevezetés
+
+Ez a fejezet elsőre kilóg egy kutatásmódszertani tankönyvből: mi köze a
+jelszókezelésnek a történettudományhoz?
+
+Több, mint gondolnánk. A könyv korábbi fejezeteiben végig azzal találkoztunk,
+hogy a levéltári rendszerek **korlátozzák**, ki mit láthat: a
+[LIR](#lir)-ben kétfaktoros azonosítás kell a belépéshez, és eltérő
+jogosultsági szinteken más-más találatot kapunk; az
+[Állambiztonsági archontológia](#archontologia) csak azért lehet nyilvános, mert
+a törvény bizonyos adatokat kivesz a védelem alól. Ezek a korlátok nem
+technikai szeszélyek – abból a jogi keretből következnek, amelyet ez a fejezet
+mutat be.
+
+A másik oldal pedig a saját munkánk. Amikor egy anyakönyvi kivonatot lefotóz, egy
+interjút rögzít vagy egy 20. századi levéltári iratról másolatot kap, **Ön válik
+adatkezelővé**. Ez a fejezet ahhoz ad gyakorlati fogódzót, hogy ezt
+felelősséggel tegye.
+
+## 1. Mi a személyes adat?
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: személyes adat**
+
+Személyes adatnak minősül egy természetes személlyel kapcsolatba hozható minden
+adat, valamint az adatból levonható, az érintettre vonatkozó következtetés. E
+körbe tartozik például egy személy neve, címe, iratainak azonosítószáma,
+e-mail-címe, bármely rá vonatkozó információ vagy ezek kombinációja.
+:::
+
+A személyes adatokon belül megkülönböztetünk két alcsoportot is: a **különleges**
+és a **bűnügyi** adatokat. A különleges adatok körébe az olyan szenzitív adatok
+tartoznak, amelyek az adatalany etnikai, faji származására, politikai, vallási
+vagy világnézeti meggyőződésére utalnak, valamint ezek mellett a genetikai, a
+biometrikus és az egészségügyi adatok is.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Ez a fogalmi keret magyarázza a [LIR](#lir) és az
+[Állambiztonsági archontológia](#archontologia) fejezetekben látott hozzáférési
+korlátozásokat: ott azért nem látszik minden rekord mindenkinek, mert az iratok
+személyes és különleges adatokat tartalmaznak.
+:::
+
+![**1. ábra.** Mikor személyes adat egy adat, mikor különleges – és mi következik ebből a kutatásban.](images/adatvedelem/01-szemelyes-adat.svg)
+
+## 2. A jogi keret
+
+A személyes adatok védelmét az
+[Alaptörvény](https://net.jogtar.hu/jogszabaly?docid=a1100425.atv) VI. cikk
+(3) bekezdése fogalmazza meg: ez alapján mindenkinek joga van a személyes adatai
+védelméhez. A részletes törvényi szabályozást az információs önrendelkezési jogról
+és az információszabadságról szóló
+[2011. évi CXII. törvény](https://net.jogtar.hu/jogszabaly?docid=a1100112.tv)
+tartalmazza.
+
+## 3. Saját adataink védelme
+
+Személyes adataink védelméről mi magunk gondoskodhatunk leginkább. Ennek egyik
+fontos eleme, hogy a különböző eszközökre és alkalmazásokba történő
+bejelentkezéshez biztonságos jelszavakat használunk, és azokat biztonságosan
+tároljuk – ennek hiányában személyes adataink kerülhetnek illetéktelen kezekbe.
+
+### 3.1 Jelszavak
+
+A [jelszavakat különböző módon hozhatjuk
+létre](https://nki.gov.hu/it-biztonsag/kiadvanyok/segedletek/jelszo-vilagnap-2020/),
+de mindig azt érdemes szem előtt tartani, hogy azok kellően bonyolultak, így
+nehezen megfejthetők legyenek.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Bár a bonyolult jelszavak megjegyzése nehéz lehet, mindenképp kerülendő, hogy
+jelszavainkat papíron rögzítsük – különösen, ha az egyértelműen kapcsolatba
+hozható azzal a felülettel, amelynek feloldására szolgál.
+:::
+
+### 3.2 Jelszókezelő
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: jelszókezelő**
+
+Olyan alkalmazás, amely titkosított formában tárolja a jelszavainkat, így azokhoz
+illetéktelenek (ideális esetben) nem férhetnek hozzá. Előnye, hogy csupán egyetlen
+úgynevezett **mesterjelszót** kell fejben tartanunk – azt, amellyel hozzáférhetünk
+magához a jelszószéfhez.
+:::
+
+A jelszókezelők típusairól, előnyeikről és hátrányaikról részletes összefoglaló
+található a Nemzeti Kibervédelmi Intézet
+[oldalán](https://nki.gov.hu/it-biztonsag/kiadvanyok/segedletek/a-jelszokezelokrol-2/).
+
+### 3.3 Kétfaktoros azonosítás
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: kétfaktoros azonosítás**
+
+Biztonsági beállítás, amely úgy segít a felhasználói fiók megóvásában, hogy a
+jelszó mellett egy második védelmi vonal is védi a fiókot: ezt egy telefonra
+letölthető hitelesítő alkalmazás biztosítja. A rendszer az alkalmazás által
+generált biztonsági kódot is megköveteli a belépéshez. Ezáltal, ha a jelszavunk
+illetéktelen kezekbe kerül, nem lehet vele jogosulatlanul bejelentkezni a védett
+rendszerekbe.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A [LIR](#lir) fejezet 5. szakasza konkrét példa arra, hogyan működik ez a
+gyakorlatban egy levéltári rendszerben: az ÁBTL vagy a Központi Azonosítási
+Ügynökön (KAÜ) keresztüli belépést, vagy autentikátoralkalmazással történő
+kétfaktoros azonosítást ír elő – éppen a rendszerben tárolt személyes és
+szenzitív adatok miatt.
+:::
+
+## 4. Felhőalapú munka a kutatásban
+
+A felhőalapú rendszerek alapja az internet. A felhőszolgáltatások lényege, hogy az
+adatokat nem kell helyhez kötött szervereken, gépeken tárolni: minden a felhőben
+van, azaz internetkapcsolat mellett bármikor és bárhonnan elérhető. Minden
+alkalommal, amikor Google Drive-ot vagy OneDrive-ot használunk, felhőalapú
+tárhelyszolgáltatást veszünk igénybe.
+
+A felhőalapú munka előnyei a kutatás során:
+
+1. Mivel ezek a szolgáltatások nem helyhez kötöttek, az itt tárolt adatokat
+   bármely internetkapcsolattal rendelkező eszközről elérhetjük. Ha otthon és az
+   egyetemi vagy könyvtári számítógépen is dolgozunk, nem szükséges ugyanabból a
+   dokumentumból mindegyiken külön változatot tárolni.
+2. A legtöbb szolgáltatás ingyenes tárhelyet biztosít, amely szükség esetén
+   térítés ellenében tovább bővíthető.
+3. Minimális annak a veszélye, hogy elveszítjük az adatainkat, például ha
+   meghibásodik a számítógépünk. Ráadásul lehetséges a verziók visszaállítása:
+   egy szerkesztett szöveg korábbi állapotához is bármikor visszatérhetünk.
+4. Közösen végzett munka esetén segíti az együttműködést. Szerkeszthetünk közösen
+   dokumentumot, a dokumentumhoz kapcsolt megjegyzéseken keresztül
+   kommunikálhatunk egymással.
+5. Egy felhőalapú tárhelyen megosztott közös mappában tárolhatunk például
+   beszkennelt forrásokat vagy könyvek elektronikus változatát, amelyekhez
+   egyszerre mindenki hozzáférhet.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A felhőben tárolt kutatási anyag akkor is személyes adatokat tartalmazhat, ha ez
+elsőre nem tűnik fel: egy anyakönyvi kivonat fényképe, egy interjú hangfelvétele,
+egy 20. századi levéltári irat másolata mind ilyen. A megosztási beállításokat
+ezért mindig ellenőrizze, és ne tegyen nyilvánosan elérhetővé olyan mappát,
+amelyben ilyen anyag van. Levéltári másolatoknál a levéltár kiadási feltételei is
+kötelezőek.
+:::
+
+## 5. Amit soha ne tegyen MI-eszközbe {#adatvedelem-mi}
+
+Az előző szakasz logikája – *az adat akkor is személyes, ha nem tűnik fel* –
+sehol nem élesebb, mint az MI-eszközöknél. Ott ugyanis az adat nem egy megosztott
+mappában marad, hanem egy külső szolgáltató rendszerébe kerül be.
+
+Ez nem ajánlás, hanem szabály. A **4/2025. (X. 28.) rektori utasítás** 4.3. és
+6.4. pontja, valamint az **ELTE BTK Történeti Intézet MI használati
+szabályzatának** 3.6. pontja szerint tilos MI-rendszer bemeneteként felhasználni:
+
+- a **személyes adatokat** és ezek különleges kategóriáit;
+- a **nem publikált levéltári forrásokat**, kéziratos dokumentumok szövegét;
+- az **oral history interjúk átirataiban** szereplő személyes adatokat;
+- a **még nem publikált kutatási eredményeket**;
+- a titoktartási szerződés alatt keletkezett vagy üzleti titoknak minősülő
+  adatokat.
+
+Kivételt csak a témavezető vagy a kutatásvezető **kifejezett írásos engedélye**
+jelent. Az intézeti szabályzat szerint az adatvédelmi előírások megsértése súlyos
+fegyelmi vétség.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A tilalom a bevitelre vonatkozik**
+
+Nem arra, hogy mit kért a géptől. Egy anyakönyvi bejegyzés lefordíttatása, egy
+interjúátirat összefoglaltatása vagy egy kutatótermi fotó „legépeltetése”
+ugyanúgy bevitel, mint bármi más – és ugyanúgy tilos.
+
+Az MI-használat teljes szabályozását, a nyilatkozattételi kötelezettséggel
+együtt, a [Mesterséges intelligencia a történeti kutatásban](#mi) fejezet 4.
+szakasza tárgyalja.
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy szakdolgozat, amelyben élő emberek szerepelnek**
+
+Egy hallgató témája egy 1980-as évekbeli üzem munkásainak élettörténete. A
+kutatás során háromféle anyaghoz jut hozzá – és mindhárom más kezelést kíván.
+
+**1. Levéltári személyzeti iratok.** A [levéltári fejezetben](#leveltari-rendszer)
+látott **védelmi idő** vonatkozik rájuk. Az érintettek egy része ma is él, tehát
+a hallgató jó eséllyel csak **tudományos célú kutatásra** hivatkozva, írásbeli
+nyilatkozattal fér hozzájuk – és a megismert személyes adatokkal nem bánhat
+szabadon.
+
+**2. Saját interjúk.** Ha a hallgató megszólaltat egykori munkásokat, ő maga válik
+**adatkezelővé**. Ez azt jelenti, hogy hozzájáruló nyilatkozat kell, az
+interjúalanyt tájékoztatni kell arról, mire használja a felvételt, és
+rendelkeznie kell arról is, meddig őrzi meg.
+
+**3. Korabeli üzemi újság.** Ez **nyilvánosságra hozott** anyag: a benne
+megjelent nevek kezelése egészen más megítélés alá esik, mint a személyzeti
+akta. De itt is felmerül egy kérdés: aki 1985-ben szerepelt egy üzemi lap
+címoldalán, nem járult hozzá ahhoz, hogy negyven évvel később egy kereshető
+adatbázisba kerüljön.
+
+**A három szint együtt.** A hallgató dolgozatában mindhárom anyag szerepel, tehát
+**a legszigorúbb szabály szerint kell eljárnia** annál a személynél, akiről
+többféle forrásból is van adata. Épp ez a kockázat: külön-külön ártalmatlan
+adatok **összekapcsolva** azonosítanak.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Az összekapcsolás az, amitől érzékennyé válik az adat.** Egy név önmagában
+kevés; egy név + munkahely + lakcím + egészségügyi adat együtt viszont már
+azonosít és sérthet. A kutatás során ezért nem az egyes adatokat, hanem az
+**adatösszességet** kell mérlegelni.
+:::
+
+**Mit tegyen a hallgató?**
+
+1. Már a kutatás elején döntse el, **kell-e névvel dolgoznia**. Sok kérdés
+   megválaszolható álnevekkel vagy kódokkal.
+2. Az azonosító adatokat **külön fájlban** tartsa a kutatási adatoktól, és csak
+   egy kulcs kösse össze őket.
+3. A dolgozatban **ne közöljön többet, mint amennyi az állítás alátámasztásához
+   kell**. A kutatás és a közlés két külön mérlegelés.
+4. Az adatkezelés végén **törölje** azt, amire már nincs szüksége – ez is része a
+   felelős adatkezelésnek.
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Saját digitális higiénia**
+
+a) Telepítsen egy jelszókezelőt, és vigye fel bele legalább három, a
+   kutatáshoz használt fiókja adatait (pl. egyetemi fiók, Zotero, Google).
+
+b) Kapcsolja be a kétfaktoros azonosítást legalább egy fiókján, és írja le
+   lépésenként, mit kellett tennie.
+
+c) Nézze át a felhőtárhelyén lévő kutatási mappáit: van-e köztük olyan, amelyben
+   személyes adatot tartalmazó forrásmásolat van? Ellenőrizze a megosztási
+   beállításokat.
+
+*Elvárt formátum:* kb. 200 szavas beszámoló, képernyőkép nélkül (a
+biztonsági beállításokról ne készítsen képernyőképet).
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi minősül személyes adatnak?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Minden természetes személlyel kapcsolatba hozható adat, valamint az adatból
+levonható, az érintettre vonatkozó következtetés – például név, cím,
+azonosítószám, e-mail-cím, vagy ezek kombinációja.</p>
+</details>
+
+**2. Mi tartozik a különleges adatok körébe?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az etnikai, faji származásra, politikai, vallási vagy világnézeti
+meggyőződésre utaló adatok, valamint a genetikai, biometrikus és egészségügyi
+adatok.</p>
+</details>
+
+**3. Melyik törvény szabályozza részletesen a személyes adatok védelmét
+Magyarországon?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az információs önrendelkezési jogról és az információszabadságról szóló
+2011. évi CXII. törvény; az alapjogi rendelkezést az Alaptörvény VI. cikk
+(3) bekezdése tartalmazza.</p>
+</details>
+
+**4. Mi a mesterjelszó?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az az egyetlen jelszó, amellyel a jelszókezelő alkalmazáshoz (a
+„jelszószéfhez”) hozzáférünk; a többi jelszót az alkalmazás titkosítva tárolja.</p>
+</details>
+
+**5. Miért nem elég önmagában a jelszó?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert ha kiszivárog, azzal bárki beléphet. A kétfaktoros azonosítás egy második
+védelmi vonalat ad: a hitelesítő alkalmazás által generált, időhöz kötött kód
+nélkül a jelszó önmagában nem elég a belépéshez.</p>
+</details>
+
+**6. Beteheti-e egy MI-eszközbe egy még nem publikált levéltári irat átiratát,
+ha csak lefordíttatni szeretné?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem. A rektori utasítás és a Történeti Intézet szabályzata is tiltja a nem
+publikált források, a személyes adatok, az interjúátiratok és a publikálatlan
+kutatási eredmények bevitelét MI-rendszerbe. A tilalom a bevitelre vonatkozik,
+nem arra, hogy mit kérünk az eszköztől; kivétel csak a témavezető kifejezett
+írásos engedélyével van.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben tisztáztuk, mi a személyes adat, és mi különbözteti meg tőle a
+különleges adatot; megismertük a magyar jogi keretet; és három gyakorlati eszközt
+vettünk sorra a saját adataink védelmére: az erős jelszót, a jelszókezelőt és a
+kétfaktoros azonosítást. Végül a felhőalapú munka előnyeit és kockázatait
+tekintettük át, és külön megnéztük, mit tilos MI-eszköz bemeneteként
+felhasználni.
+
+Az adatvédelem nem külön téma a kutatásmódszertanban, hanem annak szerves része:
+a levéltári hozzáférési szintektől (lásd a [LIR](#lir) fejezetet) a saját
+kutatási anyagunk tárolásáig ugyanaz az elv érvényes – a személyes adat védelme
+nem opcionális.
+
+## Kulcsfogalmak
+
+**bűnügyi adat** – A személyes adatok egyik alcsoportja.
+
+**felhőalapú tárhely** – Interneten keresztül elérhető tárolószolgáltatás,
+amely helyfüggetlen hozzáférést, verziókövetést és közös munkát tesz lehetővé.
+
+**jelszókezelő** – Alkalmazás, amely titkosított formában tárolja a
+jelszavainkat; egyetlen mesterjelszóval nyitható.
+
+**kétfaktoros azonosítás** – A jelszó mellé második védelmi vonalat állító
+eljárás, jellemzően hitelesítő alkalmazás által generált kóddal.
+
+**különleges adat** – Szenzitív személyes adat: etnikai, faji származásra,
+politikai, vallási vagy világnézeti meggyőződésre utaló, illetve genetikai,
+biometrikus és egészségügyi adat.
+
+**mesterjelszó** – Az a jelszó, amellyel a jelszókezelő tartalmához hozzáférünk.
+
+**személyes adat** – Természetes személlyel kapcsolatba hozható minden adat,
+valamint az adatból levonható, az érintettre vonatkozó következtetés.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Magyarország Alaptörvénye, VI. cikk (3) bekezdés.
+  <https://net.jogtar.hu/jogszabaly?docid=a1100425.atv>
+- 2011. évi CXII. törvény az információs önrendelkezési jogról és az
+  információszabadságról. <https://net.jogtar.hu/jogszabaly?docid=a1100112.tv>
+- 4/2025. (X. 28.) rektori utasítás a mesterséges intelligencia oktatásban
+  történő használatáról az Eötvös Loránd Tudományegyetemen, 4.3. és 6.4. pont.
+- *Mesterséges intelligencia használati szabályzat.* ELTE BTK Történeti Intézet,
+  3.6. pont.
+
+## Linkek és eszközök
+
+- Nemzeti Kibervédelmi Intézet – jelszavakról – <https://nki.gov.hu/it-biztonsag/kiadvanyok/segedletek/jelszo-vilagnap-2020/> – elérve: 2026. 08. 20.
+- Nemzeti Kibervédelmi Intézet – jelszókezelőkről – <https://nki.gov.hu/it-biztonsag/kiadvanyok/segedletek/a-jelszokezelokrol-2/> – elérve: 2026. 08. 20.

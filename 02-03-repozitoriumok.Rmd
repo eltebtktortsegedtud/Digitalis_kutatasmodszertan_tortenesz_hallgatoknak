@@ -1,0 +1,329 @@
+# Repozitóriumok és nyílt hozzáférés {#repozitoriumok}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 30 perc |
+| **Előfeltétel** | [Szakirodalomkeresés](#szakirodalomkereses) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+**Ez a fejezet még kidolgozás alatt áll.** A tartalomjegyzék III/2. tétele
+(„Szakirodalomkeresés: repozitóriumok – Szaktárs, REAL”) szerint ide egy teljes
+fejezet tartozik, a mappában viszont ehhez csak a Canvas-tananyag `02_03`
+oldalának néhány mondata áll rendelkezésre. Az alábbi szöveg kizárólag ezt és a
+szerzők más fejezeteiben ellenőrzött, hivatkozott állításait tartalmazza.
+
+**Ami hiányzik:** a Szaktárs bemutatása; a REAL almodulok (REAL-d, REAL-PhD,
+REAL-EOD, REAL-J) áttekintése; képernyőképek; esettanulmány; gyakorlati feladat;
+önellenőrző kérdések bővítése. A várható szerző a tartalomjegyzék szerint még
+nincs kijelölve.
+:::
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | REAL – a Magyar Tudományos Akadémia Repozitóriuma |
+| **URL** | <https://real.mtak.hu/> |
+| **Üzemeltető** | MTA Könyvtár és Információs Központ (MTA KIK) |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül kereshető és olvasható |
+| **Regisztráció** | Csak feltöltéshez (szerzőknek, intézményi munkatársaknak) |
+| **Tartalomtípus** | Tanulmányok, könyvfejezetek, disszertációk, akadémiai kiadványok teljes szöveggel |
+| **Időkörök** | Túlnyomórészt a 20. század második felétől napjainkig |
+| **Almodulok** | REAL-d (disszertációk), REAL-PhD, REAL-EOD (digitalizált régi könyvek), REAL-J (folyóiratok) |
+
+## Miről szól ez a fejezet?
+
+Az előző fejezetben megkülönböztettük a katalógust, a repozitóriumot és a
+tudományos keresőmotort. Ez a fejezet a középső elemmel foglalkozik: mi az a
+repozitórium, milyen magyar repozitóriumok léteznek, és mit jelent a nyílt
+hozzáférés (Open Access), amelynek a repozitóriumok a legfontosabb
+infrastruktúrái.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. meghatározza a repozitórium fogalmát, és megkülönbözteti a tudományos
+   közösségi hálóktól;
+2. megnevezi a REAL fenntartóját, és önállóan megkeres benne egy tanulmányt;
+3. elmagyarázza, mit jelent az OAI-PMH protokoll a repozitóriumok
+   átjárhatósága szempontjából;
+4. saját szavaival meghatározza az Open Access fogalmát.
+:::
+
+## Bevezetés
+
+Tegyük fel, hogy egy szakirodalmi hivatkozásban rábukkan egy tanulmányra, amely
+pontosan a témájáról szól. A folyóirat honlapján megtalálja – de fizetőfal mögött.
+Hol találhatja meg mégis a teljes szöveget?
+
+A válasz általában a repozitórium. A tudományos élet jelentős része
+ugyanis kettős úton jelenik meg: a folyóirat kiadói felületén és – gyakran némi
+késleltetéssel – egy non-profit repozitóriumban, ahonnan szabadon letölthető.
+Ha ismeri ezt a második utat, sokkal több szöveghez fér hozzá, mint aki csak a
+kiadói oldalakon keres.
+
+Ez a fejezet ezt a második utat mutatja be: mi a repozitórium, mi különbözteti
+meg a hozzá felületesen hasonló kereskedelmi platformoktól, és mit jelent az a
+fogalom, amely az egészet összefogja – a nyílt hozzáférés.
+
+## 1. Mi a repozitórium?
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: online repozitórium**
+
+Olyan digitális archívum, amely tudományos publikációkat, kutatási anyagokat és
+forrásokat tesz szabadon vagy korlátozott hozzáféréssel elérhetővé. Lehet
+egyetemi adatbázis, nemzeti könyvtári gyűjtemény vagy tematikus történeti
+repozitórium.
+:::
+
+A repozitóriumot három tulajdonság különbözteti meg a hozzá felületesen hasonló
+tudományos közösségi hálóktól (Academia.edu, ResearchGate – lásd az
+[Academia.edu és ResearchGate](#academia) fejezetet):
+
+1. **Non-profit jelleg és stabil intézményi háttér.** A repozitóriumok mögött
+   jellemzően állami, egyetemi vagy kutatóintézeti finanszírozás és szerverek
+   állnak, gyakran jogszabályi kerettel; így a hosszú távú megőrzés garantált.
+2. **Nyílt szabványok szerinti adatrögzítés.** Az adatok gépi úton is
+   kinyerhetők és más rendszerekbe áttölthetők – ezt a repozitóriumoknál
+   jellemzően az **OAI-PMH** protokoll biztosítja.
+3. **Open Access.** A tartalom regisztráció és fizetés nélkül olvasható.
+
+## 2. REAL – az MTA Könyvtárának repozitóriuma
+
+![**2. ábra.** A REAL nyitóoldala. *(Képernyőkép, 2026. 08. 23.)*](images/repozitorium/02-real.jpg)
+
+A **Magyar Tudományos Akadémia Repozitóriuma (REAL)** több gyűjteményből álló
+digitális könyvtári rendszer, amelyet a Magyar Tudományos Akadémia Könyvtár és
+Információs Központ (MTA KIK) tart fenn. A REAL-ban saját webes felületen lehet
+keresni, de a benne elhelyezett tanulmányok az **OAI-PMH protokoll** segítségével
+további hazai, európai vagy globális szakmai keresőrendszereken, továbbá az
+[MTMT](#mtmt)-n keresztül is elérhetők.
+
+Elérhetőség: <https://konyvtar.mta.hu/index.php?name=v_5_5>
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: OAI-PMH**
+
+Az *Open Archives Initiative Protocol for Metadata Harvesting* nyílt szabvány,
+amellyel a repozitóriumok metaadatai gépi úton begyűjthetők és más
+keresőrendszerekbe áttölthetők. Ennek köszönhető, hogy egy REAL-ban elhelyezett
+tanulmány más felületekről is megtalálható.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A REAL a gyakorlatban a leggyorsabb út egy magyar tanulmány teljes szövegéhez.
+Ha egy hivatkozásban `real.mtak.hu/…` szerepel, az szinte biztosan szabadon
+letölthető PDF. Ha az [MTMT](#mtmt)-ben talál egy tételt, mindig nézze meg, van-e
+hozzá REAL-link.
+:::
+
+### 2.1 Mit tartalmaz a REAL?
+
+A repozitórium az MTA, a HUN-REN, illetve az OTKA/NKFIH által támogatott
+kutatások **teljes szövegű publikációit** gyűjti. Ez a finanszírozási kötés
+magyarázza a gyűjtemény összetételét: ami közpénzből támogatott kutatásból
+született, annak elvben itt a helye – ami magánkiadói projektből, annak nem
+feltétlenül.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A REAL nem teljes.** Attól, hogy egy magyar tanulmány nincs benne, még
+létezhet – csak nem tartozott a fenti körbe, vagy a szerző nem töltötte fel. A
+[nulla találat itt tehát nem érv](#oszk), szemben a nemzeti könyvtár
+katalógusával.
+:::
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A REAL almoduljainak (REAL-d, REAL-PhD, REAL-EOD, REAL-J) áttekintése továbbra is
+hiányzik: a felület nyitóoldala nem közli, mit tartalmaznak pontosan, és
+ellenőrzött leírás nélkül nem írjuk le őket. A kiegészítéshez a repozitórium
+„About" oldala vagy az MTA KIK tájékoztatása szükséges.
+:::
+
+## 3. Nyílt hozzáférés (Open Access)
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: Open Access (nyílt hozzáférés)**
+
+A tudományos eredmények és publikációk ingyenes, akadálymentes online
+elérhetősége. Bárki szabadon olvashatja, letöltheti, másolhatja és felhasználhatja
+a cikkeket pénzügyi vagy jogi korlátok nélkül, ha feltünteti a forrást. Az Open
+Access-típusú publikálásnak több formája, „útja” lehetséges.
+:::
+
+Az Open Access-publikálás formáiról részletes magyar nyelvű összefoglalók
+érhetők el:
+
+- NKFIH Open Access Tudástár – <https://nkfih.gov.hu/hivatalrol/open-acces-tudastar/open-access-tudastar>
+- Open Science – publikálási modellek – <https://openscience.hu/modellek/>
+- MTA KIK Open Access oldal – <https://openaccess.mtak.hu/>
+
+### 3.1 Az Open Access útjai
+
+A szakirodalom többféle „utat" különböztet meg aszerint, **ki teszi szabadon
+elérhetővé** a publikációt, és **mikor**. A történészhallgatónak a két
+leggyakoribb formát érdemes ismernie:
+
+- **arany út (gold)** – a tanulmány már a kiadónál is szabadon elérhető;
+  gyakran a szerző vagy az intézménye fizet érte;
+- **zöld út (green)** – a tanulmány a kiadónál fizetős, de a szerző elhelyezi
+  egy repozitóriumban, például a REAL-ban.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A zöld úton elhelyezett példány rendszerint nem azonos a kiadói változattal.**
+Legtöbbször az **elfogadott szerzői kézirat** kerül a repozitóriumba: tartalmilag
+azonos, de nem tördelt, és **az oldalszámozása eltérhet**.
+
+A gyakorlati következmény: ha a repozitóriumi PDF-ből idéz, ellenőrizze, hogy az
+oldalszám a kiadói vagy a kéziratos változaté – és a hivatkozásban jelezze,
+melyiket használta.
+:::
+
+### 3.2 Intézményi és szakterületi repozitórium
+
+Két típust érdemes megkülönböztetni, mert máshogy kell keresni bennük:
+
+| Típus | Mi köti össze a tartalmát? | Példa |
+|---|---|---|
+| **intézményi** | egy intézmény munkatársainak és hallgatóinak munkái | [EDIT](#edit) – ELTE |
+| **szakterületi / támogatói** | egy tudományterület vagy egy finanszírozó köre | **REAL** – MTA, HUN-REN, OTKA/NKFIH |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ha egy szerzőt keres, az intézményi repozitóriumnál kezdje**: ott van a
+munkahelye szerinti teljes életműve. **Ha egy témát**, akkor a szakterületinél –
+vagy inkább az [MTMT](#mtmt)-nél, amely mindkettőre rálát, és a repozitóriumi
+linkeket is közli.
+:::
+
+## Esettanulmány
+
+![**1. ábra.** Négy lépés, ha fizetőfalba ütközik – és amit a megtalált példányról tudni kell.](images/repozitorium/01-fizetofal.svg)
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Hogyan jut hozzá egy fizetős tanulmányhoz – legálisan**
+
+Tegyük fel, hogy egy hivatkozásjegyzékben talál egy tanulmányt, de a kiadó
+oldalán fizetőfal fogadja. Négy lépés, amelyek nagy eséllyel megoldják.
+
+**1. lépés – MTMT.** Ha magyar szerzőről van szó, keresse ki a tételt az
+[MTMT](#mtmt)-ben. A rekordhoz gyakran tartozik **repozitóriumi link** – ez a
+leggyorsabb út.
+
+**2. lépés – REAL.** Ha a kutatás akadémiai vagy NKFIH-támogatásból született, jó
+eséllyel fent van a REAL-ban. Ha egy hivatkozásban `real.mtak.hu/…` szerepel, az
+szinte biztosan szabadon letölthető PDF.
+
+**3. lépés – Google Scholar.** A találat melletti *All versions* link megmutatja,
+hány változat ismert – köztük gyakran egy szabadon elérhető, repozitóriumi
+példány. Ez a [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses) fejezet
+egyik fogása.
+
+**4. lépés – intézményi hozzáférés.** Ha egyik sem vezetett eredményre, még
+mindig ott az egyetemi előfizetés: az [ELTEfind](#eltefind) *Külső
+adatbázisokban* füle, illetve a JSTOR és az EBSCO.
+
+**Ha mind a négy kudarcot vall,** marad a könyvtárközi kölcsönzés vagy a szerző
+megkeresése – utóbbi gyakran működik: a szerzők többsége szívesen küldi el a
+saját tanulmányát.
+
+**Amit ebből érdemes megjegyezni:** ugyanaz a tanulmány több példányban létezik a
+hálózaton, különböző jogi státusszal. A repozitóriumi példány rendszerint a
+**szerzői kézirat** (elfogadott, de nem tördelt változat) – tartalmilag azonos,
+de az **oldalszámozása eltérhet a kiadói változattól**. Hivatkozáskor ezt jelölni
+kell, vagy a kiadói változat oldalszámait kell használni.
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Teljes szöveg megkeresése a REAL-ban**
+
+a) Keressen az [MTMT](#mtmt)-ben egy szabadon választott magyar történeti témájú
+   tanulmányt, amely 2015 után jelent meg.
+
+b) Nézze meg, van-e hozzá REAL-link. Ha nincs, keresse meg a tanulmányt
+   közvetlenül a REAL felületén is.
+
+c) Töltse le a teljes szöveget, és rögzítse a tételt a Zoteróban.
+
+d) Írja le egy bekezdésben, milyen különbséget tapasztalt az MTMT-ben és a
+   REAL-ban található adatok között (mi az, ami csak az egyikben szerepel).
+
+*Elvárt formátum:* egy bekezdésnyi szöveg + a Zotero-tétel képernyőképe.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a REAL, és ki tartja fenn?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A Magyar Tudományos Akadémia Repozitóriuma: több gyűjteményből álló digitális
+könyvtári rendszer, amelyet az MTA Könyvtár és Információs Központ (MTA KIK)
+tart fenn.</p>
+</details>
+
+**2. Mit tesz lehetővé az OAI-PMH protokoll?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, hogy a repozitóriumban elhelyezett tanulmányok metaadatai gépi úton
+begyűjthetők legyenek, így a tételek más hazai, európai vagy globális
+keresőrendszereken, illetve az MTMT-n keresztül is elérhetővé válnak.</p>
+</details>
+
+**3. Mi különbözteti meg a repozitóriumot a tudományos közösségi hálótól?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A non-profit jelleg és a stabil intézményi háttér (garantált hosszú távú
+megőrzés), a nyílt szabványok szerinti adatrögzítés (átjárhatóság), valamint az,
+hogy a tartalom regisztráció nélkül elérhető (Open Access).</p>
+</details>
+
+## Összefoglalás
+
+A repozitórium olyan digitális archívum, amely tudományos publikációkat tesz
+elérhetővé; a magyar történeti kutatás szempontjából a legfontosabb ilyen
+gyűjtemény a REAL. A repozitóriumok legfőbb erénye a stabil intézményi háttér, a
+nyílt szabványokon (OAI-PMH) alapuló átjárhatóság és az Open Access. Ezekben a
+tulajdonságokban különböznek élesen a következő fejezetben tárgyalt tudományos
+közösségi hálóktól.
+
+## Kulcsfogalmak
+
+**OAI-PMH** – Nyílt szabvány, amely a repozitóriumok metaadatainak gépi
+begyűjtését és más rendszerekbe való áttöltését teszi lehetővé.
+
+**Open Access (nyílt hozzáférés)** – A tudományos publikációk ingyenes,
+akadálymentes online elérhetősége.
+
+**online repozitórium** – Digitális archívum, amely tudományos publikációkat és
+kutatási anyagokat tesz szabadon vagy korlátozott hozzáféréssel elérhetővé.
+
+## Felhasznált és ajánlott irodalom
+
+### Ajánlott irodalom {-}
+
+- Bemutatkoznak az Akadémiai Könyvtár repozitóriumai. *Ujkor.hu* –
+  <https://ujkor.hu/content/bemutatkoznak-az-akademiai-konyvtar-repozitoriumai>
+
+## Linkek és eszközök
+
+- REAL (MTA Repozitórium) – <https://konyvtar.mta.hu/index.php?name=v_5_5> – elérve: 2026. 08. 20.
+- MTA KIK Open Access – <https://openaccess.mtak.hu/> – elérve: 2026. 08. 20.
+- NKFIH Open Access Tudástár – <https://nkfih.gov.hu/hivatalrol/open-acces-tudastar/open-access-tudastar> – elérve: 2026. 08. 20.
+- Open Science – publikálási modellek – <https://openscience.hu/modellek/> – elérve: 2026. 08. 20.

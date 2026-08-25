@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 924 400" width="924" height="400" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="A kutatási folyamat öt szakasza és a hozzájuk tartozó könyvfejezetek.">
+<title>A kutatási folyamat és a könyv felépítése</title>
+<defs><marker id="ny" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="2.03">A KUTATÁSI FOLYAMAT</text>
+<text x="24" y="46" font-size="16.9" font-style="italic" fill="#5c6b7a">A lépések nem szigorú sorrendben követik egymást – gyakran párhuzamosan és iteratívan.</text>
+<rect x="24" y="74" width="158" height="76" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="103" y="100" text-anchor="middle" font-size="16.2" font-weight="bold" fill="#2b6cb0" letter-spacing="1.62">I. RÉSZ</text>
+<text x="103" y="128" text-anchor="middle" font-size="23.0" font-weight="bold" fill="#1f2933">Kérdés</text>
+<path d="M184,112 L200,112" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#ny)"/>
+<a xlink:href="#tortenetikutatas"><text x="103" y="180" text-anchor="middle" font-size="15.5" fill="#2b6cb0">Történeti kutatás felépítése</text></a>
+<a xlink:href="#digitalis-bolcseszet"><text x="103" y="201" text-anchor="middle" font-size="15.5" fill="#2b6cb0">Digitális bölcsészet</text></a>
+<rect x="204" y="74" width="158" height="76" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+<text x="283" y="100" text-anchor="middle" font-size="16.2" font-weight="bold" fill="#2f855a" letter-spacing="1.62">II. RÉSZ</text>
+<text x="283" y="128" text-anchor="middle" font-size="23.0" font-weight="bold" fill="#1f2933">Szakirodalom</text>
+<path d="M364,112 L380,112" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#ny)"/>
+<a xlink:href="#szakirodalomkereses"><text x="283" y="180" text-anchor="middle" font-size="15.5" fill="#2f855a">Szakirodalomkeresés</text></a>
+<a xlink:href="#mtmt"><text x="283" y="201" text-anchor="middle" font-size="15.5" fill="#2f855a">MTMT</text></a>
+<a xlink:href="#repozitoriumok"><text x="283" y="222" text-anchor="middle" font-size="15.5" fill="#2f855a">Repozitóriumok</text></a>
+<a xlink:href="#orcid-doi"><text x="283" y="243" text-anchor="middle" font-size="15.5" fill="#2f855a">ORCID és DOI</text></a>
+<rect x="384" y="74" width="158" height="76" rx="6" fill="#fdf6e7" stroke="#b7791f" stroke-width="2"/>
+<text x="463" y="100" text-anchor="middle" font-size="16.2" font-weight="bold" fill="#b7791f" letter-spacing="1.62">III. RÉSZ</text>
+<text x="463" y="128" text-anchor="middle" font-size="23.0" font-weight="bold" fill="#1f2933">Források</text>
+<path d="M544,112 L560,112" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#ny)"/>
+<a xlink:href="#mi-a-forras"><text x="463" y="180" text-anchor="middle" font-size="15.5" fill="#b7791f">Mi a forrás?</text></a>
+<a xlink:href="#zotero"><text x="463" y="201" text-anchor="middle" font-size="15.5" fill="#b7791f">Zotero</text></a>
+<a xlink:href="#elp"><text x="463" y="222" text-anchor="middle" font-size="15.5" fill="#b7791f">Levéltári portálok</text></a>
+<a xlink:href="#ocr"><text x="463" y="243" text-anchor="middle" font-size="15.5" fill="#b7791f">OCR</text></a>
+<a xlink:href="#forraskiadas"><text x="463" y="264" text-anchor="middle" font-size="15.5" fill="#b7791f">Forráskiadás</text></a>
+<rect x="564" y="74" width="158" height="76" rx="6" fill="#f3eefc" stroke="#6b46c1" stroke-width="2"/>
+<text x="643" y="100" text-anchor="middle" font-size="16.2" font-weight="bold" fill="#6b46c1" letter-spacing="1.62">IV. RÉSZ</text>
+<text x="643" y="128" text-anchor="middle" font-size="23.0" font-weight="bold" fill="#1f2933">Adat</text>
+<path d="M724,112 L740,112" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#ny)"/>
+<a xlink:href="#adat"><text x="643" y="180" text-anchor="middle" font-size="15.5" fill="#6b46c1">Adat a történettudományban</text></a>
+<a xlink:href="#mi-az-adatbazis"><text x="643" y="201" text-anchor="middle" font-size="15.5" fill="#6b46c1">Mi az adatbázis?</text></a>
+<a xlink:href="#hungaricana"><text x="643" y="222" text-anchor="middle" font-size="15.5" fill="#6b46c1">Történeti adatbázisok</text></a>
+<a xlink:href="#adatbazisepites"><text x="643" y="243" text-anchor="middle" font-size="15.5" fill="#6b46c1">Adatbázisépítés</text></a>
+<rect x="744" y="74" width="158" height="76" rx="6" fill="#fdf0e7" stroke="#c05621" stroke-width="2"/>
+<text x="823" y="100" text-anchor="middle" font-size="16.2" font-weight="bold" fill="#c05621" letter-spacing="1.62">V. RÉSZ</text>
+<text x="823" y="128" text-anchor="middle" font-size="23.0" font-weight="bold" fill="#1f2933">Közlés</text>
+<a xlink:href="#vizualizacio"><text x="823" y="180" text-anchor="middle" font-size="15.5" fill="#c05621">Vizualizálás</text></a>
+<a xlink:href="#adatvedelem"><text x="823" y="201" text-anchor="middle" font-size="15.5" fill="#c05621">Adatvédelem</text></a>
+<a xlink:href="#adatpublikalas"><text x="823" y="222" text-anchor="middle" font-size="15.5" fill="#c05621">Adatpublikálás</text></a>
+<a xlink:href="#mi"><text x="823" y="243" text-anchor="middle" font-size="15.5" fill="#c05621">Mesterséges intelligencia</text></a>
+<path d="M820,324 C820,366 103,366 103,324" fill="none" stroke="#a0aec0" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ny)"/>
+<text x="462" y="390" text-anchor="middle" font-size="16.9" font-style="italic" fill="#5c6b7a">Az új forrás vagy adat gyakran visszahat a kérdésre – ilyenkor a kérdést élesítjük újra.</text>
+</svg>

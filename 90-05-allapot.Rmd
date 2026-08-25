@@ -1,0 +1,93 @@
+# A kötet állapota {#allapot}
+
+Ez a függelék **automatikusan generált**: az `eszkozok/allapot.py` szkript állítja elő a fejezetfájlokból. Ha egy fejezet módosul, futtassa újra a szkriptet.
+
+A *Szerzőkalauz* szerint egy kész fejezet kilenc szekcióból áll, terjedelme kb. 3000–5000 szó, és gyakorlati fejezetben 4–8 képernyőképet tartalmaz.
+
+## Összesítés {-}
+
+| Állapot | Fejezet | Szó |
+|---|---:|---:|
+| **Kész** (minden szekció megvan) | 25 | 90 156 |
+| **Kiegészítendő** (van hiányzó szekció vagy kép) | 12 | 43 181 |
+| **Vázlat** (nincs hozzá kézirat) | 1 | 406 |
+| **Összesen** | 38 | 133 743 |
+
+## Fejezetenkénti bontás {-}
+
+| Fejezet | Állapot | Szó | Doboz | Feladat | Kép | Hiányzó kép | Szerk. jelzés |
+|---|---|---:|---:|---:|---:|---:|---:|
+| [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas) | kész | 3698 | 12 | 3 | 0 | – | 1 |
+| [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet) | kész | 2025 | 7 | 1 | 0 | – | 1 |
+| [Digitalizálás és optikai karakterfelismerés (OCR)](#ocr) | kész | 2996 | 12 | 2 | 0 | – | 2 |
+| [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | kész | 7117 | 31 | 5 | 0 | – | 4 |
+| [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses) | kiegészítendő | 3493 | 16 | 4 | 0 | – | 2 |
+| [Magyar Tudományos Művek Tára (MTMT)](#mtmt) | kiegészítendő | 2876 | 8 | 1 | 0 | – | 1 |
+| [Repozitóriumok és nyílt hozzáférés](#repozitoriumok) | kész | 1770 | 10 | 1 | 0 | – | 2 |
+| [Academia.edu és ResearchGate](#academia) | kiegészítendő | 2147 | 9 | 1 | 0 | – | 1 |
+| [Szerzői és dokumentumazonosítók: ORCID és DOI](#orcid-doi) | kész | 2216 | 6 | 1 | 0 | – | – |
+| [Szaktárs: magyar szakkönyvek egy felületen](#szaktars) | kész | 2916 | 16 | 3 | 0 | – | 1 |
+| [Az Arcanum tudományos gyűjteményei](#arcanum) | kész | 2517 | 13 | 3 | 0 | – | 1 |
+| [Hivatkozáskezelés: a Zotero](#zotero) | kiegészítendő | 2301 | 10 | 2 | 0 | 16 | 2 |
+| [Mi a forrás?](#mi-a-forras) | kész | 4484 | 10 | 2 | 0 | – | 1 |
+| [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer) | kész | 4473 | 20 | 1 | 0 | – | 2 |
+| [Elektronikus Levéltári Portál (ELP)](#elp) | kiegészítendő | 2485 | 10 | 1 | 0 | – | 2 |
+| [Levéltári Információs Rendszer (LIR)](#lir) | kiegészítendő | 3568 | 11 | 2 | 0 | – | 2 |
+| [Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei](#arcanum-forras) | kész | 5123 | 26 | 5 | 0 | – | 2 |
+| [Europeana: európai közgyűjtemények egy felületen](#europeana) | kész | 2862 | 15 | 4 | 0 | – | 1 |
+| [Fortepan: közösségi fotóarchívum](#fortepan) | kész | 2880 | 17 | 4 | 0 | – | 1 |
+| [Filmhíradók Online: a mozgókép mint forrás](#filmhiradok) | kész | 2943 | 15 | 4 | 0 | – | 2 |
+| [Oral history: az elbeszélt emlékezet mint forrás](#oralhistory) | kész | 5938 | 22 | 4 | 0 | – | 2 |
+| [Digitális forráskiadás](#forraskiadas) | kiegészítendő | 5299 | 22 | 2 | 0 | – | 2 |
+| [Adat a történettudományban](#adat) | kész | 3143 | 15 | 2 | 0 | – | 1 |
+| [Mi az adatbázis?](#mi-az-adatbazis) | kész | 4305 | 19 | 4 | 0 | – | 1 |
+| [Hungaricana Közgyűjteményi Portál](#hungaricana) | kész | 3747 | 10 | 2 | 0 | – | 1 |
+| [AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol) | kiegészítendő | 3398 | 15 | 4 | 0 | – | 2 |
+| [Budapest Időgép](#idogep) | kész | 2834 | 9 | 1 | 0 | – | – |
+| [Térbeli adatbázisok: amikor az adat egy helyhez tartozik](#terbeli-adatbazisok) | kész | 6738 | 28 | 7 | 0 | – | 2 |
+| [Állambiztonsági archontológia](#archontologia) | kész | 3273 | 15 | 1 | 0 | – | 1 |
+| [Tüntetések, demonstrációk 1988–1989](#tuntetesek) | kész | 2162 | 6 | 1 | 0 | – | 3 |
+| [Családfakutatás: felületek és forráskritika](#csaladfakutatas) | kiegészítendő | 2789 | 17 | 4 | 0 | – | 3 |
+| [További történeti adatbázisok (kidolgozás alatt)](#tovabbi-adatbazisok) | vázlat | 406 | 0 | 0 | 0 | – | 2 |
+| [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites) | kész | 3774 | 19 | 3 | 0 | – | 1 |
+| [A táblázattól az adatbázisig: Excel és Access (haladó)](#tablazattol-adatbazisig) | kész | 4074 | 19 | 4 | 0 | – | 1 |
+| [Mesterséges intelligencia a történeti kutatásban](#mi) | kiegészítendő | 8393 | 38 | 8 | 0 | – | 2 |
+| [Kutatási eredmények vizualizálása](#vizualizacio) | kiegészítendő | 3493 | 11 | 4 | 0 | – | 2 |
+| [Adatkezelés és adatvédelem](#adatvedelem) | kész | 2148 | 12 | 1 | 0 | – | 1 |
+| [Adatok publikálása, dokumentáció, etika](#adatpublikalas) | kiegészítendő | 2939 | 13 | 2 | 0 | – | 1 |
+
+## Mi hiányzik fejezetenként? {-}
+
+**[Cikkszintű és nemzetközi keresés](#cikkszintu-kereses)** – hiányzó szekció: Bevezetés
+
+**[Magyar Tudományos Művek Tára (MTMT)](#mtmt)** – hiányzó szekció: Esettanulmány (csak jelölve)
+
+**[Academia.edu és ResearchGate](#academia)** – hiányzó szekció: Esettanulmány (csak jelölve)
+
+**[Hivatkozáskezelés: a Zotero](#zotero)** – hiányzó szekció: Esettanulmány (csak jelölve); pótlandó képek: 16 db
+
+**[Elektronikus Levéltári Portál (ELP)](#elp)** – hiányzó szekció: Esettanulmány (csak jelölve)
+
+**[Levéltári Információs Rendszer (LIR)](#lir)** – hiányzó szekció: Esettanulmány (csak jelölve)
+
+**[Digitális forráskiadás](#forraskiadas)** – hiányzó szekció: Esettanulmány (csak jelölve)
+
+**[AdatbázisokOnline: a levéltári adatbázisok gyűjtőhelye](#aol)** – hiányzó szekció: Bevezetés
+
+**[Családfakutatás: felületek és forráskritika](#csaladfakutatas)** – hiányzó szekció: Bevezetés, Esettanulmány (csak jelölve)
+
+**[További történeti adatbázisok (kidolgozás alatt)](#tovabbi-adatbazisok)** – hiányzó szekció: Miről szól ez a fejezet?, Tanulási célok, Bevezetés, Esettanulmány, Önellenőrző kérdések, Összefoglalás, Kulcsfogalmak, Felhasznált és ajánlott irodalom, Linkek és eszközök
+
+**[Mesterséges intelligencia a történeti kutatásban](#mi)** – hiányzó szekció: Esettanulmány (csak jelölve)
+
+**[Kutatási eredmények vizualizálása](#vizualizacio)** – hiányzó szekció: Esettanulmány (csak jelölve)
+
+**[Adatok publikálása, dokumentáció, etika](#adatpublikalas)** – hiányzó szekció: Bevezetés
+
+## Pótlandó képanyag {-}
+
+| Fejezet | Hiányzó képek |
+|---|---:|
+| [Hivatkozáskezelés: a Zotero](#zotero) | 16 |
+
+Összesen **16 képernyőkép** pótlása szükséges. A szövegben `[KÉP HELYE: …]` jelöléssel szerepelnek.

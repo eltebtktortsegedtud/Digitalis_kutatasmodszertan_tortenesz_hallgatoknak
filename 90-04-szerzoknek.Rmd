@@ -1,0 +1,161 @@
+# Szerzőknek: szerkesztési útmutató {#szerzoknek}
+
+Ez a függelék a *Szerzőkalauz* (v0.2 / 2026. május) alapján foglalja össze a
+fejezetírás legfontosabb szabályait. A teljes kalauz a projektmappában érhető el.
+
+## Két sablon
+
+| Ha a fejezet… | …akkor | Példa |
+|---|---|---|
+| fogalomról, irányzatról vagy módszertani megközelítésről szól | `Fejezetsablon_fogalmi.docx` | Mi a forrás, Digitális bölcsészet, Adat a történettudományban, Mesterséges intelligencia |
+| konkrét eszközről, adatbázisról vagy munkafolyamatról szól | `Fejezetsablon_gyakorlati.docx` | Hungaricana, ADT, Europeana, Zotero, OCR, családfakutatás |
+
+Mindkét sablon ugyanazt a stíluskészletet használja, csak más szekciók
+szerepelnek bennük, és más a tipikus terjedelmi súlypont.
+
+| Szempont | Fogalmi | Gyakorlati |
+|---|---|---|
+| Bevezetés súlya | Hosszabb, történeti és tudománytörténeti kontextus | Rövidebb, gyorsan az eszközre tér |
+| Definíciók | 3–5 definíciós doboz | Jellemzően 1–2 |
+| Képernyőképek | Ritka, illusztráció | 4–8 db, a lépéseket dokumentálja |
+| Esettanulmány | Rövidebb (1–2 bekezdés), reflexiós | Hosszabb (fél–egy oldal), kutatási kérdésen átvezetve |
+| Feladat | Reflexiós, elemző | Hands-on, az eszköz tényleges használata |
+| „Ha elakad” | Nincs | Van, troubleshooting jelleggel |
+
+## Alapelvek
+
+- **Egy fejezet ≈ egy szemináriumnyi anyag** (kb. 90 perc feldolgozás), nagyjából
+  3000–5000 szó, plusz a callout-dobozok és az esettanulmány.
+- **Célközönség:** BA 1–2. éves történész hallgatók, akik már elvégezték a
+  *Bevezetés a történeti kutatás módszereibe és segédleteibe* című tárgyat. Erre
+  lehet építeni, de **ne feltételezzünk előzetes digitális készségeket.**
+- **Hangvétel:** magázás, tárgyilagos, de barátságos. Az olvasó a hallgató.
+  Az olvasónak szóló utasítást **mindig neki címezve** írjuk: „a záró sort **Ön**
+  tölti ki”, nem „a záró sort *a hallgató* tölti ki”. Harmadik személy csak ott
+  indokolt, ahol nem az olvasóról van szó (esetleírás, szabályzat, fogalom­
+  magyarázat).
+- **Három tartalmi szint:** törzs (kötelező, számon kérhető) – „Mélyebben” doboz
+  (opcionális) – „Továbblépés” (ajánlott olvasmányok a fejezet végén).
+- Minden konkrétumot lehetőség szerint **magyar történeti példán** mutassunk be.
+
+## Tanulási célok
+
+3–5 cél fejezetenként, **mérhető igével, magázva.**
+
+**Használandó igék:** felismeri, megkülönbözteti, használja, alkalmazza,
+összehasonlítja, kritikailag értékeli, önállóan végrehajt, létrehoz, dokumentál,
+elhelyezi (kontextusban), érvel mellette/ellene.
+
+**Kerülendő igék:** érti, tudja, ismeri, megérti, képes (önmagában) – ezek nem
+mérhetők.
+
+*Jó példa (gyakorlati):* „A fejezet végére Ön képes lesz arra, hogy a Hungaricana
+adatbázisban szűrt keresést futtasson, és az eredményeket idézhető formában
+exportálja.”
+
+*Jó példa (fogalmi):* „A fejezet végére Ön képes lesz arra, hogy egy adott
+történeti dokumentumról eldöntse, elsődleges vagy másodlagos forrásnak
+tekinthető, és érvel a besorolása mellett.”
+
+*Rossz példa:* „A hallgató megérti a forrás fogalmát.”
+
+## Callout-dobozok
+
+Hétféle doboz használható. Egy doboz egy-két bekezdés legyen – ha hosszabb, a
+törzsszövegbe való.
+
+| Doboz | Mire való? |
+|---|---|
+| **Definíció** | Egy fogalom pontos meghatározása. A Szószedetbe is bekerül, változatlan formában. |
+| **Tipp** | Praktikus tanács: billentyűkombináció, ajánlott munkamenet, „Ha elakad” típusú segítség. |
+| **Figyelem** | Tipikus hiba, csapda, jogi vagy adatvédelmi buktató. |
+| **Mélyebben** | Haladó, opcionális tartalom. **Nem** része a vizsgakövetelménynek. |
+| **Példa** | Rövid, konkrét illusztráció. |
+| **Esettanulmány** | Hosszabb, kibontott példa. Fejezetenként általában egy. |
+| **Feladat** | Önálló gyakorlat. **Megoldókulcs ne legyen benne** – az külön oktatói anyagba kerül. |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A markerek is maradjanak.** A Word-kéziratokban minden doboz tartalma
+`[TIPUS] … [/TIPUS]` markerek között van (pl. `[TIPP] … [/TIPP]`). Ezeket **ne
+törölje** – a szerkesztő ezekre támaszkodik a konverziónál akkor is, ha
+véletlenül elveszne a stílus.
+
+A bookdown-verzióban ezekből lesznek a `::: {.box .tipp}` blokkok.
+:::
+
+## Képek és ábrák
+
+- **Formátum:** PNG (vagy SVG, ha vektor). JPEG csak fényképhez.
+- **Felbontás:** legalább 1200 px szélesség.
+- **Fájlnév-konvenció:** `fej[XX]_abra[YY]_rovid_leiras.png`
+  (pl. `fej04_abra02_hungaricana_kereses.png`).
+- A képeket a Wordbe beilleszti, **DE külön mappában is leadja** PNG-ben.
+- **Aláírás** közvetlenül a kép alá: „N. ábra: rövid magyarázat. Forrás: [link /
+  hivatkozás].”
+- **Alt-szöveg** (akadálymentesítés): egy mondat arról, mi látszik a képen.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Szerzői jog.** Csak olyan képet illesszen be, amire van engedélye, vagy ami
+közkincs, vagy Creative Commons licenc alatt van. A forrást és a licencet az
+aláírásban tüntesse fel. Saját képernyőképet bátran használhat, de jelölje, ha
+más adatbázist mutat be (pl. „Forrás: Hungaricana, [URL], elérve: 2026. __. __.”).
+:::
+
+## Hivatkozások – *Korall*-stílus, lábjegyzettel
+
+A *Korall* folyóirat hivatkozási rendjét követjük: lábjegyzetes hivatkozás a
+szövegben, és teljes irodalomjegyzék a fejezet végén.
+
+- **Első előfordulás (monográfia):** Szerző Vezetékneve Keresztneve: *Cím.* Hely,
+  Kiadó, Év. Oldalszám.
+- **Első előfordulás (tanulmány):** Szerző Vezetékneve Keresztneve: Tanulmány
+  címe. *Folyóirat*, évf. (év) szám, oldalszám.
+- **Ismételt (és általában a lábjegyzetbeli) hivatkozás:** Szerző évszám:
+  oldalszám. (Például: `Nagy 1988: 23.`) Két szerzőnél: `Nagy–Kiss 1988: 23.`
+- **Online forrás:** a fenti forma + URL + „elérve: ÉÉÉÉ. HH. NN.”
+  A könyvben **egységesen** ez a szóhasználat és ez a dátumalak szerepel –
+  nem „letöltve", „megtekintve" vagy „utolsó elérés", és nem „2026. aug. 6."
+  alak. Ez vonatkozik a képaláírásokra és a *Linkek és eszközök* táblázatokra is.
+
+**Egy tudatos eltérés a *Korall*tól.** A folyóirat közlési szabályzata az online
+forrásnál „utolsó letöltés: 2019. március 9." alakot ír elő. A kötetben ehelyett
+az `elérve: ÉÉÉÉ. HH. NN.` alak szerepel, két okból: nem minden online forrást
+töltünk le (sok esetben csak megnyitjuk), és a számjegyes dátum géppel is
+ellenőrizhető. Minden más ponton a *Korall* rendjét követjük.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Zotero ajánlott.** Erősen javasoljuk, hogy mindenki Zoterót használjon közös
+csoportkönyvtárral – a szerkesztő ebből automatikusan elő tudja állítani a
+bibliográfiát. Ha nem Zotero, akkor szigorúan tartsa a fenti formátumot.
+:::
+
+## Mit kerüljön?
+
+- Címsort **ne** csak félkövérrel és nagyobb betűvel jelöljön – mindig a
+  „Címsor 1/2” stílust használja.
+- **Ne** illesszen be Unicode pontokat (•) a saját felsorolásába – használja a
+  Word felsorolásgombját.
+- **Ne** hagyjon a szövegben TODO/FIXME jelzéseket az átadott verzióban.
+- **Ne** tegyen megoldókulcsot a feladatok alá.
+- **Ne** keverje a tegezést és a magázást – a tankönyvben magázunk.
+- **Ne** hivatkozzon más fejezetekre oldalszámmal – mindig fejezet- vagy
+  szakasznévvel (az online verzióban nincs oldalszám).
+- **Ne** használjon emojikat a fejezet szövegében.
+
+## Leadási menet
+
+1. **Vázlat:** cím, tanulási célok, alszekciók listája, becsült terjedelem
+   (kb. egy oldal).
+2. **Belső átolvasás:** legalább egy másik szerzőtárs olvassa át.
+3. **Kész fejezet leadása:** kitöltött `.docx`, plusz a képek külön mappában
+   PNG-ben, fájlnév-konvencióval.
+4. **Szerkesztői kör:** a szerkesztő átalakítja R Markdownra, és felteszi a
+   bookdown-repóba.
+5. **Korrektúra** már az online verzión.
+
+## Kérdés esetén
+
+Írjon a szerkesztőnek: Ring Orsolya, <ring.orsolya@gmail.com>.

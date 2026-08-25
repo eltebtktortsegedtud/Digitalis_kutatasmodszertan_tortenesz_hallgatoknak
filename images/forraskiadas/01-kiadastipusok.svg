@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A digitális forráskiadás négy típusa – fakszimile, teljes szövegű, kritikai és fordítás – aszerint, mit őriz meg, mire jó és mit veszít el.">
+<title>A digitális forráskiadás négy típusa</title>
+
+<text x="24" y="26" font-size="15.0" font-weight="bold" fill="#5c6b7a" letter-spacing="1.75">MINDEN KIADÁSTÍPUS AD VALAMIT – ÉS ELVESZ VALAMIT</text>
+
+<rect x="24" y="46" width="212" height="34" rx="5" fill="#8a5a2b"/>
+<text x="130" y="68" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#ffffff">FAKSZIMILE</text>
+<rect x="242" y="46" width="212" height="34" rx="5" fill="#2b6cb0"/>
+<text x="348" y="68" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#ffffff">TELJES SZÖVEGŰ</text>
+<rect x="460" y="46" width="212" height="34" rx="5" fill="#2f855a"/>
+<text x="566" y="68" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#ffffff">KRITIKAI</text>
+<rect x="678" y="46" width="218" height="34" rx="5" fill="#6b46c1"/>
+<text x="787" y="68" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#ffffff">FORDÍTÁS</text>
+
+<text x="24" y="104" font-size="14.4" font-weight="bold" fill="#5c6b7a" letter-spacing="1.25">MI AZ, AMIT AD?</text>
+
+<rect x="24" y="114" width="212" height="76" rx="4" fill="#faf1e6" stroke="#8a5a2b" stroke-width="1.6"/>
+<text x="38" y="136" font-size="14.4" fill="#1f2933">a dokumentum <tspan font-weight="bold">képe</tspan>,</text>
+<text x="38" y="154" font-size="14.4" fill="#1f2933">eredeti külalakjában</text>
+<text x="38" y="176" font-size="13.8" font-style="italic" fill="#8a5a2b">írás, aláírás, pecsét</text>
+
+<rect x="242" y="114" width="212" height="76" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="256" y="136" font-size="14.4" fill="#1f2933">a szöveg <tspan font-weight="bold">átirata</tspan>,</text>
+<text x="256" y="154" font-size="14.4" fill="#1f2933">kereshető formában</text>
+<text x="256" y="176" font-size="13.8" font-style="italic" fill="#2b6cb0">betűk, szavak, mondatok</text>
+
+<rect x="460" y="114" width="212" height="76" rx="4" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="474" y="136" font-size="14.4" fill="#1f2933">az átirat + <tspan font-weight="bold">jegyzetek</tspan></text>
+<text x="474" y="154" font-size="14.4" fill="#1f2933">és szövegváltozatok</text>
+<text x="474" y="176" font-size="13.8" font-style="italic" fill="#2f855a">a filológus döntései</text>
+
+<rect x="678" y="114" width="218" height="76" rx="4" fill="#f3eefc" stroke="#6b46c1" stroke-width="1.6"/>
+<text x="692" y="136" font-size="14.4" fill="#1f2933">a szöveg <tspan font-weight="bold">más nyelven</tspan>,</text>
+<text x="692" y="154" font-size="14.4" fill="#1f2933">gyakran az eredeti mellett</text>
+<text x="692" y="176" font-size="13.8" font-style="italic" fill="#6b46c1">a fordító értelmezése</text>
+
+<text x="24" y="218" font-size="14.4" font-weight="bold" fill="#5c6b7a" letter-spacing="1.25">MIRE JÓ?</text>
+
+<rect x="24" y="228" width="212" height="60" rx="4" fill="#ffffff" stroke="#c9b9a4" stroke-width="1.4"/>
+<text x="38" y="250" font-size="14.4" fill="#1f2933">paleográfia, filológia,</text>
+<text x="38" y="268" font-size="14.4" fill="#1f2933">a hitelesség ellenőrzése</text>
+
+<rect x="242" y="228" width="212" height="60" rx="4" fill="#ffffff" stroke="#8badd0" stroke-width="1.4"/>
+<text x="256" y="250" font-size="14.4" fill="#1f2933">kulcsszavas keresés,</text>
+<text x="256" y="268" font-size="14.4" fill="#1f2933">nyelvi elemzés, idézés</text>
+
+<rect x="460" y="228" width="212" height="60" rx="4" fill="#ffffff" stroke="#93c2a8" stroke-width="1.4"/>
+<text x="474" y="250" font-size="14.4" fill="#1f2933">tudományos hivatkozás,</text>
+<text x="474" y="268" font-size="14.4" fill="#1f2933">a változatok összevetése</text>
+
+<rect x="678" y="228" width="218" height="60" rx="4" fill="#ffffff" stroke="#b8a2e0" stroke-width="1.4"/>
+<text x="692" y="250" font-size="14.4" fill="#1f2933">idegen nyelvű forrás</text>
+<text x="692" y="268" font-size="14.4" fill="#1f2933">megnyitása szélesebb körnek</text>
+
+<text x="24" y="316" font-size="14.4" font-weight="bold" fill="#c53030" letter-spacing="1.25">MIT VESZÍT EL?</text>
+
+<rect x="24" y="326" width="212" height="60" rx="4" fill="#fdecec" stroke="#c53030" stroke-width="1.4"/>
+<text x="38" y="348" font-size="14.4" fill="#1f2933">nem kereshető –</text>
+<text x="38" y="366" font-size="14.4" fill="#1f2933">a szöveg csak szemmel olvasható</text>
+
+<rect x="242" y="326" width="212" height="60" rx="4" fill="#fdecec" stroke="#c53030" stroke-width="1.4"/>
+<text x="256" y="348" font-size="14.4" fill="#1f2933">az eredeti kép elvész;</text>
+<text x="256" y="366" font-size="14.4" fill="#1f2933">átírási hibák lehetnek benne</text>
+
+<rect x="460" y="326" width="212" height="60" rx="4" fill="#fdecec" stroke="#c53030" stroke-width="1.4"/>
+<text x="474" y="348" font-size="14.4" fill="#1f2933">lassú és drága; ami</text>
+<text x="474" y="366" font-size="14.4" fill="#1f2933">elkészül, az kevés</text>
+
+<rect x="678" y="326" width="218" height="60" rx="4" fill="#fdecec" stroke="#c53030" stroke-width="1.4"/>
+<text x="692" y="348" font-size="14.4" fill="#1f2933">a nyelvi sajátosságok és</text>
+<text x="692" y="366" font-size="14.4" fill="#1f2933">a jelentésárnyalatok</text>
+
+<line x1="24" y1="410" x2="896" y2="410" stroke="#d7dee5"/>
+
+<text x="24" y="434" font-size="16.3" font-weight="bold" fill="#1f2933">A négy típus nem zárja ki egymást</text>
+
+<rect x="24" y="448" width="872" height="52" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.4"/>
+<text x="40" y="470" font-size="15.6" fill="#1f2933">A jó digitális forráskiadás <tspan font-weight="bold">egyszerre több réteget</tspan> kínál: az oldalképet és mellette az átiratot,</text>
+<text x="40" y="490" font-size="15.6" fill="#1f2933">gyakran jegyzetekkel. A rétegek egymást <tspan font-style="italic">ellenőrizhetővé</tspan> teszik.</text>
+
+<rect x="24" y="510" width="872" height="40" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.6"/>
+<text x="40" y="536" font-size="15.6" fill="#1f2933"><tspan font-weight="bold">Ezért az első kérdés mindig ez: melyik réteget látom éppen?</tspan> Idézni az oldalképen ellenőrzött szöveget szabad.</text>
+</svg>

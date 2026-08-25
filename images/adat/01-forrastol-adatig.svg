@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A forrástól az adatig vezető út öt fázisa, mindegyikhez a hozzá tartozó kritikai kérdéssel, és a figyelmeztetés, hogy minden lépésnél veszítünk valamit.">
+<title>A forrástól az adatig – és a kritikai kérdések</title>
+<defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="15.6" font-weight="bold" fill="#5c6b7a" letter-spacing="1.82">MINDEN LÉPÉS DÖNTÉS – ÉS MINDEN DÖNTÉS ELVESZ VALAMIT</text>
+
+<rect x="24" y="48" width="164" height="58" rx="5" fill="#faf1e6" stroke="#8a5a2b" stroke-width="1.8"/>
+<text x="106" y="72" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#8a5a2b">1. KÖZVETÍTÉS</text>
+<text x="106" y="93" text-anchor="middle" font-size="14.3" fill="#1f2933">a forrás digitális alakban</text>
+<path d="M192,77 L208,77" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#a1)"/>
+
+<rect x="212" y="48" width="164" height="58" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="294" y="72" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#2b6cb0">2. MODELLEZÉS</text>
+<text x="294" y="93" text-anchor="middle" font-size="14.3" fill="#1f2933">a forrásból adat lesz</text>
+<path d="M380,77 L396,77" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#a1)"/>
+
+<rect x="400" y="48" width="164" height="58" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="482" y="72" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#2b6cb0">3. FELDOLGOZÁS</text>
+<text x="482" y="93" text-anchor="middle" font-size="14.3" fill="#1f2933">számolás, rendezés</text>
+<path d="M568,77 L584,77" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#a1)"/>
+
+<rect x="588" y="48" width="164" height="58" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.8"/>
+<text x="670" y="72" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#2f855a">4. BEMUTATÁS</text>
+<text x="670" y="93" text-anchor="middle" font-size="14.3" fill="#1f2933">ábra, térkép, szöveg</text>
+<path d="M756,77 L772,77" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#a1)"/>
+
+<rect x="776" y="48" width="120" height="58" rx="5" fill="#f3eefc" stroke="#6b46c1" stroke-width="1.8"/>
+<text x="836" y="72" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#6b46c1">5. MEGŐRZÉS</text>
+<text x="836" y="93" text-anchor="middle" font-size="14.3" fill="#1f2933">archiválás</text>
+
+<text x="24" y="140" font-size="15.6" font-weight="bold" fill="#c53030" letter-spacing="1.30">A KRITIKAI KÉRDÉS, AMIT MINDEGYIKNÉL FEL KELL TENNI</text>
+
+<rect x="24" y="150" width="164" height="88" rx="4" fill="#fdecec" stroke="#c53030" stroke-width="1.4"/>
+<text x="38" y="172" font-size="15.0" fill="#1f2933">Mit veszítünk a</text>
+<text x="38" y="190" font-size="15.0" fill="#1f2933">digitalizálással?</text>
+<text x="38" y="214" font-size="15.0" fill="#1f2933">Ki dönti el, mi kerül</text>
+<text x="38" y="232" font-size="15.0" fill="#1f2933">előre a sorban?</text>
+
+<rect x="212" y="150" width="164" height="88" rx="4" fill="#fdecec" stroke="#c53030" stroke-width="1.4"/>
+<text x="226" y="172" font-size="15.0" fill="#1f2933">Milyen kategóriákat</text>
+<text x="226" y="190" font-size="15.0" fill="#1f2933">használunk, és</text>
+<text x="226" y="208" font-size="15.0" fill="#1f2933">honnan valók?</text>
+<text x="226" y="232" font-size="15.0" font-weight="bold" fill="#c53030">Mit hagyunk ki?</text>
+
+<rect x="400" y="150" width="164" height="88" rx="4" fill="#fdecec" stroke="#c53030" stroke-width="1.4"/>
+<text x="414" y="172" font-size="15.0" fill="#1f2933">Milyen feltevéseket</text>
+<text x="414" y="190" font-size="15.0" fill="#1f2933">tartalmaz az algoritmus,</text>
+<text x="414" y="208" font-size="15.0" fill="#1f2933">amelyet készen kaptam?</text>
+<text x="414" y="232" font-size="15.0" font-style="italic" fill="#c53030">Ez a „fekete doboz”.</text>
+
+<rect x="588" y="150" width="164" height="88" rx="4" fill="#fdecec" stroke="#c53030" stroke-width="1.4"/>
+<text x="602" y="172" font-size="15.0" fill="#1f2933">Milyen elbeszélést</text>
+<text x="602" y="190" font-size="15.0" fill="#1f2933">közvetít az ábra?</text>
+<text x="602" y="214" font-size="15.0" fill="#1f2933">Mit mutat – és mit</text>
+<text x="602" y="232" font-size="15.0" fill="#1f2933">rejt el?</text>
+
+<rect x="776" y="150" width="120" height="88" rx="4" fill="#fdecec" stroke="#c53030" stroke-width="1.4"/>
+<text x="790" y="172" font-size="15.0" fill="#1f2933">Ki őrzi meg,</text>
+<text x="790" y="190" font-size="15.0" fill="#1f2933">és meddig?</text>
+<text x="790" y="214" font-size="15.0" fill="#1f2933">Kinek az érdeke</text>
+<text x="790" y="232" font-size="15.0" fill="#1f2933">a megőrzés?</text>
+
+<line x1="24" y1="264" x2="896" y2="264" stroke="#d7dee5"/>
+
+<text x="24" y="290" font-size="16.9" font-weight="bold" fill="#1f2933">Amit a 2. lépésnél érdemes megállni és végiggondolni</text>
+
+<rect x="24" y="304" width="430" height="130" rx="5" fill="#faf1e6" stroke="#8a5a2b" stroke-width="1.6"/>
+<text x="40" y="328" font-size="16.3" font-weight="bold" fill="#8a5a2b">A FORRÁS</text>
+<text x="40" y="352" font-size="15.6" fill="#1f2933">Összefüggő, kontextusba ágyazott</text>
+<text x="40" y="370" font-size="15.6" fill="#1f2933">dokumentum: kézírás, elrendezés, hangnem,</text>
+<text x="40" y="388" font-size="15.6" fill="#1f2933">áthúzások, hiányok – mind jelentést hordoz.</text>
+<text x="40" y="416" font-size="15.6" font-style="italic" fill="#5c6b7a">Olvassuk, értelmezzük, kritizáljuk.</text>
+
+<rect x="466" y="304" width="430" height="130" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="482" y="328" font-size="16.3" font-weight="bold" fill="#2b6cb0">AZ ADAT</text>
+<text x="482" y="352" font-size="15.6" fill="#1f2933">A forrásból <tspan font-weight="bold">kivont</tspan> érték, előre megadott</text>
+<text x="482" y="370" font-size="15.6" fill="#1f2933">kategóriák szerint: dátum, hely, foglalkozás,</text>
+<text x="482" y="388" font-size="15.6" fill="#1f2933">összeg. Rendezhető, számolható, ábrázolható.</text>
+<text x="482" y="416" font-size="15.6" font-style="italic" fill="#5c6b7a">Már nem a forrás – hanem a mi olvasatunk.</text>
+
+<rect x="24" y="450" width="872" height="52" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.4"/>
+<text x="40" y="474" font-size="16.3" fill="#1f2933">Ezért mondja a szakirodalom, hogy az adat nem <tspan font-style="italic">data</tspan> (ami „adott”), hanem <tspan font-weight="bold">capta</tspan> – amit <tspan font-style="italic">kivettünk</tspan> a forrásból.</text>
+<text x="40" y="494" font-size="16.3" fill="#1f2933">A táblázat sorai nem a múltat mutatják, hanem azt, amit a kategóriáinkkal láthatóvá tettünk belőle.</text>
+</svg>

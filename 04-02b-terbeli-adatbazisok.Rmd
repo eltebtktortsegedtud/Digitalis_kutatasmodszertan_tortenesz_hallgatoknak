@@ -1,0 +1,1024 @@
+# Térbeli adatbázisok: amikor az adat egy helyhez tartozik {#terbeli-adatbazisok}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Mi az adatbázis?](#mi-az-adatbazis), [Budapest Időgép](#idogep) |
+| **Ajánlott utána** | [Kutatási eredmények vizualizálása](#vizualizacio) – a térképes ábrázolásról |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet a két bemutatott felület **2026. augusztus 22-i állapota** szerint
+készült, a szerkesztő saját próbakereséseivel és a felületek saját
+ismertetőivel dokumentálva. Mindkét projekt tartalomfejlesztése folyamatban van,
+ezért a **darabszámok és a menüpontok félévente frissítendők**.
+
+**A Csillagos házak szakasz szakmai lektorálást kíván.** A téma a holokauszt
+budapesti története; a fejezetrészre a [Adatkezelés és
+adatvédelem](#adatvedelem) fejezet elveit is alkalmazni kell. A jelen szöveg
+tudatosan nem közöl a felületről sem személynevet, sem elérhetőséget.
+:::
+
+## Miről szól ez a fejezet?
+
+Az eddigi adatbázisok többsége **személyekről** vagy **iratokról** szólt. Ez a
+fejezet arról a típusról, amelyben a rendező elv nem a személy és nem az irat,
+hanem a **hely**: egy cím, egy épület, egy helyrajzi szám, egy koordináta.
+
+A térbeli adatbázis nem egyszerűen „adatbázis térképpel". Más kérdéseket tesz
+megválaszolhatóvá, és más forráskritikai problémákat vet fel – erről szól a
+fejezet első fele. A második felében két konkrét felületet néz meg közelről: az
+ÁBTL **Topotémáját** és a **Csillagos házak** projektet.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti a **térképet mint forrást** a **helyet mint adatmezőt**, és
+   megmondja, melyik kérdéshez melyik kell;
+2. elmagyarázza, mit jelent a **georeferálás** és a **geokódolás**, és mi a
+   kettő között a különbség;
+3. megnevezi a helyhez kötés három tipikus hibaforrását (utcanév-változás,
+   házszámváltozás, pontosság), és mindegyikre mond példát;
+4. eldönti egy térbeli adatbázisról, hogy **pontadatot**, **területi adatot** vagy
+   **útvonalat** tartalmaz-e, és ennek megfelelően értelmezi a térképet;
+5. a Topotémában és a Csillagos házak felületén önállóan megkeres egy helyszínt,
+   és értékeli a hozzá kapcsolt adatokat;
+6. megfogalmazza, milyen adatvédelmi és etikai kérdéseket vet fel a személyekhez
+   kötött **címadat** közzététele.
+:::
+
+## Bevezetés
+
+A történeti kutatásban a hely nem díszlet. Hogy egy család melyik utcában
+lakott, egy gyár melyik kerületben épült, egy megfigyelt lakás melyik házban
+volt – ezek nem illusztrációk a történethez, hanem **magyarázó tényezők**.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A térkép a kutatásban kétféle szerepet játszhat, és a kettőt nem szabad
+összekeverni.**
+
+| Szerep | Mi ez? | Példa a kötetből |
+|---|---|---|
+| **A térkép mint forrás** | egy korabeli dokumentum, amely maga vizsgálandó: ki készítette, mit ábrázolt, mit hagyott ki | [Arcanum Térképek](#arcanum-forras) katonai felmérései |
+| **A hely mint adatmező** | egy adatbázis egyik mezője, amely helyet azonosít – és amely alapján a rekordok térképre vihetők | [Budapest Időgép](#idogep) helyrajzi számai |
+
+Az elsőnél a térképet **olvassuk**, a másodiknál a térkép **eredmény**: mi
+állítjuk elő az adatokból. Aki a saját, adatokból rajzolt térképét úgy kezeli,
+mint egy korabeli forrást, súlyos hibát követ el – a saját munkáját tekinti
+bizonyítéknak.
+:::
+
+## 1. Két művelet, amit nem szabad összekeverni
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Georeferálás és geokódolás**
+
+**Georeferálás:** egy *digitalizált térkép* pontjainak valós
+koordináta-rendszerhez illesztése. Ennek eredménye, hogy két különböző korú
+térkép egymásra fektethető. A kiindulópont **egy kép**.
+
+**Geokódolás:** egy *szöveges helymegjelölés* – cím, településnév, helyrajzi
+szám – átalakítása koordinátává. Ennek eredménye, hogy egy táblázat sorai
+térképre vihetők. A kiindulópont **egy adat**.
+:::
+
+![**1. ábra.** Georeferálás és geokódolás: két ellentétes irányú művelet – és a geokódolás három csapdája.](images/terbeli/01-georeferalas-geokodolas.svg)
+
+A kettő gyakran együtt jár: a [Budapest Időgép](#idogep) georeferált – sőt hat
+térképe **vektorizált** – lapjain a helyrajzi számokhoz kapcsolt adatlapok
+jelennek meg. De a két művelet más hibákat termel, ezért érdemes szétválasztani.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A geokódolás három tipikus hibaforrása történeti anyagon**
+
+1. **Az utcanév megváltozott.** Egy 1930-as címjegyzékben szereplő utcanév ma
+   más nevet visel – vagy több, egymást követő nevet is viselt közben. Ha a
+   geokódolás mai utcanévjegyzék alapján fut, a történeti cím **nem talál**, vagy
+   ami rosszabb: **rossz helyre talál**, mert egy másik város egyező nevű utcáját
+   kapja meg.
+
+2. **A házszámozás megváltozott.** Ez a ritkábban észrevett hiba. Egy utca
+   számozását átrendezhették, telkeket összevonhattak vagy megoszthattak. Ugyanaz
+   a házszám 1930-ban és ma **nem ugyanaz az épület**. Történeti anyagon ezért
+   biztonságosabb a **helyrajzi szám**, mint a házszám – ha rendelkezésre áll.
+
+3. **A pontosság látszata.** Egy koordináta hat tizedesjeggyel méteres
+   pontosságot sugall, akkor is, ha a forrásban csak annyi állt, hogy „Józsefváros".
+   A térkép nem mutatja meg, mennyire bizonytalan a pont – **a bizonytalanságot
+   külön mezőben kell rögzíteni**, ahogy azt az
+   [Adat a történettudományban](#adat) fejezet is mondja.
+
+Mindhárom hiba ugyanoda vezet: **a térkép meggyőzőbb, mint az adat, amiből
+készült.** Ez a vizualizáció alapvető etikai kérdése – lásd a
+[vizualizációs](#vizualizacio) fejezetet.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A helynévállapotok kérdése ugyanez nagyban.** Az
+[AdatbázisokOnline](#aol) fejezetben látott példa – ahol ugyanaz a település
+négy különböző néven és két országban szerepelt – pontosan a geokódolás
+problémája: a szöveges helymegjelölés nem stabil azonosító. A megoldás ott is,
+itt is a **helynévtár** (lásd az [Arcanum Kézikönyvtár](#arcanum)
+helységnévtárait).
+:::
+
+## 2. Milyen térbeli adat létezik?
+
+Egy térbeli adatbázisról az első kérdés nem az, hogy „hol van", hanem az, hogy
+**milyen geometriájú adatot tartalmaz**. Ez határozza meg, mit lehet vele
+csinálni – és mit nem.
+
+| Típus | Mit rögzít? | Történeti példa | Mire jó? |
+|---|---|---|---|
+| **pont** | egy hely, egy koordinátával | egy épület, egy lakás, egy emléktábla | sűrűség, elhelyezkedés, közelség |
+| **terület (poligon)** | egy határvonallal körülzárt terület | egy kerület, egy vármegye, egy plébánia | arányok, összehasonlítás, területi statisztika |
+| **útvonal (vonal)** | egy nyomvonal | egy vasútvonal, egy felvonulás útja, egy menekülési útvonal | kapcsolat, mozgás, elérhetőség |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Pontadatból nem lehet területi állítást tenni.** Ha egy adatbázis száz épület
+címét tartalmazza egy kerületből, abból *nem* következik, hogy „a kerületben
+száz ilyen épület volt" – csak annyi, hogy száz **ismert** és **azonosított**
+épület van benne. A hiányzó pontok nem látszanak a térképen, és épp ez a
+veszélyes: **a térkép a meglévő adatot mutatja, nem a valóságot**.
+
+Ez ugyanaz a **reprezentativitási** kérdés, amelyet a
+[Mi a forrás?](#mi-a-forras) fejezet tárgyal – csak térben.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért nem elég a lista, ha van hely?**
+
+Ugyanaz az adat listaként és térképen más kérdéseket tesz feltehetővé.
+
+A **lista** azt tudja megmutatni, hogy *mi van benne*: hány tétel, milyen
+kategóriákban, mikor. Rendezhető, szűrhető, számolható.
+
+A **térkép** azt, hogy *hogyan oszlik el*: hol sűrűsödik, hol hiányzik, mi van
+egymás közelében. Olyan összefüggéseket tesz láthatóvá, amelyeket egy táblázatban
+végignézve senki nem venne észre – például hogy két, egymástól függetlenül
+gyűjtött adatsor ugyanazokban az utcákban torlódik.
+
+**De a térkép el is rejt.** Ami sűrű, az feltűnő; ami szórt, az láthatatlan. A
+nagy pontsűrűség lehet valódi jelenség – és lehet az is, hogy ott dolgozott
+lelkesebben az adatgyűjtő. **Mindig kérdezze meg: mi hiányzik erről a térképről,
+és miért?**
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Egy felület, amely maga válaszol erre a kérdésre: a Fortepan térképe**
+
+A [Fortepan](#fortepan) fotóarchívumnak van
+[térképes felülete](#fortepan-terkep) is: a helyhez köthető felvételek a
+helyükön jelennek meg. A felület megnyitásakor felugró ismertető négy mondatban
+elmondja mindazt, amit egy térbeli adatbázisról tudni kell.
+
+Azt mondja, hogy a térképet „**önkéntes szerkesztők munkájával építettük**”;
+hogy a cél „**elsősorban a budapesti fotóink**” elérhetővé tétele volt; hogy
+„**több tízezer** fényképről van szó” – miközben a gyűjtemény egésze **több mint
+kétszázezer** kép; és hogy „**természetesen lehetnek tévedéseink**, ezeket
+igyekszünk javítani”. Végül hozzáteszi: aki „a teljes gyűjteményt szeretné
+látni”, az továbbra is a klasszikus felületen böngésszen.
+
+Négy mondat, négy tanulság:
+
+| A felület állítása | Amit ebből a kutató megtud |
+|---|---|
+| önkéntes szerkesztők építették | a geokódolás **közösségi munka**, nem intézményi adatrögzítés |
+| elsősorban budapesti fotók | a sűrűség a **szerkesztői figyelem** eloszlása, nem a fényképezésé |
+| több tízezer a kétszázezerből | a térkép a gyűjteménynek csak **egy része** |
+| lehetnek tévedéseink | a pontok egy része **bizonytalan** – és ezt kimondják |
+
+**A Fortepan tehát pontosan azt teszi, amit ez a fejezet kér.** Nem azt állítja,
+hogy a térképe a valóságot mutatja, hanem megmondja, mit mutat és mit nem. Egy
+adatbázis, amely kimondja a saját korlátait, **használhatóbb**, mint az, amelyik
+hallgat róluk – ugyanez a helyzet a [Csillagos házaknál](#csillagoshazak) is.
+:::
+
+## 3. Topotéma – a politikai rendőrség helyei a térképen {#topotema}
+
+**Az eszköz alapadatai**
+
+| | |
+|---|---|
+| **Eszköz neve** | Topotéma – Állambiztonsági helyeken |
+| **URL** | <https://topotema.hu/> (ismertető: <https://www.abtl.hu/topotema/>) |
+| **Üzemeltető** | Állambiztonsági Szolgálatok Történeti Levéltára (ÁBTL) |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül használható |
+| **Regisztráció** | Nem szükséges |
+| **Tartalomtípus** | Épület-szócikkek, archív és mai fényképek, digitalizált iratrészletek, visszaemlékezés-részletek, filmek |
+| **Időkörök** | 1944–1990 (a térkép időcsúszkájának határai) |
+| **Méret** | „közel 100 helyszín”, több száz fotó, 7 helyszínhez kötődően 12 mozgókép (2026. 08.) |
+
+A **Topotéma** nem hivatalos nyilvántartás és nem is szokásos értelemben vett
+levéltári adatbázis: az ÁBTL **tudományos ismeretterjesztő honlapja**, amely a
+magyar politikai rendőrség **térhasználatát** mutatja be. A rendezőelv itt
+tisztán a hely: minden rekord egy **épület**.
+
+Ez a fejezet szempontjából azért érdekes, mert a Topotéma **pontadatokat**
+tartalmaz (lásd a 2. szakasz táblázatát), és mert a felület minden lényeges
+kérdést felvet, amelyet egy térbeli adatbázisnál fel kell tenni: mi került rá a
+térképre, milyen néven, és mi az, ami még nincs rajta.
+
+### 3.1 Hat réteg – és ami közülük még nem készült el
+
+A nyitóoldal bal oldalán hat tematikus réteg közül lehet választani. Ezek közül
+**négy aktív**, kettő **halványan, kikapcsolva** jelenik meg – ezek a
+tartalomfejlesztés következő szakaszai:
+
+| Réteg | Állapot (2026. 08. 22.) | Mit fed le? |
+|---|---|---|
+| Az államvédelmi negyed | aktív | az 1945–1951 közötti Andrássy út 60. és környéke |
+| Az Andrássy úton túl | aktív | a teljes 1944–1990 korszak fontosabb objektumai |
+| Fontos elvtársak – védett objektumok | aktív | a pártvezetés személyi biztosításához kötődő helyszínek |
+| Láthatatlan város – Nyíregyháza állambiztonsági helyei | aktív | egyetlen vidéki város teljes körű feltárása |
+| Országos lefedettség | **előkészületben** | mind a 19 vármegye szervezetrendszere |
+| Titkos villák | **előkészületben** | – |
+
+![**2. ábra.** A Topotéma felépítése: négy kész és két előkészületben lévő réteg, a szűrők, és egy helyszín adatlapjának szerkezete.](images/terbeli/02-topotema-szerkezet.svg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A térkép a projekt állapotát mutatja, nem a múltat.**
+
+Aki ma megnyitja a Topotémát, azt látja, hogy a jelölők túlnyomó többsége
+Budapesten sűrűsödik, és az ország többi részén csak néhány pont van. Ebből
+könnyű – és hibás – volna arra következtetni, hogy az állambiztonság
+elsősorban fővárosi jelenség volt.
+
+A valódi magyarázatot maga a honlap adja meg: az **Országos lefedettség** című
+projektrész, amely „mind a 19 vármegyére” kiterjedne, még **előkészítés alatt
+áll**. A vidéki pontok hiánya tehát a *feldolgozás* állapotáról szól, nem a
+*politikai rendőrség* földrajzáról.
+
+Ez a fejezet legfontosabb gyakorlati tanulsága: **egy térbeli adatbázis
+térképén mindig a projekt aktuális állapota látszik.** Ezért kell minden
+térképnél megkeresni azt az oldalt, amely elmondja, mi készült már el.
+:::
+
+### 3.2 Keresés: az időcsúszka és az öt szűrő
+
+A térkép alatt egy **időcsúszka** húzódik **1944** és **1990** között; ezzel
+szűkíthető, mely helyszínek látszódjanak. Alatta öt szűrő található:
+
+- **Szervezet** – melyik szerv használta az épületet (PRO, ÁVO, ÁVH, BM III. stb.);
+- **Cím** – gépelés közben ajánlatot kínáló címlista;
+- **Tárgyszó** – a szócikkekhez rendelt tematikus kulcsszavak;
+- **Szabadszöveges keresés** – a szócikkek teljes szövegében;
+- **Videós tartalom** – csak azok a helyszínek, amelyekhez film tartozik.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A címszűrő mai címeket ismer – és ez pontosan az 1. csapda.**
+
+Ha a **Cím** mezőbe beírja, hogy `Andrássy`, a felület mai formájú, irányítószámos
+címeket ajánl föl: *Budapest, Andrássy út 60., 1062*. Ez kényelmes – de érdemes
+végiggondolni, mit jelent.
+
+Az az épület a Topotéma által lefedett időszakban legalább **három néven**
+szerepelt a hivatalos iratokban. A helyszín saját adatlapján olvasható
+dokumentumcímek maguk őrzik ezt: az egyik irat „a **Sztálin út 60.**-ból a
+Jászai Mari térre való átköltözésről” szól, egy másik „**A Magyar Ifjúság útja
+(Andrássy út) 60.** számú épület alaprajzai és metszete (1957)” címet viseli.
+
+Vagyis: **a keresőfelület mai neve alatt korabeli iratok fekszenek, amelyekben
+a cím máshogy szerepel.** Aki a korabeli utcanévre keres rá, nem talál semmit –
+nem azért, mert nincs adat, hanem mert az adatbázis a mai címet használja
+azonosítóként.
+
+Ez a különbség nem hiba, hanem tervezői döntés: a mai cím **stabil kapaszkodó**
+a mai felhasználónak. De a kutatónak tudnia kell, hogy a **hivatkozáshoz** és a
+levéltári kereséshez a korabeli névalak kell.
+:::
+
+### 3.3 Egy helyszín adatlapja
+
+A térképen egy jelölőre kattintva rövid buborék jelenik meg – a helyszín
+funkciója és mai címe –, benne a **Részletek** hivatkozással. Ez vezet a
+tényleges adatlapra, amelynek állandó webcíme van (`topotema.hu/object/…`), így
+hivatkozható.
+
+Az adatlap felépítése:
+
+| Rész | Mit tartalmaz? |
+|---|---|
+| **Réteg megnevezése** | melyik projektrészhez tartozik a helyszín |
+| **Cím-sor** | a helyszín funkció szerinti megnevezése és a cím |
+| **Szócikk** | több bekezdésnyi, hivatkozás nélküli, de szakértők által írt épülettörténet |
+| **Dosszié → DOKUMENTUMOK** | digitalizált iratrészletek beszédes címekkel |
+| **Dosszié → VISSZAEMLÉKEZÉSEK** | fogva tartottak és szemtanúk emlékezéseinek részletei |
+| **Videók** | archív filmhíradó-részletek és mai épületbejárások |
+
+Az **Andrássy út 60.** adatlapja (`topotema.hu/object/525`) jó példa arra, mit
+tud egy ilyen szócikk. Az épület történetét 1882-es felépülésétől követi: a
+19. századi magántulajdonoson át a szélsőjobboldali pártok 1937 utáni
+beköltözéséig, a nyilas „Hűség Házáig”, majd 1945-től a politikai
+nyomozószervekig, a későbbi külkereskedelmi vállalatokig és a 2002-ben megnyílt
+Terror Háza Múzeumig. Vagyis a rekord **nem** az „állambiztonsági korszakot”
+vágja ki a ház életéből, hanem a teljes ingatlantörténetet adja.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A Dosszié rovat a legjobb belépő a levéltári anyaghoz.** A dokumentumcímek
+(„Az ÁVH vezetőjének parancsa…”, „Részlet Péter Gábor Rákosi Mátyásnak
+megküldött beszámolójából…”) megmutatják, **milyen iratfajták** keletkeztek egy
+ilyen helyszínről. Ez akkor is hasznos, ha Ön másik épületet kutat: a
+Topotémából megtanulható, mit érdemes keresni az [ELP](#elp)-ben.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Az Andrássy út 60. adatlapján két filmhíradó-részlet is szerepel** (1945.
+október, *Mafirt Krónika* 10. és *Heti Hírek* 8.). Ha egy helyszínhez mozgókép
+tartozik, érdemes a [Filmhíradók Online](#filmhiradok) fejezetben leírt módon
+megkeresni a **teljes híradószámot** is: a Topotéma a részletet mutatja, a
+filmhíradó-adatbázis a kontextust.
+:::
+
+### 3.4 Forráskritika: mi került be, és mi nem?
+
+A Topotéma abban példaértékű, hogy **maga mondja meg a válogatás elvét**. Az
+ÁBTL ismertetője szerint az 1945 és 1951 közötti államvédelmi negyed esetében
+„teljességre törekedtünk”, tehát a környező utcák szatelit objektumait is
+felvették – „funkciótól függetlenül”, legyen szó irodáról, szálláshelyről,
+raktárról „vagy akár istállókról”. Ezen a téren és időszakon kívül, „Az
+Andrássy úton túl” menüben viszont „csak a fontosabb épületeket” vették
+számba: központi objektumokat, börtönöket, operatív technikai bázisokat,
+karhatalmi laktanyákat.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Egy adatbázisnak két különböző sűrűsége is lehet.** A Topotéma térképén az
+Andrássy út környéke azért olyan sűrű, mert ott **teljességre törekedtek**; a
+többi helyszín azért ritkább, mert ott **válogattak**. Aki a pontsűrűséget
+jelentésként olvassa, két különböző gyűjtési elvet hasonlít össze.
+
+Ez a 2. szakasz „mi hiányzik a térképről?” kérdésének a legtisztább esete: itt
+a hiány nem véletlen, hanem **dokumentált módszertani döntés** – és éppen ezért
+tanulságos.
+:::
+
+Két további megfigyelés, amely a felület használatakor magától adódik:
+
+**A tudás maga is ideiglenes.** Az ismertető úgy fogalmaz, hogy az Andrássy út
+60. környékén a politikai rendőrség „**eddigi tudásunk szerint** – még közel 70
+ingatlant használt”. Ez a megszorítás nem szerénykedés: azt jelöli, hogy a
+helyszínlista a kutatás jelenlegi állásán alapul, és bővülhet.
+
+**Ugyanarról a felületről két leírás is létezik.** Az ÁBTL honlapján olvasható
+ismertető szerint három menüpont „a közeljövőben várható” (köztük a *Védett
+objektumok – fontos elvtársak* és a *Láthatatlan város: Nyíregyháza*), miközben
+ezek a magán a Topotémán 2026 augusztusában már **aktív rétegek**. Az ismertető
+tehát a felületnél korábbi állapotot rögzít.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért nem kellemetlenség ez, hanem gyakorlat?**
+
+Két, ugyanattól az intézménytől származó oldal mást mond ugyanarról a
+szolgáltatásról – mert az egyik korábban készült, és nem frissült vele együtt.
+Ez a digitális források egyik legáltalánosabb jelensége.
+
+Amit ilyenkor tenni kell: **a felületet magát tekinteni elsődlegesnek, az
+ismertetőt másodlagosnak**, és mindkettőnél feljegyezni a **megtekintés
+dátumát**. A hivatkozásban ezért szerepel mindig a letöltés napja – lásd a
+[hivatkozásról](#forraskiadas) szóló részt.
+
+Az időbélyeg nem formaság: ez tesz különbséget aközött, hogy Ön téved, és
+aközött, hogy a forrás változott meg.
+:::
+
+### 3.5 Adatvédelem: mikor személyes adat egy helyszín?
+
+A Topotéma épületeket ír le, nem lakókat – az azonosított személyek pedig
+történeti szereplők (szervezetvezetők, fogva tartottak, akiknek
+visszaemlékezése nyomtatásban is megjelent). Ettől függetlenül érdemes
+végiggondolni a mintát: **egy cím és egy funkció együtt személyes adattá válhat**,
+ha az épületben ma is laknak, és a rekord olyan eseményt köt a címhez, amely
+azonosítható személyre mutat. Ez a mérlegelés a saját adatbázisépítésnél is
+kötelező – lásd az [Adatkezelés és adatvédelem](#adatvedelem) fejezetet.
+
+## 4. Csillagos házak – egyetlen dátumra rögzített városi térkép {#csillagoshazak}
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Ez a szakasz a budapesti holokauszt történetének egy adatbázisát mutatja be. A
+felület módszertani példaként is tanulságos, de a benne szereplő címek mögött
+elhurcolt és meggyilkolt emberek élete áll. A fejezet ezért **nem közöl**
+a felületről személynevet és elérhetőséget, és arra kéri az olvasót, hogy a
+gyakorlati feladatok megoldásakor is ehhez tartsa magát.
+:::
+
+**Az eszköz alapadatai**
+
+| | |
+|---|---|
+| **Eszköz neve** | Csillagos házak 1944–2014 |
+| **URL** | <https://www.csillagoshazak.hu/> |
+| **Üzemeltető** | OSA Archívum (Blinken OSA) |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül használható |
+| **Regisztráció** | Csak közreműködéshez („Bejelentkezés”) |
+| **Tartalomtípus** | Épületrekordok mai fényképpel, felhasználói visszaemlékezések („Reflexiók”), térképi rétegek |
+| **Időkör** | Egyetlen időmetszet: **1944. június** (a felület 2014-es megemlékezéssel kiegészülve) |
+| **Méret** | 1445 ma is álló és 388 lebontott épület a térképen; a bevezető szöveg 1944 kijelölt házról tud (2026. 08.) |
+| **Licenc** | CC BY-NC-ND 4.0 |
+
+### 4.1 Miért éppen egyetlen dátum?
+
+A legtöbb történeti adatbázis **folyamatot** rögzít: egy iratsorozatot, egy
+életutat, egy intézmény működését. A Csillagos házak nem ilyen. Egyetlen,
+jogszabállyal létrehozott **állapotot** rögzít – azt, hogy 1944 nyarán mely
+budapesti házakat jelölték ki kényszerlakhelyül.
+
+A honlap saját összefoglalója szerint a zsidónak minősített magyarok 1944.
+**április 5.** óta voltak kötelesek sárga csillagot viselni; a **június 16-i**
+rendelet előírta, hogy a kijelölt házak bejárata fölé jól látható,
+„kanárisárga” Dávid-csillagot helyezzenek el; **június 21.** volt a beköltözés
+határideje. Az 1941-es népszámlálás alapján Budapest lakosságának mintegy 21%-a
+minősült zsidó származásúnak: 187 000 zsidó és további 35 000 kikeresztelkedett,
+akikre a rendelet vonatkozott – **elméletileg 220 000 embert** érintett az
+átköltöztetés.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Időmetszet (állapotfelvétel) mint adatmodell**
+
+Olyan adatbázis, amely nem a változást, hanem **egyetlen időpont állapotát**
+rögzíti. Előnye, hogy a rekordok egymással közvetlenül összevethetők, mert
+mindegyik ugyanarra a pillanatra vonatkozik. Hátránya, hogy a *hogyan jutottunk
+ide* és a *mi lett utána* kérdésre elvileg nem tud válaszolni – ahhoz másik
+forrás kell.
+:::
+
+### 4.2 Mit tartalmaz, és honnan tudja?
+
+A felület legfontosabb módszertani erénye, hogy a **Házlista** oldalán maga írja
+le, honnan származik a lista. Az adatbázis alapja a **Fővárosi Közlöny 1944.
+június 16-i** száma és a **Budapesti Közlöny június 24-én** megjelent,
+módosításokat közlő száma. Az utcák és házak beazonosításához a Fővárosi Szabó
+Ervin Könyvtár **Budapest Gyűjteménye** nyújtott segítséget.
+
+Ez a néhány mondat pontosan az, amit egy adatbázistól el kell várni: **melyik
+forrásból, milyen segédlettel, milyen döntések mentén** készült a lista.
+
+A térkép rétegei és a hozzájuk tartozó darabszámok (2026. augusztusi állapot):
+
+| Réteg | Darab | Mit jelöl? |
+|---|---|---|
+| Ma is álló épület | 1445 | a kijelölt ház ma is áll |
+| Lebontott épület | 388 | a ház már nem áll; a térképen a helye szerepel |
+| Csillagos és „védett” ház | 98 | kettős státusz |
+| „Védett ház” | 21 | semleges állam védelme alatt álló ház |
+| Budapest határai 1944-ben | – | a korabeli közigazgatási határ |
+| Gettó | – | az 1944 novemberében kijelölt terület |
+| Június 21 | 113 | a 2014-es megemlékezéshez kapcsolódó helyszínek |
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Számoljon utána – és ne rendezze el a különbséget.**
+
+A bevezető szöveg szerint „a Közlönyök alapján furcsamód épp **1944** csillagos
+házról tudunk, ezek közül ma **kb. 1600** épület áll”. A térkép rétegei viszont
+**1445** álló és **388** lebontott épületet számolnak – ez együtt 1833.
+
+Egyik szám sem hibás önmagában: a bevezető a projekt indulásakor, 2014-ben
+íródott, a rétegszámok pedig a jelenlegi adatállapotot tükrözik. A kérdés az,
+**melyiket idézi Ön**, és milyen dátummal. Írja le egy mondatban, melyik számot
+használná egy szemináriumi dolgozatban, és miért.
+:::
+
+### 4.3 A kerületek: ahol a lista maga tanít közigazgatás-történetet
+
+A Házlista mai kerületek szerint csoportosít, és a listából **hiányzik a IV.
+kerület**. Ennek oka nem az, hogy ott nem volt kijelölt ház, hanem az, hogy a
+lista készítői – ahogy maguk írják – „figyelembe vették a főváros 1945 utáni új
+közigazgatási beosztását”: a **belvárosi 4. kerület önállósága megszűnt, és
+egybeolvadt az 5. kerülettel**, a 13. kerület pedig kiegészült a korábbi 5.
+kerülethez tartozó Újlipótvárossal.
+
+Vagyis a kerületszám 1944-ben és ma **nem ugyanazt jelenti**. Ugyanez igaz a
+város határaira is: a honlap külön rétegben rajzolja meg Budapest 1944-es
+határát, és a bevezető megjegyzi, hogy a mai Budapesthez tartozó Újpest,
+Pesterzsébet vagy Kispest lakóinak sorsa másként alakult, mint a fővárosiaké.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A közigazgatási egység is változó azonosító.** A geokódolás három csapdája
+mellé (utcanév, házszám, pontosság) ez a negyedik: a **kerület**, a **község**
+és a **vármegye** határai is mozognak. Egy „IV. kerületi” adat 1944-ben a
+Belvárost, ma Újpestet jelenti.
+
+Ha egy adatbázis mai kerületek szerint rendez korabeli adatot, azt **helyesen
+teszi** – de csak akkor, ha meg is mondja. A Csillagos házak megmondja.
+:::
+
+### 4.4 Egy ház adatlapja
+
+A rekord szándékosan szűkszavú. A Házlistán minden tétel a **mai címmel**
+szerepel, alatta dőlt betűvel, zárójelben az **1944-es cím**, ha az eltér – így:
+
+| Mai cím | 1944-es cím a listában |
+|---|---|
+| Akácfa utca 43. (VII.) | *(VII., Akáczfa utca 43.)* |
+| Asbóth utca 15. (VII.) | *(VII., Éva utca 15.)* |
+| Bajcsy-Zsilinszky út 5. (VI.) | *(VI., Vilmos császár út 5.)* |
+| Alkotás utca 6. (I.) | *(XII., Gömbös Gyula út 6.)* |
+
+![**3. ábra.** A cím nem stabil azonosító: ugyanannak az épületnek több hivatalos neve is lehet – és ezek a nevek külön-külön keresendők.](images/terbeli/03-cim-mint-azonosito.svg)
+
+Ez a négy sor önmagában megtanítja a fejezet lényegét. Az első esetben csak az
+**írásmód** változott (*Akáczfa* → *Akácfa*) – egy szó szerinti egyeztetésre
+épülő geokódolás ezen már elhasal. A második és a harmadik esetben az **utcanév**
+más lett. A negyedikben a **kerület is** megváltozott, méghozzá a mai és a
+korabeli beosztás eltérése miatt.
+
+A listában a piros színnel szedett címek nyílnak meg saját adatlappá; a fekete
+színnel szedettek nem – a honlap magyarázata szerint az elpusztult, lebontott
+ingatlanokról nem csatoltak fényképet.
+
+Egy megnyíló adatlap tartalma:
+
+- a **mai cím** kerülettel, alatta zárójelben az **1944-es cím**;
+- **egy fénykép** az épület mai állapotáról (utcaképi felvétel);
+- ahol van, a **2014-es megemlékezés szervezőinek** neve és elérhetősége;
+- **Reflexiók**: dátumozott, névvel vállalt hozzászólások – köztük túlélők és
+  leszármazottak visszaemlékezései arról, kik és milyen körülmények között
+  költöztek az adott házba;
+- felhívás: *„Ismeri a ház történetét? Mesélje el!”*
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Egy nyitott adatbázis, amely a hiányát is vállalja**
+
+A Csillagos házak rekordja a [Budapest Időgép](#idogep) adatlapjához képest
+feltűnően kevés: ott telekkönyvi betétek, lakásívek és tervrajzok kapcsolódnak
+egy helyrajzi számhoz, itt egy fénykép és néhány hozzászólás. Ez nem hiányosság,
+hanem a projekt természete: a Csillagos házak **nyílt, közösségi gyűjtésre
+épülő** megemlékezés, amely a rekordokat szándékosan hagyja üresen, hogy
+legyen hová írni.
+
+A honlap készítői ezt ki is mondják: „Legnagyobb igyekezetünk ellenére a térkép
+még sok pontatlanságot tartalmaz” – az épületek korát sok esetben fénykép
+alapján kellett megbecsülniük, ezért „bizonyára több olyan ház is fölkerült a
+térképre, ami 1945 után épült”.
+
+**Egy adatbázis, amely kimondja a saját bizonytalanságát, megbízhatóbb, mint
+az, amelyik hallgat róla.** A tudományos használatnak nem az az akadálya, hogy
+egy adat bizonytalan – hanem az, ha nem tudjuk, mennyire.
+:::
+
+### 4.5 Mit tud ez az adatbázis, és mit nem?
+
+**Amire alkalmas.** Megmutatja a kijelölt házak **eloszlását** a városban: hogy
+nem egy körülhatárolt negyedről van szó, hanem – ahogy a honlap fogalmaz –
+szétszórtan, az egész városban kijelölt épületekről. Ez az az állítás, amelyet
+listából nem lehetne kiolvasni, térképről viszont egy pillantással igen.
+
+**Amire nem alkalmas.** Nem áldozati névsor, nem lakónyilvántartás, és nem
+mondja meg, hány ember költözött egy adott házba. A rekordok a **házról**
+szólnak, nem a lakóiról. Aki személyeket keres, más forrásokhoz kell forduljon –
+és ott a [Családfakutatás](#csaladfakutatas) fejezetben leírt adatvédelmi és
+etikai megfontolások lépnek életbe.
+
+**Ami a kettő között van.** A Reflexiók rovat egyedi, névvel vállalt
+visszaemlékezéseket tartalmaz. Ezek **forrásértékű szövegek** – de nem
+levéltári iratok, hanem hetven évvel későbbi, önkéntesen közreadott
+emlékezések. Idézni lehet őket, de mindig azzal, ami valójában: kései,
+személyes emlékezésként, a közlés dátumával együtt.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Adatvédelem: amit a felület közöl, és amit Ön továbbközöl, nem ugyanaz.**
+
+A honlap egyes adatlapjain magánszemélyek neve és e-mail-címe szerepel – 2014-es
+önkéntes szervezőké. Az, hogy egy adat egy nyilvános oldalon elérhető, **nem**
+jogosít fel a további közlésére: ez az az „elérhető ≠ szabadon felhasználható”
+megkülönböztetés, amelyet az [Adatkezelés és adatvédelem](#adatvedelem) fejezet
+tárgyal. A kötet ezért nem közöl innen nevet és elérhetőséget, és Öntől is ezt
+kéri.
+
+A honlap tartalma egyébként **CC BY-NC-ND 4.0** licenc alatt áll: nevezze meg a
+forrást, ne használja üzleti célra, és ne közöljön belőle átdolgozott
+változatot.
+:::
+
+## 5. Gyakorlás: melyik csapda? {#terbeli-gyakorlo}
+
+Nyolc helyzet. Mindegyikben valami félrevisz egy térbeli adatot – de nem
+ugyanaz. Döntse el, melyik hibaforrásról van szó.
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="terbeliGyakorlo">
+<div class="gyakorlo-allapot"><span id="tbHaladas">1 / 8</span> · helyes: <span id="tbPont">0</span></div>
+<div class="gyakorlo-kartya">
+<div class="gyakorlo-cimke">A HELYZET</div>
+<p class="gyakorlo-dok" id="tbEset"></p>
+</div>
+<div class="gyakorlo-gombok" id="tbGombok"></div>
+<div class="gyakorlo-valasz" id="tbValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="tbTovabb" hidden>Következő &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="tbUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var esetek=[
+{e:"Egy 1944-es jegyzékben VII., Akáczfa utca 43. áll. A mai címjegyzékre épülő geokódolás nulla találatot ad.",h:"utcanev",m:"Itt csak az írásmód változott meg: az Akáczfa utcából Akácfa utca lett. A szó szerinti egyeztetésre épülő geokódolás ezen már elhasal – pedig ugyanarról az utcáról van szó. A Csillagos házak listája éppen ezért közli mindkét alakot."},
+{e:"Egy korabeli irat a Sztálin út 60. számú épületről szól. A keresőfelület csak Andrássy út 60. néven ismeri a helyszínt.",h:"utcanev",m:"Ugyanaz az épület, három egymást követő hivatalos névvel. A Topotéma a mai címet használja azonosítóként, de a hozzá csatolt dokumentumok címei megőrizték a korabeli névalakot. A levéltári kereséshez a korabeli név kell."},
+{e:"Egy 1944-es adat IV. kerületi címet ad meg. A kutató a mai IV. kerületben, Újpesten keresi.",h:"kozigazgatas",m:"A kerületszám is változó azonosító. A belvárosi 4. kerület önállósága 1945 után megszűnt, és egybeolvadt az 5. kerülettel; a mai IV. kerület egészen máshol van. A Csillagos házak listájából ezért hiányzik a IV. kerület."},
+{e:"Egy 1930-as címjegyzék Fő utca 12.-t ad meg. Azóta az utcát átszámozták, két telket összevontak.",h:"hazszam",m:"A házszámozás megváltozott: ugyanaz a szám ma nem ugyanazt az épületet jelöli. Ha rendelkezésre áll, a helyrajzi szám a biztosabb kapaszkodó."},
+{e:"A forrásban csak annyi áll, hogy Terézváros. Az adattáblába hat tizedesjegyű koordináta kerül.",h:"pontossag",m:"A pontosság látszata. A koordináta méteres pontosságot ígér, holott a forrás egy egész városrészt jelölt meg. A bizonytalanságot külön mezőben kell rögzíteni – a térkép magától nem fogja mutatni."},
+{e:"A Topotéma térképén a jelölők szinte mind Budapesten vannak, vidéken alig néhány.",h:"gyujtokor",m:"Nem a politikai rendőrség földrajza ilyen, hanem a projekt állapota: az Országos lefedettség című, mind a 19 vármegyére kiterjedő projektrész még előkészületben van. A térkép a feldolgozottságot mutatja."},
+{e:"A VII. kerületi Akácfa utca 43. nem szerepel a Topotémában, pedig 1944-ben kijelölt csillagos ház volt.",h:"gyujtokor",m:"A Topotéma az állambiztonság által használt épületeket gyűjti; egy csillagos háznak nincs oka szerepelni benne. A hiány itt gyűjtőköri tény, nem történeti állítás."},
+{e:"A Fortepan térképén szinte csak budapesti fotók vannak, pedig a gyűjteményben az egész országról van kép.",h:"gyujtokor",m:"A felület saját ismertetője megmondja: a térképet önkéntes szerkesztők építették, elsősorban a budapesti fotókhoz, és a több mint kétszázezer képből csak több tízezer került rá. A sűrűség a szerkesztői figyelem eloszlása, nem a fényképezés történeti eloszlása."}
+];
+var cimkek={utcanev:"Utcanév vagy írásmód",hazszam:"Házszámozás",kozigazgatas:"Közigazgatási beosztás",pontossag:"A pontosság látszata",gyujtokor:"Gyűjtőkör vagy feldolgozottság"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var esetE=el("tbEset"),gombokE=el("tbGombok"),valaszE=el("tbValasz");
+var tovabbE=el("tbTovabb"),ujraE=el("tbUjra"),haladasE=el("tbHaladas"),pontE=el("tbPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+esetE.textContent=e.e;
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.h);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.h]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A válasz: "+cimkek[e.h]+".</strong> "+e.m;
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". Az első négy csapda az adatban van, az utolsó kettő az adatbázisban. Az elsőket javítani lehet, az utolsókat csak tudni – és megírni a módszertani fejezetben.</p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Melyik csapda?**
+
+Döntse el minden helyzetről, melyik hibaforrásról van szó: **utcanév vagy
+írásmód**, **házszámozás**, **közigazgatási beosztás**, **a pontosság
+látszata**, vagy **gyűjtőkör és feldolgozottság**.
+
+| # | A helyzet |
+|---|---|
+| 1 | Egy 1944-es jegyzékben *VII., Akáczfa utca 43.* áll; a mai geokódolás nem talál rá. |
+| 2 | A korabeli irat *Sztálin út 60.*-at mond; a felület csak *Andrássy út 60.*-at ismer. |
+| 3 | Egy 1944-es adat IV. kerületet jelöl; a kutató a mai IV. kerületben keresi. |
+| 4 | Egy 1930-as címjegyzék házszáma óta az utcát átszámozták. |
+| 5 | A forrás annyit mond: *Terézváros*; a táblázatba hat tizedesjegy kerül. |
+| 6 | A Topotéma térképén vidéken alig van jelölő. |
+| 7 | Egy csillagos ház nem szerepel a Topotémában. |
+| 8 | A Fortepan térképén szinte csak budapesti fotók vannak. |
+:::
+:::
+
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Két cím, három adatbázis – és két hiányzó találat**
+
+A hely mint rendezőelv akkor mutatja meg az erejét, ha ugyanazt a címet több
+adatbázisban keressük meg. Az alábbi próbát a szerkesztő 2026. augusztus 22-én
+végezte el; ismételhető.
+:::
+
+**Első cím: Budapest, Andrássy út 60.**
+
+| Adatbázis | Találat | Mit ad? |
+|---|---|---|
+| [Budapest Időgép](#idogep) | igen | georeferált térképeken az épület helye, kapcsolódó levéltári anyag |
+| Topotéma | igen (`object/525`) | teljes épülettörténet 1882-től, dokumentumok, visszaemlékezések, két filmhíradó-részlet |
+| Csillagos házak | **nem** | a VI. kerületi listában Andrássy út 2., 8., 9., 10., 11., 12., 21., 32., 37., 40., 45., 77., 81., 84., 89. és 96. szerepel – **60. nem** |
+
+**Második cím: Budapest, VII. kerület, Akácfa utca 43.**
+
+| Adatbázis | Találat | Mit ad? |
+|---|---|---|
+| [Budapest Időgép](#idogep) | igen | a telek és környezete a különböző korú térképlapokon |
+| Topotéma | **nem** | a helyszín nem szerepel az adatbázisban |
+| Csillagos házak | igen | mai fénykép, az 1944-es cím (*Akáczfa utca 43.*), és egy túlélő 2014-es visszaemlékezése arról, hogy 1944 júniusában édesanyjával ide költöztek a nagyszülőkhöz |
+
+![**4. ábra.** Ugyanaz a művelet két címen: a hiányzó találat is információ – de csak akkor, ha tudjuk, mit gyűjt az adott adatbázis.](images/terbeli/04-ket-cim-harom-adatbazis.svg)
+
+### Mit tanít ez a próba?
+
+**1. A nulla találat nem semmi.** Az Andrássy út 60. azért nincs a Csillagos
+házak listáján, mert 1944 júniusában nem kijelölt kényszerlakhely volt: a
+Topotéma szócikke szerint 1939-től a Nyilaskeresztes Párt „Hűség Háza” működött
+benne, ahol 1944 novembere és 1945 januárja között a pártszolgálatosok
+bántalmazták az elhurcoltakat. A két adatbázis **nem ellentmond** egymásnak –
+más szerepet rögzít ugyanarról a házról.
+
+**2. Az adatbázis hatóköre magyarázza a hiányt.** Az Akácfa utca 43. azért nincs
+a Topotémában, mert az az állambiztonság által használt épületeket gyűjti. A
+hiány itt sem történeti állítás, hanem **gyűjtőköri tény**.
+
+**3. A hely köt össze, a szempont választ szét.** Mindhárom adatbázis
+ugyanazt az azonosítót használja – egy budapesti címet –, de mindegyik más
+kérdésre gyűjt: a Budapest Időgép az ingatlan és a városszerkezet történetére,
+a Topotéma a politikai rendőrség térhasználatára, a Csillagos házak egyetlen
+1944-es rendelet végrehajtására. Ezért lehet a hármat összekapcsolni, és ezért
+nem szabad összeolvasztani.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ismételje meg egy saját címmel.** A próba lényege nem a két konkrét cím,
+hanem a menete: (1) írja fel, mit gyűjt az adott adatbázis; (2) keressen rá a
+címre mai és – ha ismeri – korabeli névalakkal is; (3) a nulla találatnál
+mindig kérdezze meg, hogy **gyűjtőköri** vagy **történeti** hiányról van-e szó.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Georeferálás vagy geokódolás? (10 perc)**
+
+Döntse el minden helyzetről, melyik műveletről van szó – és mi a művelet
+kiindulópontja.
+
+a) Egy 1873-as kataszteri térképet mai koordinátákhoz illesztenek.
+b) Egy 1200 soros táblázatban minden címhez koordinátát rendelnek.
+c) Két különböző korú várostérképet egymásra fektetnek.
+d) Egy anyakönyvi adatbázis településneveihez térképi pontot társítanak.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Mi hiányzik a térképről? (20 perc, írásbeli)**
+
+Válasszon egy térképes megjelenítést a
+[Budapest Időgépből](#idogep) vagy egy szabadon elérhető történeti
+térképalkalmazásból, és írja le:
+
+a) Milyen **geometriájú** adatot ábrázol (pont, terület, útvonal)?
+b) Hol **sűrűsödnek** a pontok, és mi lehet ennek az oka – valódi jelenség vagy
+   az adatgyűjtés jellemzője?
+c) Melyik területről **nincs** adat, és miből következtet erre?
+d) Milyen állítást **nem** lehet erre a térképre alapozni?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Egy cím három forrásban (30 perc)**
+
+Válasszon egy budapesti címet, amely Önt érdekli (például ahol lakik vagy
+tanul).
+
+a) Keresse meg a [Budapest Időgépben](#idogep): mi volt a helyén a 19. század
+   végén, és mi az 1930-as években?
+b) Nézze meg, milyen forrásanyag kapcsolódik hozzá.
+c) Keresse meg ugyanezt a címet a [Topotémában](#topotema) és a
+   [Csillagos házakban](#csillagoshazak) is. Ha valamelyikben nincs találat,
+   döntse el: **gyűjtőköri** vagy **történeti** hiányról van-e szó?
+d) Írja le egy bekezdésben, mit tudott meg a helyről, amit korábban nem tudott –
+   és mit **nem** tudott meg, pedig szeretett volna.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**4. feladat – Olvassa el a módszertani oldalt (20 perc, írásbeli)**
+
+Nyissa meg a Csillagos házak **Házlista** oldalát, és keresse meg azt a néhány
+bekezdést, amely a lista készítéséről szól.
+
+a) Melyik **két forrásból** állították össze a listát, és milyen keltezéssel?
+b) Milyen **közigazgatási döntést** hoztak a szerkesztők, és ez miért látszik meg
+   a kerületek felsorolásán?
+c) Milyen **bizonytalanságot** ismernek be maguk a készítők?
+d) Fogalmazzon meg egy mondatot arról, miért **növeli** ez a beismerés az
+   adatbázis tudományos használhatóságát – ahelyett, hogy csökkentené.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**5. feladat – Két leírás, egy felület (15 perc)**
+
+Nyissa meg egymás mellett a Topotéma saját felületét (`topotema.hu`) és az ÁBTL
+róla szóló ismertetőjét (`abtl.hu/topotema`).
+
+a) Sorolja fel, mely rétegek **aktívak** a felületen, és melyek jelennek meg
+   kikapcsolva.
+b) Vesse össze ezt azzal, amit az ismertető „a közeljövőben várható”
+   menüpontokként sorol fel. Talál eltérést?
+c) Melyiket tekintené elsődlegesnek egy hivatkozásban, és miért?
+d) Írja meg a saját hivatkozását a felületre, a megtekintés dátumával együtt.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a különbség a georeferálás és a geokódolás között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A <strong>georeferálás</strong> kiindulópontja egy <em>kép</em>: egy
+digitalizált térkép pontjait illesztjük valós koordináta-rendszerhez, hogy a
+lapok egymásra fektethetők legyenek. A <strong>geokódolás</strong>
+kiindulópontja egy <em>adat</em>: egy szöveges helymegjelölést (címet,
+településnevet, helyrajzi számot) alakítunk koordinátává, hogy egy táblázat sorai
+térképre vihetők legyenek.</p>
+</details>
+
+**2. Miért biztonságosabb történeti anyagon a helyrajzi szám, mint a házszám?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a házszámozást átrendezhették, telkeket vonhattak össze vagy oszthattak
+meg: ugyanaz a házszám 1930-ban és ma nem feltétlenül ugyanaz az épület. A
+helyrajzi szám stabilabb azonosító – ha rendelkezésre áll.</p>
+</details>
+
+**3. Mit jelent a „pontosság látszata” a geokódolásban?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, hogy a koordináta több tizedesjeggyel méteres pontosságot sugall akkor is,
+ha a forrásban csak egy kerület vagy egy településnév szerepelt. A térkép nem
+mutatja a bizonytalanságot – ezért azt külön mezőben kell rögzíteni.</p>
+</details>
+
+**4. Miért nem lehet pontadatból területi állítást tenni?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a pontok csak az <em>ismert és azonosított</em> eseteket jelölik. Ami
+kimaradt az adatgyűjtésből, az nem látszik a térképen – a térkép a meglévő adatot
+mutatja, nem a valóságot. Ez a reprezentativitás kérdése, térben.</p>
+</details>
+
+**5. Mit rejt el egy térkép, amit egy lista nem?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A szórt adatot. Ami sűrű, az feltűnő; ami szórt, az láthatatlan. Emellett a
+sűrűség oka is elrejtőzik: lehet valódi jelenség, de lehet az adatgyűjtés
+egyenetlensége is.</p>
+</details>
+
+**6. Miért sűrűbb a Topotéma térképe az Andrássy út környékén, mint máshol?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert ott más gyűjtési elv érvényesült. Az 1945 és 1951 közötti államvédelmi
+negyed esetében a szerkesztők <em>teljességre törekedtek</em>, funkciótól
+függetlenül minden objektumot felvéve; ezen kívül viszont csak a fontosabb
+épületeket vették számba. A pontsűrűség tehát két különböző módszertani döntést
+tükröz, nem két különböző történeti valóságot. Ehhez járul, hogy az országos
+lefedettséget adó projektrész még előkészületben van.</p>
+</details>
+
+**7. Miért hiányzik a IV. kerület a Csillagos házak listájából?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a lista a mai kerületbeosztást követi. Az 1944-es belvárosi IV. kerület
+önállósága 1945 után megszűnt, és egybeolvadt az V. kerülettel – a mai IV.
+kerület pedig egészen máshol, Újpesten van. A kerületszám tehát maga is változó
+azonosító, akárcsak az utcanév és a házszám.</p>
+</details>
+
+**8. Mit jelent az, hogy egy adatbázisból hiányzó találat lehet gyűjtőköri és
+lehet történeti is?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p><strong>Gyűjtőköri</strong> a hiány, ha az adott tétel eleve nem tartozik az
+adatbázis tárgykörébe – egy csillagos ház nincs okkal a Topotémában.
+<strong>Történeti</strong> a hiány, ha a tétel a gyűjtőkörbe tartozna, de a
+forrás szerint nem létezett ilyen: az Andrássy út 60. azért nincs a Csillagos
+házak listáján, mert 1944 júniusában nem jelölték ki kényszerlakhelynek. A
+kettőt csak úgy lehet szétválasztani, ha előbb utánanézünk, mit gyűjt az adott
+adatbázis.</p>
+</details>
+
+## Összefoglalás
+
+A térbeli adatbázisban a rendezőelv a **hely**: egy cím, egy épület, egy
+helyrajzi szám. Ez nem díszlet, hanem magyarázó tényező – és új kérdéseket tesz
+megválaszolhatóvá.
+
+Két műveletet kell szétválasztani. A **georeferálás** egy digitalizált térképet
+illeszt koordináta-rendszerhez; a **geokódolás** egy szöveges helymegjelölést
+alakít koordinátává. A második három tipikus hibát termel történeti anyagon:
+megváltozott utcanevek, megváltozott házszámozás, és a **pontosság látszata**.
+
+Az adat geometriája – **pont**, **terület** vagy **útvonal** – meghatározza, mit
+lehet vele állítani. Pontadatból nem következik területi állítás, és a térkép
+mindig a meglévő adatot mutatja, nem a valóságot.
+
+A két bemutatott felület ugyanezt tanítja élesben. A **Topotéma** az ÁBTL
+tudományos ismeretterjesztő honlapja: közel száz épülethez ad szócikket,
+dokumentumot, visszaemlékezést és filmet. Térképe azért látszik budapestinek,
+mert az országos lefedettséget adó projektrész még előkészületben van – **a
+térkép a projekt állapotát mutatja, nem a múltat**. A **Csillagos házak** egyetlen
+**időmetszetet** rögzít: az 1944. júniusi kényszerlakhely-kijelölést, két
+közlöny alapján, mai kerületbeosztás szerint, a bizonytalanságok nyílt
+beismerésével.
+
+Végül a legfontosabb: a hiányzó találat is információ. Az esettanulmány két címe azt mutatja, hogy ugyanaz a cím különböző adatbázisokban különböző
+okokból lehet jelen vagy hiányozhat – és a kettő között a **gyűjtőkör** ismerete
+tesz különbséget.
+
+## Kulcsfogalmak
+
+**georeferálás** – Digitalizált térkép pontjainak valós koordináta-rendszerhez
+illesztése; kiindulópontja egy kép.
+
+**geokódolás** – Szöveges helymegjelölés (cím, településnév, helyrajzi szám)
+átalakítása koordinátává; kiindulópontja egy adat.
+
+**vektorizálás** – Térképi tartalom (utcavonalak, telekhatárok) rajzi elemekké
+alakítása, amelynek révén a térkép szövege és geometriája kereshetővé válik.
+
+**pontadat** – Egyetlen koordinátával azonosított hely az adatbázisban; sűrűség
+és elhelyezkedés vizsgálatára jó, területi állításra nem.
+
+**helyrajzi szám** – Az ingatlan hivatalos, közigazgatási azonosítója; történeti
+anyagon stabilabb hivatkozási alap, mint a házszám.
+
+**a pontosság látszata** – Az a jelenség, amikor a koordináta több
+tizedesjeggyel méteres pontosságot sugall, holott a forrásban csak nagyvonalú
+helymegjelölés szerepelt.
+
+**időmetszet (állapotfelvétel)** – Olyan adatmodell, amely nem folyamatot,
+hanem egyetlen időpont állapotát rögzíti; rekordjai közvetlenül összevethetők,
+de a változásról nem tud beszámolni.
+
+**gyűjtőkör** – Annak meghatározása, hogy egy adatbázis mit vesz fel és mit
+nem; ismerete nélkül egy hiányzó találat nem értelmezhető.
+
+**csillagos ház** – Az 1944. június 16-i fővárosi rendelettel kényszerlakhelyül
+kijelölt budapesti épület, amelynek bejárata fölé sárga Dávid-csillagot kellett
+elhelyezni; a beköltözés határideje 1944. június 21. volt.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Budapest Időgép – <https://maps.hungaricana.hu/hu/BudapestTimeMachine/> – lásd a [Budapest Időgép](#idogep) fejezetet.
+- Fortepan Térkép – a felület megnyitáskor felugró saját ismertetője. <https://fortepan.hu/hu/map/> (elérve: 2026. 08. 22.)
+- Topotéma – Állambiztonsági helyeken. Állambiztonsági Szolgálatok Történeti Levéltára. <https://topotema.hu/> (elérve: 2026. 08. 22.)
+- Topotéma – Állambiztonsági helyeken. Az ÁBTL ismertetője. <https://www.abtl.hu/topotema/> (elérve: 2026. 08. 22.)
+- Topotéma: *Államvédelmi központ, vizsgálati szervek, kémelhárítás, pincefogdák. Andrássy út 60.* <https://topotema.hu/object/525> (elérve: 2026. 08. 22.)
+- Csillagos házak 1944–2014. OSA Archívum. <https://www.csillagoshazak.hu/> (elérve: 2026. 08. 22.) – CC BY-NC-ND 4.0
+- Csillagos házak: *Mi ez?* és *Házlista* (a lista forrásáról és készítéséről). <https://www.csillagoshazak.hu/hazak> (elérve: 2026. 08. 22.)
+
+### Ajánlott irodalom {-}
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Az ajánlott irodalom listája még kiegészítendő: a történeti térinformatika
+(HGIS) módszertanáról szóló magyar és nemzetközi összefoglalók, valamint a
+budapesti holokauszt topográfiájáról szóló szakirodalom kívánkozik ide.
+Ezeket a szerkesztő nem veszi fel ellenőrizetlenül.
+:::
+
+## Linkek és eszközök
+
+| Név | URL | Mire jó? |
+|---|---|---|
+| Topotéma (ÁBTL) | <https://topotema.hu/> | állambiztonsági helyszínek épület-adatbázisa |
+| Topotéma – ismertető | <https://www.abtl.hu/topotema/> | az ÁBTL leírása a honlapról |
+| Csillagos házak | <https://www.csillagoshazak.hu/> | a budapesti csillagos házak térbeli adatbázisa |
+| Budapest Időgép | <https://maps.hungaricana.hu/hu/BudapestTimeMachine/> | georeferált és vektorizált várostérképek adatlapokkal |
+| Arcanum Térképek | <https://maps.arcanum.com/hu/> | georeferált katonai felmérések |
+| Fortepan Térkép | <https://fortepan.hu/hu/map/> | önkéntesek által helyhez kötött fényképek térképen |

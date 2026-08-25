@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400"
+     font-family="Georgia, 'Times New Roman', serif" role="img"
+     aria-label="Ugyanaz az 1898-as monográfia szakirodalom az egyik kutatási kérdés mellett és forrás a másik mellett.">
+  <title>Forrás vagy szakirodalom? A kutatási kérdés dönt</title>
+  <defs>
+    <marker id="nyil1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/>
+    </marker>
+  </defs>
+
+  <!-- a dokumentum -->
+  <rect x="20" y="150" width="190" height="100" rx="6" fill="#f2f4f7" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="115" y="180" text-anchor="middle" font-size="17.3" font-weight="bold" fill="#1f2933">A DOKUMENTUM</text>
+  <text x="115" y="205" text-anchor="middle" font-size="16.1" fill="#1f2933">1898-as monográfia</text>
+  <text x="115" y="226" text-anchor="middle" font-size="16.1" fill="#1f2933">az 1848-as</text>
+  <text x="115" y="243" text-anchor="middle" font-size="16.1" fill="#1f2933">forradalomról</text>
+
+  <!-- nyilak -->
+  <path d="M215,180 C280,180 280,105 340,105" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#nyil1)"/>
+  <path d="M215,220 C280,220 280,295 340,295" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#nyil1)"/>
+
+  <!-- felső ág: kérdés -->
+  <rect x="345" y="72" width="215" height="66" rx="6" fill="#fdf6e7" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="452" y="93" text-anchor="middle" font-size="13.2" font-weight="bold" fill="#b7791f" letter-spacing="1.61">A KUTATÁSI KÉRDÉS</text>
+  <text x="452" y="114" text-anchor="middle" font-size="15.5" fill="#1f2933">Mi történt</text>
+  <text x="452" y="131" text-anchor="middle" font-size="15.5" fill="#1f2933">1848-ban?</text>
+
+  <path d="M563,105 L602,105" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#nyil1)"/>
+
+  <rect x="607" y="60" width="230" height="90" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+  <text x="722" y="86" text-anchor="middle" font-size="18.4" font-weight="bold" fill="#2f855a">SZAKIRODALOM</text>
+  <text x="722" y="110" text-anchor="middle" font-size="14.4" fill="#1f2933">A szerző értelmezését</text>
+  <text x="722" y="127" text-anchor="middle" font-size="14.4" fill="#1f2933">olvassuk. Kérdés: milyen</text>
+  <text x="722" y="144" text-anchor="middle" font-size="14.4" fill="#1f2933">forrásokra támaszkodott?</text>
+
+  <!-- alsó ág: kérdés -->
+  <rect x="345" y="262" width="215" height="66" rx="6" fill="#fdf6e7" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="452" y="283" text-anchor="middle" font-size="13.2" font-weight="bold" fill="#b7791f" letter-spacing="1.61">A KUTATÁSI KÉRDÉS</text>
+  <text x="452" y="304" text-anchor="middle" font-size="15.5" fill="#1f2933">Hogyan gondolkodott</text>
+  <text x="452" y="321" text-anchor="middle" font-size="15.5" fill="#1f2933">1898-ban a történetírás?</text>
+
+  <path d="M563,295 L602,295" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#nyil1)"/>
+
+  <rect x="607" y="250" width="230" height="90" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="722" y="276" text-anchor="middle" font-size="18.4" font-weight="bold" fill="#2b6cb0">FORRÁS</text>
+  <text x="722" y="300" text-anchor="middle" font-size="14.4" fill="#1f2933">Maga a könyv a vizsgálat</text>
+  <text x="722" y="317" text-anchor="middle" font-size="14.4" fill="#1f2933">tárgya. Kérdés: mit árul el</text>
+  <text x="722" y="334" text-anchor="middle" font-size="14.4" fill="#1f2933">a kora gondolkodásáról?</text>
+
+  <!-- tanulság -->
+  <line x1="20" y1="368" x2="840" y2="368" stroke="#d7dee5" stroke-width="1"/>
+  <text x="430" y="390" text-anchor="middle" font-size="15.5" font-style="italic" fill="#5c6b7a">
+    A besorolás nem a dokumentum tulajdonsága, hanem a kutatási kérdés következménye.
+  </text>
+</svg>

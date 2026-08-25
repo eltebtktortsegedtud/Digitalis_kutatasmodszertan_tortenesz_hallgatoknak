@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430"
+     font-family="Georgia, 'Times New Roman', serif" role="img"
+     aria-label="A forráskritika négy kérdéscsoportja: külső kritika, belső kritika, reprezentativitás, autopszia.">
+  <title>A forráskritika négy kérdése</title>
+  <defs>
+    <marker id="n4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/>
+    </marker>
+  </defs>
+
+  <rect x="315" y="18" width="270" height="46" rx="23" fill="#1f2933"/>
+  <text x="450" y="47" text-anchor="middle" font-size="18.8" font-weight="bold" fill="#ffffff">A kezembe kerül egy forrás</text>
+
+  <path d="M450,66 L450,90" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#n4)"/>
+  <line x1="127" y1="96" x2="773" y2="96" stroke="#5c6b7a" stroke-width="1.6"/>
+  <path d="M127,96 L127,122" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#n4)"/>
+  <path d="M342,96 L342,122" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#n4)"/>
+  <path d="M558,96 L558,122" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#n4)"/>
+  <path d="M773,96 L773,122" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#n4)"/>
+
+  <rect x="30" y="128" width="194" height="176" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="127" y="153" text-anchor="middle" font-size="17.5" font-weight="bold" fill="#2b6cb0">KÜLSŐ KRITIKA</text>
+  <text x="127" y="172" text-anchor="middle" font-size="14.4" font-style="italic" fill="#5c6b7a">a forrás formája</text>
+  <text x="44" y="199" font-size="15.6" fill="#1f2933">• Valódi-e?</text>
+  <text x="44" y="220" font-size="15.6" fill="#1f2933">• Mikor keletkezett?</text>
+  <text x="44" y="241" font-size="15.6" fill="#1f2933">• Ki készítette?</text>
+  <text x="44" y="272" font-size="14.4" fill="#2b6cb0">digitálisan: mikor és</text>
+  <text x="44" y="288" font-size="14.4" fill="#2b6cb0">hogyan digitalizálták?</text>
+
+  <rect x="245" y="128" width="194" height="176" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+  <text x="342" y="153" text-anchor="middle" font-size="17.5" font-weight="bold" fill="#2f855a">BELSŐ KRITIKA</text>
+  <text x="342" y="172" text-anchor="middle" font-size="14.4" font-style="italic" fill="#5c6b7a">a forrás tartalma</text>
+  <text x="259" y="199" font-size="15.6" fill="#1f2933">• Mit állít?</text>
+  <text x="259" y="220" font-size="15.6" fill="#1f2933">• Honnan tudhatta?</text>
+  <text x="259" y="241" font-size="15.6" fill="#1f2933">• Mi az érdeke abban,</text>
+  <text x="269" y="258" font-size="15.6" fill="#1f2933">hogy így állítsa?</text>
+  <text x="259" y="288" font-size="14.4" fill="#2f855a">a nézőpont feltárása</text>
+
+  <rect x="461" y="128" width="194" height="176" rx="6" fill="#fdf6e7" stroke="#b7791f" stroke-width="2"/>
+  <text x="558" y="153" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#b7791f">REPREZENTATIVITÁS</text>
+  <text x="558" y="172" text-anchor="middle" font-size="14.4" font-style="italic" fill="#5c6b7a">a forráshalmaz</text>
+  <text x="475" y="199" font-size="15.6" fill="#1f2933">• Mi maradt fenn?</text>
+  <text x="475" y="220" font-size="15.6" fill="#1f2933">• Mi nem – és miért?</text>
+  <text x="475" y="241" font-size="15.6" fill="#1f2933">• Kinek a hangja</text>
+  <text x="485" y="258" font-size="15.6" fill="#1f2933">hiányzik belőle?</text>
+  <text x="475" y="288" font-size="14.4" fill="#b7791f">a hallgatás is adat</text>
+
+  <rect x="676" y="128" width="194" height="176" rx="6" fill="#f3eefc" stroke="#6b46c1" stroke-width="2"/>
+  <text x="773" y="153" text-anchor="middle" font-size="17.5" font-weight="bold" fill="#6b46c1">AUTOPSZIA</text>
+  <text x="773" y="172" text-anchor="middle" font-size="14.4" font-style="italic" fill="#5c6b7a">a közvetítés</text>
+  <text x="690" y="199" font-size="15.6" fill="#1f2933">• Eredetiben látom,</text>
+  <text x="700" y="216" font-size="15.6" fill="#1f2933">vagy másolatban?</text>
+  <text x="690" y="240" font-size="15.6" fill="#1f2933">• Hány réteg van</text>
+  <text x="700" y="257" font-size="15.6" fill="#1f2933">köztem és a forrás</text>
+  <text x="700" y="274" font-size="15.6" fill="#1f2933">között?</text>
+  <text x="690" y="294" font-size="14.4" fill="#6b46c1">lásd a remediációt</text>
+
+  <path d="M450,310 L450,334" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#n4)"/>
+  <rect x="215" y="340" width="470" height="54" rx="6" fill="#f2f4f7" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="450" y="363" text-anchor="middle" font-size="16.9" fill="#1f2933">Csak ezután kérdezhetem: mit tudok ebből a forrásból</text>
+  <text x="450" y="383" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#1f2933">megállapítani – és mit nem?</text>
+
+  <text x="450" y="420" text-anchor="middle" font-size="16.3" font-style="italic" fill="#5c6b7a">A négy szempont nem sorrend, hanem együtt alkalmazandó szűrő.</text>
+</svg>

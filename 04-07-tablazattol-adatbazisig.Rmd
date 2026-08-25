@@ -1,0 +1,726 @@
+# A táblázattól az adatbázisig: Excel és Access (haladó) {#tablazattol-adatbazisig}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Szint** | **Haladó / választható** – az oktató dönti el, része-e a kurzusnak |
+| **Becsült feldolgozási idő** | 120 perc (géptermi gyakorlattal) |
+| **Előfeltétel** | [Mi az adatbázis?](#mi-az-adatbazis) |
+| **Ajánlott utána** | [Adatbázisépítés saját adatokon](#adatbazisepites) – szintén haladó |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ez a fejezet haladó anyag – nem minden kurzuson kötelező.**
+
+A IV. rész fogalmi fejezetei – [Adat a történettudományban](#adat) és
+[Mi az adatbázis?](#mi-az-adatbazis) – minden történészhallgatónak szólnak: azt
+magyarázzák el, mi az adat, és mi történik egy adatbázis belsejében. Az
+adatfejezetek **gyakorlati** fele viszont, vagyis ez a fejezet és az
+[Adatbázisépítés saját adatokon](#adatbazisepites), **géptermi munkát és
+szoftvert igényel** – ezért ezt a kettőt az oktató súlyozza.
+
+Olvassa el akkor, ha (1) az oktatója a kurzus részévé tette; (2) a
+szakdolgozatához maga gyűjt és rendez adatot; (3) vagy egyszerűen rendbe akarja
+tenni a saját táblázatait. Ha egyik sem áll fenn, nyugodtan lépjen tovább – a
+könyv további fejezetei nem építenek erre.
+:::
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Az [Adatbázisépítés saját adatokon](#adatbazisepites) fejezet szerkesztői
+megjegyzése hiányként jelölte meg „az Excel-függvények és az MS Access
+gyakorlati bemutatását”. Ez a fejezet ezt a hiányt tölti be, forrása:
+
+> Ring Orsolya: *Adatbázisépítés Excelben és Accessben.* ELTE BTK, levéltár
+> mesterszakos hallgatóknak, 2026. 3. fejezet („Excel vs Access – döntés a
+> gyakorlatban”) és 4. fejezet („Excel alapok I – Adatstruktúrák”).
+> <https://ringorsolya.github.io/adatbazis_tankonyv_01/>
+
+A forráskötet **levéltár mesterszakos** hallgatóknak készült, és a példái
+levéltári nyilvántartásból valók: kutatók, iratok, kutatótermi látogatások. Ezt
+a példaanyagot **lecseréltük**, mert a kötet olvasói nem levéltárosnak, hanem
+történésznek készülnek – a levéltári nyilvántartás vezetése nem az ő
+feladatuk lesz, a prozopográfiai adatgyűjtés viszont igen.
+
+A fejezet ezért végig ugyanazon az adatsoron dolgozik, mint az
+[Adatbázisépítés saját adatokon](#adatbazis-mintaadat) fejezet: az MTA
+alapítóinak és első nemzedékének ötven fős táblázatán. A fejezetet emellett
+BA-szintre rövidítettük: elhagytuk az Access űrlap- és jelentéskészítés
+lépésenkénti leírását, valamint a több felhasználós üzemeltetés kérdéseit.
+
+Megmaradt viszont az 1.5 pont **levéltári hierarchia**-példája: ott a levéltári
+struktúra nem munkafeladatként szerepel, hanem forrástípusként – azt mutatja
+meg, hogyan lehet egy hierarchikus rendszert lapos táblában ábrázolni.
+
+**Kiegészítendő:** (1) képernyőképek az Excel- és Access-műveletekhez; (2) a
+LibreOffice Calc és Base megfelelőinek megnevezése azoknak, akiknek nincs
+Office-licencük.
+
+*Pótolva:* a korábban hiányolt letölthető mintafájl elkészült –
+`adatok/mta-alapitok-1825-1850.xlsx`.
+:::
+
+## Miről szól ez a fejezet?
+
+A történész előbb-utóbb táblázatot kezd építeni: képviselők listáját,
+anyakönyvi adatokat, egy sajtókorpusz cikkeit. A táblázat eleinte működik,
+aztán egy ponton összeomlik – lassú lesz, elromlanak a képletek, vagy kiderül,
+hogy nem lehet benne megkeresni azt, amit keresünk.
+
+Ez a fejezet két kérdésre válaszol. Először: hogyan kell úgy megtervezni egy
+táblázatot, hogy később adatbázissá lehessen alakítani? Másodszor: mikor jön el
+az a pont, amikor a táblázatkezelő már nem elég, és mit érdemes utána
+használni?
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönböztesse a táblázatkezelő és az adatbázis-kezelő rendeltetését, és
+   egy konkrét kutatási helyzetről indokolt döntést hozzon;
+2. megtervezze egy tábla mezőszerkezetét: helyes adattípust, mezőnevet és
+   bontást választ;
+3. felismerje és kijavítsa egy hibás táblázat hat tipikus szerkezeti hibáját;
+4. elmagyarázza, hogyan és milyen kockázattal kapcsol össze két munkalapot az
+   FKERES (VLOOKUP) függvény, és miben más ennél a relációs kapcsolat;
+5. ellenőrzőlista alapján előkészítsen egy táblázatot adatbázisba importálásra.
+:::
+
+## Bevezetés
+
+Az Excel 1985-ben jelent meg, az Access 1992-ben. Mindkettő a Microsoft Office
+része, de **különböző problémára készültek**, és ez a különbség magyarázza a
+legtöbb későbbi bosszúságot.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Táblázatkezelő és adatbázis-kezelő**
+
+A **táblázatkezelő** (spreadsheet, pl. Excel, Google Sheets, LibreOffice Calc)
+számolásra, elemzésre és vizualizációra készült: rugalmas, vizuális
+számológép, ahol minden cella tartalmazhat értéket vagy képletet.
+
+Az **adatbázis-kezelő** (RDBMS, pl. Access, MySQL, PostgreSQL, SQLite) adatok
+biztonságos tárolására és összekapcsolására készült: strukturált, szabályozott,
+adatintegritás-központú.
+:::
+
+Az Excel erőssége a képlet (400-nál több beépített függvény), a grafikon, a
+pivot tábla és az azonnali indíthatóság – nem kell adatbázist tervezni, csak
+megnyitni és beírni. Az Access erőssége a több tábla közötti kapcsolat, az
+SQL-lekérdezés, az adatbeviteli űrlap és a referenciális integritás.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Nem konkurensek, hanem kiegészítik egymást. A tipikus kutatási munkamenet:
+**Excel** → adatgyűjtés és gyors bevitel; **adatbázis** → strukturálás,
+kapcsolatok, hosszú távú tárolás; **Excel** → exportálás, statisztika,
+grafikon.
+:::
+
+## 1. Az adatstruktúra megtervezése
+
+Az Excelben nem elég tudni, melyik gombot kell megnyomni. Előbb meg kell
+érteni, hogyan érdemes az adatokat elrendezni – **még az első sor begépelése
+előtt.**
+
+### 1.1 A munkafüzet és a tábla anatómiája
+
+Az Excel-fájl neve **munkafüzet** (workbook); ez több **munkalapból**
+(worksheet) áll. Jó ökölszabály: **egy munkalap = egy jól körülhatárolt téma.**
+Ne zsúfoljunk mindent egy lapra.
+
+| Fogalom | Magyarul | Mit jelent? |
+|---|---|---|
+| row | sor | egyetlen rekord (egy fond, egy irat, egy személy) |
+| column | oszlop | egyetlen mező (jelzet, év, terjedelem) |
+| cell | cella | egy adat: sor és oszlop metszéspontja |
+| header row | fejléc sor | az első sor: az oszlopok neve |
+
+### 1.2 Adattípusok
+
+Az Excel minden cellában megpróbálja felismerni az adat típusát. Ez
+automatikus, de **nem mindig helyes.**
+
+| Típus | Példa történeti nyilvántartásból | Igazítás |
+|---|---|---|
+| szöveg | jelzet, fond neve, raktár helye | balra |
+| szám | terjedelem (ifm), dobozszám | jobbra |
+| dátum | keletkezési dátum, feldolgozás dátuma | jobbra |
+| logikai | digitalizálva? (IGAZ/HAMIS) | középre |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Az Excel a **megjelenést** és a **tényleges típust** külön kezeli. Az `1950`
+kinézhet számnak, de ha szövegként tárolja, nem lehet vele számolni és nem
+lehet rá évhatár szerint szűrni. A gyors ellenőrzés: az igazítás. A szám
+alapértelmezésben jobbra, a szöveg balra igazodik. Ha egy évszámoszlop balra
+igazodik, valami baj van.
+:::
+
+### 1.3 Mezőtervezési elvek
+
+**a) Egy mező = egy információ (atomicitás).**
+
+Rossz:
+
+| Terjedelem |
+|---|
+| 5 ifm |
+| 3 doboz + 2 kötet |
+
+Jó:
+
+| Terjedelem_ifm | Doboz_db | Kötet_db |
+|---|---|---|
+| 5 | – | – |
+| – | 3 | 2 |
+
+Ha az egységeket összevegyítjük, nem lehet összesíteni, rendezni, szűrni.
+
+**b) A jelzet szöveg, nem szám.** A `XIX-A-1` vagy a `001` szöveg típusú, még
+ha számot tartalmaz is: a vezető nulla számmá alakítva eltűnik, a kötőjeles
+alakot pedig az Excel nem tudja számként kezelni. Ha az Excel mégis számnak
+venné, tegyünk elé aposztrófot: `'01`.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A szöveges rendezés más sorrendet ad, mint a számszerű: betűrendben
+`XXV-10` **megelőzi** a `XXV-2`-t, mert az „1” karakter kisebb a „2”-nél. Ha
+számsorrendre van szükség, külön numerikus mezőt kell felvenni.
+:::
+
+**c) Az évek külön mezőben, egész számként.**
+
+| Helyzet | Ajánlott típus | Miért? |
+|---|---|---|
+| kerek évszám (1950) | egész szám | lehet rá számolni és szűrni (pl. 1945 előtti tételek) |
+| bizonytalan (1950?) | szöveg | a kérdőjel miatt nem lehet szám |
+| tartomány (1950–1960) | **két külön mező** | csak így szűrhetünk időszakra |
+
+**d) A mértékegység az oszlop nevébe kerül**, sosem a cellába az értékkel
+együtt: `Terjedelem_ifm` oszlop, benne `5` – nem `5 ifm`.
+
+**e) A kódolt értékekhez legyen zárt lista.** Ha egy mező csak néhány értéket
+vehet fel, definiáljuk előre:
+
+| Mező | Megengedett értékek |
+|---|---|
+| Digitalizálva | Igen, Nem, Részben |
+| Állapot | Jó, Közepes, Rossz, Restaurált |
+
+Ez lesz később az **adatvalidáció** (legördülő lista) alapja – és ez akadályozza
+meg, hogy ugyanaz az érték öt írásmódban kerüljön be.
+
+### 1.4 Mezőnév-konvenciók
+
+| Szabály | Rossz | Jó |
+|---|---|---|
+| ne legyen szóköz | `Fond neve` | `Fond_neve` |
+| ne legyen ékezet | `Kezdő év` | `Kezdo_ev` |
+| rövid, de értelmes | `T` | `Terjedelem_ifm` |
+| egységes stílus | `FondNev`, `fond_jel` | `Fond_neve`, `Fond_jelzet` |
+| egyedi az egész munkafüzetben | két `Dátum` oszlop | `Keletkezesi_datum`, `Feldolgozas_datuma` |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Miért számít mindez, ha az Excel elfogadja a szóközt és az ékezetet? Mert az
+adat előbb-utóbb elhagyja az Excelt: adatbázisba, statisztikai programba vagy
+egy webes felületre kerül. A szóköz és az ékezet ott hibát okozhat, és
+utólag sokkal drágább javítani. Érdemes már az első sor begépelésekor tisztán
+tartani.
+:::
+
+### 1.5 Hierarchikus adat lapos táblában
+
+A levéltári és a legtöbb történeti anyag hierarchikus (levéltár → fondfőcsoport
+→ fond → sorozat → doboz → irat). Egyetlen lapos táblában ez nem adható vissza
+teljesen; két járható út van:
+
+**1. megközelítés – a felső szint táblája.** Minden sor egy fond. Egyszerű,
+könnyen kezelhető; cserébe a doboz szintű adatokat nem tároljuk.
+
+**2. megközelítés – az alsó szint táblája.** Minden sor egy doboz, a fond adatai
+minden sorban megismétlődnek. Részletes, de **redundáns** (lásd
+[Mi az adatbázis?](#mi-az-adatbazis) 2.1).
+
+**Jó megoldás:** két munkalap – `Fondok` és `Dobozok` –, amelyeket a
+`Fond_jelzet` mező köt össze. Ez már a relációs modell felé mutat.
+
+### 1.6 Referenciatáblák
+
+A kódolt értékeket érdemes külön munkalapra gyűjteni; ennek neve
+**referenciatábla** vagy segédtábla. Vegyük az
+[Adatbázisépítés](#adatbazis-mintaadat) fejezet minta-adatsorának felekezeti
+oszlopát:
+
+| Vallas_kod | Vallas_neve |
+|---|---|
+| RK | római katolikus |
+| REF | református |
+| EV | evangélikus |
+
+Három haszna van: a fő táblában csak a rövid kódot tároljuk; ha a megnevezést
+később pontosítjuk, egyetlen helyen javítjuk; és ebből a listából húzzuk a
+legördülő menü értékeit – így **eleve nem keletkezhet** tíz különböző írásmód
+ugyanarra a három felekezetre.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A referenciatábla a legolcsóbb adattisztítás: az, amelyiket nem kell elvégezni.
+Ha a bevitelnél legördülő menüből lehet választani, a *Vallás* oszlopban soha
+nem lesz `rk` és `r. kat.` egyszerre.
+:::
+
+## 2. Mikor nem elég a táblázatkezelő?
+
+![**1. ábra.** Táblázat vagy adatbázis? A döntés négy szempontja.](images/excel-access/01-melyiket-valassza.svg)
+
+### 2.1 Méret és teljesítmény
+
+| Szempont | Excel | Access |
+|---|---|---|
+| elvi felső határ | 1 048 576 sor | kb. 2 GB fájlméret |
+| gyakorlatban | kb. 10 000 sor | millió fölött is |
+| 1 000 sornál | gyors | gyors |
+| 10 000 sornál | lassul | gyors |
+| 100 000 sornál | nagyon lassú | gyors |
+
+### 2.2 Adatintegritás
+
+| Funkció | Excel | Access |
+|---|---|---|
+| mezőtípus | nincs valódi ellenőrzés | szigorú (szöveg, szám, dátum) |
+| kötelező mező | nincs | `Required = Yes` |
+| egyedi érték | nincs automatikusan | elsődleges kulcs |
+| referenciális integritás | **nincs** | `Enforce Referential Integrity` |
+| validáció | korlátozott (Data Validation) | `Validation Rule` + beviteli maszk |
+
+Példa – születési év bevitele. Excelben elfogadásra kerül az `1985`, de
+elfogadásra kerül a `nyolcvan`, a `3025` és az üres cella is. Adatbázisban
+beállítható, hogy a mező szám típusú, kötelező, és értéke 1900 és a mai év
+között kell legyen – ellenkező esetben a rekord **nem menthető el**.
+
+### 2.3 A kapcsolatok kezelése: FKERES kontra JOIN
+
+Excelben több munkalap adatait az **FKERES** (angolul VLOOKUP) függvénnyel
+lehet összekapcsolni. Maradjunk a minta-adatsornál: legyen két munkalapunk,
+`Szemelyek` (a személy alapadatai) és `Szerepek` (ki, mikor, milyen szerepet
+töltött be az Akadémián). A `Szerepek` lap csak azonosítókat tárol, a nevet az
+FKERES hozza be:
+
+```
+=FKERES( B2 ; Szemelyek!$A:$B ; 2 ; 0 )
+          ↑        ↑             ↑   ↑
+     ezt keresem   hol       hányadik  pontos
+    (Szemely_ID)  keresem    oszlopból egyezés
+```
+
+Két alapszabály: az azonosító oszlop mindig az **első** legyen a keresési
+tartományban, a tartományra pedig tegyünk `$` jeleket (`Szemelyek!$A:$B`),
+különben másoláskor elcsúszik.
+
+**Előny:** ha egy név írásmódját javítja, csak a `Szemelyek` lapon kell
+átírni, a `Szerepek` lapon automatikusan frissül.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Az FKERES olvasásra jól működik, írásra törékeny.**
+
+- Ha valaki új oszlopot szúr be a `Szemelyek` lap elejére, a képletben szereplő
+  oszlopszám (`2`) **nem követi az elmozdulást** – a függvény attól kezdve
+  rossz oszlopból olvas, némán.
+- A képlet minden cellában újraszámol, ezért nagy táblán lassú.
+- Csak jobbra tud keresni: az azonosítótól balra lévő oszlop nem érhető el.
+- **Nincs integritás:** be lehet írni nem létező azonosítót, és a képlet csak
+  `#HIÁNYZIK` hibát ad – de a rekord bekerül.
+
+Egy valós eset: egy új oszlop beszúrása után háromszáz sor FKERES-e romlott el
+egyszerre, mert megváltozott az oszlopsorrend.
+:::
+
+Adatbázisban ugyanez egyetlen kapcsolat, amelyet nem kell soronként
+karbantartani:
+
+```sql
+SELECT Szerepek.Valasztas_eve, Szemelyek.Nev
+FROM Szemelyek
+INNER JOIN Szerepek
+  ON Szemelyek.Szemely_ID = Szerepek.Szemely_ID;
+```
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért nem kell megtanulni az SQL-t ahhoz, hogy hasznunk legyen belőle?**
+
+Az Accessben (és a legtöbb hasonló programban) a lekérdezés grafikusan is
+összeállítható: a táblákat egérrel összehúzzuk, kijelöljük a kívánt mezőket, és
+a program írja meg helyettünk az SQL-t. A fenti kód pontosan azt jelenti, amit
+magyarul így mondanánk: *„add össze a választás évét a személyek nevével, ott,
+ahol a két táblában ugyanaz a személyazonosító szerepel”.*
+
+A `JOIN` – összekapcsolás – ugyanaz a művelet, amit az FKERES próbál utánozni,
+csak nem soronkénti képlettel, hanem a táblák között egyszer definiált,
+tartós kapcsolattal.
+:::
+
+### 2.4 Amit viszont az Excel jobban tud
+
+Nem az Access a „fejlettebb”. A táblázatkezelő négy dologban verhetetlen:
+számítások és képletek; grafikonok; pivot táblák (interaktív, húzd-és-ejtsd
+összesítés); és a gyors, tervezés nélküli kezdés ad hoc elemzéshez.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Az MS Access választása előtt olvassa el az
+[Adatbázisépítés saját adatokon](#adatbazisepites) fejezet 5.1 pontját: az
+Access kisebb, egyszemélyes projekteknél jó választás, **nagyobb vagy
+hosszú távra tervezett projekteknél azonban nem ajánlott**, mert a megosztás,
+a verziókezelés és a hosszú távú fenntarthatóság mind problémás vele.
+Több felhasználós vagy publikálásra szánt projektnél SQLite, PostgreSQL vagy
+MySQL a megfelelő irány.
+:::
+
+## 3. Átmenet: táblázatból adatbázisba
+
+Az átvitel **nem másolás-beillesztés.** A táblázatkezelő rugalmas, bármit
+megenged; az adatbázis szigorú, csak tiszta, strukturált adatot fogad el.
+
+### 3.1 Első lépés: adattisztítás
+
+- **Üres sorok eltávolítása.** Az adatok közé ékelt üres sortól az importáló
+  nem tudja, hol van vége a táblának. (Excelben: a *Kezdőlap → Keresés és
+  kijelölés → Irányított kijelölés → Üres cellák*, majd a sorok törlése.)
+- **Az első sor legyen a fejléc – és csak az.** Töröljük a fölötte lévő címet,
+  dátumot, magyarázatot.
+- **Ne legyen egyesített cella.** (*Kezdőlap → Cellaegyesítés megszüntetése*.)
+- **Ne legyen képlet, csak érték.** Jelöljük ki a táblát, másoljuk, majd
+  *Irányított beillesztés → Értékek*.
+- **Egy oszlop = egy adattípus**, és az értékek legyenek konzisztensek.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Importálás előtti ellenőrzőlista**
+
+- [ ] nincs üres sor
+- [ ] az első sor a fejléc
+- [ ] nincs egyesített cella
+- [ ] nincs képlet, csak érték
+- [ ] nincs cím vagy dátum a fejléc fölött
+- [ ] minden oszlop egyetlen adattípust tartalmaz
+- [ ] az értékek írásmódja konzisztens
+:::
+
+### 3.2 Második lépés: a szerkezet megtervezése
+
+**Ne importáljunk azonnal.** Előbb gondoljuk végig: milyen **entitások** vannak,
+és milyen **kapcsolatok** közöttük? Minden entitás külön táblát kap.
+
+A minta-adatsorban az entitások: **személyek**, **szerepek** (ki mikor milyen
+tagsági szerepet töltött be) és **osztályok**. A táblák: `SZEMELYEK`,
+`SZEREPEK`, `OSZTALYOK`, valamint a kódolt értékek referenciatáblái
+(`VALLASOK`, `FOGLALKOZASOK`).
+
+```
+SZEMELYEK ──1:N── SZEREPEK ──N:1── OSZTALYOK
+     │
+     ├──N:1── VALLASOK
+     └──N:1── FOGLALKOZASOK
+```
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Miért lett a szerep külön tábla?**
+
+Mert a lapos táblában kilenc rekordnál **két szerep áll egyetlen cellában** –
+például „alapító, igazgató tag” vagy „titoknok, rendes tag”. Ez az atomicitás
+klasszikus megsértése (lásd az 1.3 pontot).
+
+Amíg egy cellában van, nem lehet rá szűrni, nem lehet megszámolni, hányan
+voltak igazgató tagok, és nem lehet évszámot rendelni az egyes szerepekhez. Egy
+személy–szerep–év hármas viszont mindezt megengedi. Ez az a pillanat, amikor a
+táblázat átfordul adatbázisba.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Rajzolja fel papíron a struktúrát, mielőtt bármit importálna. Egy rossz
+adatmodellt később sokkal drágább javítani, mint most tíz percet rajzolni.
+:::
+
+### 3.3 Harmadik lépés: importálás és a kapcsolatok megadása
+
+Az importálás a legtöbb adatbázis-kezelőben varázslóval megy (Accessben:
+*Külső adatok → Új adatforrás → Fájlból → Excel*). Két beállításra érdemes
+figyelni: jelöljük be, hogy az **első sor tartalmazza az oszlopneveket**, és
+ellenőrizzük a felajánlott **adattípusokat**.
+
+A táblák importálása után kell megadni a kapcsolatokat (Accessben: *Adatbázis
+eszközök → Kapcsolatok*), és bekapcsolni a **referenciális integritást**. A
+lánc-frissítést és a lánc-törlést hagyjuk kikapcsolva.
+
+### 3.4 Gyakori buktatók
+
+| Tünet | Ok és megoldás |
+|---|---|
+| a dátumok elromlanak | rossz típusfelismerés – állítsuk kifejezetten dátum típusúra, és importálás után ellenőrizzük |
+| a vezető nullák eltűnnek (`007` → `7`) | szám típusként importálódott – szöveg típus kell |
+| az ékezetek megsérülnek | karakterkódolási hiba – UTF-8 kódolást használjunk |
+| a redundancia átöröklődik | előbb normalizáljunk, csak utána importáljunk |
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy hibás tábla és a javítása**
+
+Az alábbi néhány sor abból származik, ahogy egy hallgató először gyűjtötte
+össze az akadémiai tagok adatait:
+
+| Név | Élt | Szerep | Vallás |
+|---|---|---|---|
+| Széchenyi István gróf | 1791–1860 | alapító, alelnök | r. kat. |
+| Vay Ábrahám | 1789–1855 | alapító, igazgató tag | református |
+| Teleki József | 1790-1855 | elnök, rendes tag | ref. |
+| | | | katolikus |
+
+**Hat hiba van benne:**
+
+1. a `Név` oszlopban a név és a **cím** („gróf”) egy cellában van – ha
+   rangokra akarunk szűrni, külön oszlop kell;
+2. az `Élt` oszlopban két évszám áll egy mezőben – `Szuletesi_ev` és
+   `Halalozasi_ev` kell helyette;
+3. a `Szerep` oszlopban **két szerep** van egy cellában (az atomicitás sérül) –
+   ez már külön táblát kíván, mert egy személynek több szerepe is lehetett;
+4. a `Vallás` oszlopban `r. kat.`, `református`, `ref.` és `katolikus`
+   szerepel – **nem konzisztens** kódolás;
+5. van egy **üres rekord** (a negyedik sor);
+6. az évtartomány írásmódja **következetlen**: `1791–1860` nagykötőjellel,
+   `1790-1855` kiskötőjellel.
+
+**A javított szerkezet** – két táblában, mert a harmadik hiba ezt kényszeríti ki:
+
+`SZEMELYEK`
+
+| Szemely_ID | Nev | Rang | Szuletesi_ev | Halalozasi_ev | Vallas_kod |
+|---|---|---|---|---|---|
+| 1 | Széchenyi István | gróf | 1791 | 1860 | RK |
+| 2 | Vay Ábrahám | | 1789 | 1855 | REF |
+| 3 | Teleki József | | 1790 | 1855 | REF |
+
+`SZEREPEK`
+
+| Szerep_ID | Szemely_ID | Szerep | Ev |
+|---|---|---|---|
+| 1 | 1 | alapító | 1825 |
+| 2 | 1 | alelnök | 1830 |
+| 3 | 2 | alapító | 1825 |
+| 4 | 2 | igazgató tag | 1830 |
+| 5 | 3 | rendes tag | 1830 |
+| 6 | 3 | elnök | 1830 |
+
+Figyelje meg, hogy a javítás nem formázás kérdése volt. Minden egyes javítás
+egy **elveszett kutatási lehetőséget adott vissza**: a szétbontott rang
+szűrhető, a szétbontott évszámokból életkor számolható, a kódolt felekezet
+csoportosítható – a különálló szereptáblából pedig végre megválaszolható az a
+kérdés, hogy **hányan és mikor** töltöttek be igazgatói tisztséget.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Mezőterv (20 perc)**
+
+Egy szemináriumi kutatáshoz a *Vasárnapi Ujság* 1867 és 1873 közötti
+könyvismertetéseit gyűjti össze.
+
+a) Sorolja fel, milyen mezőket venne fel. Minden mezőhöz adja meg a nevét (a
+   névkonvenciók szerint) és az adattípusát.
+b) Legalább egy mezőnél mutassa be, hol sérülne az atomicitás, ha nem
+   figyelnénk rá.
+c) Van-e olyan mező, amelyhez referenciatáblát készítene? Miért?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Hibakeresés (15 perc)**
+
+Az esettanulmány mintájára javítsa a következő fejlécet, és indokolja meg
+minden változtatást:
+
+`Teljes név` | `Születési év` | `MTA szerep` | `Választás éve`
+
+(Segítség: nézze meg a `mta-alapitok-1825-1850.xlsx` fájlban, mi áll ezekben az
+oszlopokban. Az egyik fejléc a névkonvenciók miatt problémás, egy másik pedig
+azért, mert a mögötte lévő adat nem atomi.)
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Döntés (20 perc)**
+
+Az alábbi három helyzet mindegyikéről döntse el, hogy táblázatkezelő vagy
+adatbázis a megfelelő eszköz, és indokolja meg két-három mondatban:
+
+a) egy szakdolgozathoz 120 képviselő életrajzi adatait gyűjti, személyenként
+   nyolc adattal;
+b) egy kutatócsoport három tagja párhuzamosan visz be adatot egy 40 000 tételes
+   sajtókorpuszból, és minden cikkhez több szerző és több témakör tartozhat;
+c) egy szeminárium 14 hallgatójának jelenlétét és jegyeit vezeti.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**4. feladat – Az FKERES próbája (30 perc, gépteremben)**
+
+Készítsen egy munkafüzetet két munkalappal. Az elsőn (`Szemelyek`) legyen egy
+`Szemely_ID` és egy `Nev` oszlop öt sorral. A másodikon (`Esemenyek`) legyen
+`Esemeny_ID`, `Szemely_ID`, `Datum`, és egy `Nev` oszlop, amelyet FKERES-szel
+tölt fel.
+
+a) Ellenőrizze, hogy a nevek helyesen jelennek meg.
+b) Most szúrjon be egy új oszlopot a `Szemelyek` lap **elejére**. Mi történt a
+   képletekkel? Miért?
+c) Írjon három mondatot arról, mit tanult ebből arra nézve, hogy mekkora
+   adatmennyiségig bízna rá kutatási adatot erre a megoldásra.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a különbség az Excel és az Access alapfilozófiájában?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az Excel számolásra, elemzésre és vizualizációra készült rugalmas
+munkafelület, ahol minden cella szabadon szerkeszthető. Az Access relációs
+adatbázis-kezelő, amely adatok biztonságos tárolására és összekapcsolására
+készült: szerkezete kötött, és kikényszeríti az adatintegritást.</p>
+</details>
+
+**2. Miért tároljuk a jelzetet szövegként, nem számként?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a jelzet kötőjeleket és betűket tartalmazhat (XIX-A-1), amelyeket a
+program nem tud számként kezelni, és mert a vezető nulla (001) számmá alakítva
+eltűnik. Ha az Excel mégis számnak venné, aposztróffal kényszeríthetjük
+szöveggé: '01.</p>
+</details>
+
+**3. Miért kell a kezdő és a záró évet két külön mezőben tárolni?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert csak így lehet időszakra szűrni. Ha az évtartomány egyetlen szöveges
+mezőben áll („1944–1949”), a program nem tudja megállapítani, hogy ez a
+tartomány beleesik-e a keresett időszakba – a mező számára ez csak
+karaktersorozat.</p>
+</details>
+
+**4. Miért nem szabad az egységet („ifm”) a terjedelem cellájába írni?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert az érték ettől szöveggé válik: nem lehet összeadni, átlagolni, nagyság
+szerint rendezni vagy határérték szerint szűrni. Az egység az oszlop nevébe
+(Terjedelem_ifm) vagy külön oszlopba való.</p>
+</details>
+
+**5. Milyen konkrét kockázata van az FKERES-nek több munkalap
+összekapcsolásakor?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A képlet a keresési tartományon belüli oszlopszámra hivatkozik. Ha valaki új
+oszlopot szúr be a forrástábla elejére, a szám nem követi az elmozdulást, és a
+függvény némán rossz oszlopból olvas. Ezenkívül lassú nagy táblán, csak jobbra
+tud keresni, és nem akadályozza meg nem létező azonosító beírását.</p>
+</details>
+
+**6. Mi az a referenciatábla, és mire jó?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Külön munkalapon (vagy táblában) tárolt segédtábla a kódolt értékekhez (pl.
+raktárépületek, állapotkódok). Három haszna: a fő táblában csak a rövid kód
+szerepel; az érték megváltozása egyetlen helyen javítandó; és belőle húzhatók a
+legördülő lista elemei, ami megelőzi az elgépeléseket.</p>
+</details>
+
+**7. Mit kell ellenőrizni egy táblázaton, mielőtt adatbázisba importáljuk?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Hogy nincs üres sor; hogy az első sor a fejléc és csak az; hogy nincs
+egyesített cella; hogy nincs képlet, csak érték; hogy nincs cím vagy magyarázat
+a fejléc fölött; hogy minden oszlop egyetlen adattípust tartalmaz; és hogy az
+értékek írásmódja konzisztens.</p>
+</details>
+
+**8. Hány rekordnál kezd a gyakorlatban lassulni a táblázatkezelő?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az elvi felső határ ugyan több mint egymillió sor, a gyakorlatban azonban
+nagyjából tízezer sor fölött érezhetően lassul, százezer sornál pedig már
+nagyon lassú – főleg, ha képleteket is tartalmaz.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben megtanulta, hogyan kell megtervezni egy tábla szerkezetét
+még az adatbevitel előtt: atomicitás, tudatos adattípus-választás, jelzet
+szövegként, évek külön mezőben, mértékegység az oszlopnévben, kódolt
+értékekhez referenciatábla, mezőnevek szóköz és ékezet nélkül. Megismerte a
+táblázatkezelő és az adatbázis-kezelő eltérő rendeltetését, az FKERES
+törékenységét a relációs kapcsolattal szemben, és az importálás előtti
+ellenőrzőlistát.
+
+A fejezet legfontosabb üzenete időrendi: **a szerkezeti döntéseket a
+begépelés előtt kell meghozni.** Egy rosszul tervezett táblázat utólag
+javítható ugyan, de a hiányzó adat nem – ha valamit nem bontottunk szét
+felvitelkor, azt később csak a forrás újbóli átnézésével lehet pótolni.
+
+## Kulcsfogalmak
+
+**adatvalidáció** – A bevihető értékek előzetes korlátozása (legördülő lista,
+értéktartomány, típuskényszer), amely megelőzi az elgépelést és a
+következetlen kódolást.
+
+**FKERES (VLOOKUP)** – Táblázatkezelő függvény, amely egy azonosító alapján egy
+másik tartományból hoz be értéket; két munkalap összekapcsolására használják,
+de oszlopbeszúrásra törékeny.
+
+**JOIN (összekapcsolás)** – Adatbázis-művelet, amely két táblát a közös
+kulcsmező mentén kapcsol össze; az FKERES tartós, karbantartást nem igénylő
+megfelelője.
+
+**munkafüzet és munkalap** – A táblázatkezelő fájlja (munkafüzet) és annak
+egy-egy lapja (munkalap); ökölszabály: egy munkalap egy jól körülhatárolt
+téma.
+
+**referenciatábla (segédtábla)** – A kódolt értékek külön tárolt listája,
+amelyből a legördülő menü és a hivatkozás dolgozik.
+
+**táblázatkezelő** – Számolásra, elemzésre és vizualizációra tervezett program
+(Excel, Google Sheets, LibreOffice Calc); rugalmas, de nem kényszeríti ki az
+adatintegritást.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Ring Orsolya: *Adatbázisépítés Excelben és Accessben.* ELTE BTK, 2026.
+  3. fejezet („Excel vs Access – döntés a gyakorlatban”) és 4. fejezet
+  („Excel alapok I – Adatstruktúrák”).
+  <https://ringorsolya.github.io/adatbazis_tankonyv_01/>
+
+### Ajánlott irodalom {-}
+
+- Wickham, Hadley: Tidy Data. *Journal of Statistical Software* 59. (2014)
+  10. sz. 1–23. <https://doi.org/10.18637/jss.v059.i10> (a „rendezett adat”
+  elveinek klasszikus összefoglalása: egy oszlop = egy változó, egy sor = egy
+  megfigyelés)
+
+## Linkek és eszközök
+
+- **A fejezet mintafájlja:** `mta-alapitok-1825-1850.xlsx` – a kötet `adatok/`
+  mappájában (ugyanaz, mint az [Adatbázisépítés](#adatbazis-mintaadat) fejezeté)
+- Adatbázisépítés Excelben és Accessben (a fejezet forrása) – <https://ringorsolya.github.io/adatbazis_tankonyv_01/> – elérve: 2026. 08. 20.
+- LibreOffice (ingyenes táblázatkezelő és adatbázis-kezelő) – <https://hu.libreoffice.org/> – elérve: 2026. 08. 20.

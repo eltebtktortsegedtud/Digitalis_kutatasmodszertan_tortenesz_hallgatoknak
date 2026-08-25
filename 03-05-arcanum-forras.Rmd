@@ -1,0 +1,869 @@
+# Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei {#arcanum-forras}
+
+| | |
+|---|---|
+| **Szerző(k)** | Gyulai Katalin |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Az Arcanum tudományos gyűjteményei](#arcanum), [Mi a forrás?](#mi-a-forras), [Digitalizálás és OCR](#ocr) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet törzse **Gyulai Katalin** gyakorlati fejezetéből (v0.1, 2026. május)
+készült. A korábbi szerkesztői változatból megmaradt, amit az új szöveg nem
+fedett le: az entitáskeresés (3.2), a cikkszegmentálás és az arckeresés etikája
+(7.), az Arcanum Térképek (8.), valamint az OCR-alapú negatív találat kérdése.
+
+Ez a fejezet az [Az Arcanum tudományos gyűjteményei](#arcanum) fejezet párja: ott
+a szolgáltató **szakirodalmi** használatáról volt szó, itt a **forrásként** való
+használatáról. A szétválasztás szerkesztői döntés, mert ugyanaz a felület
+kétféle dokumentumtípust szolgáltat, és a hallgatók tipikus hibája, hogy nem
+tesznek különbséget köztük.
+
+A felületre vonatkozó adatokat **2026. augusztus 24-én** ellenőriztük, ELTE-s
+intézményi hozzáféréssel; a letöltési és felhasználási korlátok az Arcanum
+hatályos felhasználási feltételeiből származnak. A képernyőképek a szerkesztő
+felvételei. Amit az átvezetés során javítani kellett, azt a
+[Mi honnan származik?](#forrasjegyzek) függelék tételesen felsorolja.
+
+**Ellenőrizendő:** (1) az oldalszám és a hivatkozási példák félévente
+frissítendők; (2) az 5. szakasz hivatkozási példái Gyulai Katalin saját kutatásából
+származnak, tételes ellenőrzésük a szerzőre vár; (3) az „Arckeresés” adatvédelmi
+megítéléséhez érdemes szakértői véleményt kérni – a fejezet erről csak a kérdést
+veti fel, állást nem foglal.
+:::
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Arcanum Újságok (2024 májusáig Arcanum Digitális Tudománytár, ADT) és Arcanum Térképek |
+| **URL** | <https://adt.arcanum.com/hu/discover/> · <https://maps.arcanum.com/> |
+| **Hivatalos hivatkozási forma** | `ujsagok.arcanum.com` és/vagy „Arcanum Újságok" – a felhasználási feltételek ezt írják elő |
+| **Üzemeltető** | Arcanum Adatbázis Kiadó (1989. január 1. óta működik) |
+| **Hozzáférés** | **A keresés díjtalan, a dokumentum megnyitása előfizetéses.** ELTE-s hallgatóként **eduID-vel** lépjen be: az egyetem intézményi előfizetése a teljes tartalmat megnyitja |
+| **Regisztráció** | A kereséshez nem kell; a megjelenítéshez előfizetés vagy intézményi belépés |
+| **Tartalomtípus** | Napilapok, hetilapok, képes magazinok, tudományos folyóiratok, évkönyvek, almanachok, lexikonok, hivatalos közlönyök, cím- és névtárak, compassok |
+| **Időkörök** | A 18. századtól napjainkig; a súlypont a 19–20. század |
+| **Méret** | **94 185 160 oldal** (2026. 08. 24.) – folyamatosan nő |
+| **Fontos korlát** | A szöveg **OCR-rel** készült, nem korrektúrázott – a negatív találat itt gyenge bizonyíték (lásd [OCR](#ocr)) |
+
+## Miről szól ez a fejezet?
+
+Az [Arcanum tudományos gyűjteményei](#arcanum) fejezetben azt néztük meg, mit ad
+az Arcanum **szakirodalomként**: kézikönyveket, lexikonokat, folyóiratcikkeket.
+Ez a fejezet a másik felét mutatja be: a **korabeli sajtót**, a hivatalos
+kiadványokat és a **történeti térképeket** – vagyis azt az anyagot, amely a
+történész számára **forrás**.
+
+A kettő technikailag ugyanaz a felület és ugyanaz a keresőnyelv. Módszertanilag
+viszont egészen más: a forrásnál nem az a kérdés, hogy *igaz-e, amit ír*, hanem
+az, hogy *ki, mikor, kinek és miért írta* – és hogy a gépi feldolgozás mit
+torzított rajta.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. felismerje az adatbázis főbb tartalomtípusait, és megmondja, mely kérdéshez
+   melyiket érdemes választani;
+2. önállóan futtasson egyszerű és részletes keresést, és idézőjellel kifejezésre
+   keressen;
+3. egy nagy találathalmazt a bal oldali szűkítőkkel kutatható méretűre
+   szorítson;
+4. megkülönböztesse a betűsorra és az **entitásra** irányuló keresést, és
+   megindokolja, miért érdemes kétes esetben mindkettőt lefuttatni;
+5. a dokumentumnézetben megtalálja a hivatkozáshoz szükséges összes adatot, és
+   a találatot **Korall-stílusban** idézhető formában rögzítse;
+6. megmondja, mit szabad letölteni és mit nem, és miért nem az OCR-szövegből
+   idézünk;
+7. megnevezze a gépi arcfelismerésen alapuló keresés kutatási hasznát és etikai
+   kockázatát;
+8. az Arcanum Térképeken georeferált térképeket egymásra fektetve önálló
+   megfigyelést tegyen.
+:::
+
+## Bevezetés
+
+A sajtó és a térkép abban közös, hogy **mindkettő korabeli tanúságtétel** – nem
+utólagos elemzés. Egy napilap arról szól, amit egy adott napon nyilvánosan el
+lehetett mondani; egy katonai felmérés arról, hogy egy állam hogyan látta és
+mérte fel a saját területét. Egyik sem semleges: mindkettő mögött ott van egy
+szerkesztőség, egy hivatal, egy szándék.
+
+Az Arcanum Újságok felülete néhány jól megválasztott keresőszóval teszi
+kutathatóvá ezt az anyagot – a 18. századtól napjainkig megjelent
+napilapokban, hetilapokban, szaklapokban, könyvekben és hivatalos
+kiadványokban egyszerre.
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Egy tipikus feladathelyzet**
+
+Tegyük fel, hogy szemináriumi dolgozatot ír a Horthy-korszak egyik pénzemberéről,
+Chorin Ferencről – méghozzá **családtörténeti** szempontból. A feladatban
+megkapta a szülei és a felesége nevét, és ebből kellene rekonstruálnia a családi
+kapcsolatokat egy generációval visszafelé és egyet előre.
+
+Levéltári kutatás nélkül, egyetlen délután alatt ez korábban lehetetlen lett
+volna. Az Arcanum Újságok anyagában viszont ott vannak a gyászjelentések, az
+eljegyzési és esküvői hírek, a társasági rovatok és a gazdasági értesítők – és
+mindegyik kereshető.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Az Arcanum Újságok szövege OCR-rel készült.** A [Kézikönyvtár](#arcanum)
+anyagával ellentétben – amely kézi szedésű és korrektúrázott – itt a szöveg gépi
+felismerés eredménye. Ennek két következménye van:
+
+1. **A negatív találat gyenge bizonyíték.** Ha nem talál rá valamit, az lehet
+   azért is, mert a felismerés elrontotta a szót.
+2. **Csonkolással kell keresni**, nem pontos alakra. Ennek okait a
+   [keresőnyelvi szakasz](#arcanum) és a [Digitalizálás és OCR](#ocr) fejezet
+   tárgyalja részletesen.
+:::
+
+## 1. Mi az Arcanum Újságok? {#arc-mi}
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: Arcanum Újságok / Arcanum Digitális Tudománytár (ADT)**
+
+Magyarország legnagyobb, folyamatosan bővülő digitális periodika-adatbázisa:
+napilapok, hetilapok, képes magazinok, tudományos folyóiratok, évkönyvek,
+almanachok és hivatalos kiadványok lapszámai, teljes szöveggel kereshetően.
+2026 augusztusában több mint **94 millió oldalt** tartalmazott. A keresés és a
+találati lista díjtalan, a dokumentum megnyitásához előfizetés vagy intézményi
+hozzáférés szükséges.
+:::
+
+Az **Arcanum Adatbázis Kiadó** 1989 januárja óta működik, és több online
+adatbázist épít: az Arcanum Újságok mellett az [Arcanum
+Kézikönyvtárat](#arcanum), az Arcanum Térképeket és a
+[Hungaricanát](#hungaricana). Az 1990-es években a munka még CD-ROM-os
+adatközlést jelentett, elsősorban kézikönyvekre fókuszálva – ezek az anyagok ma
+a Kézikönyvtár felületén érhetők el. Később minden olyan dokumentumot
+digitalizáltak, amelyhez hozzáférésük volt, és amelyet relevánsnak találtak a
+kutatók, a családtörténet-kutatók és az érdeklődők számára.
+
+A cél az volt, hogy a dokumentumok **OCR-rel**, azaz optikai
+karakterfelismeréssel váljanak kereshetővé – ez gyorsítja fel a kutatást.
+
+### 1.1 Miért a sajtó? {#arc-miert-sajto}
+
+Mert a magyar történelem 19–20. századi szakaszáról a legsűrűbb, legfolytonosabb
+és legkevésbé válogatott forrásanyag a sajtó. Egy levéltári fond arról szól,
+amit egy intézmény keletkeztetett és megőrzött; a napilap arról, amit egy adott
+napon nyilvánosan el lehetett mondani. A kettő más kérdésekre válaszol.
+
+Ehhez jönnek a hivatalos kiadványok, amelyeket sokan elfelejtenek: a **tiszti
+cím- és névtárak**, a **Központi Értesítő**, a **Nagy Magyar Compass**, a
+telefonkönyvek és a kisnyomtatványok. Ezek nem olvasmányok, hanem **névsorok és
+adatsorok** – és éppen ezért pótolhatatlanok, ha egy személy hivatali
+pozíciójára, cégére vagy gazdasági érdekeltségére kérdez rá.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**És mire nem jó a sajtó?** Arra, hogy önmagában bizonyítson. A napilap azt
+közli, amit a szerkesztőség közölhetőnek tartott – cenzúra alatt azt, amit
+engedtek. A hír lehet elhallgatás, torzítás vagy propaganda eredménye is.
+
+A sajtóforrásnál ezért mindig két kérdés jár együtt: *mit írnak*, és *miért épp
+ezt*. A [Mi a forrás?](#mi-a-forras) fejezet külső és belső kritikája itt
+közvetlenül alkalmazandó.
+:::
+
+## 2. A felület felépítése {#arc-felulet}
+
+Az Arcanum Újságok oldala egyszerű, könnyen áttekinthető. A felső menüsorban a
+nyitóoldal gombja után egy **Keresés**, egy **Böngészés** és egy
+nyelvválasztó ikon következik – mindhárom legördül.
+
+![**1. ábra.** Az Arcanum Újságok nyitóoldala.](images/arcanum/01-nyitooldal.jpg)
+
+- A **Keresés** menüpont alatt ugyanaz a három lehetőség nyílik le, ami középen
+  fülekként is látszik: *Keresés*, *Részletes keresés*, *Arckeresés*.
+- A **Böngészés** menüpont **cím, hely és dátum** szerint enged listázni.
+  Ez a legtöbbek által kihagyott funkció, pedig önálló haszna van: ha nem tudja,
+  mit keressen, itt megnézheti, egyáltalán **mi van** a gyűjteményben egy adott
+  helyről vagy évből.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Egyetemi polgárként az eduID-vel lépjen be.**
+
+A *Bejelentkezés* alatt három út van: e-mail és jelszó, társított fiók
+(Facebook, Google), illetve **eduID**. Az utolsó az, amelyik az ELTE intézményi
+előfizetését aktiválja – ettől lesz a teljes tartalom elérhető. Ha jól sikerült,
+a fejlécben megjelenik, hogy *Teljeskörű hozzáférés biztosítva (Eötvös Loránd
+Tudományegyetem)*.
+
+Az *Előfizetés* gombra tehát ne kattintson: az a magánszemélyeknek szól.
+:::
+
+A nyitólap közepén álló keresődoboz alatt a *Részletes keresés* fülön külön
+felület nyílik: itt választható **keresőmező**, adhatók meg **keresőszavak**, a
+*+ Feltétel hozzáadása* ponttal további mezők vehetők fel, a **dátumszűkítővel**
+pedig nyitott és zárt intervallum is megadható. A felület alján egy rövid,
+példákkal illusztrált **„Puska"** segít a keresőnyelvben.
+
+A harmadik fül az **Arckeresés**: egy fénykép feltöltésével a teljes képanyagon
+lefuttatható az arcfelismerés. Erről a 7. szakaszban lesz szó bővebben.
+
+## 3. Keresés és szűkítés {#arc-kereses}
+
+### 3.1 Egyszerű keresés {#arc-egyszeru}
+
+Írja be a keresett nevet, címet vagy fogalmat – **két idézőjel közé**. Például:
+`"Arany János"`, `"Tiszti cím- és névtár"`, `"gépgyár"`.
+
+Az idézőjel itt nem díszítés: ez teszi a két szót **egyetlen kifejezéssé**.
+Nélküle a kereső az olyan találatot is elfogadja, ahol a két szó külön-külön,
+egymástól távol szerepel – és a találati szám a többszörösére ugrik.
+
+![**2. ábra.** Az „Arany János" keresés találati listája.](images/arcanum/02-talalati-lista.jpg)
+
+A találati lista alapértelmezetten **lista nézetben** jelenik meg: a címoldal
+képe mellett a dokumentum címe, alatta a kiadás helye *város, ország*
+formátumban, majd a találat pontos helye a köteten belül, végül a keresőszót
+tartalmazó szövegkörnyezet néhány sora – a találat dőlten, félkövéren kiemelve.
+
+Egy oldalon alapértelmezetten **20 találat** látszik; az oldal alján, az
+impresszum fölött ez 50-re vagy 100-ra állítható. A jobb felső sarokban a
+**Rendezés** gombbal relevancia vagy dátum szerint sorrendezhet, mellette pedig
+csempés és lista nézet közt válthat.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Rendezzen dátum szerint.**
+
+Időrendben sokkal könnyebb átlátni, mikor jelenik meg először és mikor tűnik el
+egy téma a sajtóból – és a lista végignézése közben rendszerint kiderül, milyen
+további szűrőt érdemes beállítani.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Mentse el a keresést.**
+
+A találati lista fölött álló *Keresés mentése* funkcióval bármikor visszatérhet
+ugyanahhoz a keresőkérdéshez. További haszna, hogy **értesítést kap**, ha az új
+feltöltések nyomán a keresés újabb találatokat ad – ami egy hónapokig futó
+szakdolgozati kutatásnál valódi előny.
+:::
+
+### 3.2 Részletes keresés: a mezők {#arc-reszletes}
+
+A *Részletes keresés* fülön megválaszthatja, **melyik mezőre** irányuljon a
+keresés:
+
+| Mező | Mire jó? |
+|---|---|
+| **Teljes szöveg** | az alapeset: a lap teljes szövegében keres |
+| **Teljes szöveg (pontos)** | pontos alakra, a szótövezés kikapcsolásával |
+| **Cím** | cikkcímek – a cikkszegmentálásnak köszönhetően |
+| **Szerző** | aláírt cikkek szerzője |
+| **Képaláírás** | fotók és illusztrációk kísérőszövege |
+| **Lábjegyzet** | tudományos folyóiratok jegyzetapparátusa |
+| **Tulajdonnév – Személy** | személynév mint **entitás** |
+| **Tulajdonnév – Hely** | helynév mint entitás |
+| **Tulajdonnév – Intézmény** | intézménynév mint entitás |
+| **Tulajdonnév – Esemény** | események |
+
+A feltételek összekapcsolhatók, a keresés dátumtartománnyal szűkíthető, és az
+összeállított keresőkérdés nyers formában is szerkeszthető.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Mit jelent, hogy „tulajdonnév mint entitás"?**
+
+A teljes szövegű keresés karaktersorozatot keres. Ha beírja, hogy `Széchenyi`, a
+kereső mindent megtalál, amiben ez a betűsor előfordul: a személyt, a
+Széchenyi fürdőt, a Széchenyi utcát, a Széchenyi Könyvtárat.
+
+A tulajdonnév-indexek mögött ezzel szemben **természetesnyelv-feldolgozás** áll:
+a rendszer előre végigelemezte a szöveget, és megjelölte, hogy egy-egy név
+személyre, helyre, intézményre vagy eseményre utal-e. Amikor a „Tulajdonnév –
+Személy" mezőben keres, nem betűsorra keres, hanem arra, amit a gép **személynek
+minősített**.
+
+Két dolgot érdemes ebből megjegyezni. Egyrészt ez nagyságrendekkel csökkenti a
+zajt. Másrészt: ez is **gépi döntés**, tehát tévedhet – és ugyanaz a
+forráskritikai kérdés vonatkozik rá, mint az adatmodellekre általában (lásd
+[Mi az adatbázis?](#mi-az-adatbazis)). Ha egy nevet a gép nem ismert fel
+személyként, az entitáskeresés nem hozza – a teljes szövegű keresés viszont még
+megtalálhatja. **Kétes esetben futtassa mindkettőt.**
+:::
+
+### 3.3 Szűkítők {#arc-szukitok}
+
+A szűkítők a **találati lista bal oldalán** jelennek meg, tehát csak akkor, ha
+már lefuttatott egy keresést. Hét szűkítő van:
+
+| Szűkítő | Mit tud? |
+|---|---|
+| **Folyóiratok, gyűjtemények** | Egy vagy több kiadványra szűkít. A cím mellett kis körben ott áll, hány találat esik rá – ez maga is adat |
+| **Évkör** | Előbb évtizedet választ, azon belül lehet évre szűkíteni |
+| **Témakör** | Egy vagy több témakör, a találatszámokkal együtt |
+| **Illusztráció** | *Van* / *Nincs* / *Arc* |
+| **Feltöltés dátuma** | Akkor hasznos, ha korábban már keresett erre, és most csak az **újonnan feltöltött** anyagot nézné meg |
+| **Nyelv** | A forrás nyelve. **Alapból magyarra szűkít** – ezt fel kell oldani, ha idegen nyelvű anyagot is akar |
+| **Ország** | A kiadás helye. Ezzel kereshetők a **külföldön megjelent magyar** periodikák |
+
+![**3. ábra.** A Folyóiratok, gyűjtemények szűkítő.](images/arcanum/03-gyujtemeny-szukito.jpg)
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Az évkör a leghasznosabb szűkítő a forráskutatásban.** Ha korabeli reakciót
+keres egy eseményre, szűkítsen az esemény évére és az azt követő néhány
+hónapra – így a találati listáról eltűnik az összes későbbi, visszatekintő
+írás, és csak az marad, ami akkor és ott megjelent.
+:::
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Hétszázezerből huszonnégy – két szűrővel**
+
+A kérdés: *lehettek-e építészek a budapesti törvényszék szakértői között, és ha
+igen, kik?*
+
+1. Egyszerű keresés az `"építészeti szakértő"` kifejezésre.
+2. Szűkítés a **Folyóiratok, gyűjtemények** szűrővel egyetlen kiadványra:
+   *Magyarország tiszti cím- és névtára*.
+3. Szűkítés a vizsgált **évkörre**.
+
+![**4. ábra.** Ugyanaz a keresés két aktív szűrővel.](images/arcanum/04-szukitett-talalat.jpg)
+
+A találat megnevezi a kötetet, az évfolyamot és azt is, a kötet melyik oldalán
+áll a keresett kifejezés – ez lesz a hivatkozás oldalszáma.
+
+![**5. ábra.** A megtalált oldal: a törvényszéki szakértők névsora.](images/arcanum/07-megtalalt-oldal.jpg)
+
+A tanulság módszertani: a névtárban **nem minden évben** szerepel építészeti
+szakértő. A hiány itt nem keresési hiba, hanem **eredmény** – azt mondja meg,
+mikor volt ilyen tisztség betöltve és mikor nem.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A nagy találatszám nem eredmény**
+
+A `"filoxéra"` kifejezés 2026 augusztusában **22 092 találatot** adott az
+Arcanum Újságokban. Ugyanez a szó a [MATARKA](#matarka)-ban 36 cikket – mert az
+a **címeket** indexeli, nem a teljes szöveget.
+
+A nagyobb szám nem jobb eredmény: **más kérdésre válasz**. És a 22 092 tétel
+között ott van egymás mellett egy 1985-ös *Agrártörténeti Szemle*-tanulmány
+(szakirodalom) és egy 1875-ös napilaptudósítás (forrás) – a találati lista
+semmivel nem jelzi a különbséget. Ez a fejezet és az
+[Arcanum tudományos gyűjteményei](#arcanum) fejezet szétválasztásának oka.
+:::
+
+## 4. A találatok kezelése {#arc-talalatok}
+
+A találati listán a képre vagy a leíró szövegre kattintva megnyílik a
+**dokumentumnézet**: a keresőszó a saját szövegkörnyezetében, az eredeti
+oldalképen, kiemelve.
+
+![**6. ábra.** A dokumentumnézet felépítése.](images/arcanum/05-dokumentumnezet.jpg)
+
+**A bal oldali sávban** három ikon van: *Oldalképek* (a kötet összes oldala
+kicsinyítve), *Tartalomjegyzék* (ha az adott kiadványnál elérhető, pontjaira
+kattintva a fejezethez ugrik) és *Keresés* – ez utóbbival bármikor visszatér a
+találathoz, tehát a böngészés közben sem veszíti el.
+
+**A felső menüsorban**, balról jobbra:
+
+- **Kijelölt szövegrész fordítása** – kattintás után kijelöli a részt, a felület
+  a Google Fordítóba küldi;
+- **Oldalak mentése** – megadható, mettől meddig tölti le a részletet;
+- **Saját könyvjelző hozzáadása** – megjegyzéssel és címkével a profiljába menti
+  a találatot, így később egyszerűen visszakereshető;
+- **nagyítócsúszka**;
+- **az aktuális oldal száma és a kötet terjedelme** – átírható, és a nyilakkal
+  lapozható;
+- **Menü** – *Elrendezés*, *Nagyítás*, *Forgatás*.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Mit szabad letölteni?**
+
+A felhasználási feltételek pontosan megmondják. **Egyszerre legfeljebb 50 oldal**
+tölthető le és tárolható a saját gépen, illetve nyomtatható ki. Magánelőfizetőre
+emellett **napi 5000 oldalas** korlát vonatkozik; **intézményi hozzáférésnél** –
+tehát ELTE-s belépéssel – a napi limitet az intézmény állapítja meg, és ha a kar
+eléri, a letöltés **másnapig szünetel** mindenkinek.
+
+Kifejezetten **tilos**:
+
+- az adatbázis jelentős részét letölteni, „különösen egy cím (folyóirat, újság)
+  összes számát, ill. teljes évfolyamát";
+- **bot, robot vagy script** használata automatikus letöltésre;
+- a mentett anyagot harmadik félnek átadni, más által is elérhető internetes
+  felületre feltölteni, többszörözni vagy nyomtatásban kiadni;
+- a mentett anyagot üzleti célra hasznosítani.
+
+A szabály megsértése a fiók felfüggesztésével, majd törlésével jár. És ami a
+tudományos munka szempontjából a legfontosabb: **az előfizetés önmagában nem
+jelent szerzői jogi felhasználási engedélyt.** A szabad felhasználás keretein
+túl a jogosult engedélyét külön kell beszerezni.
+:::
+
+## 5. A találat nem azonos a forrással {#arc-talalat-forras}
+
+Ez a fejezet legfontosabb módszertani szakasza.
+
+Amit a képernyőn lát, az a dokumentum **digitalizált másolata**. Hivatkozni
+viszont úgy kell rá, **mintha a nyomtatott, fizikai példányt tartaná a
+kezében** – mert lényegében azt is tartja: az oldalkép az eredeti lap fényképe.
+
+Ebből következik a szakasz szabálya:
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Soha ne az OCR-szövegből idézzen.**
+
+A kereső azért találta meg a szót, mert a gép felismerte – de a gépi felismerés
+hibázik. Ha szó szerinti idézetet vesz át, **olvassa el az oldalképet**, és
+onnan írja ki a szöveget. A találati listán megjelenő szövegkivonat kereséshez
+való segédeszköz, nem idézhető forrás.
+
+Ugyanez vonatkozik a terjedelemre: a digitalizált dokumentum idézhető, de csak
+**néhány mondat, illetve bekezdés erejéig**, illusztrációként, a megfelelő
+hivatkozással. Egész művek átvételére a felhasználás nem terjedhet ki.
+:::
+
+![**7. ábra.** Az idézet forrása: az eredeti oldalkép, nem a gépi szöveg.](images/arcanum/06-idezes-eredetibol.jpg)
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Helyes idézés az oldalképről**
+
+Az `"Arany János"` keresés egyik első találata *A Kisfaludy-Társaság Évlapjai*,
+ahol a jeligés pályázatra beküldött *Az elveszett alkotmány*-t méltatják. A
+bírálat zárómondata az oldalképről kiolvasva:
+
+> „Megegyező lévén e' szerint a' bírálók' véleménye, az I. számú víg eposnak
+> ítéltetett a' jutalom; 's az egyszersmind nem csak az Évlapokba felvétetni,
+> hanem külön is kiadatni határoztatott. Felbontatván az illető jeligés levél,
+> abból következő név tűnt ki, mint szerzőé: Arany János, N.-Szalontán."
+
+*A Kisfaludy-Társaság Évlapjai* 7. (1845–1846) 38.
+
+Figyelje meg a korabeli helyesírást – a hiányjeleket, a régies alakokat. Ezeket
+az OCR rendszeresen elrontja; az idézet hűsége csak az oldalképről őrizhető meg.
+:::
+
+## 6. Hogyan hivatkozzon erre a forrásra? {#arc-hivatkozas}
+
+A kötet a *Korall* folyóirat hivatkozási rendjét követi (lásd a
+[Használati útmutatót](#hasznalati-utmutato)). Sajtóforrásnál ez a következőt
+jelenti.
+
+**A lábjegyzetben** rövidített alak:
+
+> Ambrózy 1942.
+
+**Az irodalomjegyzékben** a teljes alak – szerző, év, cím, a lap neve, a
+megjelenés dátuma, oldalszám:
+
+> Ambrózy Migazzi Nóra 1942: Asszonyok a filmszakmában – Zseltvay Edit. *Nemzeti
+> Újság* 1942. december 13. 17.
+
+Egy további példa, ugyanebben a rendben:
+
+> Sz. Solymos Bea 1943: „Asszonyokkal a hazáért". A Baross Női táborának ez évi
+> országos dísztáborozása. *Nemzeti Figyelő* 1943. március 7. 5.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ha nincs oldalszám**
+
+Mellékleteknél és egyes lapoknál nincs használható oldalszám. Ilyenkor a
+digitális forrásra érdemes **linkkel is** hivatkozni, mert így teljes
+biztonsággal visszakereshető:
+
+> Hausz Boriska 1941: Hölgyek a filmszakmában. *Film, Színház, Irodalom* 1941.
+> december 26. Forrás: `<URL>` Utolsó letöltés: 2026. …
+
+Az Arcanum felhasználási feltételei szerint az adatbázis hivatalos hivatkozási
+formája `ujsagok.arcanum.com`, illetve az „Arcanum Újságok" megnevezés.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A mentett fájl neve nem hivatkozás.**
+
+A letöltött oldalrészlet fájlneve nem minden esetben tartalmazza a forrás
+adatait. Ezért a hivatkozást **a mentéssel egy időben** írja fel – nem másnap,
+amikor már nem tudja, melyik lapból, melyik számból, melyik oldalról származik.
+
+A dokumentumnézet morzsamenüje és az oldalszámmező együtt minden szükséges
+adatot megad; egy képernyőkép a fejlécről öt másodperc, és megspórol egy órát.
+:::
+
+## 7. Cikkszegmentálás és arckeresés {#arc-technologia}
+
+Az Arcanum két olyan technológiát is alkalmaz, amely a puszta OCR-en túlmutat.
+
+Az **újságszegmentálás** a beszkennelt újságoldalt cikkekre bontja: helyreállítja
+az olvasási sorrendet, felismeri a címeket és a képaláírásokat. Ennek
+köszönhető, hogy a találat nem „a 7. oldal", hanem egy megnevezett cikk, és hogy
+a cím- és a szerzőmezőre külön lehet keresni.
+
+Az **arckeresés** sajtófotókon és illusztrációkon keres arcok alapján: egy
+feltöltött fényképről indulva megmutatja, hol tűnik fel ugyanaz az arc a
+képanyagban.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Az arckeresés etikai kérdéseket vet fel, amelyeket a történésznek is végig
+kell gondolnia.**
+
+Kutatási haszna nyilvánvaló: egy fényképen szereplő, névtelen tömegből
+azonosíthatóvá válhatnak személyek, és rekonstruálható, ki hol jelent meg
+nyilvánosan.
+
+De épp ez a kockázat is. A 20. századi sajtófotókon szereplő emberek egy része
+ma is élhet, vagy közvetlen leszármazottai élnek. A képen való szereplés annak
+idején nem jelentett hozzájárulást ahhoz, hogy valakinek az összes nyilvános
+megjelenése gépi arcfelismeréssel egyetlen listába gyűjthető legyen. A politikai
+rendezvényeken készült felvételeknél ez nem elméleti kérdés.
+
+Az [Adatkezelés és adatvédelem](#adatvedelem) fejezet elvei itt is érvényesek: a
+kutatási cél nem old fel minden korlátot, és a **közlés** mindig külön mérlegelést
+kíván a puszta kutatáshoz képest. Mielőtt arckeresésre alapozott eredményt
+publikál, kérdezze meg: a felismert személy azonosítása szükséges-e a kutatási
+kérdés megválaszolásához, vagy csak lehetséges?
+:::
+
+## 8. Arcanum Térképek {#arc-terkepek}
+
+A georeferált történelmi térképek felülete a Habsburg Birodalom és utódállamai
+térképanyagát teszi elérhetővé: az **első, második és harmadik katonai
+felmérést**, valamint kataszteri és várostérképeket. A térképek mai
+koordinátarendszerbe illesztve jelennek meg, ezért **egymásra fektethetők és
+összehasonlíthatók** – és történelmi településnevekre is lehet keresni.
+
+Ez a felület kapcsolja össze a szöveges kutatást a térbelivel: egy 18. századi
+összeírásban szereplő birtok vagy egy 19. századi utcanév itt köthető konkrét
+helyhez. A módszertani folytatás a [Budapest Időgép](#idogep) fejezetben és a
+[vizualizációs](#vizualizacio) fejezet térképes részében található.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Az egymásra fektetés a legerősebb funkció: két időpont térképét összevetve
+közvetlenül látszik, mi épült, mi tűnt el, hogyan változott a beépítettség vagy
+a birtokszerkezet. Ez önmagában is elemzés, nem csak illusztráció.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ha elakad**
+
+| A tünet | Mi lehet a baj? |
+|---|---|
+| „Biztosan szerepel a lapban, mégsem találom." | **OCR-hiba.** Próbáljon csonkolt alakot, más szóalakot, vagy keresse meg a lapszámot böngészéssel, és olvassa el az oldalt |
+| „A találati lista üres." | Nézze meg, nem zárja-e ki az összes találatot valamelyik **aktív szűrő** – a bal oldali sávban pirossal látszanak |
+| „Csak magyar nyelvű találatokat kapok." | A **Nyelv** szűrő alapból magyarra áll; a találati lista fölötti sárga sávban oldható fel |
+| „Látom a találatot, de nem nyílik meg az oldal." | Nincs bejelentkezve, vagy nem eduID-vel lépett be |
+| „Nem tudok többet letölteni." | Elérte az egyszerre letölthető 50 oldalt, vagy a kar napi limitjét |
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Milyen pályát választott Zseltvay Edit az érettségije után?**
+
+*A kérdés.* Zseltvay Elemér leánya, Zseltvay Edit 1922-ben született, 1932-ben
+kezdte tanulmányait az Angolkisasszonyok budapesti „Sancta Maria"
+Leánygimnáziumában, és 1940-ben érettségizett. Ez az utolsó adat, amely az
+életútjáról a **levéltári** forrásokból ismert. Milyen hivatást választott?
+
+*1. lépés – nyers keresés.* Egyszerű keresés a teljes felületen a
+`"zseltvay edit"` kifejezésre: szűkítés nélkül **36 találat**. Végignézve
+látszik, hogy egy részük az érettségi *előtti* időszakból való – főként iskolai
+évkönyvek –, tehát a kérdés szempontjából nem releváns.
+
+*2. lépés – évkör.* Az **1940–1959** intervallumra szűkítve **21 találat**
+marad, vagyis csak az érettségi utáni időszak.
+
+*3. lépés – a találatok szétválogatása.* A *Színházi Élet* hasábjain
+elsősorban a társasági életéről van szó: mely körökben mozgott, hol jelent meg.
+Ez érdekes, de nem a feltett kérdésre válaszol.
+
+*4. lépés – a szakmai nyom.* A *Film, Színház, Irodalom*, a *Nemzeti Újság* és
+a *Magyar Nők Lapja* viszont olyan cikkeket közölt, amelyek Zseltvay Editet a
+filmipar felemelkedő fiatal vállalatvezetőjeként mutatják be. Ezt **hivatalos
+kiadványok is megerősítik**: a *Központi Értesítő* és a *Nagy Magyar Compass*
+egy hirdetőiroda ügyvezetőjeként tünteti fel.
+
+*A válasz:* a filmipar reklámágával foglalkozó vállalatot alapított és vezetett.
+
+*És ami utána jött.* A találatsor utolsó két tétele elárulja, hogy a
+vállalatvezetőt egy ingatlaneladást követően 1948-ban körözés alá vették, és
+vámorgazdaság vádjával eljárás indult ellene (*Bűnügyi Körözések Lapja*, 28.
+évf. [1949] 27. sz. 524.).
+
+**Mit tanultunk?**
+
+1. A **szűrő nem kényelmi funkció**: a 36 találatból az évkör szűkítése emelte
+   ki a kérdéshez tartozó 21-et. Nagyobb halmaznál a *Folyóiratok,
+   gyűjtemények* szűrő ugyanezt gyorsabban elvégzi.
+2. Érdemes **a hivatalos kiadványoktól a magazinok felé** haladni, nem
+   fordítva. A cím- és névtárak, értesítők, compassok **rögzített tényt**
+   adnak – dátumot, pozíciót, cégnevet –, a társasági rovat pedig színezi.
+   A hivatalos forrásból megszerzett pontos adatokkal (cégnév, cím) azután
+   már célzott részletes keresést lehet indítani.
+3. A sajtó **ott folytatja, ahol a levéltári forrás abbahagyja** – de a
+   [Mi a forrás?](#mi-a-forras) fejezet kritikai kérdései változatlanul
+   érvényesek maradnak rá.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Egy saját kérdés végigvitele**
+
+Fogalmazzon meg egy **személyre, intézményre vagy pozícióra** vonatkozó kérdést
+a saját érdeklődési köréből.
+
+a) Indítson egyszerű keresést, majd szűkítse a találatokat a bal oldali
+   szűkítőkkel. **Mellékeljen képernyőképet**, amelyen a beállított szűrők is
+   látszanak.
+
+b) Mutassa be a legtöbb információt tartalmazó találatot (legfeljebb hármat):
+   miért ezt tartja a legrelevánsabbnak?
+
+c) **Az oldalképről** olvasva idézzen belőle egy mondatot.
+
+d) Hivatkozza le a forrást Korall-stílusban.
+
+*Elvárt formátum:* kb. féloldalas (250 szavas) szöveg + két képernyőkép. Az
+egyiken a találati lista legyen a beállított szűrőkkel, a másikon a kiemelt
+dokumentum.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Entitás kontra betűsor (25 perc)**
+
+Válasszon egy olyan személynevet, amely intézmény, utca vagy közterület nevében
+is előfordul (például egy 19. századi közéleti szereplő neve).
+
+a) Keressen rá a *Teljes szöveg* mezőben, és nézze meg az első húsz találatot:
+   hány szól a személyről, és hány valami másról?
+
+b) Keressen rá a *Tulajdonnév – Személy* mezőben, és végezze el ugyanezt.
+
+c) Van-e olyan találat, amelyet csak az egyik módszer hozott? Mit tanult ebből?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Forrás vagy szakirodalom? (20 perc)**
+
+Futtasson le egy keresést a saját témájából, és az első húsz találatot ossza két
+oszlopba: **korabeli forrás** és **szakirodalom**.
+
+a) Melyik oszlop lett hosszabb, és miért?
+
+b) Volt-e olyan tétel, amelyet nehéz volt besorolni? Mi tette bizonytalanná?
+
+c) Milyen szűkítővel tudta volna eleve az egyik típusra korlátozni a keresést?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**4. feladat – Két térkép egymáson (25 perc)**
+
+Válasszon ki egy települést az Arcanum Térképeken.
+
+a) Nyissa meg a **második** és a **harmadik katonai felmérés** lapját ugyanarról
+   a helyről, és fektesse őket egymásra.
+
+b) Írjon le három konkrét változást (beépítettség, úthálózat, vízrajz,
+   birtokszerkezet).
+
+c) Fogalmazzon meg egy kutatási kérdést, amely ebből a megfigyelésből
+   következik – és nevezze meg, milyen **írott** forrás kellene a
+   megválaszolásához.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**5. feladat – Reflexió az arckeresésről (írásbeli, 1 oldal)**
+
+Olvassa el újra a fejezet arckeresésről szóló Figyelem dobozát, majd fejtse ki
+az álláspontját: milyen kutatási helyzetben tartja indokoltnak a gépi
+arcfelismerés használatát történeti sajtófotókon, és hol húzná meg a határt a
+kutatás és a publikálás között? Érveljen, ne csak véleményt írjon.
+:::
+
+## Önellenőrző kérdések
+
+**1. Melyek az Arcanum Újságok főbb tartalomtípusai?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Napi- és hetilapok, periodikák, szaklapok, könyvek, valamint egyéb
+kiadványok: évkönyvek, almanachok, hivatalos közlönyök, cím- és névtárak,
+telefonkönyvek, compassok, kisnyomtatványok.</p>
+</details>
+
+**2. Milyen forrást használna egy személy gazdasági érdekeltségeinek
+kutatásához?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A <em>Nagy Magyar Compass</em>t, a <em>Központi Értesítő</em>t vagy más
+értesítőket – ezek rögzített, ellenőrizhető adatot adnak (cégnév, tisztség,
+dátum), szemben a sajtó társasági rovataival.</p>
+</details>
+
+**3. Hogyan éri el, hogy a kereső csak azokat a találatokat adja, amelyekben egy
+személy vezeték- és keresztneve egymás mellett szerepel?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Idézőjelbe teszi a kifejezést: <code>"Arany János"</code>. Az idézőjel teszi a
+két szót egyetlen keresett kifejezéssé.</p>
+</details>
+
+**4. Miért gyenge bizonyíték a negatív találat az Arcanum Újságokban?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a szöveg OCR-rel készült, nem korrektúrázva. Ha egy szóra nincs találat,
+az lehet azért is, mert a gépi felismerés elrontotta a szót – nem csak azért,
+mert nem szerepel a lapban. Korrektúrázott anyagnál (Kézikönyvtár) a negatív
+találat sokkal erősebb jel.</p>
+</details>
+
+**5. Mi a különbség a „Teljes szöveg" és a „Tulajdonnév – Személy" mezőben
+végzett keresés között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A teljes szövegű keresés <em>betűsort</em> keres: a <code>Széchenyi</code>
+mindent megtalál, a személytől a fürdőn át az utcáig. A tulajdonnév-index mögött
+természetesnyelv-feldolgozás áll: a rendszer előre megjelölte, hogy egy név
+személyre, helyre, intézményre vagy eseményre utal-e. Ez nagyságrendekkel
+csökkenti a zajt – de gépi döntés, tehát tévedhet. Kétes esetben mindkettőt
+érdemes lefuttatni.</p>
+</details>
+
+**6. Honnan vegye a szó szerinti idézetet, és miért?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az <strong>oldalképről</strong>, nem az OCR-szövegből és nem a találati lista
+szövegkivonatából. A gépi felismerés hibázik, és a korabeli helyesírást
+különösen gyakran rontja el; az idézet hűsége csak az eredeti oldalképről
+őrizhető meg.</p>
+</details>
+
+**7. Mennyit tölthet le egyszerre, és mi az, ami kifejezetten tilos?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Egyszerre legfeljebb 50 oldalt. Tilos az adatbázis jelentős részét letölteni –
+különösen egy lap összes számát vagy teljes évfolyamát –, tilos bot vagy script
+használata, a mentett anyag továbbadása, internetre feltöltése, nyomtatásban
+való kiadása és üzleti hasznosítása. Az előfizetés önmagában nem jelent szerzői
+jogi felhasználási engedélyt.</p>
+</details>
+
+**8. Mit tesz lehetővé a térképek georeferálása?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, hogy a történeti térképek mai koordinátarendszerbe illesztve jelenjenek
+meg, tehát <strong>egymásra fektethetők és összehasonlíthatók</strong>, és
+történelmi településnevekre is lehet keresni. Két időpont összevetése önmagában
+is elemzés: látszik, mi épült, mi tűnt el, hogyan változott a beépítettség vagy
+a birtokszerkezet.</p>
+</details>
+
+## Összefoglalás
+
+Az Arcanum Újságok a 19–20. századi magyar történelem legsűrűbb, legfolytonosabb
+forrásanyagát teszi kereshetővé: napilapokat, magazinokat, folyóiratokat, de
+hivatalos kiadványokat – cím- és névtárakat, értesítőket, compassokat – is.
+Egyetemi polgárként **eduID-vel** lépjen be, ettől nyílik meg a teljes tartalom.
+
+A keresés két úton indulhat. Az **egyszerű keresés** idézőjellel tesz két szót
+kifejezéssé; a **részletes keresés** mezőnként dolgozik, és a
+tulajdonnév-indexekben nem betűsorra, hanem entitásra keres. Egy nagy
+találathalmazt a **bal oldali szűkítők** tesznek kutathatóvá – forráskutatásban
+az évkör a leghasznosabb.
+
+A dokumentumnézetből minden hivatkozási adat kiolvasható, és a hivatkozást
+**a mentéssel egy időben** kell felírni. Szó szerinti idézetet mindig az
+**oldalképről** vegyen, soha az OCR-szövegből: a gépi felismerés hibázik, a
+korabeli helyesírást pedig különösen gyakran rontja el. A letöltés korlátozott,
+és az előfizetés önmagában nem jelent szerzői jogi engedélyt.
+
+Végül: a **cikkszegmentálás** teszi lehetővé a cím-, szerző- és
+képaláírás-keresést; az **arckeresés** kutatási haszna mellett komoly etikai
+kérdést vet fel; az **Arcanum Térképek** georeferált katonai felmérései pedig
+egymásra fektethetők, és ezzel a szöveges kutatás térbelivel egészíthető ki.
+
+## Kulcsfogalmak
+
+**arckeresés** – Gépi arcfelismerésen alapuló keresés sajtófotókon és
+illusztrációkon.
+
+**cikkszegmentálás** – A beszkennelt újságoldal cikkekre bontása: az olvasási
+sorrend helyreállítása, a címek és képaláírások felismerése.
+
+**georeferálás** – Történeti térkép mai koordinátarendszerbe illesztése, amelynek
+révén a lapok egymásra fektethetők és összehasonlíthatók.
+
+**kifejezéskeresés (idézőjeles keresés)** – Több szóból álló kifejezés keresése
+egyetlen egységként, idézőjelek közé zárva; enélkül a kereső a szavak külön-külön
+előfordulását is elfogadja.
+
+**oldalszintű találat** – Olyan keresési eredmény, amely nem egy megnevezett
+cikkre, hanem egy teljes újságoldalra mutat.
+
+**tulajdonnév-index (entitáskeresés)** – Olyan keresőmező, amely nem betűsorra,
+hanem a gép által személynek, helynek, intézménynek vagy eseménynek minősített
+névre keres.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Arcanum Újságok – <https://adt.arcanum.com/hu/discover/> – elérve: 2026. 08. 24.
+- Arcanum Újságok: Felhasználási feltételek –
+  <https://www.arcanum.com/hu/adt/felhasznalasi-feltetelek/> – elérve: 2026. 08. 24.
+- Arcanum Térképek – <https://maps.arcanum.com/hu/> – elérve: 2026. 08. 24.
+- Az Arcanum Adatbázis Kiadóról – <https://www.arcanum.com/hu/rolunk/> –
+  elérve: 2026. 05. 29.
+
+### Ajánlott irodalom {-}
+
+- Bertényi Iván (szerk.) 2006: *A történelem segédtudományai.* Budapest.
+- Bánáti Anna: A Bibliával robbantak be, ma már 40 millió digitalizált oldalnál
+  tartanak – az Arcanum-sztori. *Forbes* –
+  <https://forbes.hu/a-magazin/a-bibliaval-robbantak-be-ma-mar-40-millio-digitalizalt-oldalnal-tartanak-az-arcanum-sztori/>
+  – elérve: 2026. 05. 21.
+- Arcanum blog (felhasználási példák) – <https://arcanum.blog.hu/> – elérve: 2026. 05. 29.
+- Optical Character Recognition (kutatási segédlet, Penn State University
+  Libraries) – <https://guides.libraries.psu.edu/OCR> – elérve: 2026. 05. 22.
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ajánlott irodalomként a digitalizált sajtó forráskritikájáról szóló magyar
+módszertani szakirodalom kívánkozik még ide (az OCR-hibák hatása a keresésre; a
+sajtó mint történeti forrás), valamint a georeferált térképek történeti
+felhasználásáról szóló tanulmányok.
+:::
+
+## Linkek és eszközök
+
+| Név | URL | Mire jó? |
+|---|---|---|
+| Arcanum Újságok | <https://adt.arcanum.com/hu/discover/> | korabeli sajtó és hivatalos kiadványok teljes szöveggel |
+| Felhasználási feltételek | <https://www.arcanum.com/hu/adt/felhasznalasi-feltetelek/> | letöltési korlátok, idézés, szerzői jog |
+| Arcanum Térképek | <https://maps.arcanum.com/hu/> | georeferált történeti térképek |
+| Arcanum (szolgáltatásismertető) | <https://www.arcanum.com/hu/> | a felületek áttekintése |
+| Az Arcanum Adatbázis Kiadóról | <https://www.arcanum.com/hu/rolunk/> | a szolgáltató bemutatkozása |

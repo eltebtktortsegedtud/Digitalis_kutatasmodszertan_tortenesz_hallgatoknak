@@ -1,0 +1,430 @@
+# Az Arcanum tudományos gyűjteményei {#arcanum}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 60 perc |
+| **Előfeltétel** | [Szaktárs](#szaktars) |
+| **Folytatás** | [Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei](#arcanum-forras) – a III. részben |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ehhez a fejezethez nem volt anyag a projektmappában. A fejezet a felületek saját
+dokumentációja és a szerkesztő próbakeresései alapján készült, **2026. augusztus
+21-i állapot szerint**, ELTE-s intézményi hozzáféréssel.
+
+**Az Arcanum anyaga két fejezetre oszlik.** Ugyanaz a szolgáltató ugyanazon a
+keresőnyelven kínál szakirodalmat és forrást is – ezért itt a **szakirodalmi**
+használatról van szó (Kézikönyvtár, tudományos folyóiratok), a korabeli sajtó és
+a történeti térképek pedig a III. részben, az
+[Arcanum forrásgyűjteményei](#arcanum-forras) fejezetben szerepelnek.
+
+**Ellenőrizendő és pótlandó:** (1) képernyőképek – bejelentkezést igényelnek,
+ezért a szerzőnek kell elkészítenie őket; (2) az oldalszám és a
+gyűjteményösszetétel folyamatosan változik, félévente frissítendő; (3) az ELTE
+előfizetésének pontos köre a könyvtárral tisztázandó.
+:::
+
+## Az eszköz alapadatai
+
+Az Arcanum nem egyetlen felület, hanem öt szolgáltatás – az adatlap ezért a
+szolgáltatót és a közös jellemzőket rögzíti, a felületek megoszlását pedig az
+1. ábra mutatja.
+
+| | |
+|---|---|
+| **Eszköz neve** | Az Arcanum felületei (Arcanum Digitális Tudománytár, Arcanum Újságok, Kézikönyvtár, Arcanum Térképek, [Hungaricana](#hungaricana)) |
+| **URL** | <https://www.arcanum.com/hu/> · <https://adt.arcanum.com/> · <https://maps.arcanum.com/> |
+| **Üzemeltető** | Arcanum Adatbázis Kiadó (1989 óta működik) |
+| **Hozzáférés** | **A keresés díjtalan, a teljes megjelenítés előfizetéses.** Intézményi (ELTE-s) és egyéni előfizetés is köthető; a Hungaricana szabadon hozzáférhető |
+| **Regisztráció** | Az előfizetéshez kötött tartalmakhoz szükséges |
+| **Tartalomtípus** | Folyóiratok, napilapok, könyvek, lexikonok, kézikönyvek, térképek – **teljes szöveggel** |
+| **Időkörök** | A 18. századtól napjainkig; a sajtóanyag súlypontja a 19–20. század |
+| **Fontos korlát** | A szöveg jelentős része **OCR-rel** készült, nem korrektúrázott – ezért kell csonkolással keresni (lásd [OCR](#ocr)) |
+
+## Miről szól ez a fejezet?
+
+Az Arcanum Adatbázis Kiadó 1989 óta működik, és mára a magyar digitalizált
+szöveganyag legnagyobb szolgáltatója. Öt felületet üzemeltet, és a
+történészhallgatók tipikus hibája, hogy **mindegyiken ugyanazt keresik** – vagy
+azt hiszik, hogy egy felület mindent tartalmaz.
+
+Ez a fejezet azt mutatja meg, mit tud az Arcanum **szakirodalmi** eszközként: hol
+találja meg a kézikönyveket és lexikonokat, hogyan keres tudományos
+folyóiratcikkre, és milyen keresőnyelvvel dolgozik a rendszer. A korabeli sajtó
+és a történeti térképek – vagyis az Arcanum **forrásként** való használata – a
+III. részben, az [Arcanum forrásgyűjteményei](#arcanum-forras) fejezetben
+következik.
+
+A [Szaktárs](#szaktars) (könyvek) és a [Hungaricana](#hungaricana)
+(közgyűjtemények) szintén önálló fejezetet kapott.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. egy konkrét kutatási kérdéshez kiválassza a megfelelő Arcanum-felületet, és
+   indokolja a választást;
+2. megkülönböztesse a korrektúrázott és az OCR-rel készült szöveget, és
+   megmondja, ez hogyan hat a keresés megbízhatóságára;
+3. megnevezze a Kézikönyvtár legfontosabb történészi segédműveit, és megmondja,
+   melyik kérdéshez melyiket nyitná meg;
+4. eldöntse egy Arcanum-találatról, hogy az adott kutatási kérdéshez forrás vagy
+   szakirodalom;
+5. alkalmazza az Arcanum keresőnyelvét: a csonkolást, a logikai és a távolsági
+   operátorokat.
+:::
+
+## Bevezetés
+
+![**1. ábra.** Melyik Arcanum-felületen mit keressen? A döntés a dokumentumtípuson múlik, nem a témán.](images/arcanum/01-arcanum-terkep.svg)
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Az ábra legfontosabb sora a piros. A **Kézikönyvtár** szövege kézi szedésű és
+korrektúrázott: ha ott valamire nincs találat, az elég erős jel arra, hogy
+tényleg nincs benne. A többi felület szövege **OCR-rel** készült: ott a
+negatív találat sokkal gyengébb bizonyíték, mert a keresés a felismerési hibákon
+elcsúszhat.
+:::
+
+## 1. Arcanum Kézikönyvtár
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: Arcanum Kézikönyvtár**
+
+Az Arcanum korábbi CD- és DVD-ROM-kiadványaiból létrehozott, **ingyenes** online
+gyűjtemény: lexikonok, szótárak, helységnévtárak, szépirodalmi életművek és
+történeti alapművek. Ezek az anyagok **kézi szedéssel készültek és
+korrektúrázottak** – nem OCR-rel.
+:::
+
+Történész szempontból ez a legjobb ár-érték arányú felület a magyar interneten:
+ingyenes, és éppen azokat a segédkönyveket tartalmazza, amelyeket a kutatás
+minden fázisában használni kell. Néhány, amit érdemes ismerni:
+
+- **A Pallas nagy lexikona** – a 19. század végi tudásállapot tükre; egyszerre
+  segédeszköz és korabeli forrás;
+- **Szinnyei József: Magyar írók élete és munkái** és a **Magyar életrajzi
+  lexikon** – életrajzi alapadatok;
+- **Nagy Iván: Magyarország családai** és **Kempelen Béla: Magyar nemes
+  családok** – családtörténet;
+- **Borovszky Samu: Magyarország vármegyéi és városai**, **Csánki Dezső:
+  Magyarország történelmi földrajza a Hunyadiak korában** – hely- és
+  birtoktörténet;
+- **Fényes Elek: Magyarország geográfiai szótára**, **Vályi András: Magyarország
+  leírása** – 18–19. századi országleírások;
+- **helységnévtárak**: az 1913-as helységnévtár, a második és a harmadik katonai
+  felmérés helységnevei, Gyalay Mihály igazgatástörténeti helységnév-lexikona;
+- **Turul 1883–1950** – a genealógiai és heraldikai szakfolyóirat teljes
+  évfolyamai;
+- **Magyar Történeti Életrajzok**, **A magyar nemzet története**, **Az
+  Osztrák-Magyar Monarchia írásban és képben**.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A helységnévtárak a leggyakrabban alulhasznált eszközök.** Ha egy forrásban
+olyan településnév szerepel, amelyet a mai térképen nem talál, szinte biztosan
+ezekben van a válasz: a település nevet változtatott, egyesült, vagy a
+határváltozások után másik országhoz került. Enélkül a földrajzi adat
+értelmezhetetlen – és a [térképes vizualizáció](#vizualizacio) is hibás lesz.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A lexikon kettős természetű.** A Pallas nagy lexikona *segédeszközként*
+harmadlagos forrás: gyors tájékozódásra jó, hivatkozni nem illik rá (lásd
+[Mi a forrás?](#mi-a-forras)). De ha a kutatási kérdése a századforduló
+gondolkodására vonatkozik, **elsődleges forrás** lesz belőle – mert megmutatja,
+mit tudott és hogyan gondolkodott a korszak művelt közönsége. Ugyanaz a
+szócikk, két különböző szerep.
+:::
+
+## 2. Tudományos folyóiratok a periodika-adatbázisban
+
+Az **Arcanum Újságok** (korábbi nevén Arcanum Digitális Tudománytár, ADT) nemcsak
+napilapokat és képes magazinokat tartalmaz, hanem **tudományos folyóiratok**
+teljes évfolyamait is: a *Századok*, az *Agrártörténeti Szemle* és sok más
+szakfolyóirat évtizedeit. Szakirodalom-kereséskor ez a felület tehát ugyanolyan
+fontos, mint a [MATARKA](#matarka) vagy a [Szaktárs](#szaktars) – csak mást tud.
+
+| Felület | Mit talál meg? |
+|---|---|
+| [MATARKA](#matarka) | azt a cikket, amelynek a **címében** szerepel a szó |
+| [Szaktárs](#szaktars) | azt a **könyvet**, amelynek a szövegében szerepel |
+| **Arcanum Újságok** | azt a **folyóiratcikket**, amelynek a szövegében – vagy akár a **lábjegyzetében** – szerepel |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A lábjegyzet-keresés az Arcanum egyik legkevésbé ismert lehetősége.** A
+részletes keresésben külön mezőként szerepel a *Lábjegyzet*. Ezzel arra lehet
+rákeresni, hogy **kit hivatkoztak** – vagyis a magyar szakirodalom
+hivatkozási hálózatába lehet belelátni ott is, ahol nincs adatbázisszintű
+idézettségi mutató.
+
+Ez a [MTMT](#mtmt) idézettségi adatainak kézi, de sokszor gazdagabb kiegészítése:
+a régi évfolyamok hivatkozásai ugyanis nem kerültek be a modern
+adatbázisokba.
+:::
+
+A részletes keresés összes mezőjét – köztük a tulajdonnév-indexeket – az
+[Arcanum forrásgyűjteményei](#arcanum-forras) fejezet mutatja be, mert ott
+válnak igazán fontossá.
+
+## 3. Ami mindegyik felületen közös: a keresőnyelv
+
+Mivel mindegyik felületet ugyanaz a cég fejleszti, a **keresőnyelv is azonos**.
+A [Szaktárs](#szaktars) fejezetben részletesen tárgyalt eszközök itt is
+működnek:
+
+- **csonkolás**: `*` (tetszőleges számú karakter), `?` (0 vagy 1), `!` (pontosan 1);
+- **operátorok**: `AND`, `OR`, `NOT`;
+- **távolsági operátorok**: `nW` (kötött sorrend), `nN` (szabad sorrend);
+- **kifejezés**: idézőjel vagy `0W`.
+
+Aki egy felületen megtanulja, mind az ötön tudja használni.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért különösen fontos a csonkolás a sajtóanyagban?**
+
+Három ok is van rá, és mind a háromra ugyanaz a megoldás.
+
+1. **Az OCR hibázik.** A 19. századi újságpapír megsárgul, a nyomás
+   egyenetlen, a betűk összefolynak. Egy-egy karakter félreolvasása elég ahhoz,
+   hogy a szó ne legyen megtalálható.
+2. **A helyesírás változott.** A *czigány*, a *cz*-vel írt szavak, a hosszú és
+   rövid magánhangzók ingadozása mind a 19. századi szövegek jellemzője.
+3. **A magyar toldalékol.** A `filoxéra` nem találja meg a `filoxérát`,
+   `filoxérának`, `filoxérával` alakokat – a `filoxér*` viszont igen.
+
+A harmadik a leggyakoribb hiba, és a legkönnyebben orvosolható: **magyar
+szövegben csonkolással keressen**, ne pontos alakra.
+:::
+
+## 4. Forrás vagy szakirodalom? – a gyűjtemény kettőssége
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Az Arcanum Újságok egyetlen felületen kínálja a *Századok* és a *Népszabadság*
+évfolyamait. Az egyik tudományos folyóirat, a másik napilap – de a kereső
+mindkettőt ugyanúgy adja vissza, és a találati listán semmi nem figyelmezteti
+rá, hogy más típusú dokumentumot lát.
+
+A besorolás – ahogy a [Mi a forrás?](#mi-a-forras) fejezetben láttuk – a kutatási
+kérdésen múlik. Egy 1985-ös *Agrártörténeti Szemle*-tanulmány a filoxéráról
+**szakirodalom**; ugyanaz a tanulmány **forrás**, ha az 1980-as évek magyar
+agrártörténet-írását kutatja. Egy 1875-ös napilap tudósítása a filoxéráról
+**forrás**; de ha a lap szerkesztői gyakorlatát kutatja, akkor a vizsgálat
+tárgya.
+
+**A gyakorlati szabály:** minden ADT-találatnál tegye fel a kérdést, mielőtt
+felhasználja – és a hivatkozásban is ennek megfelelően kezelje.
+:::
+
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Épp ezért oszlik az Arcanum anyaga két fejezetre ebben a könyvben. Amit itt
+olvasott – a Kézikönyvtár, a folyóiratcikkek és a keresőnyelv –, az a
+**szakirodalom** felkutatását szolgálja. A korabeli sajtó és a történeti
+térképek használatáról, valamint a hozzájuk tartozó forráskritikáról a III.
+részben, az [Arcanum forrásgyűjteményei](#arcanum-forras) fejezetben lesz szó.
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy helységnév, amit a mai térképen nem talál**
+
+Tegyük fel, hogy egy 1873-as vármegyei iratban a *Petenye* településnév
+szerepel, de a mai térképen nincs ilyen. Mit tegyen?
+
+**1. lépés – ne a keresőmotorral kezdje.** Egy általános webes keresés vagy
+semmit nem ad, vagy találomra összekevert helyneveket. A kérdés nem az, hogy
+„hol van Petenye", hanem az, hogy **mikor és milyen néven létezett**.
+
+**2. lépés – helységnévtár.** A Kézikönyvtár helységnévtárai pontosan erre
+valók: az 1913-as helységnévtár, a katonai felmérések helységnevei és Gyalay
+Mihály igazgatástörténeti helységnév-lexikona egymás után megmutatják, hogy egy
+település mikor milyen néven, melyik vármegyében szerepelt.
+
+**3. lépés – az eredmény értelmezése.** Egy magyar település neve a 19–20.
+században többször is változhatott: **névmagyarosítás**, **községegyesítés**,
+majd a **határváltozások** után idegen nyelvű hivatalos név. Ugyanaz a hely
+tehát négy-öt néven is szerepelhet a forrásokban.
+
+**4. lépés – ellenőrzés térképen.** A megtalált nevet érdemes az
+[Arcanum Térképeken](#arcanum-forras) is megnézni: a katonai felmérések
+georeferált lapjain a történelmi név rákereshető, és a mai térképre fektetve
+azonnal látszik, hol volt.
+
+**Miért fontos ez?** Mert enélkül a földrajzi adat értelmezhetetlen. Ha egy
+adatbázisba vagy térképes ábrába a forrásban talált nevet változtatás nélkül
+viszi be, a [vizualizáció](#vizualizacio) is hibás lesz – és a hiba nem fog
+látszani rajta. Ugyanezt a jelenséget mutatja az
+[AdatbázisokOnline](#aol) fejezet helynévállapotokról szóló része is.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Felületválasztás (15 perc)**
+
+Az alábbi öt kutatási feladathoz nevezze meg, melyik Arcanum-felületen kezdene,
+és indokolja egy mondatban.
+
+a) Meg kell tudnia, mikor és milyen néven létezett egy ma már nem létező falu.
+b) Egy 1907-es sztrájkról korabeli tudósítást keres.
+c) Egy 2015-ös monográfia állítását szeretné ellenőrizni.
+d) Egy 18. századi birtok pontos elhelyezkedését keresi.
+e) Egy 19. századi író életrajzi adatait keresi.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Csonkolás a gyakorlatban (20 perc)**
+
+Válasszon egy magyar közszót vagy településnevet, amely a témájához tartozik.
+
+a) Keressen rá pontos alakban az Arcanum Újságokban, és jegyezze fel a
+   találatszámot.
+b) Keressen rá csonkolva (`*`), és jegyezze fel a találatszámot.
+c) Mekkora a különbség? Nézze meg tíz találat szövegkörnyezetét a csonkolt
+   keresésből: hány olyan van köztük, amelyet a pontos keresés kihagyott volna,
+   és miért (toldalék? helyesírás? OCR-hiba?).
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Lexikon mint forrás (írásbeli, fél oldal)**
+
+Keressen ki egy szócikket a *Pallas nagy lexikoná*ból egy olyan témában, amelyet
+ismer. Írja le, (a) mit használna belőle **segédeszközként**, és (b) mit mondana
+el ugyanez a szócikk **forrásként** a századforduló gondolkodásáról.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a legfontosabb minőségi különbség a Kézikönyvtár és a többi
+Arcanum-felület szövege között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A Kézikönyvtár anyaga kézi szedéssel készült és korrektúrázott, a többi
+felületé optikai karakterfelismeréssel. Ezért a Kézikönyvtárban a negatív találat
+erős jel arra, hogy tényleg nincs benne az adott kifejezés; az OCR-es
+felületeken a negatív találat sokkal gyengébb bizonyíték.</p>
+</details>
+
+**2. Melyik Kézikönyvtár-műhöz nyúlna, ha egy 19. századi szerző életrajzi
+adataira van szüksége – és melyikhez, ha egy eltűnt település nevét keresi?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Életrajzi adathoz Szinnyei József <em>Magyar írók élete és munkái</em> vagy a
+<em>Magyar életrajzi lexikon</em>; eltűnt településhez a helységnévtárak – az
+1913-as helységnévtár, a katonai felmérések helységnevei vagy Gyalay Mihály
+igazgatástörténeti helységnév-lexikona.</p>
+</details>
+
+**3. Mit talál meg az Arcanum Újságok lábjegyzet-keresése, amit a MATARKA és a
+Szaktárs nem?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, hogy <em>kit hivatkoztak</em> egy folyóiratcikkben. A MATARKA a cikkek
+címét indexeli, a Szaktárs könyvek szövegében keres; a lábjegyzet-mezővel viszont
+a magyar szakirodalom hivatkozási hálózatába lehet belelátni – különösen a régi
+évfolyamokban, amelyek nem kerültek be a modern idézettségi adatbázisokba.</p>
+</details>
+
+**4. Miért kell magyar szövegben csonkolással keresni?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Három ok miatt: a magyar toldalékoló nyelv (a „filoxéra" nem találja meg a
+„filoxérát"), a régi szövegek ingadozó helyesírása, és az OCR felismerési hibái.
+Mindháromra ugyanaz a megoldás: a csonkolókarakter.</p>
+</details>
+
+**5. Ugyanaz a felület egyszerre kínál napilapot és tudományos folyóiratot.
+Miért probléma ez, és mi a megoldás?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a találati lista nem különbözteti meg őket, holott az egyik jellemzően
+forrás, a másik szakirodalom – és a kettőhöz más kritikai eszközök kellenek. A
+megoldás nem a felületen van: minden találatnál a kutatónak kell eldöntenie a
+saját kérdése alapján, milyen szerepben használja a dokumentumot.</p>
+</details>
+
+## Összefoglalás
+
+Az Arcanum öt felülete együtt a magyar digitalizált szöveganyag gerincét adja, és
+mindegyik más dokumentumtípusra való: könyvre a [Szaktárs](#szaktars),
+periodikumra az Újságok, segédkönyvre a Kézikönyvtár, térképre a Térképek,
+levéltári és múzeumi anyagra a [Hungaricana](#hungaricana). A keresőnyelv mind az
+ötön azonos, tehát egyszer kell megtanulni.
+
+**Szakirodalmi eszközként** két dolog számít igazán. A **Kézikönyvtár** ingyenes
+és korrektúrázott: itt a negatív találat erős jel, és itt vannak azok a
+segédművek – életrajzi lexikonok, helységnévtárak, országleírások –, amelyekre a
+kutatás minden fázisában szükség van. Az **Arcanum Újságok** pedig nemcsak
+sajtót, hanem tudományos folyóiratokat is tartalmaz, méghozzá a
+**lábjegyzeteikkel együtt** kereshetően.
+
+Egy technikai és egy módszertani tanulság. A technikai: **magyar szövegben
+csonkolással keressen** – a toldalékolás, a régi helyesírás és az OCR mind ezt
+kívánja. A módszertani: az a felület, amely egyszerre kínál napilapot és
+szakfolyóiratot, **nem dönti el Ön helyett**, hogy forrást vagy szakirodalmat
+talált. Ez a döntés a kutatási kérdésből következik, és a kutatóé marad – erről
+szól a következő rész [Arcanum forrásgyűjteményei](#arcanum-forras) fejezete.
+
+## Kulcsfogalmak
+
+**Arcanum Kézikönyvtár** – Az Arcanum ingyenes online gyűjteménye lexikonokból,
+szótárakból, helységnévtárakból és történeti alapművekből; szövege kézi szedésű
+és korrektúrázott.
+
+**Arcanum Újságok (ADT)** – Magyarország legnagyobb digitális
+periodika-adatbázisa; a keresés díjtalan, a megjelenítés előfizetéses. Napilapok
+mellett tudományos folyóiratokat is tartalmaz.
+
+**korrektúrázott szöveg** – Kézi szedéssel vagy utólagos emberi javítással
+készült digitális szöveg, szemben az OCR nyers kimenetével; itt a negatív találat
+erős bizonyíték.
+
+**csonkolás** – Keresési fogás, amellyel a szótő után tetszőleges karakterek
+állhatnak (`*`); magyar szövegben a toldalékolás miatt szinte mindig szükséges.
+
+**távolsági operátor** – Olyan keresőoperátor, amely két szó közötti legnagyobb
+távolságot szabja meg (`nW` kötött, `nN` szabad sorrenddel).
+
+**helységnévtár** – Segédkönyv, amely rögzíti, hogy egy település mikor milyen
+néven és melyik közigazgatási egységben szerepelt; nélküle a történeti földrajzi
+adat értelmezhetetlen.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Az Arcanum Adatbázis Kiadó portáljainak saját ismertetői és súgóoldalai
+  (arcanum.com, adt.arcanum.com, maps.arcanum.com), valamint a szerkesztő
+  próbakeresései – elérve: 2026. 08. 21.
+
+### Ajánlott irodalom {-}
+
+- Ring Orsolya: Történeti források kiadása a digitális világban – lehetőségek és
+  gyakorlat. *Magyar Tudomány* 186. (2025) 10. sz. 2039–2050.
+  <https://www.akjournals.com/view/journals/2065/186/10/article-p2039.xml>
+
+## Linkek és eszközök
+
+- Arcanum – <https://www.arcanum.com/hu/> – elérve: 2026. 08. 21.
+- Arcanum Újságok (ADT) – <https://adt.arcanum.com/hu/> – elérve: 2026. 08. 21.
+- Arcanum Kézikönyvtár – <https://www.arcanum.com/hu/online-kiadvanyok/> – elérve: 2026. 08. 21.
+- Arcanum Térképek – <https://maps.arcanum.com/hu/> – elérve: 2026. 08. 21.
+- Szaktárs – <https://www.szaktars.hu/> – elérve: 2026. 08. 21.
+- Hungaricana – <https://hungaricana.hu/hu/> – elérve: 2026. 08. 21.

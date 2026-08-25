@@ -1,0 +1,479 @@
+# Magyar Tudományos Művek Tára (MTMT) {#mtmt}
+
+| | |
+|---|---|
+| **Szerző(k)** | Selmeczi Péter |
+| **Becsült feldolgozási idő** | 45 perc |
+| **Előfeltétel** | [Szakirodalomkeresés](#szakirodalomkereses) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Magyar Tudományos Művek Tára (MTMT) |
+| **URL** | <https://mtmt.hu/> |
+| **Üzemeltető** | Magyar Tudományos Akadémia Könyvtár és Információs Központ (MTA KIK) |
+| **Hozzáférés** | Ingyenes. Az adatbázisban szereplő rekordok kereséséhez, táblázatos összefoglalók eléréséhez regisztráció nem szükséges. |
+| **Regisztráció** | Csak a kutatói felhasználói felület eléréséhez, új adatok beviteléhez szükséges. |
+| **Tartalomtípus** | Szakirodalmi és tudományos ismeretterjesztő művek leíró adatai; szerzőik azonosító-, idézettségi és publikációs adatai |
+| **Időkörök** | Kb. a 20. század második felétől napjainkig |
+
+## Miről szól ez a fejezet?
+
+Ebben a fejezetben a Magyar Tudományos Művek Tára (MTMT) nevű online
+bibliográfiai adatbázisról lesz szó. Bemutatjuk, milyen funkciókkal rendelkezik,
+és hogy mennyiben segíti egy kutatói életpálya állomásainak és termékeinek
+nyilvántartását, illetve karbantartását.
+
+Az MTMT nem önmagában áll: a szerzői és a dokumentumazonosítókkal együtt alkot
+rendszert. Ennek áttekintése az
+[ORCID és DOI](#orcid-doi) fejezet 1. ábráján található.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. önállóan futtasson egyszerű és részletes kereséseket az MTMT-ben;
+2. önállóan elérje az adott tudományos művek leíró adatait;
+3. önállóan kezelje a kapott bibliográfiai listákat, és ezeket különböző
+   formákban lementse és exportálja;
+4. önállóan elérje a kiválasztott szerző publikációs tevékenységéhez tartozó
+   összefoglalókat (táblázat, diagram);
+5. önállóan bibliográfiát hozzon létre egy szabadon választott kutatási témához,
+   az adatbázis rekordjai alapján.
+:::
+
+## Bevezetés
+
+Akár egy szemináriumi dolgozathoz, akár egy rövidebb, szóbeli prezentáció
+elkészítéséhez érdemes előzetesen körbejárnunk, hogy az adott témának milyen
+elérhető forrásai, szakirodalma van. Régen gyakran elég volt ehhez besétálni a
+legközelebbi könyvtárba, végigpillantva a polcokon sorakozó könyveken – ma
+azonban, ahogyan folyamatosak az új tudományos eredmények, a tájékozódás is
+egyre nehezebb a gyarapodó tudásanyagban. Így szükségszerű a vonatkozó munkák
+szabványosított nyilvántartása (katalógusok), listázása (bibliográfiák),
+kereshetővé és széles körben elérhetővé tétele (modern adatbázisok, online
+repozitóriumok) – ezekről a korábbi fejezetekben bővebben is volt már szó.
+
+A tudományos műveket leíró és elérhetővé tevő adatbázisok tematikailag, területi
+(nemzetközi vagy egy adott ország tudományos műveire fókuszáló) és nyelvi
+szempontokból is kategorizálhatók. Az itt bemutatásra kerülő MTMT kifejezetten a
+Magyarországon megjelenő tudományos művekre fókuszál, így ha egy-egy téma magyar
+szakirodalmát szeretnénk összegyűjteni, fontos kiindulópontként szolgálhat –
+érdemes hát megismerni.
+
+## 1. Mi az MTMT?
+
+A Magyar Tudományos Művek Tára (MTMT) a hazai tudományos közleményeket és
+idézéseiket nyilvántartó bibliográfiai adatbázis (<https://mtmt.hu/>).
+2009-ben hozták létre; az ELTE
+2010-ben az elsők között, alapító intézményként csatlakozott hozzá. Az
+adatbázisban minden magyar kutatónak kötelessége rögzíteni tudományos
+publikációinak bibliográfiai adatait a Magyar Tudományos Akadémiáról szóló
+1994. évi XL. törvény 19/A. §-a szerint.
+
+Az MTMT fő célja a hazai tudományos publikációk és idézetek hiteles, országos és
+teljes körű gyűjteményének, valamint nemzeti bibliográfiai adatbázisának
+létrehozása és fenntartása, hogy hiteles információt szolgáltasson az egyéni és
+intézményi tudományos teljesítményről.
+
+A kutatók és oktatók számára az MTMT-ben való regisztráció számos előnnyel jár,
+mivel egy országosan egységes rendszerről beszélhetünk, amely alkalmas személyes
+tudományos bibliográfia építésére és karbantartására; segíti pályázatok,
+tudományos jelentések elkészítését és értékelését (a legtöbb tudományos
+pályázathoz elvárás is a kutató MTMT-elérésének csatolása); a publikációs lista
+és az értékelő táblázatok pedig nyilvánosan és szabadon elérhetők. Lehetőség van
+a szerző publikációs listájára mutató link másolására más oldalakra; de
+tudománymetriai szempontból talán a legfontosabb az, hogy az MTMT révén a kutató
+egységes formában tudja nyilvántartani munkáinak idézettségét, az adatok pedig
+széles körben ismert import-export formátumokban őrződnek.
+
+Az MTMT működésének intézményi és jogi hátteréről, az adatbázisban szereplő
+adatok ellenőrzéséről, hitelességéről és az adatszolgáltatás felelősségéről
+bővebben az [MTMT bemutatkozó oldalán](https://mtmt.hu/bemutatkozas/) olvashat.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: bibliográfia**
+
+Egy adott témához köthető szakszerű irodalomjegyzék.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: online repozitórium**
+
+Olyan digitális archívum, amely tudományos publikációkat, kutatási anyagokat és
+forrásokat tesz szabadon vagy korlátozott hozzáféréssel elérhetővé. Lehet
+egyetemi adatbázis, nemzeti könyvtári gyűjtemény vagy tematikus történeti
+repozitórium.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: tudománymetria**
+
+A tudománymetria kvantitatív módszerek segítségével méri és elemzi a kutatók,
+tudományos intézmények és tudományos kiadványok tevékenységét. Célja, hogy a
+tudományos teljesítményt objektív mutatókkal (például publikációk és
+hivatkozások számával) jellemezze, amelyek jelzik egy kutató vagy kutatócsoport
+hatását a kutatói közösség számára.
+:::
+
+![**1. ábra.** Az MTMT nyilvános felülete – bejelentkezés nélkül is kereshető. *(Képernyőkép, 2026. 08. 23.)*](images/mtmt/01-nyilvanos.jpg)
+
+## 2. A felület felépítése
+
+Az MTMT oldala bárki számára elérhető, azonban mivel több funkcióval is
+rendelkezik, ezen funkciók felhasználói köre egyes esetekben korlátozott. Az
+adatbázis állományában bárki szabadon kereshet, azonban újabb rekordokat csak
+regisztrált felhasználók adhatnak hozzá az online gyűjteményhez. Jelen
+fejezetben ez utóbbival nem foglalkozunk: kizárólag azt tekintjük át, hogyan
+lehet keresni az adatbázisban, és a kiadott találatokkal mit kezdhetünk a
+későbbiekben (importálási lehetőségek).
+
+A nyitóoldalon találjuk a különböző funkciókra mutató gombokat, az aktuális
+híreket, illetve az oldal üzemeltetéséhez kapcsolódó, különböző címszavak alatt
+futó linkeket (lásd az MTMT logó melletti, legfelső sávot).
+
+Nekünk most a *Nyilvános keresőfelületre* (<https://m2.mtmt.hu/gui2/>) lesz
+szükségünk, erre kattintsunk rá.
+
+![**2. ábra.** Az MTMT kezdőoldala. *(Forrás: <https://mtmt.hu/> – elérve: 2026. 08. 06.)*](images/mtmt/image15.jpg)
+
+## 3. Keresés és böngészés
+
+A nyilvános keresőfelületre jutva a bal oldalon és fent is egy keresősávot
+láthatunk, ahol beállíthatjuk, hogy pontosan milyen adatra szeretnénk rákeresni:
+szerző, intézmény, témakör; a fenti sávban pedig akár közleményre (annak címére)
+is.
+
+![**3. ábra.** Az MTMT nyilvános keresőfelülete. *(Forrás: <https://m2.mtmt.hu/gui2/> – elérve: 2026. 08. 06.)*](images/mtmt/image8.jpg)
+
+### 3.1 Egyszerű keresés
+
+Ha a felső sávban a *Közleményeket* állítjuk be keresési feltételként, akkor a
+beírt keresőkifejezésre olyan listát fogunk kapni, amely minden olyan tételt
+tartalmaz, amelynek valamelyik adatmezejében (szerző, cím stb.) az adott
+kifejezés szerepel. Például ha a „Selmeczi György” kifejezésre keresünk így rá,
+akkor a találatok között lesznek olyanok, amelyeknek az egyik szerzőjét hívják
+így, míg más találatoknál a cím mezőben szerepel ez a kifejezés (például a
+zeneszerző Selmeczi György által írt egyik darabot valaki előadta, és mint
+művészeti-tudományos produktumot felvitte az adatbázisba a saját nevével).
+
+![**4. ábra.** Egyszerű keresés a „Selmeczi György” kifejezésre. *(Forrás: [MTMT nyilvános kereső](https://m2.mtmt.hu/gui2/?mode=search&query=publication;labelOrMtid;eq;Selmeczi%20Gy%C3%B6rgy) – elérve: 2026. 08. 06.)*](images/mtmt/image1.jpg)
+
+Ha kifejezetten valakinek a műveire vagyunk kíváncsiak, akkor beállíthatjuk,
+hogy *Szerzőre* keressünk. Ha beírjuk, hogy „Fazekas István”, akkor az oldal nem
+műveket listáz ki automatikusan, hanem azokat a szerzői rekordokat, amelyekben a
+„Fazekas” és az „István” kifejezés szerepel. A különböző szerzőknél zárójelben
+fel vannak tüntetve azok a tudományterületek, tudományágak, amelyekben
+publikálnak. Ez az egyes hasonló vagy azonos nevű névalakok megkülönböztetését
+célozza. Hasonlóan működik a másik két kereséstípus, az *Intézmény*
+(intézményhez rendelt publikációk) és a *Témakör* (témakörökhöz rendelt
+publikációk) is.
+
+![**5. ábra.** Egyszerű keresés szerzőre, a „Fazekas István” kifejezésre. *(Forrás: [MTMT szerzőkeresés](https://m2.mtmt.hu/gui2/?mode=search&query=author;label;any;Fazekas%20Istv%C3%A1n) – elérve: 2026. 08. 06.)*](images/mtmt/image10.jpg)
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Az MTMT-ben a korábban tanult, kereséseknél gyakran használható vezérlőjelek
+vagy vezérlőkarakterek – mint az idézőjel („ ”), a kérdőjel (?) és a csillag (\*)
+– **nem használhatók**.
+:::
+
+### 3.2 Szűrők és összetett keresés
+
+Lehetőség van részletes keresésre is az adatbázisban, amelyhez a fenti részletes
+keresősablon használható. Itt több paraméter állítható be, többek között a
+dokumentum típusa, besorolása (műfaja) és a megjelenés éve. Ez mind lehetőséget
+ad arra, hogy különböző paraméterek szerint szűkített találati listát kapjunk az
+MTMT-be feltöltött publikációkból.
+
+Például ha arra vagyunk kíváncsiak, hogy a trianoni békeszerződés centenáriumi
+évétől (2020) kezdve milyen, kifejezetten tudományos munkák jelentek meg a
+témában, amelyeknek Ablonczy Balázs a szerzője, akkor érdemes bizonyos
+szűkítőket beállítanunk. A *Részletes keresésre* kattintva, a lenyílt
+keresőablakban állítsuk be a *Típusnál* az „összes típust”, a *Jellegnél* a
+„tudományost”, a *Keresőszó* mezőbe a „Trianon” kifejezést, a *Szerző* mezőbe az
+„Ablonczy Balázs” nevet, majd állítsuk be, hogy a *Kezdő év* a 2020 legyen; a
+*Záró év* mezőt hagyjuk üresen.
+
+![**6. ábra.** A részletes kereséspanel használata. *(Forrás: <https://m2.mtmt.hu/gui2> – elérve: 2026. 08. 06.)*](images/mtmt/image4.jpg)
+
+Így megkapjuk, hogy hány olyan kiadvány jelent meg 2020-tól napjainkig, amelynek
+egyik szerzője Ablonczy Balázs, és valamely mezőjében tartalmazza a „Trianon”
+kifejezést.
+
+![**7. ábra.** A részletes keresés eredménye. *(Forrás: [MTMT részletes keresés](https://m2.mtmt.hu/gui2/?mode=search&query=publication;category.mtid;eq;1;labelOrMtid;eq;Trianon;authorships;any;Ablonczy%20Bal%C3%A1zs;publishedYear;ge;2020) – elérve: 2026. 08. 06.)*](images/mtmt/image14.jpg)
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Bármilyen adatbázisban, bármilyen témában is keresünk, mindig futtassuk le a
+kereséseinket több keresőkifejezéssel is, több szó- és szövegvariánssal,
+különböző szűrők beállításával. Ezáltal is növelhetjük az esélyeinket, hogy minél
+több használható találatot kapjunk.
+
+Jelen esetben például a „Trianon” címszóra kerestünk rá, így azokat a
+találatokat kaptuk, amelyek valamelyik adatmezejében szerepel ez a szó – de
+magával a történelmi eseménnyel kapcsolatban olyan találatok is relevánsak
+lehetnek, amelyek (akár a címükben) expliciten a békeszerződésre és annak
+helyszínére utalnak. Hasznos lehet az MTMT részletes keresőfunkciójában a
+*Kulcsszó* mező is, amellyel azokat a találatokat is megkapjuk, ahol az adott
+tételnél a „Trianon” szó lett megadva kulcskifejezésként.
+:::
+
+## 4. A találatok kezelése
+
+### 4.1 A találatok további szűrése és sorrendjének beállítása
+
+A találatokat tartalmazó listát tovább pontosíthatjuk, illetve a találatokat
+rendezhetjük. Erre szolgál például a *fogaskerék ikon*, amellyel egy további
+szűrőablakhoz juthatunk el. Itt lehetőségünk van a kapott találatokat további
+szempontok (például dokumentumtípus) szerint pontosítani; de a találatok
+sorrendjét is beállíthatjuk a megjelenés éve szerint növekvővé vagy csökkenővé,
+vagy akár aszerint, hogy előrébb legyenek azok a művek, amelyeknek Ablonczy az
+egyedüli szerzője (értsd: nem társszerzőként jegyzi).
+
+![**8. ábra.** Rendezés idézettség szerint csökkenő sorrendbe. *(Forrás: [MTMT találati lista rendezése](https://m2.mtmt.hu/gui2/?mode=search&query=publication;category.mtid;eq;1;labelOrMtid;eq;Trianon;authorships;any;Ablonczy%20Bal%C3%A1zs;publishedYear;ge;2020&filterAndSortData=sort:citingPubCount;desc;filter:1;;;;2020) – elérve: 2026. 08. 06.)*](images/mtmt/image17.jpg)
+
+Ha beállítjuk például, hogy a „Nyilvános idézők összesen” legyen a rendezési
+feltétel, csökkenő sorrenddel, akkor megkapjuk, hogy Ablonczynak eddig az
+*Ismeretlen Trianon* című könyve a legtöbbet idézett munkája a témából. (Ez is
+releváns szempont lehet, ha fel akarjuk tárni, mely munkák tekinthetők az adott
+téma fontosabb vagy éppen átfogó irodalmának.)
+
+![**9. ábra.** Rendezés idézettség szerint csökkenő sorrendbe – eredmény. *(Forrás: [MTMT találati lista](https://m2.mtmt.hu/gui2/?mode=search&query=publication;category.mtid;eq;1;labelOrMtid;eq;Trianon;authorships;any;Ablonczy%20Bal%C3%A1zs;publishedYear;ge;2020&filterAndSortData=sort:citingPubCount;desc;filter:1;;;;2020) – elérve: 2026. 08. 06.)*](images/mtmt/image6.jpg)
+
+### 4.2 A találatok részletességének beállítása
+
+Visszatérve a listára, beállíthatjuk, hogy a kapott találatoknak mennyire legyen
+részletes a leírása, és az alapadatokon felül mennyire kapjunk képet a mű
+idézettségéről. Az *Idézések megjelenítési módjainál* például beállíthatjuk,
+hogy az egyes tételek leírása milyen részletes legyen; megjelenjenek-e azok a
+rekordok is, amelyek az adott publikációt idézik, és ha igen, milyen részletes
+adatsorral.
+
+![**10. ábra.** Az „Idézések megjelenítési módjai” fül. *(Forrás: [MTMT találati lista](https://m2.mtmt.hu/gui2/?mode=search&query=publication;category.mtid;eq;1;labelOrMtid;eq;Trianon;authorships;any;Ablonczy%20Bal%C3%A1zs;publishedYear;ge;2020&filterAndSortData=sort:citingPubCount;desc;filter:1;;;;2020) – elérve: 2026. 08. 06.)*](images/mtmt/image7.jpg)
+
+Ha például a *Röviden* opciót választjuk, és megnézzük Ablonczy Balázs
+*Ismeretlen Trianon* című könyvének rekordját, akkor láthatjuk, hogy hányan
+idézték különböző paramétereknek megfelelően a munkáját saját tudományos
+publikációikban, és ezek megjelennek a vonatkozó MTMT-linkkel a tételnél.
+
+![**11. ábra.** Idézések röviden. *(Forrás: [MTMT találati lista](https://m2.mtmt.hu/gui2/?mode=search&query=publication;category.mtid;eq;1;labelOrMtid;eq;Trianon;authorships;any;Ablonczy%20Bal%C3%A1zs;publishedYear;ge;2020&filterAndSortData=sort:citingPubCount;desc;filter:1;;;;2020) – elérve: 2026. 08. 06.)*](images/mtmt/image13.jpg)
+
+A *Teljes nézetnél* ugyanakkor már azt is láthatjuk, hogy az adott publikációban
+Ablonczy művére hányadik oldalon, hányadik lábjegyzetben hivatkoztak, illetve
+hogy Ablonczy művének melyik részére (egészére, adott fejezetére, konkrét
+oldalszámra stb.) hivatkozott a szerző.
+
+![**12. ábra.** Idézések teljes formátumban. *(Forrás: [MTMT találati lista](https://m2.mtmt.hu/gui2/?mode=search&query=publication;category.mtid;eq;1;labelOrMtid;eq;Trianon;authorships;any;Ablonczy%20Bal%C3%A1zs;publishedYear;ge;2020&filterAndSortData=sort:citingPubCount;desc;filter:1;;;;2020) – elérve: 2026. 08. 06.)*](images/mtmt/image16.jpg)
+
+### 4.3 A találatok exportálási lehetőségei
+
+Kaptunk tehát egy listát, amelyet többféleképpen rendezhetünk és szűrhetünk
+tovább – de mit tudunk ezzel kezdeni? Egyfelől, ha a szürke sávon lévő
+*nyomtató ikonra* kattintunk, akkor lehetőségünk van arra, hogy a listát
+kinyomtassuk (illetve nyomtatási nézetben lássuk), vagy elmentsük PDF
+formátumban.
+
+![**13. ábra.** Nyomtatási előkép. *(Forrás: [MTMT találati lista](https://m2.mtmt.hu/gui2/?mode=search&query=publication;category.mtid;eq;1;labelOrMtid;eq;Trianon;authorships;any;Ablonczy%20Bal%C3%A1zs;publishedYear;ge;2020&filterAndSortData=sort:citingPubCount;desc;filter:1;;;;2020) – elérve: 2026. 08. 06.)*](images/mtmt/image5.jpg)
+
+Másfelől lehetőségünk van arra, hogy más formátumban mentsük el, vagy tegyük
+olvashatóvá-kezelhetővé az adott listát. Erre szolgál a *nyomtató ikontól*
+jobbra látható *Importálás* gomb. Ez egy olyan oldalra visz minket, ahol
+láthatjuk a találatokat, és kiválaszthatunk különböző *megjelenési opciókat*.
+(Itt már nem folytathatunk le kereséseket, csak a meglévő listát szűrhetjük,
+rendezhetjük, megjelenését állíthatjuk be.)
+
+![**14. ábra.** Exportálási lehetőségek. *(Forrás: MTMT publikációs API-lekérdezés – elérve: 2026. 08. 06.)*](images/mtmt/image3.jpg)
+
+Itt megváltoztathatjuk a megjelenítés módját, így például az alap HTML helyett
+lehet XML vagy akár JSON is. Ezek azért lehetnek fontosak, mert más platformok
+eltérő kódolású adattömeget tudnak kezelni, vagy kezelésére vannak optimalizálva.
+
+![**15. ábra.** A bibliográfiai lista JSON-kódolással. *(Forrás: MTMT publikációs API-lekérdezés – elérve: 2026. 08. 06.)*](images/mtmt/image9.jpg)
+
+A listát exportálni is tudjuk több formátumban, de talán a legkézenfekvőbb
+irodalomjegyzékként, amire az MTMT lehetőséget biztosít. A *Lista exportálása*
+lehetőségnél válasszuk ki az irodalomjegyzéket, amelyre rákattintva lehetőségünk
+van, hogy néhány nemzetközileg használt stílus (pl. APA, Chicago, Harvard)
+valamelyikébe tegyük a listánkban szereplő műveket. (Fontos, hogy az idézettségi
+mutatókat ez figyelmen kívül hagyja, hiszen egy szakirodalom végén lévő
+bibliográfiába sem kerülnek bele; nem képezik a szabványos könyvészeti leírás
+részét.) Ezt is nyomtathatjuk, elmenthetjük PDF-ként, vagy egyszerűen
+másolhatjuk.
+
+![**16. ábra.** Irodalomjegyzék a Harvard hivatkozási szabványnak megfelelően. *(Forrás: MTMT publikációs API-lekérdezés – elérve: 2026. 08. 06.)*](images/mtmt/image12.jpg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Az MTMT által exportált irodalomjegyzék **nemzetközi** stílusokat (APA, Chicago,
+Harvard) kínál. A magyar történettudományi dolgozatokban használt hivatkozási
+rend ezektől eltér. Az exportált listát tehát kiindulópontnak használja, de a
+végleges irodalomjegyzéket a szakdolgozati vagy folyóirati előírás szerint
+alakítsa át.
+:::
+
+## 5. Szerzői adatlapok és táblázatok
+
+Az MTMT-ben nemcsak szakirodalmi listákat tudunk megtekinteni, hanem egyes
+szerzők és intézmények publikációs adatait is. Hogy ezt lássuk, az MTMT-ben
+egyszerű kereséssel írjuk be Juhász Balázs nevét mint személyt, és válasszuk ki
+a találatok közül a történészt.
+
+A nevére kattintva megkapjuk azt a listát, amelyben a publikációit láthatjuk. De
+a *Listák* fül mellett van két másik is, amely funkciókkal bír. Az egyik az
+*Adatlap*: erre kattintva összefoglaló adatokat láthatunk Juhász Balázs
+tevékenységéről – a különböző intézményi affiliációit, a rá vonatkozó nemzetközi
+azonosítókat, illetve diagramokat arról, hogy az évek során hogyan oszlott meg a
+munkássága és a műveinek idézettsége.
+
+![**17. ábra.** Juhász Balázs adatlapja az MTMT-ben. *(Forrás: [MTMT szerzői adatlap](https://m2.mtmt.hu/gui2/?type=authors&mode=browse&sel=10044498&view=dataSheet) – elérve: 2026. 08. 06.)*](images/mtmt/image11.jpg)
+
+A *Táblázatok* menüpontra kattintva kétféle táblázatot érhetünk el. Az
+*Általános összefoglaló táblázatot* automatikusan generálja a rendszer a szerző
+publikációs listája alapján; itt a különböző publikációk típusok szerint
+listázódnak, feltüntetve a darabszámokat és az idézetek számát. Ennek párja a
+*Szakterületi táblázat*, amely az MTA vonatkozó tudományos bizottságának
+értékelési szempontjait is figyelembe veszi.
+
+![**18. ábra.** Juhász Balázs munkásságáról készült összefoglaló táblázat részlete az MTMT-ben. *(Forrás: [MTMT publikációs táblázat](https://m2.mtmt.hu/gui2/?type=authors&mode=browse&sel=10044498&view=pubTable) – elérve: 2026. 08. 06.)*](images/mtmt/image2.jpg)
+
+::: {.szerkesztoi}
+## Esettanulmány
+
+[Szerkesztői megjegyzés]{.cimke}
+A sablon szerint a gyakorlati fejezetekben fél–egy oldalas esettanulmány
+szerepel (konkrét kutatási kérdés → forrásválasztás → lépések → részeredmények →
+reflexió). A leadott kéziratban ez a szekció még hiányzik. A 3.2 és 4.1
+alfejezetek Ablonczy Balázs-példája jó kiindulópont lehet egy teljes
+esettanulmányhoz.
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Egy életmű feltérképezése**
+
+Az MTMT adatbázisában lefuttatott keresések segítségével elemezze Körmendi Tamás
+munkásságát az alábbi szempontok szerint.
+
+a) Keressen rá a kutató nevére egyszerű kereséssel. Mely tudományterületen alkot?
+
+b) A *Listák* nézetet használva szűrjön tovább: csak azok a találatok
+   érdekeljenek, amelyek 2010 és 2025 között keletkeztek.
+
+c) Rendezze úgy a találatokat, hogy az idézettség legyen a mérvadó rendezési
+   szempont, és a lista tetejére a legidézettebb mű kerüljön.
+
+d) A listát mentse le PDF-ként.
+
+e) Váltson adatlapnézetre, és ez alapján válaszoljon: melyik évben jelentette meg
+   eddig a legtöbb tudományos művét (közleményét) Körmendi?
+
+f) Milyen típusú közleményből van a legtöbb a munkásságában, a kördiagramban
+   szereplő adatokból kiindulva?
+
+g) Mely évben vagy években volt a legtöbb független idézettsége a
+   közleményeinek, 2026-ig bezárólag?
+
+*Elvárt formátum:* a kérdésekre adott válaszok szöveges formában, valamint a
+vonatkozó bibliográfiai listát tartalmazó PDF csatolása.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a Magyar Tudományos Művek Tára (MTMT) a saját definíciója szerint?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A hazai tudományos közleményeket és idézéseiket nyilvántartó bibliográfiai
+adatbázis.</p>
+</details>
+
+**2. A nyilvános keresőfunkcióhoz szükséges-e regisztráció az oldalon?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem. Regisztráció csak a kutatói felhasználói felület eléréséhez és új adatok
+beviteléhez szükséges.</p>
+</details>
+
+**3. Mit kezdhetek a keresés útján kapott bibliográfiai listával?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Lehetőség van kinyomtatni vagy PDF-ként menteni, illetve más formátumokká is
+konvertálható (irodalomjegyzék, XML, JSON stb.), így a kapott bibliográfiai
+lista tartalma más alkalmazásokba is importálható.</p>
+</details>
+
+**4. Milyen információkat kaphatunk meg, ha megtekintjük valakinek a szerzői
+adatlapját?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nevet, tudományterületet, intézményi affiliációt, személyi azonosítókat, az
+összes közlemény és idézettség számát, illetve ezek évek szerinti lebontását
+diagramokon; a közlemények típusait kördiagramon.</p>
+</details>
+
+**5. Használhatók-e az MTMT keresőjében a csonkoló és helyettesítő karakterek
+(\*, ?, idézőjel)?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem, az MTMT keresője ezeket nem támogatja. Több szóvariánssal érdemes
+dolgozni helyettük.</p>
+</details>
+
+## Összefoglalás
+
+A Magyar Tudományos Művek Tára (MTMT) a hazai tudományos közleményeket és
+idézéseiket nyilvántartó bibliográfiai adatbázis, amelynek keresőfunkciója bárki
+számára korlátlanul elérhető. Különböző kulcsszavakra kaphatunk itt megfelelő
+bibliográfiai listákat, amelyeket további szempontok szerint (megjelenés éve,
+idézettség stb.) tudunk rendezni és szűkíteni; a találatként kapott listákat
+pedig különböző formátumokban menteni (pl. PDF), vagy más platformok számára
+kompatibilis formátumúvá alakítani (pl. XML, JSON). Emellett az oldal arra is
+használható, hogy egyes szerzők munkásságának statisztikáit lássuk diagramok
+vagy táblázatok formájában.
+
+Ne feledje azonban, hogy az MTMT csak azt tartalmazza, amit a kutatók és az
+intézmények felvittek bele – tehát a magyar szakirodalom feltárásához fontos, de
+nem kizárólagos eszköz. Használja együtt a könyvtári katalógusokkal és a
+nemzetközi keresőkkel.
+
+## Kulcsfogalmak
+
+**bibliográfia** – Egy adott témához köthető szakszerű irodalomjegyzék.
+
+**idézettség** – Annak mutatója, hogy egy publikációra hány másik tudományos
+munka hivatkozik.
+
+**online repozitórium** – Digitális archívum, amely tudományos publikációkat és
+kutatási anyagokat tesz szabadon vagy korlátozott hozzáféréssel elérhetővé.
+
+**publikációs lista** – Egy szerző műveinek rendezett jegyzéke, az MTMT-ben
+automatikusan generált és karbantartott formában.
+
+**tudománymetria** – Kvantitatív módszerekkel méri és elemzi kutatók,
+intézmények és kiadványok tudományos tevékenységét.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Holl András: MTMT – a National CRIS System in Hungary. *Procedia Computer
+  Science* 249. (2024) 37–39. <https://real.mtak.hu/209961/>
+- Kovács Zoltán – Nagy Andrea Magda: Gaál Zoltán publikációs munkásságának
+  bibliometriai elemzése. *Vezetéstudomány* 56. (2025) 4. sz. 57–73.
+  <https://real.mtak.hu/217774/>
+- 1994. évi XL. törvény a Magyar Tudományos Akadémiáról, 19/A. §.
+
+## Linkek és eszközök
+
+- MTMT főoldal – <https://mtmt.hu/> – elérve: 2026. 08. 06.
+- MTMT nyilvános keresőfelület – <https://m2.mtmt.hu/gui2/> – elérve: 2026. 08. 06.
+- Az MTMT bemutatkozása – <https://mtmt.hu/bemutatkozas/> – elérve: 2026. 08. 06.

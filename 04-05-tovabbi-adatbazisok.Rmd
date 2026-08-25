@@ -1,0 +1,56 @@
+# További történeti adatbázisok (kidolgozás alatt) {#tovabbi-adatbazisok}
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+**Ez a fejezet még nem készült el.** *(A felsoroltak közül időközben több
+elkészült: a [Szaktárs](#szaktars), [Az Arcanum adatbázisai](#arcanum), az
+[Europeana](#europeana), a [Fortepan](#fortepan), az
+[AdatbázisokOnline](#aol), a [Családfakutatás](#csaladfakutatas), a
+[Topotéma](#topotema), a [Csillagos házak](#csillagoshazak) és a
+[Filmhíradók Online](#filmhiradok) – ezek önálló fejezetet vagy fejezetrészt
+kaptak. Itt már csak a spyOne, a Széttépett esztendők és az 1956 képekben
+maradt.)* A tartalomjegyzék V. blokkja több olyan
+adatbázist sorol fel, amelyekhez a projektmappában jelenleg **nincs kidolgozott
+kézirat**, és a Canvas-export vonatkozó oldalai is üresek (a Canvasban
+`unpublished` státuszú, tartalom nélküli oldalak). A tankönyv elve szerint ide
+nem írunk kitalált tartalmat; az alábbiakban csak azt rögzítjük, mi a tervezett
+tartalom, és mely **ellenőrzött** kiindulópontok állnak rendelkezésre.
+:::
+
+## Mi hiányzik és mihez van kiindulópont?
+
+| Tervezett fejezet | Felelős (tartalomjegyzék szerint) | Rendelkezésre álló anyag |
+|---|---|---|
+| Történeti adatbázisok: AdatbázisokOnline (AOL) | – | **Elkészült:** [AdatbázisokOnline](#aol). |
+| Történeti adatbázisok: Arcanum Digitális Tudománytár (ADT) | Gyulai Kata | **Elkészült:** [Az Arcanum adatbázisai](#arcanum). |
+| Történeti adatbázisok: Europeana | – | **Elkészült:** [Europeana](#europeana). |
+| Családfakutatás | Selmeczi Péter | **Elkészült szerkesztői vázlatként:** [Családfakutatás](#csaladfakutatas) – a szerző általi átdolgozásra vár. |
+| Topotéma | – | **Elkészült:** [Térbeli adatbázisok](#terbeli-adatbazisok), 3. szakasz. |
+| Csillagos házak | – | **Elkészült:** [Térbeli adatbázisok](#terbeli-adatbazisok), 4. szakasz. |
+| Filmhíradók Online | – | **Elkészült:** [Filmhíradók Online](#filmhiradok). |
+| spyOne, Széttépett esztendők, 1956 képekben | – | Felsorolásszint az [ELP](#elp) fejezet bevezetőjében. |
+
+## Mit tartalmazzon egy elkészülő fejezet?
+
+Mindegyik fejezet a `sablon/Fejezetsablon_gyakorlati.docx` szerkezetét kövesse:
+eszköz-adatlap → „Miről szól ez a fejezet?” → 3–5 tanulási cél → bevezetés
+konkrét kutatási kérdéssel → az eszköz bemutatása → a felület felépítése →
+keresés és böngészés → a találatok kezelése → hivatkozás → esettanulmány →
+gyakorlati feladat → önellenőrző kérdések → összefoglalás → 4–6 kulcsfogalom →
+irodalom → linkek. Gyakorlati fejezetben 4–8 képernyőkép ajánlott.
+
+## Ellenőrzött kiindulópontok a szerzőknek
+
+- AdatbázisokOnline – <https://adatbazisokonline.mnl.gov.hu/> – elérve: 2026. 08. 20.
+- Arcanum Digitális Tudománytár – <https://adt.arcanum.com/hu/> – elérve: 2026. 08. 20.
+- Europeana – <https://www.europeana.eu/hu> – elérve: 2026. 08. 20.
+- Matricula (magyarországi egyházi levéltárak e-kutatása) – lásd Havasi-Mészáros
+  Dániel: Levéltári Információs Rendszer… *Levéltári Szemle* 75. (2025) 2. sz. 46.
+- MACSE – Magyar Családtörténet-kutató Egyesület – <https://macse.hu/> – elérve: 2026. 08. 20.
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A tartalomjegyzék a családfakutatáshoz megjegyzésben a „Keresem őseimet” című
+könyvet és a MACSE-t javasolja kiindulópontnak. A könyv pontos bibliográfiai
+adatait még ellenőrizni kell.
+:::

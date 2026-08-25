@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="Két feltétel szabja meg, kutatható-e egy levéltári irat: az irat kora (harminc év) és a személyes adatokra vonatkozó védelmi idő. Mindkettőnek teljesülnie kell.">
+<title>Kutatható-e? A két feltétel</title>
+<defs><marker id="k1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="1.89">KUTATHATÓ-E? – KÉT FELTÉTEL, AMELYNEK EGYSZERRE KELL TELJESÜLNIE</text>
+
+<rect x="24" y="48" width="400" height="126" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="224" y="72" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#2b6cb0">A) AZ IRAT KORA</text>
+<text x="42" y="98" font-size="16.2" fill="#1f2933">A közlevéltárban őrzött anyag a keletkezés</text>
+<text x="42" y="116" font-size="16.2" fill="#1f2933">naptári évétől számított</text>
+<text x="42" y="142" font-size="23.0" font-weight="bold" fill="#2b6cb0">30 éven túl kutatható.</text>
+<text x="42" y="164" font-size="14.9" font-style="italic" fill="#5c6b7a">22. § (1). Korábban is lehet, ha az átadó szerv hozzájárul.</text>
+
+<rect x="496" y="48" width="400" height="126" rx="6" fill="#fdf0e7" stroke="#c05621" stroke-width="2"/>
+<text x="696" y="72" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#c05621">B) AZ ÉRINTETT SZEMÉLY VÉDELME</text>
+<text x="514" y="98" font-size="16.2" fill="#1f2933">Ha az irat <tspan font-weight="bold">személyes adatot</tspan> tartalmaz,</text>
+<text x="514" y="116" font-size="16.2" fill="#1f2933">a személyre külön <tspan font-weight="bold">védelmi idő</tspan> is vonatkozik.</text>
+<text x="514" y="134" font-size="16.2" fill="#1f2933">Az irat akkor kutatható, amikor <tspan font-weight="bold">mindkét feltétel</tspan> teljesül.</text>
+<text x="514" y="164" font-size="14.9" font-style="italic" fill="#5c6b7a">24. §. A védelmi idő számítását lásd alább.</text>
+
+<text x="24" y="208" font-size="17.6" font-weight="bold" fill="#1f2933">A védelmi idő – aszerint, mit tudunk az érintettről:</text>
+
+<rect x="24" y="222" width="282" height="96" rx="6" fill="#ffffff" stroke="#c05621" stroke-width="1.6"/>
+<text x="165" y="246" text-anchor="middle" font-size="15.5" fill="#5c6b7a">tudjuk, mikor halt meg</text>
+<text x="165" y="276" text-anchor="middle" font-size="25.7" font-weight="bold" fill="#c05621">+30 év</text>
+<text x="165" y="300" text-anchor="middle" font-size="15.5" fill="#1f2933">a halálozási évtől</text>
+
+<rect x="318" y="222" width="282" height="96" rx="6" fill="#ffffff" stroke="#c05621" stroke-width="1.6"/>
+<text x="459" y="246" text-anchor="middle" font-size="15.5" fill="#5c6b7a">a halálozás nem ismert</text>
+<text x="459" y="276" text-anchor="middle" font-size="25.7" font-weight="bold" fill="#c05621">90 év</text>
+<text x="459" y="300" text-anchor="middle" font-size="15.5" fill="#1f2933">a születéstől</text>
+
+<rect x="612" y="222" width="284" height="96" rx="6" fill="#ffffff" stroke="#c05621" stroke-width="1.6"/>
+<text x="754" y="246" text-anchor="middle" font-size="15.5" fill="#5c6b7a">egyik sem ismert</text>
+<text x="754" y="276" text-anchor="middle" font-size="25.7" font-weight="bold" fill="#c05621">60 év</text>
+<text x="754" y="300" text-anchor="middle" font-size="15.5" fill="#1f2933">az irat keletkezésétől</text>
+
+<text x="24" y="352" font-size="17.6" font-weight="bold" fill="#1f2933">Három kiút, ha a védelmi idő még nem telt le:</text>
+
+<rect x="24" y="366" width="282" height="80" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="42" y="390" font-size="16.2" font-weight="bold" fill="#2f855a">Anonimizált másolat</text>
+<text x="42" y="410" font-size="15.5" fill="#1f2933">ha a kutatás így is elvégezhető</text>
+<text x="42" y="428" font-size="15.5" fill="#5c6b7a">(a kérelmező költségére)</text>
+
+<rect x="318" y="366" width="282" height="80" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="336" y="390" font-size="16.2" font-weight="bold" fill="#2f855a">Hozzájárulás</text>
+<text x="336" y="410" font-size="15.5" fill="#1f2933">az érintett vagy örököse</text>
+<text x="336" y="428" font-size="15.5" fill="#1f2933">beleegyezik</text>
+
+<rect x="612" y="366" width="284" height="80" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="630" y="390" font-size="16.2" font-weight="bold" fill="#2f855a">Tudományos célú kutatás</text>
+<text x="630" y="410" font-size="15.5" fill="#1f2933">írásbeli nyilatkozattal –</text>
+<text x="630" y="428" font-size="15.5" fill="#1f2933">ha a 30 év már letelt</text>
+
+<line x1="24" y1="466" x2="896" y2="466" stroke="#d7dee5"/>
+<text x="24" y="490" font-size="16.9" fill="#1f2933">A harmadik út a szakdolgozóé is: a <tspan font-weight="bold">kutatási cél megjelölésével és nyilatkozattal</tspan> a védelmi időn</text>
+<text x="24" y="508" font-size="16.9" fill="#1f2933">belüli anyag is kutatható – de amit így megismer, azzal <tspan font-style="italic">nem bánhat szabadon.</tspan></text>
+</svg>

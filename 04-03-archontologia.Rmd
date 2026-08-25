@@ -1,0 +1,575 @@
+# Állambiztonsági archontológia {#archontologia}
+
+| | |
+|---|---|
+| **Szerző(k)** | Kulcsár Anna |
+| **Becsült feldolgozási idő** | 60 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [LIR](#lir) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet két, tartalmilag azonos kézirat alapján készült
+(`Archontológia adatbázis fejezet_Gyulai Kata.docx` és
+`Archontológia adatbázis fejezet_Kulcsár Anna.docx`) – a két fájl a képek
+elérési útjától eltekintve szó szerint megegyezik. A **szerzőség tisztázandó**;
+a v0.1-ben Kulcsár Anna változatát vettük alapul.
+:::
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Állambiztonsági archontológia |
+| **URL** | <https://www.abtl.hu/ords/archontologia/f?p=108:1> |
+| **Üzemeltető** | Állambiztonsági Szolgálatok Történeti Levéltára (ÁBTL) |
+| **Hozzáférés** | Ingyenes, regisztráció nem szükséges |
+| **Regisztráció** | Nem szükséges |
+| **Tartalomtípus** | Életrajzi adatok, portréfotók, szervezeti adatlapok |
+| **Időkörök** | 20. század (legteljesebben 1962–1990) |
+
+## Miről szól ez a fejezet?
+
+Ebben a fejezetben az ÁBTL Állambiztonsági archontológia adatbázisáról lesz szó.
+Az állambiztonsági szervezet 1962 utáni vezetőinek pályaképét mutatja be a
+rendszer; adatait elsősorban mikrotörténeti kutatásokhoz, családtörténethez,
+egy-egy személy hivatali pályafutásának vizsgálatához és szervtörténeti
+kutatásokhoz lehet használni.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. önállóan futtat egyszerű és szűrt kereséseket az adatbázisban;
+2. önállóan böngészik az életrajzok között, és megtalálja egy szervezeti egység
+   vezetőit;
+3. önállóan végez szervtörténeti vagy családtörténeti kutatást az adatbázis
+   anyagában;
+4. megindokolja, miért nyilvános adat egyes állambiztonsági alkalmazottak neve és
+   születési adata, és megnevezi a vonatkozó jogszabályt;
+5. forráskritikai szempontból értékeli az önéletrajzokból származó életrajzi
+   adatokat, és megnevezi a kontrollforrás fogalmát.
+:::
+
+## Bevezetés
+
+Tegyük fel, hogy egy szemináriumi dolgozat keretében a Belügyminisztérium
+III. Főcsoportfőnökségének felépítésével és vezetőivel foglalkozik. Kezdjük a
+III. Főcsoportfőnökség szervezeti felépítésével: az Állambiztonsági archontológia
+adatbázisban nemcsak személyek pályaképeiben van lehetőség keresésre, hanem magának
+a szervezetnek a felépítését és a szervezeti egységeket is vizsgálni lehet.
+
+A fenti példa esetében az összetett kereső funkcióval lekérdezhetők a
+Belügyminisztérium szervezeti egységei 1962 és 1990 között. Megismerhetjük a
+Belügyminisztérium alárendelt szervezeti egységeit, közöttük a BM
+III. Főcsoportfőnökséget, amelyre kattintva a szervezeti egységet bemutató
+adatlapra juthatunk. Az alárendelt szervezeti egységek között listázva
+megtalálhatjuk az összes szervezeti egységet, sőt ezek időbeli átalakulásai
+(névváltoztatásai) is nyomon követhetők. Itt találhatjuk például a III/III.
+Csoportfőnökséget, amely a belső reakció elhárításán dolgozott.
+
+Minden szervezeti egység adatlapján megtaláljuk az adatbázisban hozzárendelt
+tisztségviselőket: csoportfőnököket, főcsoportfőnököket.
+
+Az adatbázisból könnyen megállapíthatjuk, hogy például a BM III/III.
+Csoportfőnöksége 1962 és 1990 között működött, négy különálló osztályra
+tagozódott, vezetője (csoportfőnöke) 1962 és 1970 között Baranyai György volt.
+Egy szinttel feljebb lépve a III. Főcsoportfőnökségről megtudhatjuk, hogy szintén
+1962 és 1990 között működött, Titkárságra, öt Csoportfőnökségre és kilenc
+Osztályra tagolódott. Vezetői 1962-től 1989-ig végigkövethetők: Galambos József,
+Rácz Sándor, Rácz Pál, Karasz Lajos, Földesi Jenő és Harangozó Szilveszter.
+
+Ezekről a szereplőkről további életrajzi adatokat ismerhetünk meg, ha rákattintunk
+az adatlapjukra. Így például megismerhetjük a személyes adataikat (anyja neve,
+születési adatok), a végzettségeiket, beosztásaikat és a pályájuk során elért
+rendfokozatokat is. Végül egy, a történeti kutatás szempontjából nagyon fontos
+felsorolást kapunk azokról a forrásokról, amelyeket az archontológia
+összeállítása során felhasznált a levéltár. Itt fontos megjegyezni, hogy nem
+pusztán ÁBTL-es forrásokat találunk, hanem az MNL és a BFL gyűjteményéből
+származókat is.
+
+## 1. Mi az Állambiztonsági archontológia?
+
+Az Állambiztonsági archontológia adatbázist az ÁBTL üzemelteti és tartja fenn
+2009 óta. Megvalósítására a Nemzeti Kulturális Alap Levéltári Kollégiumának
+támogatásával került sor. Ugyan a levéltár jogelődje, a Történeti Hivatal már
+1997-ben megalakult, az állambiztonsági alkalmazottak személyi anyagai csak 2003
+és 2006 között érkeztek be a levéltárba, igen rendezetlen állapotban. Többek
+között ezeknek az anyagoknak a feldolgozása és kutathatóvá tétele hívta életre az
+archontológiai adatbázist.
+
+A feldolgozás nagyon aprólékos és hosszadalmas folyamat, melynek oka, hogy az
+adatbetöltést megelőzi az anyaggyűjtés, az előtanulmány készítése és az
+életpályák összeállítása. Ehhez a munkához felhasználták az ÁBTL-ben őrzött
+személyi gyűjtők anyagait és különböző állományparancsokat, a PRO, ÁVO, BM ÁVH és
+ÁVH iratait. Emellett az MNL OL-ban található MSZMP Politikai Bizottságának
+jegyzőkönyveit, a Belügyminisztérium iratait, az MDP Központi Szervei – Politikai
+Bizottság jegyzőkönyveit, valamint a BFL anyagából az MDP és MSZMP Budapesti
+Bizottságának iratait vizsgálták át.
+
+Az adatbázisban jelenleg csak az 1962 utáni főcsoportfőnökségi rendszer
+időszakát dolgozta fel legteljesebben a levéltár. A személyi adatlapok csak az
+állambiztonsági szervezet vezetőinek pályaképére terjednek ki, ezért az önálló
+osztályok vezetőinél alacsonyabb beosztású állambiztonsági tisztek életrajzai nem
+találhatók meg az adatbázisban.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A személyes és szenzitív adatokat törvények védik, ezek megismerése különböző
+időkorlátokhoz kötött, tehát **nem nyilvános információk**. Ezzel szemben a
+hivatásos alkalmazottak, a közszereplő operatív kapcsolatok, illetve a
+közszereplő hálózati személyek azonosításához szükséges adatai (név, anyja neve,
+születési idő és hely) **nyilvános adatok**.[^arch1] Ez tette lehetővé, hogy ebből
+az állományból az interneten bárki által szabadon kutatható archontológiai
+adatbázist hozzon létre a levéltár.
+:::
+
+[^arch1]: 2003. évi III. törvény az elmúlt rendszer titkosszolgálati tevékenységének feltárásáról és az Állambiztonsági Szolgálatok Történeti Levéltára létrehozásáról. 5. § (4) c.
+
+Az adatbázisban kereshető szervek esetében az Államvédelmi Hatóság (1949–1953) és
+annak szervezeti egységei, a BM ÁVH (1948–1949) és annak osztályai, valamint a
+Belügyminisztérium szervezeti felépítése kutatható. Ez utóbbi esetében ugyan már
+az 1950–1953-as időszakból is rendelkezik valamennyi adattal az adatbázis,
+legteljesebben az 1962–1990-es időszak vizsgálható.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: archontológia**
+
+Az archontológia a történelem azon segédtudománya, amely a különböző
+tisztségviselők, hivatalnokok, uralkodók, egyházi vezetők hivatali névsorának
+összeállításával és életpályájuk kutatásával foglalkozik.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: hivatásos alkalmazott**
+
+Az a személy, aki az állambiztonsági szervezetekkel hivatásos szolgálati
+viszonyban állt, ideértve a „titkos” és a „szigorúan titkos” állományú
+munkatársakat is.[^arch2]
+:::
+
+[^arch2]: 2003. évi III. törvény 1. § (2) 4.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: hálózati személy**
+
+Az a személy, aki az állambiztonsági szervezetek számára titokban, fedéssel és
+fedőnévvel jelentést adott, vagy ilyen jellegű beszervezési nyilatkozatot írt
+alá, vagy ilyen tevékenységért előnyben részesült.[^arch3]
+:::
+
+[^arch3]: 2003. évi III. törvény 1. § (2) 5.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: operatív kapcsolat**
+
+Az a személy, akit az állambiztonsági szervezetek „társadalmi kapcsolatként” vagy
+„alkalmi kapcsolatként” tartottak nyilván.[^arch4]
+:::
+
+[^arch4]: 2003. évi III. törvény 1. § (2) 6.
+
+## 2. A felület felépítése
+
+Az archontológiai adatbázis bárki számára szabadon elérhető az interneten,
+azonban a publikálása óta eltelt közel húsz év folyamán a felhasználói felület
+meglehetősen elavulttá vált. A főoldalon egy tájékoztató jellegű szövegblokk
+kapott helyet, amely az adatbázisról tartalmaz hasznos információkat.
+
+A bal felső sarokban az „Archontológia” címszó a főoldalra vezető link, míg a jobb
+felső sarokban az ÁBTL régi logója szerepel, amely az ÁBTL honlapjára
+(<https://www.abtl.hu/>) vezet. A másik külső link a menüsor alatt található
+NKA-logó, amely a Nemzeti Kulturális Alap (<https://www.nka.hu/>) honlapjára
+navigál.
+
+Az oldal bal szélén kapott helyet a menüsor és az egyszerű keresősáv. A
+menüpontok közül a **Bevezető** szintén a főoldalon elhelyezett tájékoztató
+szövegre mutat. Az **Életrajzok** menüpont az adatbázisban szereplő személyek
+táblázatos listájához vezet, ahol ábécésorrendben lehet böngészni a találatokat.
+A névre kattintva érhetjük el a személy adatlapját, amelyen az életrajzi adatok
+mellett a pályakép is kirajzolódik előttünk. Végül az **Impresszum** menüpontban a
+projektben részt vevő levéltári, illetve fejlesztő kollégák felsorolását érhetjük
+el.
+
+![**1. ábra.** Az Állambiztonsági archontológia kezdőoldala. *(Forrás: <https://www.abtl.hu/ords/archontologia/f?p=108:1> – elérve: 2026. 06. 04.)*](images/archontologia/image1.jpg)
+
+## 3. Keresés és böngészés
+
+A főoldalon egyszerű keresőmező található, amely minden szöveges mezőben keres,
+így indíthatunk keresést nevekre, szervezetiegység-nevekre, évszámokra és
+kulcsszavakra egyaránt; ez mindenképpen táblázatos találati listát eredményez.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A főoldalon a keresőmező melletti **OK** gombra kattintva, vagy egy üres keresést
+elindítva lehet elérni a keresőoldalt. Itt lehet egyszerű, illetve összetett
+kereséseket lefolytatni.
+:::
+
+### 3.1 Egyszerű keresés
+
+A keresőoldalt elérve lehetőségünk van egyszerű, kulcsszavas keresést indítani. A
+főoldal keresőmezőjéhez hasonlóan itt is indíthatunk keresést nevekre,
+szervezetiegység-nevekre, évszámokra, kulcsszavakra egyaránt, valamint a
+keresőmező alatt ábécé szerint böngészhetünk is az adatok között.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Az ábécé szerinti böngészés **csak a találatok megnevezésében** keres. Így
+például megtaláljuk a „B” betűnél Bogye Jánost és a Belügyminisztériumot is, de
+azt, hogy valaki „beosztott” volt, ily módon nem.
+:::
+
+A kulcsszavas keresőben – mivel nemcsak a megnevezésben történik a keresés, hanem
+a kapcsolt metaadatokban is – a *belügy* keresőkifejezésre a találati listában
+megjelenik a Belügyminisztérium, de mellette például Németi József is, aki a
+Belügyminisztériumban miniszterhelyettesként dolgozott 1964 és 1970 között.
+
+A keresés a **Keresés** gombra kattintva és Enterrel is elindul; az **Új keresés**
+gomb pedig törli a keresőkifejezésünket. A találatok számát a találati lista jobb
+felső sarkában jeleníti meg a rendszer, míg az oldalak közötti ugrásra a találati
+lista jobb alsó sarkában van lehetőség. A megjelenített találatok száma
+alapértelmezetten 15 darab, ennek változtatására nincs lehetőség.
+
+![**2. ábra.** Az egyszerű keresőoldal. *(Forrás: ÁBTL Állambiztonsági archontológia – elérve: 2026. 06. 04.)*](images/archontologia/image2.jpg)
+
+### 3.2 Szűrők és összetett keresés
+
+A keresőoldalon a keresőmező melletti **Összetett keresés** gombra kattintva van
+lehetőségünk komplexebb keresések futtatására. Itt választhatunk, hogy
+*Életrajzok*, *Szervek* vagy *Szervezeti egységek* között szeretnénk keresni –
+egyszerre azonban csak az egyikben (multiselectre nincs lehetőség). A választásunk
+függvényében változnak a vonatkozó keresőmezők is. Tovább pontosíthatjuk a
+keresést az alábbi jelölőnégyzetek bepipálásával: *Csak teljes szó*, *Kis- és
+nagybetű különböző*, illetve *Ékezetet vegye figyelembe*.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Az összetett keresőben a keresés **csak a Keresés gombbal** indul el, és az
+ismert helyettesítő karakterek (`*`, `?`) **nem működnek**. A találatok utólagos
+szűrésére nincs lehetőség – csak további keresőkifejezések megadásával –, mert
+fazetták nincsenek az adatbázisban.
+:::
+
+#### Életrajzok
+
+Az életrajzokra való keresést választva olyan metaadatokban tudunk keresni, mint
+a személy természetes azonosító adatai (anyja neve, születés ideje és helye,
+elhalálozás ideje és helye), a pályaképre vonatkozó információk (beosztás,
+végzettség), valamint a források. Az *Egyéb* keresőmezőben olyan
+többletinformációkra tudunk keresni, mint például a nyelvtudás vagy a párttagság
+kezdete.
+
+A rendfokozat, végzettség, szerv/szervezeti egység és beosztás keresők lenyíló
+listás mezők, amelyek az adatbázisban szereplő adatokat ajánlják fel választásra,
+de automatikus kiegészítés (autocomplete) nem érhető el. A felugró ablakban
+lehetőség van végiggörgetni a lehetőségeket, és keresni is a metaadatok között. A
+keresőmezőket tartalmazó panel alatt itt is megtaláljuk az ábécé szerinti
+böngészés lehetőségét.
+
+![**3. ábra.** Összetett keresés – Életrajzok. *(Forrás: ÁBTL Állambiztonsági archontológia – elérve: 2026. 06. 04.)*](images/archontologia/image3.jpg)
+
+#### Szervek
+
+A szervek keresőt választva az alábbi metaadatokban tudunk keresni: megnevezés,
+rövid név, típus, alapítva, megszűnt, leírás, forrás és egyéb. A típuskereső
+legördülő listás mező, amely azonban nem mindig ad találatot.
+
+Már a keresőoldalra ugráskor megjeleníti számunkra a rendszer azt a három szervet,
+amelyet tartalmaz, így maga a keresőfelület kissé okafogyott. A keresőmezőket
+tartalmazó panel alatt itt is megtaláljuk az ábécé szerinti böngészés lehetőségét,
+azonban erre kattintva a teljes adatbázisban keres, tehát ismét személyneveket is
+kapunk.
+
+![**4. ábra.** Összetett keresés – Szervek. *(Forrás: ÁBTL Állambiztonsági archontológia – elérve: 2026. 06. 08.)*](images/archontologia/image4.jpg)
+
+#### Szervezeti egységek
+
+A szervezeti egységek keresőfelületén szintén számos metaadatban tudunk keresni:
+megnevezés, rövid név, leírás, forrás, egyéb.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Több keresőmező nem működik megfelelően: például a *szám* és a *funkció* mezők
+hibára futnak akkor is, ha olyan keresőszót adunk meg, amelyről tudjuk, hogy
+létezik az adatbázisban.
+:::
+
+A BM III/IV. Csoportfőnökség alosztályainak adatlapjáról kiderül, hogy a *szám*
+mezőben valójában a *Rövid név* adat jelenik meg, a *funkció* mezőben pedig olyan
+információkat találhatunk, mint a BM III/IV-1. osztály esetében: „Feladata
+változó, 1971 után az MNVK, majd a HM területén történő elhárítás”.
+
+A *Leírás* mezőben főként a szervezeti egységre vonatkozó általános, leíró
+adatokat ismerhetünk meg: elnevezésre, feladatra vonatkozó információkat, vagy más
+szervezeti egységgel való összevonásra utaló adatokat.
+
+Ennél a keresőfelületnél is automatikusan listázza a rendszer az összes (459)
+találatot, amelyek között lapozással tudunk navigálni; végigböngészhetjük az
+összes szervezeti egységet ábécésorrendben.
+
+![**5. ábra.** Összetett keresés – Szervezeti egységek. *(Forrás: ÁBTL Állambiztonsági archontológia – elérve: 2026. 06. 08.)*](images/archontologia/image5.jpg)
+
+## 4. A találatok kezelése
+
+A találati listában a névre, illetve a szervezeti egység nevére kattintva nyílik
+meg a személy vagy a szervezet adatlapja, amelyen pirossal kiemelve találjuk a
+keresőkifejezésünket. Attól függően, hogy személyre vagy szervre, illetve
+szervezeti egységre kerestünk, más adatlapra jutunk.
+
+### 4.1 Személyek
+
+A személy adatlapján a bal felső sarokban a személy nevét találjuk, alatta az
+azonosító adatait (anyja neve, született, meghalt), majd a végzettségre vonatkozó
+információkat, a rendfokozatokat, a foglalkozásokat és beosztásokat, végül a
+forrásokat.
+
+Az adatlap bal felső sarkában helyezkedik el a fotó – akár több is az adott
+személyről –, amelyeket végig lehet lapozni. Az adatlap jobb felső és alsó
+sarkában helyezkednek el az *Előző* és *Következő* gombok, amelyekkel a személyek
+között lehet lépkedni.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Az oldal lehetőséget biztosít az adatlap nyomtatására a *Nyomtatható verzió*
+gombra kattintva, azonban ez jelenleg nem működik.
+:::
+
+![**6. ábra.** Egy személy adatlapja. *(Forrás: ÁBTL Állambiztonsági archontológia – elérve: 2026. 06. 08.)*](images/archontologia/image6.jpg)
+
+### 4.2 Szervek
+
+A szervek adatlapjánál sokkal szűkebb adatkészlettel találkozunk. Itt szintén az
+adatlap bal felső sarkában jelenik meg a szerv elnevezése, alatta a rövid neve, a
+típusa, a tisztségviselői és végül a szervezeti egységei.
+
+A tisztségviselők és a szervezeti egységek mind kattinthatók, és átvezetnek az
+adott személy vagy szervezeti egység adatlapjára. (A *Nyomtatható verzió* gomb
+itt sem működik.)
+
+![**7. ábra.** Egy szerv adatlapja. *(Forrás: ÁBTL Állambiztonsági archontológia – elérve: 2026. 06. 08.)*](images/archontologia/image7.jpg)
+
+### 4.3 Szervezeti egységek
+
+A szervezeti egységek adatlapja nagyban hasonlít a szervek adatlapjára, azonban
+valamivel tágabb adatkészletet használ. Szintén az adatlap bal felső sarkában
+találjuk a szervezeti egység nevét, alatta a rövid nevét, funkcióját,
+alapításának és megszűnésének időpontját, a fölé- és alárendelt szerveket,
+szervezeti egységeket. Ez utóbbiak itt is kattinthatóak, és átvezetnek a megfelelő
+adatlapra, így hierarchikusan bejárható az adott szerv szervezeti felépítése.
+
+Ezen az oldalon ismét lehetőség van az *Előző* és *Következő* gombra ugrásra, így
+végignézhetők az egy szinten lévő szervezeti egységek. A szervezeti egységeknél
+is szerepelnek a tisztségviselők beosztással és a hivatali idejükkel kilistázva
+(ahol ki van alakítva a kapcsolat az adatbázisban). Ezek a nevek szintén
+kattinthatók, és átvezetnek az adott személy adatlapjára.
+
+![**8. ábra.** Egy szervezeti egység adatlapja. *(Forrás: ÁBTL Állambiztonsági archontológia – elérve: 2026. 06. 08.)*](images/archontologia/image8.jpg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Forráskritika**
+
+Az adatbázisban található életrajzi adatok egy része a személyi gyűjtőkben talált
+**önéletrajzokból** származik. Az önéletrajzokkal kapcsolatban fontos szem előtt
+tartani, hogy szerepelhetnek bennük esetleges ferdítések, hangsúlyáthelyezések,
+bizonyos adatok elhallgatása annak érdekében, hogy az elérni kívánt beosztáshoz a
+legjobb esélyekkel induljon az illető.
+
+Ezeknek az adatoknak az ellenőrzése és finomítása **kontrollforrások**
+felhasználásával lehetséges. Esetünkben a különböző parancsgyűjteményeken
+szereplő aláírás és beosztás párral nyomon követhető egy-egy személy hivatali
+pályája – de ez csak arra az időszakra terjed ki, amíg az illető a hivatalnál
+dolgozott. Az azt megelőző időszakra, például az iskolákra vonatkozó adatok
+felülvizsgálata nem képezte az archontológiai adatbázis célját és feladatát.
+:::
+
+## 5. Hogyan hivatkozzon erre a forrásra?
+
+Az adatbázisban talált adatokra az alábbi módon tud hivatkozni:
+
+> Bogye János (1931. 01. 17.) adatlapja. Állambiztonsági archontológia adatbázis.
+> <https://www.abtl.hu/ords/archontologia/>, elérve: ÉÉÉÉ. HH. NN.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ha elakad**
+
+Ha nem kap találatot a keresett kifejezésre, először ellenőrizze, hogy a
+keresőmezőkben nem maradt-e benne más keresőkifejezés is. Ilyenkor az *Új
+keresés* gombbal érdemes kitörölni az összes keresőkifejezést, és újra
+próbálkozni.
+:::
+
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Milyen társadalmi háttérrel érkeztek a BM III. Főcsoportfőnökség vezetői? Volt-e
+végzettségi elvárás a pozíció betöltésénél?**
+
+A kutatásunk arra irányul, hogy vajon lehet-e valamilyen hasonlóságot találni az
+1962–1990 közötti BM III. Főcsoportfőnökséget vezető főcsoportfőnökök
+életpályájában. Ehhez az Állambiztonsági archontológia adatbázis összetett
+keresőjét fogjuk használni. Itt a szervezeti egységeket választjuk, és a
+megnevezés keresőmezőbe beírjuk a *III. főcsoportfőnökség* keresőkifejezést. A
+találatokból kiválasztva a számunkra relevánsat, meg is kapjuk a
+főcsoportfőnökök listáját. A kérdéses időszakban hat személy vezette a
+Főcsoportfőnökséget, mindegyikük adatlapja innen elérhető.
+
+Azt a – nem meglepő – összefüggést találhatjuk, hogy mindannyian munkásként
+kezdték a pályafutásukat: volt köztük hentes, vasesztergályos, mezőgazdasági
+munkás, segédmunkás. Végzettségüket tekintve már tágabb a kép: van, aki egyetemi
+tanulmányokat is folytatott, van, aki csak különböző pártfőiskolákon sajátította
+el a szükséges tudást. Azt láthatjuk, hogy Rácz Pált kivéve mindannyian végeztek
+valamilyen – akár több – pártfőiskolát, így ez úgy tűnik, elvárásnak tekinthető.
+
+Mindegyikükről elmondható, hogy egy hosszabb életpálya vége felé érték el ezt a
+pozíciót, amelyet minden esetben alacsonyabb osztályvezetői vagy helyettesi
+beosztások előztek meg. Néhányan főcsoportfőnökként mentek nyugdíjba; akik viszont
+folytatták a pályájukat, államtitkári szintet értek el – Rácz Pál például New
+Yorkban a magyar ENSZ-küldöttség vezetőjeként fejezte be a pályafutását. Rácz Pál
+egyébként is „kilóg” némileg a sorból, hiszen ő főleg külügyi vonalon mozgott,
+Külügyi Akadémiát végzett, és pályája nagy részében nagykövetségeken, illetve a
+Külügyminisztériumban dolgozott.
+
+Azt láthatjuk tehát, hogy ilyen egyszerű kereséssel is számos érdekes adatra
+bukkanhatunk az Állambiztonsági archontológia adatbázisban. Ha valakit érdekelnek
+a mikrotörténeti kutatások, a személyes történelem, egy-egy ember életútja, az
+ilyen típusú adatbázisok nagyon hasznos adalékot szolgáltathatnak. Következő
+lépésként érdemes a felsorolt forrásoknak utánanézni, esetleg kikérni őket az
+adott levéltárból, hogy minél átfogóbb képet kaphassunk a keresett személyről.
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat**
+
+Keresse meg az adatbázisban a kémelhárításért felelős szervezeti egységet.
+
+a) Írja le ennek a szervezeti egységnek az alapadatait (mettől meddig létezett
+   stb.).
+
+b) Készítsen hierarchiaábrát a szervezeti egység hivatalon belüli
+   elhelyezkedéséről (melyik szerven belül működött, milyen alá- és fölérendelt
+   szervezeti egységei voltak).
+
+c) Egy féloldalas (kb. 250 szavas) szövegben mutassa be a kémelhárítás 1974–1977
+   közötti csoportfőnökét.
+
+d) Csatoljon képet a csoportfőnökről (ha van).
+
+e) Írja le, hány levéltárból származó forrásokat sorol fel a csoportfőnök
+   adatlapja, és csatoljon képernyőképet a forrásokról.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mire jó egy archontológiai adatbázis?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mikrotörténeti kutatásokhoz, családtörténethez, egy-egy személy hivatali
+pályafutásának vizsgálatához és szervtörténeti kutatásokhoz használható.</p>
+</details>
+
+**2. Miért találunk az adatbázisban személyes adatokat?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a törvény nem védi a hivatásos alkalmazottak, a közszereplő operatív
+kapcsolatok, illetve a közszereplő hálózati személyek azonosításához szükséges
+adatait (név, anyja neve, születési idő és hely), ezért ezek nyilvános adatok. A
+törvény célja a történelmi múlt jobb megismerésének elősegítése volt.</p>
+</details>
+
+**3. Tudunk-e szervezeti egységekre keresni az adatbázisban?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Igen: az összetett keresőben az Életrajzok és a Szervek mellett a Szervezeti
+egységek is választhatók.</p>
+</details>
+
+**4. Vannak-e fotók az adatbázisban szereplő személyekről?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Igen, a személy adatlapjának bal felső sarkában, akár több is, lapozható
+formában.</p>
+</details>
+
+**5. Az adatbázisból megismert adatokat felhasználhatjuk-e a kutatásunk során?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Igen, megfelelően hivatkozva ezek az adatok felhasználhatók. Az önéletrajzi
+eredetű adatokat azonban érdemes kontrollforrásokkal ellenőrizni.</p>
+</details>
+
+## Összefoglalás
+
+A fejezet végén található feladatot elvégezve láthatjuk, milyen könnyen tudjuk
+használni az Állambiztonsági archontológia adatbázisát. Egyetlen feladatban
+képesek voltunk megkeresni egy szervezeti egységet az adatbázisban, megismerni
+annak a hierarchiában elfoglalt helyét, sőt a kapcsolódó személyi adatlapról egy
+életpálya-kutatást is el tudtunk végezni.
+
+Ne feledje azonban a fejezet forráskritikai figyelmeztetését: az adatbázis egy
+része önéletrajzokon alapul, amelyek nem semleges dokumentumok. Az adatbázis
+kiindulópont, nem végpont – a következő lépés mindig a felsorolt eredeti források
+felkeresése.
+
+## Kulcsfogalmak
+
+**archontológia** – A történelem azon segédtudománya, amely a tisztségviselők,
+hivatalnokok hivatali névsorának összeállításával és életpályájuk kutatásával
+foglalkozik.
+
+**hálózati személy** – Az a személy, aki az állambiztonsági szervezetek számára
+titokban, fedéssel és fedőnévvel jelentést adott, vagy ilyen jellegű beszervezési
+nyilatkozatot írt alá, vagy ilyen tevékenységért előnyben részesült.
+
+**hivatásos alkalmazott** – Az a személy, aki az állambiztonsági szervezetekkel
+hivatásos szolgálati viszonyban állt, ideértve a „titkos” és a „szigorúan titkos”
+állományú munkatársakat is.
+
+**kontrollforrás** – Olyan további forrás, amellyel egy adat hitelessége
+ellenőrizhető (például parancsgyűjtemények aláírás–beosztás párjai az
+önéletrajzi adatok mellett).
+
+**mikrotörténet** – Olyan történetírási irányzat és módszer, amely a makroszintű
+folyamatok helyett egy kisebb, jól behatárolható egységet vizsgál nagy
+alapossággal.
+
+**operatív kapcsolat** – Az a személy, akit az állambiztonsági szervezetek
+„társadalmi kapcsolatként” vagy „alkalmi kapcsolatként” tartottak nyilván.
+
+**szervezettörténet** – Egy adott intézmény, hivatal, vállalat vagy fegyveres
+testület belső struktúrájának, működési mechanizmusainak és felépítésének időbeli
+változását vizsgáló tudományterület.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- 2003. évi III. törvény az elmúlt rendszer titkosszolgálati tevékenységének
+  feltárásáról és az Állambiztonsági Szolgálatok Történeti Levéltára
+  létrehozásáról. <https://net.jogtar.hu/jogszabaly?docid=a0300003.tv>
+  (utolsó elérés: 2026. 06. 10.)
+- Cseh Gergő Bendegúz: A magyarországi állambiztonsági szervek intézménytörténeti
+  vázlata, 1945–1990. *Trezor 1.* 1999.
+- Cseh Gergő Bendegúz: A levéltári anyag feldolgozásának egy évtizede.
+  *Betekintő* 2007/4. 1–11.
+- Tóth Eszter: Iratbeszállítás, rendezés, segédletkészítés a levéltárban
+  (1997–2012). *Betekintő* 2012/3. 1–11.
+
+## Linkek és eszközök
+
+- Állambiztonsági archontológia – <https://www.abtl.hu/ords/archontologia/f?p=108:1> – elérve: 2026. 06. 10.
+- Állambiztonsági Szolgálatok Történeti Levéltára – <https://www.abtl.hu/> – elérve: 2026. 08. 20.
+- Nemzeti Kulturális Alap – <https://www.nka.hu/> – elérve: 2026. 08. 20.

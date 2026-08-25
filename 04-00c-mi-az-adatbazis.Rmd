@@ -1,0 +1,775 @@
+# Mi az adatbázis? {#mi-az-adatbazis}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 60 perc |
+| **Előfeltétel** | [Adat a történettudományban](#adat) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A projektmappában és a Canvas-exportban nincs anyag az adatbázis-alapfogalmakhoz
+(a „Történeti adatbázisok” modul üres). A fejezet ezért a szerkesztő harmadik
+online tankönyvéből származik:
+
+> Ring Orsolya: *Adatbázisépítés Excelben és Accessben.* ELTE BTK, levéltár
+> mesterszakos hallgatóknak, 2026. 1–2. fejezet.
+> <https://ringorsolya.github.io/adatbazis_tankonyv_01/>
+
+A forráskötet levéltár MA-hallgatóknak készült; a jelen változat BA-szintre
+rövidítve, a történészhallgató nézőpontjából átszerkesztve közli az anyagot.
+A NoSQL-fejezet technikai részleteit (sharding, ACID, dokumentum-adatbázisok
+belső működése) elhagytuk, mert BA-szinten nem szükségesek.
+
+**Kiegészítendő:** (1) egy magyar történeti adatbázis adatmodelljének
+felrajzolása konkrét példaként; (2) képernyőképek.
+
+**Szemléltetés (v0.1).** A fejezet három ábrát és egy kattintható gyakorlót
+kapott. A korábbi ASCII-rajzokat (fondhierarchia) rendes ábra váltotta fel.
+A 3. ábra a könyv MTA-mintaadatsorán vezeti végig a
+normalizálást. A gyakorló tíz esete részben a fejezet 3. feladatából való,
+részben a könyv más fejezeteinek adatbázisaiból (tüntetések, archontológia) –
+**ezek ellenőrizendők**, ha az adott adatbázisok tényleges adatmodellje
+ismertté válik.
+:::
+
+## Miről szól ez a fejezet?
+
+A IV. rész eddigi fejezetei kész adatbázisokat mutattak be: a
+[Hungaricanát](#hungaricana), a [Budapest Időgépet](#idogep), az
+[Állambiztonsági archontológiát](#archontologia). Mindegyiket *kívülről*
+néztük: mit lehet bennük keresni, mit nem.
+
+Ez a fejezet a felület mögé néz. Mi az az adatbázis tulajdonképpen? Miért
+másképp viselkedik, mint egy Word-dokumentum vagy egy táblázat? És miért van
+az, hogy némelyik adatbázisban tud rákeresni két szempont kombinációjára,
+másikban nem?
+
+A válasz szinte mindig az adatbázis **szerkezetében** van. Aki érti a
+szerkezetet, az meg tudja jósolni, mit fog tudni egy felület – és mit nem
+érdemes tőle várni.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. saját szavaival meghatározza az adatbázis fogalmát, és megnevezze a
+   definíció három kulcselemét;
+2. megkülönböztesse a lapos, a hierarchikus, a hálós, a relációs és a NoSQL
+   adatbázist, és mindegyikhez történeti vagy levéltári példát rendeljen;
+3. felismerje az adatredundanciát egy konkrét táblázatban, és megmagyarázza,
+   miért okoz problémát;
+4. elmagyarázza az elsődleges és az idegen kulcs szerepét, és azonosítsa az
+   1:N, az N:M és az 1:1 kapcsolatot;
+5. megnevezze az adatintegritás tipikus sérüléseit, és megmondja, hogyan
+   előzi meg őket egy adatbázis-kezelő.
+:::
+
+## Bevezetés
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: adatbázis**
+
+Strukturáltan tárolt, egymással kapcsolatban lévő adatok összessége, amelyek
+egy meghatározott célra szervezve, elektronikusan vannak tárolva.
+:::
+
+A definícióban három szó hordozza a lényeget.
+
+**Strukturáltság.** Az adatok nem összevissza, hanem meghatározott szabályok
+szerint vannak elrendezve: minden adatnak megvan a helye, minden adat típusa
+előre definiált (szöveg, szám, dátum), a kapcsolatok logikusan szervezettek, a
+hozzáférés szabályozott és gyors. Egy akadémiai tag adatai nem folyószövegben
+állnak, hanem strukturált mezőkben: név, születési év, foglalkozás, vallás,
+osztály, a megválasztás éve.
+
+**Tárolás.** Az adatok elektronikusan, tartósan őrződnek meg, és bármikor
+visszakereshetők. Ide tartozik a tartósság (biztonsági mentés), a gyorsaság, a
+biztonság (jogosultságok, titkosítás) és a konzisztencia.
+
+**Kapcsolatok.** Az adatok között logikai kapcsolatok vannak: egy személy több
+tisztséget tölthet be, egy tisztséghez egy megválasztási év tartozik, egy
+osztályhoz több tag, egy taghoz több publikáció. Ezek a kapcsolatok nem
+véletlenszerűek: **a valós világ struktúráját tükrözik.**
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A harmadik pont a legfontosabb a történész számára. Amikor egy adatbázisban
+keres, valójában valakinek a valóságmodelljében keres. Ha az adatmodell nem
+tartalmazza azt a kapcsolatot, amire kíváncsi, hiába a jó keresőfelület – a
+kérdés nem tehető fel.
+:::
+
+## 1. Miért van szükség adatbázisra?
+
+### 1.1 Nagy adatmennyiség
+
+A könyv mintaadatsora – a Magyar Tudós Társaság alapítói és első nemzedéke,
+1825–1850 – ötven személyt tart nyilván tizenkét oszlopban. Ez még kényelmesen
+elfér egy táblázatkezelőben. Egy kutatás azonban ritkán áll meg itt: ha a
+19. századi tagság egészét fel akarja dolgozni, és minden személy mellé fel
+akarja venni a megválasztásait, tisztségeit, publikációit és
+levelezőpartnereit, néhány hét alatt több ezer sornál és több tucat oszlopnál
+tart. Hogyan tartja nyilván, és hogyan keres benne?
+
+| Megoldás | Mi a baj vele? |
+|---|---|
+| Papíron vezetett cédulák | nehéz keresni, lassú, nem rendezhető |
+| Word-dokumentum | nincs rendezés és szűrés, nehézkes keresés |
+| Strukturálatlan Excel | áttekinthetetlen, lassú, hibás adatok |
+
+Adatbázisban ugyanez: gyors keresés bármelyik mező szerint, többszempontú
+rendezés, kombinált feltételek szerinti szűrés, statisztikák és összesítések
+másodpercek alatt.
+
+### 1.2 Kapcsolatok
+
+A mintaadatsorban egy személyhez **több tisztség** is tartozhat: Teleki József
+egyszerre elnök és rendes tag, Döbrentei Gábor titoknok és rendes tag. Egy
+osztályhoz viszont **több személy** tartozik. Ez a kettő együtt már nem fér
+bele egyetlen táblázatba anélkül, hogy adatot ne ismételnénk.
+
+Egyetlen táblázatban ez így néz ki:
+
+| Teljes név | Születési év | Vallás | MTA szerep | Választás éve |
+|---|---|---|---|---|
+| Teleki József | 1790 | református | elnök | 1830 |
+| Teleki József | 1790 | református | rendes tag | 1830 |
+| Döbrentei Gábor | 1785 | ev. | titoknok | 1830 |
+| Döbrentei Gábor | 1785 | ev. | rendes tag | 1830 |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Ha kiderül, hogy Teleki József születési éve pontosításra szorul, **mindkét
+sorát** javítani kell. Ha az egyiket elfelejtjük, az adatbázisban ugyanaz a
+személy két különböző születési évvel fog szerepelni – és onnantól kezdve nem
+lehet eldönteni, melyik az igaz. Ötven sornál ez még átlátható; ötszáznál már
+nem.
+:::
+
+Adatbázisban Teleki József adatai **egyszer** szerepelnek (SZEMÉLYEK tábla),
+a tisztségei külön táblában (SZEREPEK), az osztályok megint külön táblában
+(OSZTÁLYOK). A születési év javítása egyetlen helyen elvégezhető. Ugyanezt a
+felbontást vezeti végig lépésről lépésre a
+[Táblázattól az adatbázisig](#tablazattol-adatbazisig) fejezet.
+
+### 1.3 Adatintegritás
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: adatintegritás**
+
+Az az állapot, amelyben az adatok pontosak, konzisztensek és megbízhatóak.
+:::
+
+Strukturálatlan adatkezelésben tipikusan a következő hibák fordulnak elő. A
+példák a könyv mintaadatsorából valók – nem szándékosan rontott adatok, hanem
+egy valódi, kézzel gyűjtött tábla valódi állapota:
+
+- **eltérő írásmód ugyanarra a dologra:** a *Vallás* oszlopban a római
+  katolikus felekezet hat alakban szerepel („római katolikus", „katolikus",
+  „r. kat.", „r.kat.", „r.k.", „rk"), az evangélikus kettőben („evangélikus",
+  „ev."), a református szintén kettőben („református", „ref.");
+- **hiányzó adat:** az *MTA osztály* oszlopban öt rekordnál `—` áll (az
+  alapítók nem osztályhoz megválasztott tagok voltak);
+- **egy cellába zsúfolt több adat:** az *MTA szerep* oszlopban az „elnök,
+  rendes tag" egyetlen szövegként áll, pedig két tisztség;
+- **duplikáció:** ugyanaz a személyadat több sorban ismétlődik;
+- **elavult adat:** az egyik helyen frissítették, a másikon nem.
+
+Az adatbázis mindegyikre ad választ: típusellenőrzés (a „Születési év" mezőbe
+csak szám írható), kötelező mezők, **kötött értékkészlet** (a *Vallás* mező
+csak a felsorolt öt-hat felekezet valamelyikét veheti fel, így az „rk" fel sem
+vihető), referenciális integritás (csak létező osztályra lehet hivatkozni),
+egyedi kulcs (nem lehet két azonos azonosító), automatikus frissítés.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért érdekli ez a történészt, ha nem ő építi az adatbázist?**
+
+Mert a fenti hibák a *használó* oldalán találati hiányként jelentkeznek. Ha a
+mintaadatsorban a „római katolikus"-ra szűr, a harmincegy katolikus tag közül
+négyet kap meg – a többi „katolikus", „r. kat.", „r.kat.", „r.k." vagy „rk"
+alakban áll. Ha ebből a négyből von le felekezeti következtetést, súlyosan
+téved. A találati
+lista hiánya nem mindig forráshiány: néha adatminőségi probléma.
+:::
+
+## 2. Adatbázis-típusok
+
+### 2.1 Lapos (flat file) adatbázis
+
+A legegyszerűbb forma: egyetlen táblázat, sorokkal és oszlopokkal. Minden sor
+egy rekord, minden oszlop egy mező. Nincs kapcsolat más táblákkal.
+
+| Teljes név | Születési év | Halálozási év | Foglalkozás | Választás éve |
+|---|---|---|---|---|
+| Széchenyi István | 1791 | 1860 | politikus | 1825 |
+| Teleki József | 1790 | 1855 | történetíró | 1830 |
+| Szalay László | 1813 | 1864 | történész | 1836 |
+
+**Akkor működik jól, ha** kicsi az adatmennyiség, nincs kapcsolat az adatok
+között, egyszerű listáról vagy ideiglenes adatgyűjtésről van szó.
+
+**Ne használjuk, ha** kapcsolatok vannak az adatok között, ezernél több rekord
+van, az adatintegritás kritikus, vagy az adatok gyakran változnak.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: redundancia**
+
+Ugyanannak az adatnak a többszöri, felesleges tárolása. Következményei:
+helypazarlás, nehézkes frissítés (több helyen kell módosítani) és az
+inkonzisztencia veszélye (egy helyet kihagyunk).
+:::
+
+### 2.2 Hierarchikus adatbázis
+
+Az 1960-as években születtek az első hierarchikus adatbázisok – a NASA Apollo
+programjában is használtak ilyet; a legismertebb az IBM IMS (1968).
+
+A modell egy **fa struktúra**: van egy gyökér, minden elemnek egy szülője van
+(a gyökér kivételével), egy szülőnek több gyereke lehet. A mintaadatsor
+akadémiai osztálybeosztása maga is ilyen: az Akadémia alatt osztályok állnak,
+az osztályok alatt tagok.
+
+![**1. ábra.** A Magyar Tudós Társaság tagsága mint hierarchikus adatmodell. Minden tagnak pontosan egy osztálya van – kivéve azokat, akiknek egy sincs.](images/mi-az-adatbazis/01-osztalyhierarchia.svg)
+
+**Előnyei:** természetes modellezés (sok dolog eleve hierarchikus: szervezet,
+földrajz, tudományos osztálybeosztás), gyors navigáció szülő és gyerek között,
+beépített adatintegritás (a gyerek mindig tartozik valahova), hatékony tárolás.
+
+**Korlátai:** merev struktúra (új szint beszúrása nehéz), a sok-sok kapcsolatot
+csak duplikálással tudja kezelni, a lekérdezéshez pontosan le kell írni a
+navigáció útját, és nincs egységes szabvány.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A történeti valóság ritkán fér bele egy fába.** A mintaadatsor ötven
+rekordjából ötnél `—` áll az *MTA osztály* helyén: az alapítók (Széchenyi
+István, Vay Ábrahám, Andrássy György, Károlyi György) nem osztályhoz
+megválasztott tagok voltak. Egy szigorú hierarchikus modellben ezeket vagy
+kihagynánk, vagy kitalálnánk nekik egy osztályt – mindkettő adatvesztés vagy
+adathamisítás. A relációs modell (2.4) épp ezért engedi meg, hogy egy
+kapcsolat hiányozzék.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A hierarchikus modell nem halt ki: **XML-adatbázisok** formájában él tovább.
+Ilyen a [TEI](#forraskiadas)-kódolt történeti szöveg és az **EAD** (Encoded
+Archival Description) levéltári leírás is. Ha valaha EAD-fájllal találkozik,
+egy hierarchikus adatmodellt lát.
+:::
+
+### 2.3 Hálós (network) adatbázis
+
+A hierarchikus modell nem tudja kezelni a **sok-sok kapcsolatot**: egy színész
+több előadásban játszik, egy előadásban több színész játszik. Erre válaszolt a
+CODASYL bizottság 1969-ben a hálós modellel, amelyben egy elemnek több szülője
+is lehet.
+
+A modell azonban túl bonyolultnak bizonyult: nehéz megtervezni és megérteni,
+egyszerű lekérdezéshez is sok programkód kellett, és nem volt szabványa. Az
+SQL egyszerűbben tudta ugyanazt.
+
+**Modern megfelelője a gráfadatbázis** (Neo4j, Amazon Neptune): csomópontok az
+entitások, élek a kapcsolatok. Történeti alkalmazása a prozopográfia – például
+a 19. századi értelmiség kapcsolati hálója (vö.
+[Adatbázisépítés saját adatokon](#adatbazisepites) haladó fejezetét).
+
+### 2.4 Relációs adatbázis
+
+1970-ben Edgar F. Codd, az IBM kutatója publikálta a relációs modellt. Ez lett
+a mai adatbázisok túlnyomó többségének alapja.
+
+Az újdonság: az adatok táblákban (relációkban) állnak, a táblák matematikailag
+definiált kapcsolatokban vannak egymással, a lekérdezés pedig egy deklaratív
+nyelven (SQL) történik – vagyis azt írjuk le, *mit* akarunk, nem azt, *hogyan*
+keresse meg a gép.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: elsődleges kulcs és idegen kulcs**
+
+Az **elsődleges kulcs** (primary key, PK) egyedileg azonosít minden rekordot a
+táblában; nem lehet üres, és nem változik.
+
+Az **idegen kulcs** (foreign key, FK) egy másik tábla elsődleges kulcsára
+hivatkozik – ez hozza létre a két tábla közötti kapcsolatot.
+:::
+
+SZEMÉLYEK tábla:
+
+| Szemely_ID (PK) | Név | Születési év |
+|---|---|---|
+| 1 | Teleki József | 1790 |
+| 2 | Döbrentei Gábor | 1785 |
+
+SZEREPEK tábla:
+
+| Szerep_ID (PK) | Szemely_ID (FK) | Szerep | Választás éve |
+|---|---|---|---|
+| 101 | 1 | elnök | 1830 |
+| 102 | 1 | rendes tag | 1830 |
+| 103 | 2 | titoknok | 1830 |
+
+A `Szemely_ID` a SZEREPEK táblában idegen kulcs: a SZEMÉLYEK tábla elsődleges
+kulcsára mutat. Így Teleki József adatai egyszer szerepelnek, a tisztségei
+mégis hozzá vannak rendelve.
+
+#### Kapcsolattípusok
+
+| Típus | Jelentése | Példa |
+|---|---|---|
+| **1:N** (egy a többhöz) | egy elemhez több másik tartozik | egy személy → több tisztség; egy osztály → több tag |
+| **N:M** (sok a sokhoz) | mindkét irányban több | egy tag → több folyóirat, amelyben publikált; egy folyóiratban több tag publikált |
+| **1:1** (egy az egyhez) | ritka, kölcsönösen egyértelmű | egy tag → egy akadémiai székfoglaló |
+
+Az N:M kapcsolatot a relációs modell **kapcsolótáblával** oldja meg: a
+SZEMÉLYEK és a FOLYÓIRATOK közé beiktatunk egy PUBLIKÁCIÓK táblát, amely csak
+azonosítópárokat tartalmaz.
+
+![**2. ábra.** A három kapcsolattípus. A sok-sok kapcsolat az egyetlen, amelyhez külön tábla kell.](images/mi-az-adatbazis/03-kapcsolattipusok.svg)
+
+#### Normalizálás
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: normalizálás**
+
+Az a folyamat, amellyel az adatbázis szerkezetét úgy alakítjuk, hogy
+minimalizáljuk a redundanciát és maximalizáljuk az adatintegritást. A
+normálformák fokozatosan szigorodó szabályrendszerek; a gyakorlatban általában
+a 3. normálforma (3NF) elegendő.
+:::
+
+Az **első normálforma (1NF)** szabálya az **atomicitás**: minden mező egyetlen,
+tovább nem bontható értéket tartalmaz.
+
+Rossz (nem 1NF):
+
+| Szemely_ID | Név | MTA szerep |
+|---|---|---|
+| 1 | Teleki József | elnök, rendes tag |
+| 2 | Helmeczy Mihály | pénztárnok, levelező tag |
+
+Ez pontosan a mintaadatsor *MTA szerep* oszlopa. Miért rossz? Mert nem lehet
+szűrni („kik voltak rendes tagok?"), nem lehet szerep szerint rendezni, és nem
+lehet statisztikát készíteni („hány levelező tagot választottak 1830-ban?").
+
+A helyes megoldás három tábla: SZEMÉLYEK, SZEREPEK, és egy referenciatábla a
+szereptípusokra.
+
+A mintaadatsoron végigvezetve ugyanez így néz ki:
+
+![**3. ábra.** Ugyanaz az információ előbb egyetlen, redundáns táblában, majd három kapcsolódó táblában. A színes cellák az elsődleges kulcsokat jelölik, a szaggatott nyilak az idegen kulcsokat.](images/mi-az-adatbazis/02-normalizalas.svg)
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Referenciális integritás**
+
+Az a szabály, amely garantálja, hogy egy idegen kulcs mindig **létező**
+elsődleges kulcsra hivatkozik. Az adatbázis-kezelő ezt kikényszeríti: nem
+engedi olyan tisztség rögzítését, amelyhez nem tartozik létező személy, és
+nem engedi olyan személy törlését, akinek van rögzített tisztsége.
+
+Két opció szokott kapcsolódni hozzá: a **CASCADE UPDATE** (a szülő kulcsának
+módosítása automatikusan átvezetődik a gyerekekre) és a **CASCADE DELETE** (a
+szülő törlésével törlődnek a gyerekek is). Történeti adatbázisban mindkettőt
+érdemes kikapcsolva hagyni: az elsődleges kulcsot
+elvileg sosem kellene megváltoztatni, a lánctörlés pedig egyetlen kattintással
+adatvesztést okozhat. Törlés helyett a **soft delete** ajánlott: egy „Aktív”
+mező értékét állítjuk „Nem”-re, így az adat megmarad, de a szokásos
+lekérdezésekben nem jelenik meg.
+:::
+
+### 2.5 NoSQL adatbázisok
+
+A 2000-es években olyan feladatok jelentek meg, amelyekre a relációs modell nem
+adott jó választ: több milliárd weboldal indexelése, milliárdnyi felhasználói
+profil, folyamatosan változó termékattribútumok. A közös bennük a hatalmas
+adatmennyiség, a másodpercenkénti százezres írásszám, a **változó szerkezet**
+(nem minden rekordnak ugyanazok a mezői) és az igény arra, hogy sok olcsó
+szerverre lehessen elosztani az adatot.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: NoSQL**
+
+Gyűjtőfogalom a nem relációs adatbázis-modellekre. A rövidítés nem azt
+jelenti, hogy „nincs SQL”, hanem hogy *Not Only SQL* – nem csak az SQL létezik.
+Közös jellemzőik: rögzített séma helyett rugalmas szerkezet, vízszintes
+skálázhatóság és a szigorú konzisztencia helyett „végül konzisztens”
+(eventual consistency) működés.
+:::
+
+A történeti kutatásban a NoSQL ritkán kerül elő közvetlenül; a leggyakoribb
+eset a **born-digital iratok metaadatainak** tárolása, ahol iratfajtánként más
+mezők kellenek.
+
+### 2.6 Összefoglaló táblázat
+
+| Típus | Mikor ideális? | Fő előnye | Fő hátránya |
+|---|---|---|---|
+| Lapos | kis lista | egyszerű | redundancia |
+| Hierarchikus | fa struktúra (EAD, TEI) | gyors navigáció | merev |
+| Hálós | *(elavult; ma gráfadatbázis)* | sok-sok kapcsolat | bonyolult |
+| Relációs | az esetek többsége | SQL, adatintegritás | nehezen skálázható |
+| NoSQL | Big Data | skálázható | nincs szigorú konzisztencia |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Levéltári és történeti nyilvántartási feladatokban az esetek túlnyomó
+többségében a **relációs** modell a helyes választás.
+:::
+
+## Gyakorlás: milyen kapcsolat? {#kapcsolat-gyakorlo}
+
+A kapcsolattípus felismerése az adatmodellezés első lépése: ebből derül ki, hány
+táblára van szükség, és kell-e kapcsolótábla. Tíz eseten próbálhatja ki.
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="kapcsGyakorlo">
+<div class="gyakorlo-allapot"><span id="apHaladas">1 / 10</span> · helyes: <span id="apPont">0</span></div>
+<div class="gyakorlo-kartya">
+<div class="gyakorlo-cimke">MILYEN KAPCSOLAT VAN A KETTŐ KÖZÖTT?</div>
+<p class="gyakorlo-dok" id="apPar"></p>
+</div>
+<div class="gyakorlo-gombok" id="apGombok"></div>
+<div class="gyakorlo-valasz" id="apValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="apTovabb" hidden>Következő &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="apUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var esetek=[
+{p:"levéltár &#8212; fond",h:"1n",m:"Egy levéltár sok fondot őriz, de egy fond egyetlen levéltárhoz tartozik. Klasszikus 1:N – a fond táblájába kerül a levéltár azonosítója idegen kulcsként."},
+{p:"szerző &#8212; könyv",h:"nm",m:"Egy szerzőnek több könyve lehet, és egy könyvnek több szerzője. Kell egy kapcsolótábla (SZERZŐ_ID, KÖNYV_ID). Ez a leggyakrabban elrontott eset: aki 1:N-nek veszi, elveszíti a társszerzőket."},
+{p:"képviselő &#8212; parlamenti ciklus",h:"nm",m:"Egy képviselő több cikluson át szolgálhat, egy ciklusban sok képviselő ül. Kapcsolótábla kell – és épp ebbe lehet betenni a mandátum kezdetét és végét."},
+{p:"személy &#8212; a születési anyakönyvi bejegyzése",h:"11",m:"Minden személyhez egy születési bejegyzés tartozik, és minden ilyen bejegyzés egy személyről szól. Ritka eset – érdemes megkérdezni, nem lehetne-e egy táblában tárolni."},
+{p:"tüntetés &#8212; résztvevő szervezet",h:"nm",m:"Egy tüntetésen több szervezet vesz részt, egy szervezet több tüntetésen. Kapcsolótábla. A [Tüntetések, demonstrációk 1988&#8211;1989](#tuntetesek) adatbázis épp ezért tud szervezetre és eseményre is keresni."},
+{p:"fond &#8212; doboz",h:"1n",m:"Egy fond sok dobozból áll, de egy doboz egyetlen fondhoz tartozik. 1:N – ez a levéltári hierarchia alapesete."},
+{p:"folyóirat &#8212; lapszám",h:"1n",m:"Egy folyóiratnak sok száma van, egy szám egyetlen folyóirathoz tartozik. 1:N."},
+{p:"cikk &#8212; tárgyszó",h:"nm",m:"Egy cikkhez több tárgyszó tartozik, egy tárgyszó több cikkhez. Kapcsolótábla – enélkül a tárgyszavak vesszővel elválasztva kerülnének egy cellába, ami sérti az atomicitást."},
+{p:"település &#8212; az 1910-es népszámlálási adatsora",h:"11",m:"Egy adott népszámláláshoz településenként egy adatsor tartozik. 1:1 – de ha több népszámlálást is tárolunk, azonnal 1:N lesz belőle. A kapcsolattípus tehát az adatmodell hatókörétől is függ."},
+{p:"akadémiai tag &#8212; viselt tisztség",h:"1n",m:"Egy tag több tisztséget viselhet (Teleki József elnök is, rendes tag is), de egy tisztségsor egyetlen személyé. 1:N – a tisztség táblájába kerül a személy azonosítója."}
+];
+var cimkek={"1n":"1:N (egy a többhöz)","nm":"N:M (sok a sokhoz)","11":"1:1 (egy az egyhez)"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var parE=el("apPar"),gombokE=el("apGombok"),valaszE=el("apValasz");
+var tovabbE=el("apTovabb"),ujraE=el("apUjra"),haladasE=el("apHaladas"),pontE=el("apPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+parE.innerHTML=e.p;
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.h);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.h]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A válasz: "+cimkek[e.h]+".</strong> "+e.m;
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". Ökölszabály: ha <em>mindkét</em> irányban a „több” a válasz, kapcsolótábla kell.</p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Milyen kapcsolat?**
+
+Döntse el minden párról, hogy 1:N, N:M vagy 1:1 kapcsolat áll-e fenn közöttük,
+és indokolja egy mondatban. Ahol N:M, ott nevezze meg, mi kerülne a
+kapcsolótáblába.
+
+| # | A két entitás |
+|---|---|
+| 1 | levéltár — fond |
+| 2 | szerző — könyv |
+| 3 | képviselő — parlamenti ciklus |
+| 4 | személy — a születési anyakönyvi bejegyzése |
+| 5 | tüntetés — résztvevő szervezet |
+| 6 | fond — doboz |
+| 7 | folyóirat — lapszám |
+| 8 | cikk — tárgyszó |
+| 9 | település — az 1910-es népszámlálási adatsora |
+| 10 | akadémiai tag — viselt tisztség |
+
+**Ökölszabály:** ha mindkét irányban a „több” a válasz, kapcsolótábla kell.
+:::
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Miért lehet az archontológiában rangra keresni, a fondjegyzékben nem?**
+
+Térjen vissza az [Állambiztonsági archontológia](#archontologia) fejezethez. Ott
+azt láttuk, hogy a felület nemcsak névre, hanem beosztásra, szervezeti egységre
+és időszakra is kereshető, és hogy egy személy pályaíve összeáll a
+találatokból.
+
+Ez nem a keresőmotor érdeme, hanem az adatmodellé. Az adatbázis mögött nem egy
+lapos névsor áll, hanem legalább három entitás – **személy**, **szolgálati
+hely**, **beosztás** –, közöttük pedig egy N:M kapcsolat, amelyet egy
+kapcsolótábla old fel: *ki, hol, milyen beosztásban, mettől meddig*. Minden
+egyes ilyen sor egy önálló rekord.
+
+Egy hagyományos fondjegyzék ezzel szemben lapos tábla: fondonként egy sor.
+Ezért lehet benne jelzetre és időkörre keresni, de arra nem, hogy „mely
+fondokat kezelte ugyanaz a munkatárs” – ez az információ nincs modellezve.
+
+**A tanulság:** a keresési lehetőségek határa az adatmodell határa. Ha egy
+felületen hiányzik egy keresési szempont, először azt kérdezze meg, hogy az
+adott összefüggés **egyáltalán szerepel-e** az adatmodellben.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Redundancia felismerése (15 perc)**
+
+Az alábbi táblázat egy szeminárium kiselőadásainak nyilvántartása:
+
+| Hallgató | Neptun | E-mail | Szak | Előadás címe | Dátum |
+|---|---|---|---|---|---|
+| Kiss Éva | ABC123 | kiss@… | történelem | Az 1848-as sajtó | 2026-03-04 |
+| Kiss Éva | ABC123 | kiss@… | történelem | Kossuth Amerikában | 2026-04-15 |
+| Tóth Béla | DEF456 | toth@… | történelem | A dualizmus vasútja | 2026-03-11 |
+
+a) Nevezze meg, mely adatok ismétlődnek feleslegesen.
+b) Bontsa két táblára úgy, hogy megszűnjön a redundancia. Jelölje meg, melyik
+   mező lesz az elsődleges és melyik az idegen kulcs.
+c) Milyen kapcsolattípus áll fenn a két tábla között?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Adatmodell visszafejtése (30 perc)**
+
+Válasszon egyet a könyvben tárgyalt adatbázisok közül
+([Hungaricana](#hungaricana), [Budapest Időgép](#idogep),
+[Tüntetések, demonstrációk 1988–1989](#tuntetesek)).
+
+a) Nyissa meg a keresőfelületét, és sorolja fel, mely mezők szerint lehet
+   szűrni.
+b) A szűrési lehetőségekből következtessen: mely **entitások** léteznek az
+   adatbázisban, és milyen mezőik vannak?
+c) Talál-e olyan keresési szempontot, amelyet Ön hasznosnak tartana, de a
+   felület nem kínál? Fogalmazza meg, milyen adatmodellbeli hiány állhat
+   mögötte.
+
+Az eredményt fél oldalban foglalja össze.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Kapcsolattípusok (10 perc)**
+
+*(Ez a feladat a [Gyakorlás: milyen kapcsolat?](#kapcsolat-gyakorlo) szakaszban
+kattintható formában is elvégezhető.)*
+
+Döntse el, milyen kapcsolat áll fenn a felsorolt párok között (1:N, N:M vagy
+1:1), és indokolja meg egy mondatban:
+
+a) szerző – könyv;
+b) akadémiai osztály – tag;
+c) képviselő – parlamenti ciklus;
+d) személy – anyakönyvi bejegyzés a születéséről;
+e) tüntetés – résztvevő szervezet.
+:::
+
+## Önellenőrző kérdések
+
+**1. Melyik három elem szerepel az adatbázis definíciójában?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A strukturáltság (az adatok meghatározott szabályok szerint, előre definiált
+típusokkal rendezettek), a tárolás (elektronikus, tartós, visszakereshető) és a
+kapcsolatok (az adatok logikailag összetartoznak, és a valós világ struktúráját
+tükrözik).</p>
+</details>
+
+**2. Mi a redundancia, és miért probléma?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Ugyanannak az adatnak a többszöri, felesleges tárolása. Három baj származik
+belőle: helypazarlás, nehézkes frissítés (több helyen kell módosítani), és
+inkonzisztencia veszélye, ha valamelyik helyet kihagyjuk – ekkor ugyanaz az
+entitás két különböző adattal fog szerepelni.</p>
+</details>
+
+**3. Mi volt Edgar F. Codd újítása 1970-ben?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A relációs modell: az adatok táblákban állnak, a táblák matematikailag
+definiált kapcsolatban vannak egymással, a lekérdezés pedig deklaratív nyelven
+(SQL) történik. Ez rugalmasabb és egyszerűbb volt a korábbi hierarchikus és
+hálós modelleknél, ezért az 1980-as évekre kiszorította őket.</p>
+</details>
+
+**4. Mi a különbség az elsődleges és az idegen kulcs között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az elsődleges kulcs a saját táblájában azonosít egyedileg minden rekordot
+(nem lehet üres, nem változik). Az idegen kulcs egy másik tábla elsődleges
+kulcsára hivatkozik, és ezzel kapcsolatot teremt a két tábla között.</p>
+</details>
+
+**5. Hogyan oldja meg a relációs modell a sok-sok (N:M) kapcsolatot?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Kapcsolótáblával: a két tábla közé beiktat egy harmadikat, amely lényegében
+csak azonosítópárokat tárol. Például az akadémiai tagok és a folyóiratok közé
+a PUBLIKÁCIÓK táblát.</p>
+</details>
+
+**6. Mit jelent az atomicitás elve, és mi sérti meg leggyakrabban?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, hogy minden mező egyetlen, tovább nem bontható értéket tartalmaz.
+Leggyakrabban a vesszővel elválasztott felsorolás sérti meg egyetlen cellában
+(pl. „elnök, rendes tag” az MTA szerep mezőben). Ilyenkor nem lehet
+szűrni, rendezni és statisztikát készíteni.</p>
+</details>
+
+**7. Miért érdemes kikapcsolva hagyni a CASCADE DELETE opciót?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert egyetlen törléssel láncreakciót indít: a szülő rekorddal együtt törlődik
+az összes hozzá kapcsolt gyerek rekord is. Nyilvántartásban ez elfogadhatatlan
+adatvesztési kockázat. Helyette a „soft delete” ajánlott: egy Aktív mezőt
+állítunk „Nem”-re, így az adat megmarad.</p>
+</details>
+
+**8. Miért fontos a történész számára az adatintegritás kérdése akkor is, ha ő
+maga nem épít adatbázist?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert az adatminőségi hibák a használó oldalán találati hiányként
+jelentkeznek. Ha ugyanaz a személy két írásmóddal szerepel, a névre keresés
+csak az egyik rekordot hozza – és ezt a kutató könnyen forráshiánynak
+értelmezi, holott adatminőségi problémáról van szó.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben megismerte az adatbázis fogalmát és három alkotóelemét,
+végigvette az öt fő adatbázis-típust a lapostól a NoSQL-ig, és megértette a
+relációs modell alapfogalmait: az elsődleges és idegen kulcsot, a
+kapcsolattípusokat, a normalizálást és a referenciális integritást.
+
+A történész számára a legfontosabb tanulság nem technikai, hanem
+forráskritikai: **az adatmodell határozza meg, milyen kérdés tehető fel.** Egy
+adatbázis nem azért nem válaszol egy kérdésre, mert rossz a keresője, hanem
+mert az adott összefüggés nem szerepel a modelljében. Aki tudja, hogyan épül
+fel egy adatbázis, az meg tudja becsülni, mit várhat el egy felülettől – és
+azt is, mit *nem* szabad hiánynak olvasnia benne.
+
+## Kulcsfogalmak
+
+**adatbázis** – Strukturáltan tárolt, egymással kapcsolatban lévő adatok
+összessége, amelyek egy meghatározott célra szervezve, elektronikusan vannak
+tárolva.
+
+**adatintegritás** – Az az állapot, amelyben az adatok pontosak, konzisztensek
+és megbízhatóak; az adatbázis-kezelő típusellenőrzéssel, kötelező mezőkkel,
+egyedi kulcsokkal és referenciális integritással tartja fenn.
+
+**atomicitás** – Az az elv, amely szerint minden mező egyetlen, tovább nem
+bontható értéket tartalmaz; az 1. normálforma követelménye.
+
+**elsődleges kulcs (primary key)** – A táblán belül minden rekordot egyedileg
+azonosító mező; nem lehet üres, és nem változik.
+
+**gráfadatbázis** – Csomópontokból (entitások) és élekből (kapcsolatok) álló
+adatbázis; a hálós modell mai megfelelője, prozopográfiai kapcsolathálók
+tárolására alkalmas.
+
+**hierarchikus adatbázis** – Fa struktúrájú adatmodell, amelyben minden elemnek
+egy szülője van; ma XML-alapú formában (EAD, TEI) él tovább.
+
+**idegen kulcs (foreign key)** – Egy másik tábla elsődleges kulcsára hivatkozó
+mező, amely kapcsolatot teremt a két tábla között.
+
+**kapcsolótábla** – Két tábla közé iktatott harmadik tábla, amely az N:M
+kapcsolatot azonosítópárokra bontja.
+
+**lapos (flat file) adatbázis** – Egyetlen táblából álló adatbázis kapcsolatok
+nélkül; kis, egyszerű listákhoz alkalmas.
+
+**NoSQL** – Gyűjtőfogalom a nem relációs adatbázis-modellekre (*Not Only SQL*);
+rugalmas szerkezet és vízszintes skálázhatóság jellemzi.
+
+**normalizálás** – Az adatbázis szerkezetének olyan átalakítása, amely
+minimalizálja a redundanciát és maximalizálja az adatintegritást.
+
+**redundancia** – Ugyanannak az adatnak a többszöri, felesleges tárolása;
+helypazarláshoz, nehézkes frissítéshez és inkonzisztenciához vezet.
+
+**referenciális integritás** – Az a szabály, amely garantálja, hogy az idegen
+kulcs mindig létező elsődleges kulcsra hivatkozik.
+
+**relációs adatbázis** – Edgar F. Codd 1970-es modelljére épülő adatbázis,
+amelyben az adatok táblákban állnak, a táblák kulcsokkal kapcsolódnak, a
+lekérdezés pedig SQL-lel történik.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Ring Orsolya: *Adatbázisépítés Excelben és Accessben.* ELTE BTK, 2026.
+  1. fejezet („Mi az adatbázis?”) és 2. fejezet („Adatbázis típusok
+  részletesen”). <https://ringorsolya.github.io/adatbazis_tankonyv_01/>
+
+### Ajánlott irodalom {-}
+
+- Codd, Edgar F.: A Relational Model of Data for Large Shared Data Banks.
+  *Communications of the ACM* 13. (1970) 6. sz. 377–387.
+  <https://doi.org/10.1145/362384.362685>
+
+## Linkek és eszközök
+
+- Adatbázisépítés Excelben és Accessben (a fejezet forrása) – <https://ringorsolya.github.io/adatbazis_tankonyv_01/> – elérve: 2026. 08. 20.
+- EAD – Encoded Archival Description – <https://www.loc.gov/ead/> – elérve: 2026. 08. 20.

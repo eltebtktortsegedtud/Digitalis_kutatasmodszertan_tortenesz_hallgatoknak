@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="Döntési segédlet: mikor elég a táblázatkezelő és mikor kell adatbázis; a négy fő szempont mérete, adatintegritás, kapcsolatok és számítás szerint.">
+<title>Táblázat vagy adatbázis? A döntés négy szempontja</title>
+<defs><marker id="x1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="1.89">NEM AZ A KÉRDÉS, MELYIK A FEJLETTEBB – HANEM AZ, MIT CSINÁL VELE</text>
+
+<rect x="24" y="46" width="418" height="30" rx="5" fill="#2f855a"/>
+<text x="233" y="67" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#ffffff" letter-spacing="0.81">MARADJON TÁBLÁZATKEZELŐBEN, HA…</text>
+
+<rect x="478" y="46" width="418" height="30" rx="5" fill="#2b6cb0"/>
+<text x="687" y="67" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#ffffff" letter-spacing="0.81">VÁLTSON ADATBÁZISRA, HA…</text>
+
+<rect x="24" y="82" width="418" height="52" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="42" y="104" font-size="16.2" fill="#1f2933"><tspan font-weight="bold">MÉRET:</tspan> néhány ezer sor. A gyakorlatban 10 000</text>
+<text x="42" y="122" font-size="16.2" fill="#1f2933">sorig gyors marad.</text>
+
+<rect x="478" y="82" width="418" height="52" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="496" y="104" font-size="16.2" fill="#1f2933"><tspan font-weight="bold">MÉRET:</tspan> tízezer sor fölött. 100 000-nél a táblázat</text>
+<text x="496" y="122" font-size="16.2" fill="#1f2933">már nagyon lassú, az adatbázis nem.</text>
+
+<rect x="24" y="140" width="418" height="70" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="42" y="162" font-size="16.2" fill="#1f2933"><tspan font-weight="bold">ADATMINŐSÉG:</tspan> egyedül dolgozik, és elfogadja,</text>
+<text x="42" y="180" font-size="16.2" fill="#1f2933">hogy a program bármit beenged: az <tspan font-style="italic">1985</tspan> mellett a</text>
+<text x="42" y="198" font-size="16.2" fill="#1f2933"><tspan font-style="italic">nyolcvan</tspan>, a <tspan font-style="italic">3025</tspan> és az üres cella is elmenthető.</text>
+
+<rect x="478" y="140" width="418" height="70" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="496" y="162" font-size="16.2" fill="#1f2933"><tspan font-weight="bold">ADATMINŐSÉG:</tspan> szabályt akar érvényesíteni. Ott</text>
+<text x="496" y="180" font-size="16.2" fill="#1f2933">beállítható, hogy a mező szám, kötelező, és 1900 és</text>
+<text x="496" y="198" font-size="16.2" fill="#1f2933">a mai év közé essen – különben <tspan font-weight="bold">nem menthető</tspan>.</text>
+
+<rect x="24" y="216" width="418" height="70" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="42" y="238" font-size="16.2" fill="#1f2933"><tspan font-weight="bold">KAPCSOLATOK:</tspan> egyetlen tábláról van szó, vagy</text>
+<text x="42" y="256" font-size="16.2" fill="#1f2933">alkalmi FKERES-sel megoldható, amit össze akar</text>
+<text x="42" y="274" font-size="16.2" fill="#1f2933">kapcsolni.</text>
+
+<rect x="478" y="216" width="418" height="70" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="496" y="238" font-size="16.2" fill="#1f2933"><tspan font-weight="bold">KAPCSOLATOK:</tspan> több tábla tartozik össze – például</text>
+<text x="496" y="256" font-size="16.2" fill="#1f2933">személyek és tisztségek. Ilyenkor kell a kulcs és a</text>
+<text x="496" y="274" font-size="16.2" fill="#1f2933"><tspan font-weight="bold">referenciális integritás</tspan>, amit a táblázat nem tud.</text>
+
+<rect x="24" y="292" width="418" height="52" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="42" y="314" font-size="16.2" fill="#1f2933"><tspan font-weight="bold">MIT CSINÁL VELE:</tspan> számol, grafikont rajzol, pivot</text>
+<text x="42" y="332" font-size="16.2" fill="#1f2933">táblát húz. <tspan font-style="italic">Ebben a táblázat verhetetlen.</tspan></text>
+
+<rect x="478" y="292" width="418" height="52" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="496" y="314" font-size="16.2" fill="#1f2933"><tspan font-weight="bold">MIT CSINÁL VELE:</tspan> évekig gyarapítja, mások is</text>
+<text x="496" y="332" font-size="16.2" fill="#1f2933">használják, publikálni fogja.</text>
+
+<line x1="24" y1="368" x2="896" y2="368" stroke="#d7dee5"/>
+
+<text x="24" y="392" font-size="17.6" font-weight="bold" fill="#1f2933">Két dolog, amit ebből érdemes elvinni:</text>
+<text x="24" y="418" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">1.</tspan> A táblázat nem „kezdőknek való”. Számításra, ábrázolásra és gyors, tervezés nélküli</text>
+<text x="42" y="436" font-size="16.9" fill="#1f2933">kezdésre az adatbázis a rosszabb választás.</text>
+<text x="24" y="462" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">2.</tspan> Az adatbázis erénye a <tspan font-style="italic">szigorúság</tspan>: nem enged rossz adatot bevinni. Ez akkor éri meg,</text>
+<text x="42" y="480" font-size="16.9" fill="#1f2933">ha az adat sokáig él, és nem csak Ön dolgozik vele.</text>
+
+<text x="24" y="512" font-size="16.2" font-style="italic" fill="#c53030">Az Access mérete miatt jó lehet egyszemélyes projekthez, de megosztásra, verziókezelésre és hosszú</text>
+<text x="24" y="530" font-size="16.2" font-style="italic" fill="#c53030">távra nem – ott az SQLite, a PostgreSQL vagy a MySQL a helyes irány.</text>
+</svg>

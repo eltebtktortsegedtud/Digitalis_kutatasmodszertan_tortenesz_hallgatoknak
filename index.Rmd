@@ -1,0 +1,63 @@
+---
+title: "Digitális kutatásmódszertan történészeknek"
+subtitle: "Online tankönyv történelem alapszakos hallgatóknak"
+author: "Szerkesztette: Ring Orsolya"
+date: "v0.1 – 2026. augusztus"
+site: bookdown::bookdown_site
+documentclass: book
+lang: hu
+description: |
+  Digitális kutatásmódszertan történészeknek – online tankönyv az ELTE BTK
+  történelem alapszakos hallgatói számára.
+link-citations: true
+github-repo: ""
+---
+
+# Előszó {-}
+
+A digitális bölcsészeti módszerek nagy hatással lehetnek a történettudomány
+kutatási módszertanára, hiszen eszközeik használatával lehetőség nyílik
+kiemelkedően nagy adathalmazok elemzésére, korábbi vagy új kutatási kérdések új
+módszerekkel történő megválaszolására. Az új módszerek és eszközök adatközpontúbb
+és alulról felfelé építkező megközelítést tesznek lehetővé a történeti
+kutatásokban, de egyben megkövetelik, hogy a történész módszertani eszköztárának
+részévé váljon a forráskritika mellett az **eszközkritika** is.
+
+Ennek a tankönyvnek az a célja, hogy történelem alapszakos (BA) hallgatóknak
+áttekintést adjon a történeti kutatásokban leggyakrabban használt digitális
+módszerekről. A könyv minden esetben történettudományi példákon keresztül mutatja
+be az adott témát, és gyakorlatorientált: a lehető legtöbb helyen olyan
+feladatokat ad, amelyekben Ön ki is próbálhatja a megtanultakat. Éppen ezért
+kizárólag olyan alkalmazásokkal dolgozunk, amelyek legalább próbaverzióban
+ingyenesen bárki számára elérhetők.
+
+A tankönyv a *Bevezetés a történeti kutatás módszereibe és segédleteibe* című
+tárgy anyagára épít. Erre támaszkodunk, de nem feltételezünk előzetes digitális
+készségeket.
+
+## Kinek szól ez a könyv? {-}
+
+Elsősorban történelem alapszakos, 1–2. éves hallgatóknak, akik most kezdik el
+önállóan használni a digitális kutatási eszközöket. Haszonnal forgathatja
+azonban mindenki, aki magyar történeti forrásokkal és szakirodalommal dolgozik.
+
+## Hogyan épül fel a könyv? {-}
+
+A könyv öt nagy egységre tagolódik, amelyek a kutatási folyamat logikáját
+követik:
+
+1. **Alapok** – hogyan épül fel egy történeti kutatás, és mit jelent a digitális
+   bölcsészet, illetve a digitális történettudomány.
+2. **Szakirodalom** – hol és hogyan keressünk szakirodalmat, hogyan azonosítjuk
+   a szerzőket és a műveket.
+3. **Források** – mi a forrás, hogyan kezeljük a hivatkozásainkat, milyen
+   levéltári keresőfelületek állnak rendelkezésre, mit jelent a digitalizálás,
+   az OCR és a digitális forráskiadás.
+4. **Adat a történettudományban** – konkrét történeti adatbázisok bemutatása
+   lépésről lépésre.
+5. **Kitekintés** – mesterséges intelligencia, vizualizáció, adatkezelés és
+   adatvédelem.
+
+A kötetet függelék zárja: [szószedet](#szoszedet) és
+[linkgyűjtemény](#linkgyujtemeny). Az egyes fejezetek forrásait a fejezetek
+végén álló *Felhasznált és ajánlott irodalom* szakaszok sorolják fel.

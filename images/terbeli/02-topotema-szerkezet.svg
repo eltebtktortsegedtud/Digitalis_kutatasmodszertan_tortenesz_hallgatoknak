@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A Topotéma felépítése: négy aktív és két előkészületben lévő tematikus réteg, az időcsúszka és az öt szűrő, valamint egy helyszín adatlapjának hat része.">
+<title>A Topotéma felépítése</title>
+<defs><marker id="p1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="15.6" font-weight="bold" fill="#5c6b7a" letter-spacing="1.82">HÁROM DOLGOT KELL MEGNÉZNI: MI VAN KÉSZ, MIVEL LEHET SZŰRNI, MIT AD EGY REKORD</text>
+
+<rect x="24" y="46" width="284" height="30" rx="5" fill="#2b6cb0"/>
+<text x="166" y="67" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#ffffff" letter-spacing="0.78">1. A HAT RÉTEG</text>
+
+<rect x="24" y="82" width="284" height="26" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.4"/>
+<text x="38" y="100" font-size="15.0" fill="#1f2933">Az államvédelmi negyed</text>
+<text x="294" y="100" text-anchor="end" font-size="13.7" font-weight="bold" fill="#2b6cb0">AKTÍV</text>
+
+<rect x="24" y="112" width="284" height="26" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.4"/>
+<text x="38" y="130" font-size="15.0" fill="#1f2933">Az Andrássy úton túl</text>
+<text x="294" y="130" text-anchor="end" font-size="13.7" font-weight="bold" fill="#2b6cb0">AKTÍV</text>
+
+<rect x="24" y="142" width="284" height="26" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.4"/>
+<text x="38" y="160" font-size="15.0" fill="#1f2933">Fontos elvtársak – védett obj.</text>
+<text x="294" y="160" text-anchor="end" font-size="13.7" font-weight="bold" fill="#2b6cb0">AKTÍV</text>
+
+<rect x="24" y="172" width="284" height="26" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.4"/>
+<text x="38" y="190" font-size="15.0" fill="#1f2933">Láthatatlan város – Nyíregyháza</text>
+<text x="294" y="190" text-anchor="end" font-size="13.7" font-weight="bold" fill="#2b6cb0">AKTÍV</text>
+
+<rect x="24" y="202" width="284" height="26" rx="4" fill="#f0f2f4" stroke="#aab4be" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="38" y="220" font-size="15.0" fill="#8a949e">Országos lefedettség</text>
+<text x="294" y="220" text-anchor="end" font-size="13.7" font-weight="bold" fill="#8a949e">ELŐKÉSZ.</text>
+
+<rect x="24" y="232" width="284" height="26" rx="4" fill="#f0f2f4" stroke="#aab4be" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="38" y="250" font-size="15.0" fill="#8a949e">Titkos villák</text>
+<text x="294" y="250" text-anchor="end" font-size="13.7" font-weight="bold" fill="#8a949e">ELŐKÉSZ.</text>
+
+<rect x="324" y="46" width="266" height="30" rx="5" fill="#2f855a"/>
+<text x="457" y="67" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#ffffff" letter-spacing="0.78">2. SZŰRÉS</text>
+
+<rect x="324" y="82" width="266" height="46" rx="4" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.4"/>
+<text x="338" y="101" font-size="15.0" font-weight="bold" fill="#1f2933">Időcsúszka</text>
+<text x="338" y="119" font-size="15.0" fill="#5c6b7a">1944 &#8594; 1990</text>
+
+<rect x="324" y="132" width="266" height="126" rx="4" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.4"/>
+<text x="338" y="151" font-size="15.0" font-weight="bold" fill="#1f2933">Öt szűrő</text>
+<text x="338" y="171" font-size="15.0" fill="#1f2933">Szervezet <tspan fill="#5c6b7a">– melyik szerv használta</tspan></text>
+<text x="338" y="189" font-size="15.0" fill="#1f2933">Cím <tspan fill="#5c6b7a">– mai, irányítószámos alak</tspan></text>
+<text x="338" y="207" font-size="15.0" fill="#1f2933">Tárgyszó</text>
+<text x="338" y="225" font-size="15.0" fill="#1f2933">Szabadszöveges keresés</text>
+<text x="338" y="243" font-size="15.0" fill="#1f2933">Videós tartalom</text>
+
+<rect x="606" y="46" width="290" height="30" rx="5" fill="#c05621"/>
+<text x="751" y="67" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#ffffff" letter-spacing="0.78">3. EGY HELYSZÍN ADATLAPJA</text>
+
+<rect x="606" y="82" width="290" height="176" rx="4" fill="#fdf0e7" stroke="#c05621" stroke-width="1.4"/>
+<text x="620" y="102" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Réteg</tspan> – melyik projektrészhez tartozik</text>
+<text x="620" y="124" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Cím-sor</tspan> – funkció szerinti név + cím</text>
+<text x="620" y="146" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Szócikk</tspan> – teljes épülettörténet</text>
+<text x="620" y="168" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Dosszié – DOKUMENTUMOK</tspan></text>
+<text x="620" y="190" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Dosszié – VISSZAEMLÉKEZÉSEK</tspan></text>
+<text x="620" y="212" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Videók</tspan> – archív és mai felvételek</text>
+<text x="620" y="240" font-size="14.3" font-style="italic" fill="#5c6b7a">Állandó webcím: topotema.hu/object/…</text>
+
+<path d="M308,145 L318,145" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#p1)"/>
+<path d="M590,145 L600,145" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#p1)"/>
+
+<line x1="24" y1="284" x2="896" y2="284" stroke="#d7dee5"/>
+
+<text x="24" y="308" font-size="16.9" font-weight="bold" fill="#c53030">Amit a térképen látni fog – és amit ebből nem szabad kiolvasni</text>
+
+<rect x="24" y="322" width="430" height="136" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.6"/>
+<text x="40" y="344" font-size="15.6" font-weight="bold" fill="#c53030">AMIT LÁT</text>
+<text x="40" y="366" font-size="15.6" fill="#1f2933">A jelölők túlnyomó többsége Budapesten sűrűsödik,</text>
+<text x="40" y="384" font-size="15.6" fill="#1f2933">azon belül is az Andrássy út környékén. Vidéken</text>
+<text x="40" y="402" font-size="15.6" fill="#1f2933">csak néhány pont van.</text>
+<text x="40" y="424" font-size="15.6" font-style="italic" fill="#c53030">A kézenfekvő – és hibás – következtetés: az</text>
+<text x="40" y="442" font-size="15.6" font-style="italic" fill="#c53030">állambiztonság fővárosi jelenség volt.</text>
+
+<rect x="466" y="322" width="430" height="136" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="482" y="344" font-size="15.6" font-weight="bold" fill="#2f855a">AMI VALÓJÁBAN MAGYARÁZZA</text>
+<text x="482" y="366" font-size="15.6" fill="#1f2933">Az <tspan font-weight="bold">Országos lefedettség</tspan> című projektrész –</text>
+<text x="482" y="384" font-size="15.6" fill="#1f2933">amely mind a 19 vármegyére kiterjedne – még</text>
+<text x="482" y="402" font-size="15.6" fill="#1f2933"><tspan font-weight="bold">előkészületben van.</tspan></text>
+<text x="482" y="424" font-size="15.6" font-style="italic" fill="#2f855a">A hiány a feldolgozás állapotáról szól.</text>
+
+<rect x="24" y="478" width="872" height="66" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.4"/>
+<text x="40" y="502" font-size="16.3" font-weight="bold" fill="#1f2933">A második sűrűségkülönbség is módszertani: az 1945–1951 közötti államvédelmi negyednél a szerkesztők</text>
+<text x="40" y="522" font-size="16.3" fill="#1f2933"><tspan font-weight="bold">teljességre törekedtek</tspan> (funkciótól függetlenül minden objektumot felvéve), ezen kívül viszont <tspan font-weight="bold">válogattak</tspan>.</text>
+</svg>

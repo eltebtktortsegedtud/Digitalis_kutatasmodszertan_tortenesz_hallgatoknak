@@ -1,0 +1,498 @@
+# Elektronikus Levéltári Portál (ELP) {#elp}
+
+| | |
+|---|---|
+| **Szerző(k)** | Bakó Zsigmond |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Elektronikus Levéltári Portál (ELP) |
+| **URL** | <https://www.eleveltar.hu> |
+| **Üzemeltető** | Magyar Nemzeti Levéltár (MNL) és Budapest Főváros Levéltára (BFL) |
+| **Hozzáférés** | Keresés és böngészés regisztráció nélkül; kutatói kérésekhez regisztráció és beiratkozás szükséges |
+| **Regisztráció** | Kutatói kérések leadásához, munkafüzetekhez |
+| **Tartalomtípus** | Levéltári nyilvántartások, leírási egységek, digitális levéltári állomány |
+| **Lefedettség** | Az MNL és a BFL közös adatbázisa; kereshető az egyházi és felsőoktatási levéltárak nyilvántartása is |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet a Canvas „E-levéltári ismeretek” moduljának oldalain alapul
+(`01_E-levéltári szakrendszerek`, `02_ELP – Bevezetés`, `03_ELP – Egyszerű
+keresés`, `04_ELP – Részletes keresés`, `05_ELP – Böngészés a levéltári
+struktúrában`, `06_ELP – Találati lista és a találatok`), valamint a modulhoz
+tartozó házi feladaton. A képek a Canvas-exportból származnak.
+
+**Kiegészítendő:** esettanulmány; a munkafüzetek és a kutatói kérések
+(iratkikérés) részletes menete; önellenőrző kérdések bővítése.
+:::
+
+## Miről szól ez a fejezet?
+
+Ez a fejezet a magyar közlevéltári kutatás legfontosabb online belépési pontját,
+az Elektronikus Levéltári Portált (ELP) mutatja be. Megtanulja, hogyan keressen
+iratanyagot egyszerű és részletes kereséssel, hogyan szűkítse a találatokat,
+hogyan böngéssze a levéltári struktúrát, és hogyan rendezze, exportálja a
+találati listát.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti a levéltári nyilvántartó rendszert a levéltári
+   segédadatbázistól, és példát hoz mindkettőre;
+2. önállóan futtat egyszerű keresést az ELP-n, helyettesítő karakterek
+   használatával;
+3. részletes keresést állít össze több feltételből, ÉS/VAGY/NEM kapcsolatokkal és
+   időkör-megadással;
+4. böngészi a levéltári struktúrát, és megállapítja egy rekord helyét a
+   hierarchiában;
+5. a találati listát rendezi, fazettákkal szűkíti, nézetet vált és exportálja.
+:::
+
+## Bevezetés
+
+### Fogalomtisztázás: elektronikus levéltári szakrendszerek
+
+Az **elektronikus levéltári szakrendszerek** gyűjtőfogalom. A fogalom alatt azon
+nyilvántartások és segédadatbázisok összességét értjük, amelyek a levéltári
+iratanyag
+
+- nyilvántartását,
+- kutatását,
+- online szolgáltatását
+
+tűzik ki célul.
+
+Az elektronikus levéltári nyilvántartásokon belül különbséget kell tenni a
+**levéltári nyilvántartó rendszerek** és a **levéltári segédadatbázisok** között.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: elektronikus levéltári nyilvántartó rendszer**
+
+Egy levéltár hivatalos nyilvántartását tartalmazó, esetleg publikáló rendszer. A
+nyilvántartó rendszerek vezetését legtöbbször jogszabályok, szabványok, belső
+utasítások határozzák meg. A bennük rögzített iratanyagokat, levéltári egységeket
+a levéltárban kialakított rend szerint közlik, és azt nem változtathatják meg.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: elektronikus levéltári segédadatbázis**
+
+A segédadatbázisok esetében nem kell a levéltárakban kialakított rendet követni:
+a segédadatbázison szabadon létre lehet hozni egyes tematikus, tárgyi, időrendi
+gyűjteményeket. A segédadatbázis éppen ezért a levéltári anyag valamilyen
+szempontból történő csoportosítása, levéltári nyilvántartáson kívüli
+feldolgozása. Célja egy-egy korszak, történelmi esemény stb. kapcsán a legfőbb
+dokumentumok összegyűjtése, kutatók és érdeklődők számára elérhetővé tétele.
+:::
+
+Ez a fejezet a **Magyar Nemzeti Levéltár (MNL)** és **Budapest Főváros
+Levéltára (BFL)** közös rendszereivel foglalkozik:
+
+- **Elektronikus Levéltári Portál (ELP)** – nyilvántartó rendszer: ez a fejezet;
+- **AdatbázisokOnline** – segédadatbázisok gyűjtőhelye: lásd az
+  [AdatbázisokOnline](#aol) fejezetet.
+
+Az **Állambiztonsági Szolgálatok Történeti Levéltárának (ÁBTL)** saját
+rendszerei – a **LIR** nyilvántartás és a hozzá kapcsolódó segédadatbázisok –
+nem tartoznak ide, és nem is kapcsolódnak az ELP-hez; azokat a [LIR](#lir)
+fejezet tárgyalja. A négy felület viszonyáról a
+[levéltári rendszer](#leveltari-rendszer) fejezet 5. szakasza ad áttekintést.
+
+![**1. ábra.** Az Elektronikus Levéltári Portál nyitóoldala. *(Képernyőkép, 2026. 08. 23.)*](images/leveltar/06-elp.jpg)
+
+### Mi az ELP?
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: Elektronikus Levéltári Portál (ELP)**
+
+Az ELP a Magyar Nemzeti Levéltár (MNL) és Budapest Főváros Levéltára (BFL) online
+szolgáltatásainak felülete. Itt kereshet, böngészhet a két levéltár elektronikus
+nyilvántartásainak és digitális levéltári állományának közös adatbázisában,
+kutatói kéréseket és ügyfélszolgálati megkereséseket indíthat a levéltárak felé.
+A portálon kereshető az egyházi és felsőoktatási levéltárak nyilvántartása is, de
+az online kutatói funkciók ezekre a levéltárakra nem terjednek ki.
+
+*Forrás: <https://www.eleveltar.hu/home>, utolsó megnyitás: 2024. 10. 07.*
+:::
+
+Az ELP a következő webcímen nyitható meg: [www.eleveltar.hu](http://www.eleveltar.hu)
+
+A fejezet célja bemutatni az ELP-n történő
+
+- iratanyagkeresést,
+- a keresések szűkítését,
+- a találati listák rendezését és exportálását,
+- munkafüzetek létrehozását,
+- iratanyagok kikérését.
+
+## 1. Egyszerű keresés
+
+A böngésző címsorába írjuk be a webcímet: [www.eleveltar.hu](http://www.eleveltar.hu).
+A címet beírva az ELP főoldalán középen megjelenő keresőablakban kezdhetjük meg
+az iratanyagok keresését.
+
+![**2. ábra.** Egyszerű keresés az ELP főoldalán. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/ELP_kereses.jpg)
+
+A keresőablakba írjuk be a keresőkifejezést, a keresőszót.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Helyettesítő karakterek**
+
+- `*` – bármennyi karaktert helyettesít
+- `?` – pontosan egy karaktert helyettesít
+- `" "` – az idézőjelben szereplő pontos kifejezés vagy szó keresése
+
+Ezek különösen hasznosak a régies vagy ingadozó helyesírású nevek keresésénél:
+a `Széch?nyi` keresőkifejezés például egyszerre találja meg a *Széchenyi* és a
+*Széchényi* alakot.
+:::
+
+A keresés elindításakor (az ENTER-t megnyomva vagy a nagyítóra kattintva) a
+rendszer automatikusan tovább navigál a **Keresés** menüpontba.
+
+![**3. ábra.** A Keresés menüpont. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/Kereses_menupont.jpg)
+
+Az egyszerű keresés lefuttatásához tehát a Keresés oldalon rá kell kattintanunk
+a **Keresés** gombra.
+
+## 2. Részletes keresés
+
+A részletes kereséssel egyszerre több keresési feltételt állíthatunk be.
+
+![**4. ábra.** A Részletes keresés alapértelmezett felülete. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/Reszletes_kereses_alapert.jpg)
+
+### 2.1 Feltételek hozzáadása és törlése
+
+Új feltételt az **Új feltétel hozzáadása** gombbal tudunk hozzáadni a kereséshez
+(jobb oldalt alul).
+
+![**5. ábra.** Új feltétel hozzáadása. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/feltetel_hozzaadasa.jpg)
+
+Amennyiben valamelyik feltételre nincs szükségünk, azt az adott feltétel sorának
+végén, a piros X-szel tudjuk törölni.
+
+![**6. ábra.** Feltétel törlése a piros X-szel. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/piros_X.jpg)
+
+### 2.2 Logikai kapcsolatok
+
+A feltételek között a következő kapcsolatot állíthatjuk be:
+
+- **ÉS**: a feltételeknek egyszerre kell érvényesülniük;
+- **VAGY**: amennyiben bármelyik érvényesül, az megjelenik találatként;
+- **NEM**: a „NEM” érték utáni feltétel nem teljesülhet a szűréskor.
+
+![**7. ábra.** Az ÉS / VAGY / NEM kapcsolat beállítása. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/es_vagy_nem.jpg)
+
+### 2.3 Egy feltétel felépítése
+
+Egy-egy feltétel a következő egységekből áll (balról jobbra haladva):
+
+1. **Az adatmező kiválasztása** – azt adhatjuk meg, hogy melyik adatmezőben
+   szeretnénk keresni.
+2. **A reláció** – azt adhatjuk meg, hogy a keresőkifejezést a kiválasztott
+   adatmező **tartalmazza**, azzal **kezdődik**, vagy pontosan azzal **egyenlő**.
+3. **A keresőszó vagy kifejezés.**
+
+![**8. ábra.** Egy feltételsor felépítése. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/Feltetelsor.jpg)
+
+### 2.4 Időkör megadása
+
+A keresési feltételek alatt bal oldalon adhatjuk meg, hogy mely időkörből
+keressük az iratanyagot. Az első adatmező az időkör kezdete, a második mező az
+időkör vége. A formátum: **év.hónap.nap.**
+
+![**9. ábra.** Az időkör megadása. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/idokor_megadasa.jpg)
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Egy összetett keresés összeállítása**
+
+Az adott keresésnél:
+
+- a megnevezés „**1956**”-tal **kezdődjön**, **ÉS** tartalmazza a
+  „**szabadságharc**” **VAGY** „**forradalom**” kifejezést;
+- a jelzete **VAGY** „HU-MNL-”-lel, **VAGY** „HU_BFL”-lel **kezdődjön**;
+- a *Tartalom* mező **NE tartalmazza** az „**ellenforradalom**” szót;
+- az **időkör kezdete 1956.10.23.**, a **vége 1956.11.04.**
+:::
+
+![**10. ábra.** A fenti példa a részletes keresés felületén. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/Rszletes_kereses_pld.jpg)
+
+## 3. Böngészés a levéltári struktúrában
+
+Az egyes levéltárakon belül az iratanyagok **levéltári struktúrában**
+helyezkednek el. A struktúrát az ELP-n belül a *Böngészés a levéltári
+struktúrában* kereséssel tudjuk megjeleníteni.
+
+A struktúrában az egyes levéltári szintek a sor elején látható nyilakkal (`>`)
+nyithatók le. Amennyiben egy szintet lenyitottunk, a nyíl lefelé fog mutatni
+(`v`).
+
+![**11. ábra.** A struktúra szintjeinek lenyitása. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/Nyilak.jpg)
+
+![**12. ábra.** Lenyitott szintek a levéltári struktúrában. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/lenyitott_szintek.jpg)
+
+Amennyiben a struktúrában egyszer rákattintunk egy rekordra, megjelennek:
+
+- **a részletes adatok**;
+- a jobb felső sarokban három műveleti ikon, balról jobbra haladva:
+  - **Munkafüzetbe mentés**,
+  - **Kosárba helyezés**,
+  - **Struktúra szűkítése erre az ágra** – az ikonra kattintva a felsőbb szintek
+    eltűnnek, a kiválasztott rekord és az alatta lévő szintek maradnak csak
+    láthatóak a struktúrában.
+
+![**13. ábra.** A részletes adatokat tartalmazó felugró ablak és a három műveleti ikon. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/Reszletes_nezet.jpg)
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A struktúrában való böngészés akkor is hasznos, ha a keresés eredménytelen volt.
+Egy irat **kontextusa** – hogy melyik fond, állag, sorozat része – gyakran több
+információt hordoz, mint maga a tétel megnevezése, és a szomszédos rekordok
+átnézése új találatokhoz vezethet.
+:::
+
+## 4. A találati lista és a találatok
+
+A keresés lefutása után megjelenik a **Találati lista**, amely tartalmazza a
+keresés eredményét.
+
+![**14. ábra.** A találati lista legfőbb elemei. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/Talalati_ablak_reszei-1.jpg)
+
+### 4.1 Választható nézetek
+
+A választható nézetek a következők (balról jobbra haladva):
+
+- **Részletes nézet**: a legtöbb adat megjelenítése a találati listában;
+- **Lista nézet**: csak a legfőbb adatok megjelenítése;
+- **Struktúra nézet**: a talált rekordok elhelyezése a struktúrában;
+- **Csempe nézet**: a digitális tartalom előnézetének megjelenítése.
+
+### 4.2 A találati lista rendezése
+
+A rendezésnél (balról jobbra haladva) kiválasztható, hogy:
+
+- mi alapján rendezze a rendszer a találati listát (relevancia, jelzet,
+  megnevezés, struktúra, időkör kezdete, szint);
+- mennyi találat jelenjen meg az oldalon (10/20/50/100);
+- milyen sorrendben jelenjenek meg a találatok.
+
+### 4.3 Fazetták
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: fazetta**
+
+A rendszer által felkínált, találati listával kapcsolatos szűrési lehetőség. Az
+iratanyag kapcsán előre paraméterezett fazettákkal a lista tovább szűkíthető
+például adatforrás, időkör vagy irattípus alapján.
+:::
+
+### 4.4 A találatok
+
+A *Részletes nézetben* a következő adatokkal jelennek meg a találatok:
+
+- Az **iratanyag megnevezése kék színnel** jelenik meg a találati rekord bal
+  felső részén. A megnevezés egyben link is, amelyre kattintva az
+  iratanyag/találat részletei nyithatók meg.
+- A jobb felső sarokban megjelenő ikonok (balról jobbra):
+  - **Elhelyezés a levéltári struktúrában**: az egeret az ikonra húzva
+    megtekinthető, hogy az iratanyag hol helyezkedik el a levéltári struktúrán
+    belül;
+  - **Munkafüzetbe helyezés/mentés**: az adott rekord elmenthető egy általunk
+    létrehozott munkafüzetbe, ahonnan további műveleteket végezhetünk vele;
+  - **Kosárba helyezés**: az iratanyag kosárba helyezhető.
+- A találati rekord bal felső sarkában található **négyzet kipipálásával több
+  találatot is kijelölhetünk**, majd tömegesen kikérhetünk vagy kosárba
+  helyezhetünk.
+- A találat **címe alatt megtalálhatók az adott iratanyaggal kapcsolatos
+  információk**. Az adatok sorában a keresés találati szövegkörnyezete látható.
+
+![**15. ábra.** Találati lista a „Széch?nyi” keresőkifejezésre. *(Forrás: <https://www.eleveltar.hu>.)*](images/elp/talalatok.jpg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A találat nem azonos a forrással.** Az ELP találata egy *leírási egység*: az
+iratanyagot leíró metaadatrekord, nem maga az irat. Ha van hozzá digitális
+tartalom, azt megnézheti; ha nincs, a rekord csak azt mondja meg, hogy az irat
+létezik, és hol keresendő. A dolgozatában mindig a **levéltári jelzettel**
+hivatkozzon az iratra, ne az ELP találati oldalára.
+:::
+
+## 5. Hogyan hivatkozzon erre a forrásra?
+
+A levéltári iratra a **levéltári jelzettel** hivatkozunk. A jelzet felépítése az
+országkóddal és az intézmény azonosítójával kezdődik, majd a levéltári hierarchia
+szintjei következnek (fond, állag, sorozat, tétel, iktatószám).
+
+Példa a lábjegyzetben:
+
+> HU-MNL-OL-P 1234-2. cs.-15. sz. Az iratot digitalizált formában az
+> Elektronikus Levéltári Portálon értem el:
+> <https://www.eleveltar.hu>, elérve: 2026. 08. 20.
+
+::: {.szerkesztoi}
+## Esettanulmány
+
+[Szerkesztői megjegyzés]{.cimke}
+A gyakorlati sablon szerint ide fél–egy oldalas esettanulmány tartozik. A
+Canvas-anyag ilyet nem tartalmaz; az alábbi gyakorlati feladat viszont teljes
+végigvezetett keresési munkamenetet ad, amelyből esettanulmány formálható.
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Keresés az Elektronikus Levéltári Portálon**
+
+Nyissa meg a böngészőben az ELP-t (<https://www.eleveltar.hu>), majd végezze el a
+lépéseket és válaszoljon a kérdésekre.
+
+a) Egyszerű kereséssel keressen rá a *Kossuth Lajos* keresőkifejezésre. Hány
+   rekordból áll a találati lista?
+
+b) Kattintson a **Részletes keresés**-re, majd állítsa be, hogy:
+   *Kossuth Lajos* maradjon a keresőkifejezés; a keresőkifejezést a
+   **Megnevezés** mezőben keresse a rendszer; a mező **tartalmazza** a
+   keresőkifejezést. Hány rekordból áll a találati lista?
+
+c) Vegyen fel egy új feltételt: a két feltétel között állítsa be a **VAGY**
+   relációt; a keresőkifejezés *Széchenyi István* legyen; a **Megnevezés**
+   mezőben keresse; a mező legyen **egyenlő** a keresőkifejezéssel. Hány
+   rekordból áll a találati lista?
+
+d) Törölje a *Széchenyi István* feltételt, helyette vegyen fel egy új feltételt
+   **ÉS** relációval; a keresőkifejezés *levél* legyen; a **Teljes szöveg**
+   mezőben keresse; azok a rekordok legyenek találatok, amelyek **tartalmazzák**
+   a kifejezést. Hány rekordból áll a találati lista?
+
+e) Állítsa be, hogy az időszak kezdete **1801.01.01.**, vége **1899.12.31.**
+   legyen. Hány rekordból áll a találati lista?
+
+f) A fazetták segítségével állítsa be, hogy a találati listában csak azok az
+   elemek jelenjenek meg, amelyeknél **nincs digitális tartalom**. Hány rekordból
+   áll a találati lista?
+
+g) Állítsa be a Találatoknál a **Lista nézetet**. A találatokból melyik négy mező
+   adattartalma jelenik meg a listában (az oszlopok megnevezése a felső sorban)?
+
+h) Rendezze a listát: **Rendezés: Megnevezés**, **Sorrend: Növekvő**.
+
+i) Az elkészült listát exportálja a **Találati lista exportálása** gombra
+   kattintva.
+
+j) Kérdések az exportált lista kapcsán:
+
+   - Mi annak az iratanyagnak a jelzete, amelyben adatot talált Szemere
+     Bertalanról?
+   - Kossuth Lajos miniszteri iratainak mi az évköre/időköre?
+   - Hány darab *Tétel* szintű rekord/iratanyag található a listában?
+   - Mi annak az iratanyagnak a jelzete és megnevezése, amelyben megtalálható
+     Kossuth Lajos ügyvédi oklevele és bizonyítványai?
+   - Ebben az iratanyagban mikori a legkorábbi irat?
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a különbség a levéltári nyilvántartó rendszer és a segédadatbázis
+között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A nyilvántartó rendszer a levéltár hivatalos nyilvántartását tartalmazza, a
+levéltárban kialakított rend szerint, amelyet nem változtathat meg. A
+segédadatbázis szabadon hozhat létre tematikus, tárgyi vagy időrendi
+gyűjteményeket: a levéltári anyag valamilyen szempontú csoportosítása, a
+nyilvántartáson kívüli feldolgozása.</p>
+</details>
+
+**2. Melyik két levéltár szolgáltatásainak közös felülete az ELP?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A Magyar Nemzeti Levéltáré (MNL) és Budapest Főváros Levéltáráé (BFL). A
+portálon kereshető az egyházi és felsőoktatási levéltárak nyilvántartása is, de
+az online kutatói funkciók ezekre nem terjednek ki.</p>
+</details>
+
+**3. Milyen helyettesítő karaktereket használhat az ELP keresőjében?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A <code>*</code> bármennyi karaktert, a <code>?</code> pontosan egy karaktert
+helyettesít; az idézőjel (" ") a pontos kifejezés keresésére szolgál.</p>
+</details>
+
+**4. Mit jelentenek a fazetták?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A rendszer által előre paraméterezett szűrési lehetőségek a találati listán
+(pl. adatforrás, időkör, irattípus szerint), amelyekkel a lista tovább
+szűkíthető.</p>
+</details>
+
+**5. Igaz-e, hogy az ELP kutatói kéréseinek leadásához előzetes regisztráció és
+beiratkozás szükséges?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Igen. Keresni és böngészni regisztráció nélkül is lehet, de a kutatói kérések
+leadásához regisztráció és beiratkozás kell.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben megismerte a magyar közlevéltári kutatás legfontosabb online
+belépési pontját. Tisztáztuk az elektronikus levéltári szakrendszerek
+fogalomkörét, és elkülönítettük a nyilvántartó rendszereket a
+segédadatbázisoktól. Végigvettük az ELP négy fő munkamódját: az egyszerű keresést
+helyettesítő karakterekkel, a többfeltételes részletes keresést logikai
+kapcsolatokkal és időkörrel, a struktúrában való böngészést, valamint a találati
+lista kezelését (nézetváltás, rendezés, fazetták, exportálás).
+
+A legfontosabb módszertani tanulság: az ELP találata egy **leírási egység**, nem
+maga az irat. A digitális felület a kereséshez és a tájékozódáshoz nélkülözhetetlen,
+de a hivatkozás alapja a levéltári jelzet marad.
+
+## Kulcsfogalmak
+
+**elektronikus levéltári segédadatbázis** – A levéltári anyag valamilyen
+szempontú, a hivatalos nyilvántartáson kívüli csoportosítása, tematikus vagy
+időrendi gyűjteményekbe rendezve.
+
+**elektronikus levéltári nyilvántartó rendszer** – Egy levéltár hivatalos
+nyilvántartását tartalmazó, jogszabályok és szabványok szerint vezetett rendszer.
+
+**fazetta** – A rendszer által felkínált, előre paraméterezett szűrési lehetőség
+a találati listán.
+
+**leírási egység** – A levéltári nyilvántartás egy rekordja, amely egy adott
+szintű iratanyagot (fond, állag, sorozat, tétel, darab) ír le.
+
+**levéltári jelzet** – Az iratanyag szabványos azonosítója, amely az országkódot,
+az intézmény azonosítóját és a hierarchia szintjeit tartalmazza.
+
+**levéltári struktúra** – A levéltári anyag hierarchikus rendje, amely a
+fondtól az egyes iratokig tagolja az állományt.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Elektronikus Levéltári Portál – Súgó és bemutatkozás.
+  <https://www.eleveltar.hu/home> (elérve: 2024. 10. 07.)
+
+## Linkek és eszközök
+
+- Elektronikus Levéltári Portál – <https://www.eleveltar.hu> – elérve: 2026. 08. 20.
+- Magyar Nemzeti Levéltár – <https://mnl.gov.hu/> – elérve: 2026. 08. 20.
+- Budapest Főváros Levéltára – <https://bparchiv.hu/> – elérve: 2026. 08. 20.

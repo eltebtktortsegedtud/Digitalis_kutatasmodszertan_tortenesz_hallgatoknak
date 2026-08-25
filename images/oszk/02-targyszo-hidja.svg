@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 530" width="920" height="530" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A tárgyszó mint híd: a Dózsa György tárgyszó megtalál egy román nyelvű, Gheorghe Doja címmel megjelent könyvet, amelyet szabad szavas kereséssel nem lehetne megtalálni.">
+<title>A tárgyszó mint híd a nyelvek között</title>
+<defs><marker id="p1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker></defs>
+
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="1.89">UGYANAZ A KÉRDÉS, KÉT GYŰJTEMÉNY – 2026. 08. 22.</text>
+
+<rect x="24" y="44" width="410" height="132" rx="6" fill="#f7f8fa" stroke="#8e9aa6" stroke-width="1.5"/>
+<text x="229" y="68" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#5c6b7a">EDIT (egyetemi repozitórium)</text>
+<text x="42" y="94" font-size="16.2" fill="#1f2933">szabad szavas keresés</text>
+<text x="416" y="94" text-anchor="end" font-size="17.6" font-weight="bold" fill="#1f2933">594</text>
+<text x="42" y="118" font-size="16.2" fill="#1f2933">pontos kifejezés</text>
+<text x="416" y="118" text-anchor="end" font-size="17.6" font-weight="bold" fill="#1f2933">252</text>
+<text x="42" y="146" font-size="16.2" font-weight="bold" fill="#c53030">tárgyszó</text>
+<text x="416" y="146" text-anchor="end" font-size="23.0" font-weight="bold" fill="#c53030">0</text>
+<text x="42" y="166" font-size="14.9" font-style="italic" fill="#5c6b7a">nincs róla szóló tétel – a többi mind említés</text>
+
+<rect x="486" y="44" width="410" height="132" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+<text x="691" y="68" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#2f855a">SZÉCHÉNYI HÍD (nemzeti könyvtár)</text>
+<text x="504" y="94" font-size="16.2" fill="#1f2933">szabad szavas keresés</text>
+<text x="878" y="94" text-anchor="end" font-size="17.6" font-weight="bold" fill="#1f2933">463</text>
+<text x="504" y="118" font-size="16.2" fill="#1f2933">pontos kifejezés</text>
+<text x="878" y="118" text-anchor="end" font-size="17.6" font-weight="bold" fill="#1f2933">400</text>
+<text x="504" y="146" font-size="16.2" font-weight="bold" fill="#2f855a">tárgyszó</text>
+<text x="878" y="146" text-anchor="end" font-size="23.0" font-weight="bold" fill="#2f855a">218</text>
+<text x="504" y="166" font-size="14.9" font-style="italic" fill="#5c6b7a">ennyi tételről mondta ki egy katalogizáló: erről szól</text>
+
+<text x="24" y="206" font-size="17.6" font-weight="bold" fill="#1f2933">És amit csak a tárgyszó talál meg – a 218 találat első tétele:</text>
+
+<rect x="24" y="220" width="410" height="176" rx="6" fill="#ffffff" stroke="#5b4e77" stroke-width="2"/>
+<text x="42" y="246" font-size="14.9" fill="#5c6b7a" letter-spacing="1.35">A REKORD</text>
+<line x1="42" y1="256" x2="416" y2="256" stroke="#e3e8ed"/>
+<text x="42" y="278" font-size="16.2" fill="#5c6b7a">Cím:</text>
+<text x="132" y="278" font-size="17.6" font-weight="bold" fill="#1f2933">Gheorghe Doja</text>
+<text x="42" y="300" font-size="16.2" fill="#5c6b7a">Szerző:</text>
+<text x="132" y="300" font-size="16.2" fill="#1f2933">Chirtoacǎ, Pavel</text>
+<text x="42" y="322" font-size="16.2" fill="#5c6b7a">Megjelenés:</text>
+<text x="132" y="322" font-size="16.2" fill="#1f2933">Editura Partidului, 1946</text>
+<text x="42" y="344" font-size="16.2" fill="#5c6b7a">Nyelv:</text>
+<text x="132" y="344" font-size="16.2" font-weight="bold" fill="#c05621">román</text>
+<text x="42" y="366" font-size="16.2" fill="#5c6b7a">Jelzet:</text>
+<text x="132" y="366" font-size="16.2" fill="#1f2933">21.362/1 · OSZK Törzsgyűjtemény</text>
+<text x="42" y="388" font-size="16.2" fill="#5c6b7a">Tárgyszó:</text>
+<text x="132" y="388" font-size="16.9" font-weight="bold" fill="#2f855a">Dózsa &gt; György</text>
+
+<path d="M440,304 L478,304" fill="none" stroke="#2f855a" stroke-width="2.4" marker-end="url(#p1)"/>
+
+<rect x="486" y="220" width="410" height="176" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+<text x="504" y="246" font-size="14.9" fill="#2f855a" letter-spacing="1.35">AMI EBBŐL KÖVETKEZIK</text>
+<line x1="504" y1="256" x2="878" y2="256" stroke="#cfe4d8"/>
+<text x="504" y="280" font-size="16.9" fill="#1f2933">A könyv címében <tspan font-weight="bold">nem szerepel</tspan> az, hogy</text>
+<text x="504" y="298" font-size="16.9" fill="#1f2933">„Dózsa György”. A címe románul van.</text>
+<text x="504" y="326" font-size="16.9" fill="#1f2933">Mégis megtalálja, mert egy katalogizáló</text>
+<text x="504" y="344" font-size="16.9" fill="#1f2933">a magyar névalakot <tspan font-weight="bold">tárgyszóként</tspan> hozzáírta.</text>
+<text x="504" y="372" font-size="16.9" font-style="italic" fill="#2f855a">A tárgyszó itt nyelvek közötti híd:</text>
+<text x="504" y="390" font-size="16.9" font-style="italic" fill="#2f855a">magyarul keresve román forrást hoz ki.</text>
+
+<line x1="24" y1="420" x2="896" y2="420" stroke="#d7dee5"/>
+<text x="24" y="444" font-size="16.9" fill="#1f2933">A rekord „Hasonló tételek” listája további román nyelvű Dózsa-irodalmat kínál – <tspan font-style="italic">Doja: poem</tspan>,</text>
+<text x="24" y="464" font-size="16.9" fill="#1f2933"><tspan font-style="italic">Coroana pentru Doja</tspan>, <tspan font-style="italic">Războiul ţărănesc din anul 1514…</tspan> – amelyekre magyar keresőszóval</text>
+<text x="24" y="484" font-size="16.9" fill="#1f2933">soha nem bukkant volna rá. Ez a nemzeti könyvtári feldolgozás hozzáadott értéke.</text>
+<text x="24" y="512" font-size="16.2" font-style="italic" fill="#c53030">A tanulság: a tárgyszavas keresés nem szűkítés, hanem <tspan font-weight="bold">más kérdés</tspan> – és néha többet hoz, nem kevesebbet.</text>
+</svg>

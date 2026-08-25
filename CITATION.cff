@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+title: Digitális kutatásmódszertan történészeknek
+subtitle: Online tankönyv történelem alapszakos hallgatóknak
+message: >-
+  Ha felhasználja ezt a tankönyvet, kérjük, az alábbi adatokkal hivatkozzon rá.
+type: book
+authors:
+  - family-names: Bakó
+    given-names: Zsigmond
+  - family-names: Gyulai
+    given-names: Katalin
+  - family-names: Havasi-Mészáros
+    given-names: Dániel
+  - family-names: Kulcsár
+    given-names: Anna
+  - family-names: Ring
+    given-names: Orsolya
+    email: ring.orsolya@gmail.com
+    affiliation: >-
+      Eötvös Loránd Tudományegyetem, Bölcsészettudományi Kar,
+      Történelem Segédtudományai Tanszék
+  - family-names: Selmeczi
+    given-names: Péter
+editors:
+  - family-names: Ring
+    given-names: Orsolya
+    affiliation: >-
+      Eötvös Loránd Tudományegyetem, Bölcsészettudományi Kar,
+      Történelem Segédtudományai Tanszék
+version: 0.1.0
+date-released: '2026-08-25'
+license: CC-BY-NC-SA-4.0
+languages:
+  - hun
+keywords:
+  - digitális bölcsészet
+  - történettudomány
+  - kutatásmódszertan
+  - forráskutatás
+  - digitális történettudomány
+  - tankönyv
+  - felsőoktatás
+abstract: >-
+  Gyakorlatorientált tankönyv történelem alapszakos hallgatóknak arról, hogyan
+  keres a történész szakirodalmat és forrást digitális eszközökkel, mit jelent
+  az adat a történettudományban, és hol vannak ezeknek az eszközöknek a
+  korlátai. A kötet magyar történeti példákon és ingyenesen elérhető
+  alkalmazásokon keresztül mutatja be a kutatási folyamat öt szakaszát. Az ELTE
+  BTK BBN-DIG-001/TÖR kurzusának tananyaga.
+repository-code: 'https://github.com/ringorsolya/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak_BA_OT'
+url: 'https://ringorsolya.github.io/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak_BA_OT/'
+# A DOI-t a Zenodo az első kiadás (release) után adja meg. Ide a concept DOI
+# kerüljön, mert az mindig a legfrissebb változatra mutat:
+#   doi: 10.5281/zenodo.XXXXXXX

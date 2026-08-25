@@ -1,0 +1,104 @@
+# Használati útmutató {#hasznalati-utmutato .unnumbered}
+
+Ez a rövid fejezet elmagyarázza, hogyan olvassa a könyvet: mit jelentenek a
+színes dobozok, mi a kötelező és mi az opcionális anyag, és hogyan érdemes
+dolgozni a feladatokkal.
+
+## Három tartalmi szint {-}
+
+A tankönyv **három tartalmi szintet** különböztet meg, és ezeket vizuálisan is
+elkülöníti:
+
+| Szint | Mit jelent? |
+|---|---|
+| **Törzsanyag** | A folyó szöveg. Kötelező anyag, számon kérhető. |
+| **Kitérő** | A „Mélyebben” doboz. Opcionális, érdeklődőknek. |
+| **Továbblépés** | A fejezetek végén álló ajánlott irodalom és linkgyűjtemény. |
+
+## A dobozok {-}
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+Minden fejezet elején 3–5 mérhető cél. Ha a fejezet végén mindegyiket ki tudja
+pipálni, akkor jó úton jár. Ezek a célok fogalmazzák meg, mit kell tudnia
+*csinálni* – nem azt, hogy mit „ért”.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: definíciós doboz**
+
+Egy fogalom pontos meghatározása. Minden definíciós doboz tartalma változatlan
+formában bekerül a kötet végén álló [Szószedetbe](#szoszedet) is.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Praktikus tanács: billentyűkombináció, ajánlott munkamenet, gyorsítótrükk. A
+gyakorlati fejezetekben itt találja a „Ha elakad” típusú segítséget is.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Tipikus hiba, csapda, jogi vagy adatvédelmi buktató.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+Haladó, opcionális tartalom: részletes technikai magyarázat, tudománytörténeti
+kontextus, ritka funkció.
+:::
+
+::: {.box .pelda}
+[Példa]{.cimke}
+Rövid, konkrét illusztráció egy fogalomra vagy eljárásra. A hosszabb, kibontott
+példa az esettanulmányba kerül.
+:::
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+Hosszabb, végigvezetett példa: konkrét kutatási kérdés → forrásválasztás →
+lépések → részeredmények → reflexió.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+Önálló gyakorlat. Megoldókulcs szándékosan **nincs** a tankönyvben.
+:::
+
+## Önellenőrző kérdések {-}
+
+A fejezetek végén álló önellenőrző kérdéseknél a helyes válasz először rejtve
+van. Kattintson a „Válasz megjelenítése” feliratra – de csak azután, hogy
+magában megfogalmazta a saját válaszát.
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Így néz ki egy megjelenített válasz.</p>
+</details>
+
+## Hivatkozási rend {-}
+
+A könyv a *Korall* folyóirat hivatkozási rendjét követi. Online források
+esetén mindig szerepel az elérés dátuma, mert a webes tartalmak változnak.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A könyvben szereplő képernyőképek egy adott időpontban készültek. A bemutatott
+felületek időközben megváltozhattak. Ha eltérést tapasztal, a leírt *logika*
+(mit keresünk, milyen lépésekben) akkor is használható marad – a gombok helye
+változhat, a kutatási munkamenet nem.
+:::
+
+## Mielőtt az első dolgozatát beadja {-}
+
+Egy dolog van, amit érdemes már az első héten elolvasni: a **Mesterséges
+Intelligencia (MI)-használatának szabályozása**. Ez mondja meg, mit szabad egy
+beadandó dolgozatban mesterséges intelligenciával csinálni és mit nem.
+A megsértése az egyetemi szabályok szerint a plágiummal azonos megítélés
+alá esik.
+
+A BA-s és OT-s hallgatóra vonatkozó tiltott, feltételes és
+megengedett használatokat, valamint a kötelező nyilatkozatot a
+[Mesterséges intelligencia a történeti kutatásban](#mi) fejezet 4. szakasza
+tárgyalja. Azt, hogy mit nem szabad soha MI-eszköz bemeneteként felhasználni, az
+[Adatkezelés és adatvédelem](#adatvedelem) fejezet 5. szakasza is összefoglalja.

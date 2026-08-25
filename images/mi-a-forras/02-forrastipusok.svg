@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350"
+     font-family="Georgia, 'Times New Roman', serif" role="img"
+     aria-label="A forrás három fokozata az eseménytől való távolság szerint: elsődleges, másodlagos, harmadlagos.">
+  <title>Forrástípusok: távolság a vizsgált eseménytől</title>
+  <defs>
+    <marker id="n2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/>
+    </marker>
+  </defs>
+
+  <!-- az esemény -->
+  <circle cx="80" cy="150" r="46" fill="#1f2933"/>
+  <text x="80" y="145" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#ffffff">AZ</text>
+  <text x="80" y="163" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#ffffff">ESEMÉNY</text>
+
+  <!-- távolságtengely -->
+  <line x1="132" y1="150" x2="820" y2="150" stroke="#d7dee5" stroke-width="2"/>
+  <text x="476" y="330" text-anchor="middle" font-size="16.3" font-style="italic" fill="#5c6b7a">
+    Minden fokozat egy újabb értelmezői réteget tesz a kutató és az esemény közé.
+  </text>
+
+  <!-- 1. fokozat -->
+  <rect x="160" y="82" width="200" height="136" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="260" y="107" text-anchor="middle" font-size="18.8" font-weight="bold" fill="#2b6cb0">ELSŐDLEGES</text>
+  <text x="260" y="129" text-anchor="middle" font-size="15.6" fill="#1f2933">A korból származik,</text>
+  <text x="260" y="146" text-anchor="middle" font-size="15.6" fill="#1f2933">nincs közé ékelt</text>
+  <text x="260" y="163" text-anchor="middle" font-size="15.6" fill="#1f2933">későbbi értelmezés.</text>
+  <text x="260" y="187" text-anchor="middle" font-size="15.0" font-style="italic" fill="#5c6b7a">kiáltvány, levél,</text>
+  <text x="260" y="204" text-anchor="middle" font-size="15.0" font-style="italic" fill="#5c6b7a">jegyzőkönyv, fénykép</text>
+
+  <path d="M363,150 L392,150" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#n2)"/>
+
+  <!-- 2. fokozat -->
+  <rect x="396" y="82" width="200" height="136" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+  <text x="496" y="107" text-anchor="middle" font-size="18.8" font-weight="bold" fill="#2f855a">MÁSODLAGOS</text>
+  <text x="496" y="129" text-anchor="middle" font-size="15.6" fill="#1f2933">Későbbi szerző</text>
+  <text x="496" y="146" text-anchor="middle" font-size="15.6" fill="#1f2933">készítette elsődleges</text>
+  <text x="496" y="163" text-anchor="middle" font-size="15.6" fill="#1f2933">források alapján.</text>
+  <text x="496" y="187" text-anchor="middle" font-size="15.0" font-style="italic" fill="#5c6b7a">monográfia,</text>
+  <text x="496" y="204" text-anchor="middle" font-size="15.0" font-style="italic" fill="#5c6b7a">szaktanulmány</text>
+
+  <path d="M599,150 L628,150" fill="none" stroke="#5c6b7a" stroke-width="1.6" marker-end="url(#n2)"/>
+
+  <!-- 3. fokozat -->
+  <rect x="632" y="82" width="200" height="136" rx="6" fill="#f2f4f7" stroke="#4a5568" stroke-width="2"/>
+  <text x="732" y="107" text-anchor="middle" font-size="18.8" font-weight="bold" fill="#4a5568">HARMADLAGOS</text>
+  <text x="732" y="129" text-anchor="middle" font-size="15.6" fill="#1f2933">A másodlagos</text>
+  <text x="732" y="146" text-anchor="middle" font-size="15.6" fill="#1f2933">irodalmat foglalja</text>
+  <text x="732" y="163" text-anchor="middle" font-size="15.6" fill="#1f2933">össze.</text>
+  <text x="732" y="187" text-anchor="middle" font-size="15.0" font-style="italic" fill="#5c6b7a">lexikon, kézikönyv,</text>
+  <text x="732" y="204" text-anchor="middle" font-size="15.0" font-style="italic" fill="#5c6b7a">Wikipédia-szócikk</text>
+
+  <!-- használati sáv -->
+  <rect x="160" y="240" width="200" height="30" rx="4" fill="#ffffff" stroke="#d7dee5"/>
+  <text x="260" y="260" text-anchor="middle" font-size="15.0" fill="#1f2933">elemzés tárgya</text>
+  <rect x="396" y="240" width="200" height="30" rx="4" fill="#ffffff" stroke="#d7dee5"/>
+  <text x="496" y="260" text-anchor="middle" font-size="15.0" fill="#1f2933">vitapartner</text>
+  <rect x="632" y="240" width="200" height="30" rx="4" fill="#ffffff" stroke="#d7dee5"/>
+  <text x="732" y="260" text-anchor="middle" font-size="13.8" fill="#1f2933">tájékozódás, nem hivatkozás</text>
+  <text x="80" y="264" text-anchor="middle" font-size="14.4" font-weight="bold" fill="#5c6b7a" letter-spacing="1.25">MIRE JÓ?</text>
+</svg>

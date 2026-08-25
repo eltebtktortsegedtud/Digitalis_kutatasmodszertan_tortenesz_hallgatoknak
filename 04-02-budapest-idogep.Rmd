@@ -1,0 +1,455 @@
+# Budapest Időgép {#idogep}
+
+| | |
+|---|---|
+| **Szerző(k)** | Kulcsár Anna |
+| **Becsült feldolgozási idő** | 45 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [Hungaricana](#hungaricana) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Budapest Időgép |
+| **URL** | <https://www.hungaricana.hu/hu/budapest-idogep/> |
+| **Üzemeltető** | Hungaricana Közgyűjteményi Portál |
+| **Hozzáférés** | Ingyenes, regisztráció nem szükséges |
+| **Regisztráció** | Nem szükséges |
+| **Tartalomtípus** | Térképek, lakásívek, telekkönyvi betétek, tervrajzok, fényképek |
+| **Időkörök** | 18. század közepe – 20. század második fele |
+
+## Miről szól ez a fejezet?
+
+Ebben a fejezetben a Budapest Időgép adatbázisról lesz szó. A Budapest Időgép nem
+pusztán különböző korszakokból származó térképek keresését és böngészését teszi
+lehetővé, hanem ezekhez kapcsolódóan megismerkedhetünk a város kiépülésével, az
+egyes épületek és lakóik történetével az adatbázishoz rendelt rengeteg levéltári
+forrásnak köszönhetően. Így az oldal egyszerre használható város-, építészet- és
+társadalomtörténeti kutatásokhoz, valamint egyszerűen szórakoztató időtöltésként
+is.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. önállóan rákeres bizonyos épületekre és a hozzájuk kapcsolódó levéltári
+   forrásokra;
+2. önállóan böngészik az időmetszetek között, és megállapítja, mely térképek
+   mely területet fedik le;
+3. önállóan végez várostörténeti vagy családtörténeti kutatást az adatbázis
+   anyagában;
+4. megkülönbözteti a georeferált és a vektorizált térképet, és tudja, melyik mit
+   tesz lehetővé;
+5. helyesen hivatkozik egy térképre, illetve egy helyrajzi számhoz kapcsolódó
+   levéltári forrásra.
+:::
+
+## Bevezetés
+
+Tegyük fel, hogy egy szemináriumi dolgozat keretében a budapesti kávéházakkal
+foglalkozik a századforduló idején. Egy egyszerű *kávéház* kulcsszóra történő
+kereséssel azt fogja tapasztalni, hogy számtalan kávéház pontja jelenik meg az
+1916-os vektorizált térképen. A találatokat szűkítendő kiválaszt néhány ismertebb
+kávéházat, például a Hadik Kávéházat, a New York Kávéházat és az Abbázia
+Kávéházat.
+
+Kezdjük a Hadik Kávéházzal. A térképen megjelölt épületre kattintva feljön a
+kapcsolódó adatokat tartalmazó panel, amelyből kiderül, hogy a Fehérvári út 34.,
+36. szám alatt állt az épület, ki volt a tulajdonosa, és milyen intézmények
+tartoztak ehhez a címhez (Hadik Kávéház, Budapest 112. számú posta). Emellett
+külső hivatkozásokat is találunk, amelyek a különböző forrásokhoz vezetnek:
+lakcímjegyzék-adatbázis, közjegyzői okiratok, egyéb adatok. A
+lakcímjegyzék-adatbázisból kiderül, hogy az épület tulajdonosa 1916-ban
+dr. Palócz Ignác és felesége volt, míg a benne működő Hadik Kávéház tulajdonosa
+egy bizonyos Somló Vilmos.
+
+A közjegyzői okiratok között megtaláljuk az épület helyrajzi számához kapcsolódó
+közjegyzői iratokat, így az épület korabeli lakóiról nyerhetünk további
+információkat.
+
+A *további adatokra* kattintva a helyrajzi számhoz kapcsolódó levéltári iratokat
+összesítő oldalra jutunk. Itt megtaláljuk a különböző adatbázisokat, és utalást
+arra vonatkozóan, hogy ezek az adatbázisok mely közgyűjteményhez tartoznak.
+Emellett, amennyiben van online elérhető tartalom a keresett helyrajzi számra,
+úgy direkt linkkel közvetlenül elérhetjük ezeket az iratokat erről az oldalról.
+Végül ezen az oldalon egy külön blokkban találhatunk fotókat és képeslapokat a
+környékről. Ugyanezen lépéseken végigmenve a másik két kiválasztott kávéházról
+elérhető adatokat is beemelhetjük a kutatásba.
+
+## 1. Mi a Budapest Időgép?
+
+A Budapest Időgép alkalmazást a Hungaricana közgyűjteményi portál üzemelteti 2017
+óta. A projektet Budapest Főváros Levéltára indította NKA-támogatással, majd
+2018-tól a Fővárosi Szabó Ervin Könyvtár is csatlakozott. 2023-ban teljesen
+megújították az alkalmazást Pest, Buda és Óbuda egyesítésének 150. évfordulójára,
+amely szintén az NKA és a Főváros Önkormányzatának támogatásával valósulhatott
+meg. A mai felület a BFL, a FSZEK, az Óbudai Egyetem és az Arcanum Adatbázis Kft.
+együttműködésében üzemel, és egyre több interaktívan kereshető információt
+szolgáltat a főváros múltjából.
+
+A Budapest Időgép alkalmazás interaktív térképeken keresztül enged betekintést
+Budapest és közvetlen környezete történetébe. Különböző időmetszetek között
+barangolhatunk gyakorlatilag a 18. század közepe és a 20. század második fele
+között. Akár a város kialakulását szeretnénk nyomon követni, akár egy-egy címet,
+épületet szeretnénk megkeresni a különböző korszakokban, az alkalmazás könnyű és
+szórakoztató segítséget biztosít a keresgéléshez.
+
+Nagy előnye, hogy a benne található térképek **georeferáltak**, vagyis minden
+pontjuk megegyezik egy valós koordinátával; sőt hat kiemelt térkép
+**vektorizált** is, aminek köszönhetően az utcanevek kereshetővé is váltak (akár
+mai néven, akár korabeli néven). Emellett a térképeken kereshetők helyrajzi
+számok, intézmények, intézménykategóriák is.
+
+Amennyiben az *Adatok* menü be van kapcsolva, a térképen láthatóvá válnak az
+egyes helyrajzi számok, amelyekre kattintva előhívható az ingatlan adatlapja. Ez
+az alkalmazás ugyanis nem pusztán térképek izgalmas böngészését teszi lehetővé,
+hanem mögötte a Hungaricana adatbázisa áll, így a térképeken szereplő helyrajzi
+számokhoz kapcsolódó digitális forrásanyagot is egyből tanulmányozhatjuk. Ezzel
+nemcsak a város kiépülését tudjuk koronként végigkövetni, de a különböző források
+segítségével várostörténeti, mikrotörténeti (egyes házak, lakók története)
+kutatásokat is indíthatunk az oldalról.
+
+Összesen 29 térkép található az adatbázisban, ezek közül hat vektorizált
+(1937–1986), valamint megtalálhatók az 1944-es bombázások után készült légifotók
+is a városról.
+
+A forrásokat illetően a Budapest Időgéphez öt adatbázis kapcsolódik:
+
+- Telekkönyvi betétek adatbázisa (BFL),
+- Lakás-adatszolgáltatási ívek, 1944 (BFL),
+- Építészeti tervek (BFL),
+- Közjegyzői okiratok (BFL),
+- Budapesti cím- és lakásjegyzékek (FSZEK).
+
+Ezenkívül az alkalmazásban használható az 1956-os forradalom áldozatainak
+térinformatikai adatbázisa, illetve néhány épület 3D-s rekonstrukciója is
+elérhető.[^ido1] Az egyes helyrajzi számokhoz tartozó adatlapok másik kiemelendő
+előnye, hogy a környékről készült fotók és képeslapok is egy helyen böngészhetők.
+
+[^ido1]: Ezek a 3D-modellek az Óbudai Egyetem Ybl Miklós Építéstudományi Karának hallgatói által készültek, történeti épületek 3D-modellezését végző tanegység keretében. Lásd: Kenyeres István: Budapest Időgép mint a történeti kutatás eszköze. *Századok* 157. (2023) 5. sz. 989–1003, itt: 27.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: vektorizált térkép**
+
+A vektorizált térkép (vagy vektoros térkép) olyan digitális térkép, amely
+pontokból, vonalakból és geometriai formákból (vektorokból) épül fel. Ahelyett,
+hogy rögzített képpontokból (pixelekből) álló fotó lenne, a térképi elemeket
+(utak, épületek, határok) matematikai képletek tárolják, így ezek az elemek
+kereshetővé, szűrhetővé válnak.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: georeferált térkép**
+
+A georeferált térkép olyan digitális vagy digitalizált térkép, amelynek minden
+pontja hozzá van rendelve a Föld egy valós koordináta-rendszeréhez (például EOV
+vagy WGS 84).
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: térinformatika (GIS)**
+
+A térinformatika (angolul *Geographic Information System*) olyan
+interdiszciplináris tudományterület és informatikai eszközrendszer, amely a
+földrajzi helyhez kötött, térbeli (térképészeti) és leíró adatokat gyűjti,
+tárolja és elemzi. Lényege, hogy összeköti az egyes koordinátákat és objektumokat
+a hozzájuk kapcsolódó leíró információkkal.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: geokódolás**
+
+„A történeti adatok geokódolása az a folyamat, amely során a történeti adatokhoz
+(például eseményekhez […]) földrajzi koordinátákat rendelünk hozzá. A geokódolás
+lehetővé teszi a történeti adatok földrajzi helyének azonosítását és térbeli
+információval való bővítését, azaz megjelenítését a történeti térinformatikai
+rendszerben.”[^ido2]
+:::
+
+[^ido2]: Kenyeres István: Budapest Időgép mint a történeti kutatás eszköze. *Századok* 157. (2023) 5. sz. 993.
+
+## 2. A felület felépítése
+
+Az alkalmazás a Hungaricana felületéről és egyszerű keresőből (például
+Google-ból) is elérhető. A főoldalon az alapértelmezetten beállított térkép
+jelenik meg, felül a keresőmező található, amelyben helyrajzi számra,
+intézményre, különböző kategóriákra lehet keresni. A felület jobb oldalán
+található a **mai cím kereső**, így nem szükséges ismernünk a keresett helyszín
+korabeli megnevezését ahhoz, hogy megtaláljuk az adott térképen. Ez alatt a
+nagyítás/kicsinyítés, valamint a tájolás lehetősége szerepel. A térkép jobb alsó
+sarkában mindig megjelenik, hogy éppen melyik térképen keresünk.
+
+A felület bal felső sarkában a Budapest Időgép logója található, amely kattintható
+– gyakorlatilag újra betölti az oldalt. A legfontosabb funkció a **Rétegek**,
+amelyre kattintva előhívható a térképek listája: itt tudunk váltani a különböző
+történelmi és vektorizált térképek között, valamint az *Adatok* menüpont alatt a
+helyrajzi számokat tudjuk szűrni és az 1956-os forradalom áldozatainak
+adatbázisát használni. Végül a **3D-épületek** menüpont alatt találjuk azon
+épületek listáját, amelyekről már elérhető a 3D-modell a térképen.
+
+A Rétegek alatt találjuk az Adatok megjelenítésének kapcsolóját (ki/be); ezt
+érdemes bekapcsolva tartani, hiszen így láthatjuk a térképre vetítve a kattintható
+helyrajzi számokat.
+
+![**1. ábra.** A Budapest Időgép kezdőoldala. *(Forrás: <https://www.hungaricana.hu/hu/budapest-idogep/> – elérve: 2026. 08. 09.)*](images/idogep/image1.jpg)
+
+## 3. Keresés és böngészés
+
+A főoldalon két keresőmező található, mindkettő egyszerű kulcsszavas keresést
+tesz lehetővé.
+
+A **fő keresőben** helyrajzi számra, régi közterületnévre (út, utca, köz, tér),
+intézménynévre, kategóriára (oktatás, kultúra, egészségügy), de akár személynévre
+is kereshetünk. Ez utóbbira akkor lesz találat, ha egy adott helyrajzi számhoz
+tartozó lakcímjegyzékekben szerepel tulajdonosként az illető.
+
+A másik keresési lehetőség a **Mai cím kereső**. Ide a mai címet beírva
+indíthatunk keresést, és a térkép odaugrik, ahol ez a cím (annak koordinátája)
+található. Így akkor is elnavigál az alaptérkép egy adott pontra, ha alatta nincs
+történelmi térképmetszet. Egy adott területet tehát végig tudunk nézni a meglévő
+térképeken úgy, hogy a képernyő mindig a pontunkra fókuszál, akár tartozik hozzá
+térképmetszet, akár nem. Kizoomolva láthatjuk, hogy az adott időpontból származó
+térképmetszetek mekkora területet fednek le, és ehhez képest hol található a mi
+pontunk.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Amennyiben először használjuk a felületet, érdemes először a rétegek közt
+végignézni, hogy a meglévő történelmi térképek mekkora területet fednek le – így
+tisztában leszünk azzal, hogy egy-egy korszakban milyen találatokra
+számíthatunk. Ehhez érdemes kizoomolni a térképből, hogy egyben lássuk a
+felületet, és a Rétegek menü előhívásával egyenként végigkattintani a térképeket,
+először még az Adatok kikapcsolásával.
+:::
+
+## 4. A találatok kezelése
+
+Mivel ez a felület nem egyszerűen egy adatbázisban tárolt információk
+lekérdezésére szolgál, hanem azok térképre vetítésére, interaktív
+megjelenítésére, ezért egy-egy keresés lefuttatása után nem kapunk megszokott
+találati listákat. Ehelyett a keresőszónak megfelelő találatok megjelennek a
+térképünkön.
+
+Például ha a *kórház* szóra keresünk, és megfelelően kizoomolunk a térképből,
+egyszerre láthatjuk az összes pontot, amely megfelelt ennek a keresési
+feltételnek – vagyis az adatbázisban szereplő összes budapesti kórházat egyszerre
+látjuk.
+
+![**2. ábra.** A Budapest Időgép találati oldala. *(Forrás: <https://www.hungaricana.hu/hu/budapest-idogep/> – elérve: 2026. 08. 09.)*](images/idogep/image2.jpg)
+
+A keresésünket innen vagy szűkítjük (például Rókus Kórházra), vagy egyszerűen
+rábökhetünk bármelyik pontra, ha nem konkrét kórházra voltunk kíváncsiak, hanem
+csak böngészni szeretnénk.
+
+Ha a Rókus Kórház példájánál maradunk, akkor a rétegeket lenyitva elkezdhetjük
+végigkattintgatni az elérhető térképeket, hogy lássuk, mikor találjuk meg először
+a kórházat az évszázadok során. Azt fogjuk látni, hogy maga a helyszín már az
+1775-ös összesítő térképen megtalálható, azonban akkor még nem jelez kiemelkedő
+épületet itt a térkép. Már az 1785-ös térképen látjuk azonban a kápolnát és a
+hozzá tartozó épületegyüttest. A 19. századtól pedig gyakorlatilag folyamatosan
+követhetjük az épület és a környék változását egészen a 20. század második feléig.
+Sőt, az 1944-es légifotókon is jól kivehető az épületegyüttes.
+
+![**3. ábra.** A Rókus Kórház a Budapest Időgépen, 1837. *(Forrás: <https://www.hungaricana.hu/hu/budapest-idogep/> – elérve: 2026. 08. 09.)*](images/idogep/image3.jpg)
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Amennyiben térben (3D-ben) szeretnénk forgatni a térképeket, azt a
+`Ctrl` + egér/touchpad együttes használatával tudjuk elérni.
+:::
+
+## 5. Hogyan hivatkozzon erre a forrásra?
+
+**Ha magára a térképre szeretne hivatkozni,** a térkép nevének megadásával teheti
+meg:
+
+> Rókus Kórház: Budapest nagyméretarányú kerületi térképsorozata (1944–1986),
+> hrsz. 36434. Budapest Időgép.
+> <https://www.hungaricana.hu/hu/budapest-idogep/>, elérve: ÉÉÉÉ. HH. NN.
+
+**Ha a helyrajzi számhoz tartozó forrásra szeretne hivatkozni,** akkor a levéltári
+jelzettel hivatkozunk, majd jelezzük, hogy interneten elérhető forrást
+használtunk. Például a Rókus Kórház telekkönyvi betétekben szereplő irata esetén:
+
+> HU BFL – XV.37.c – 5688 – 36434. Az iratot digitalizált formában a
+> Hungaricanán értem el, elérve: ÉÉÉÉ. HH. NN.
+
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Hogyan épült ki az ELTE BTK mai kampusza? Mikor szerezte meg az ELTE ezt a
+területet, és mi volt itt előtte?**
+
+A kutatásunkat kezdjük azzal, hogy a *Mai cím keresőbe* beírjuk a
+*Múzeum körút 6.* keresőkifejezést, hogy a térképen a megfelelő helyre navigáljon
+minket az alkalmazás. Alapértelmezetten az 1916-os vektoros térképet tölti be a
+rendszer; ezen máris láthatjuk, hogy a Természettudományi Intézetek kattintható
+ikonja van a területen. Ezzel majd később foglalkozunk. A *Rétegek* menüben a
+*Történelmi térképek* lenyitásával elérhetővé válik a 29 betöltött térkép; ezeket
+nézzük végig, hogy lássuk, hogyan változott a terület az évszázadok alatt.
+
+Az 1745-ös és 1775-ös térképekről azt tudjuk meg, hogy a terület a pesti várfalon
+kívülre esett: az első térkép nem is ábrázolja a városfalon túli területet, míg a
+másodikon már látszanak épületek a városfalon kívül is – ez azonban csak áttekintő
+térkép, nem a pontos épületekre koncentrál. Azt már megtudhattuk, hogy a mai
+Vámház körút és Múzeum körút vonalában futott a középkori városfal (ennek részei a
+Múzeum körúti bérházak hátsó kertjében a mai napig állnak).
+
+Ha tovább haladunk az időben, azt láthatjuk, hogy 1785-ben az Új Kapuval (Porta
+Nova) szemben nagy üres terület feküdt; 1793-ra azonban már nagyobb épületek
+vannak a telken, és kerteket találunk a területen. 1823-ra már botanikus kertet
+jelöl a térképünk. A 19. század első felében a terület két szélén beépítés jelenik
+meg (a mai Rákóczi út és a Bródy Sándor utcai oldalon), azonban a terület nagy
+részét végig botanikus kert foglalja el.
+
+1867–1872 között eltűnik a botanikus kert, és a Bródy Sándor utcai tömbben
+megjelenik az Országház épülete, valamint az Astória felőli sarokban a Nemzeti
+Színház is (ez utóbbi már az 1854-es térképen is látható).
+
+1882-re már a maihoz hasonló beépítést találunk a mai kampusz területén, azonban a
+„Kir. József-műegyetem” felirat fogad bennünket – hiszen a területen eredetileg a
+mai BME jogelődjének épült a jól ismert kampusz. A mai BME 1871–1934 között
+működött Királyi József Műegyetemként, és 1882-ben költözött a Múzeum körúti
+épületekbe; már ekkor szűkös volt azonban a helyszín az egyetem számára, ezért a
+mai történeti kampuszt a 20. század első éveiben vehette birtokba.
+
+1908-ra már a M. kir. Egyetem épületeit jelöli a térkép, megjelenik a
+Természetrajzi Intézet. 1937-re a M. kir. Pázmány Péter Tudományegyetem
+bölcsészeti kara foglalja el a területet. A 20. század második felében a Bölcsész
+Kar ugyan elköltözött a kampuszról, és helyét a Természettudományi Kar vette át,
+azonban a Lágymányosi Kampusz megépülésével és a TTK kiköltözésével a BTK újra
+visszaköltözött a Múzeum körútra. Ez a váltás az alkalmazásban elérhető
+térképeken már nem látszik: a legkésőbbi (1944–1986-os) időmetszeten csak
+Egyetemként jelölik.
+
+Láthatjuk, mennyi információt tudhattunk meg mindössze a térképek böngészése
+által – és még nem is néztük meg, milyen források kapcsolódnak a területhez
+tartozó helyrajzi számokhoz. Az adatokat bekapcsolva megjelennek a helyrajzi
+számok a felületen, és láthatjuk, hogy a 36558-as és 36559-es helyrajzi számok
+tartoznak a területhez (a 36558-ra vezet a fent említett Természettudományi
+Intézetek ikon is). Telekkönyvi betétek, közjegyzői okiratok és a budapesti cím-
+és lakásjegyzék adatbázisban vannak találatok, valamint építészeti tervek is
+kapcsolódnak a 36558-as számhoz (ez azonban digitálisan nem érhető el). Emellett
+néhány fényképet és egy képeslapot is találunk az épületekről.
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat**
+
+1. Válassza ki az 1908-as térképet, és írja meg, mi állt a mai Múzeum körúton az
+   East-West Business Center épületének helyén.
+
+2. A Felsőerdősor utca 28. számon kik laktak? Mikor, kinek és mennyiért adják el
+   az ingatlant?
+
+3. Összesen hány tervrajz található az Időgépen a Magyar Nemzeti Múzeumról? Az
+   1. találatnál ki volt az építész?
+
+4. Kik laktak a Hadik Kávéház épületében 1954-ben? Soroljon fel legalább öt lakó
+   nevét és foglalkozását! A feladat megoldásához használja az Időgépen keresztül
+   elérhető cím- és lakásjegyzéket.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mire jó a Budapest Időgép alkalmazás?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Interaktív, szórakoztató módon nyújt betekintést Budapest múltjába: korabeli
+térképekre vetítve különböző levéltári forrásokat.</p>
+</details>
+
+**2. Mi az előnye a vektorizált térképeknek?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A vektorizált térképeknél egy-egy adott objektum kereshető, és különböző
+többletinformációk, adatok rendelhetők hozzájuk.</p>
+</details>
+
+**3. Tudunk-e személynevekre is keresni a Budapest Időgépben?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Igen – akkor kapunk találatot, ha az adott személy tulajdonosként szerepel egy
+helyrajzi számhoz tartozó lakcímjegyzékben.</p>
+</details>
+
+**4. Vannak-e fotók az adatbázisban szereplő épületekről?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A belvárosból általában igen; a helyrajzi számhoz tartozó adatlapon külön
+blokkban jelennek meg a környékről készült fotók és képeslapok.</p>
+</details>
+
+**5. Hány vektorizált térkép érhető el az alkalmazásban?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Hat, az 1937 és 1986 közötti időszakból. Összesen 29 térkép található az
+adatbázisban.</p>
+</details>
+
+## Összefoglalás
+
+A fejezet feldolgozása és a feladatok, kérdések megoldása után láthatjuk, mennyi
+érdekes információt tudunk kinyerni egy első ránézésre „csak” szórakozásra való
+térképes megjelenítőből. Megtudhattuk, milyen különböző levéltári és könyvtári
+források kapcsolódhatnak egy-egy épülethez, amelyeknek köszönhetően megismerhetjük
+a város kiépülését, a bérházak lakóit és ügyes-bajos dolgaikat (közjegyzői
+iratok), sőt színházakra, fürdőkre és egyéb közintézményekre vonatkozó
+információkat is kereshetünk.
+
+## Kulcsfogalmak
+
+**geokódolás** – Az a folyamat, amely során a történeti adatokhoz földrajzi
+koordinátákat rendelünk hozzá, lehetővé téve azok térbeli megjelenítését.
+
+**georeferált térkép** – Olyan digitális vagy digitalizált térkép, amelynek
+minden pontja hozzá van rendelve a Föld egy valós koordináta-rendszeréhez (pl.
+EOV vagy WGS 84). A beszkennelt raszteres képet néhány jól azonosítható pont vagy
+objektum segítségével kell ráilleszteni egy georeferált alaptérképre.
+
+**mikrotörténet** – Olyan történetírási irányzat és módszer, amely a makroszintű
+folyamatok helyett egy kisebb, jól behatárolható egységet – egyetlen eseményt,
+személyt, családot vagy közösséget – vizsgál nagy alapossággal.
+
+**térinformatika (GIS)** – Interdiszciplináris tudományterület és informatikai
+eszközrendszer, amely a földrajzi helyhez kötött térbeli és leíró adatokat
+gyűjti, tárolja és elemzi.
+
+**vektorizált térkép** – Olyan digitális térkép, amely pontokból, vonalakból és
+geometriai formákból épül fel; elemei kereshetők és szűrhetők.
+
+**várostörténet** – A történettudomány és az urbanisztika interdiszciplináris
+ága, amely a városok keletkezését, fejlődését, térbeli szerkezetének változását,
+valamint a városi társadalom, gazdaság és igazgatás alakulását kutatja.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Kenyeres István: Budapest Időgép mint a történeti kutatás eszköze. *Századok*
+  157. (2023) 5. sz. 989–1003.
+
+### Ajánlott irodalom {-}
+
+- Kenyeres István: Budapest Főváros Levéltára stratégiai fejlesztési terve
+  2019–2023. *Levéltári Szemle* 69. (2019) 3. sz. 5–34.
+- Kenyeres István: Budapest Főváros Levéltára szakmai fejlesztési koncepciója
+  2023–2028. *Levéltári Szemle* 73. (2023) 4. sz. 5–32.
+
+## Linkek és eszközök
+
+- Budapest Időgép – <https://www.hungaricana.hu/hu/budapest-idogep/> – elérve: 2026. 08. 09.
+- Budapest Főváros Levéltára – <https://bparchiv.hu/> – elérve: 2026. 08. 20.
+- Fővárosi Szabó Ervin Könyvtár – <https://www.fszek.hu> – elérve: 2026. 08. 20.

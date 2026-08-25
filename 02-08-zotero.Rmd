@@ -1,0 +1,469 @@
+# Hivatkozáskezelés: a Zotero {#zotero}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Szakirodalomkeresés](#szakirodalomkereses) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Zotero |
+| **URL** | <https://www.zotero.org/> |
+| **Üzemeltető** | Corporation for Digital Scholarship |
+| **Hozzáférés** | Ingyenes, nyílt forráskódú; asztali alkalmazás + böngészőbővítmény |
+| **Regisztráció** | Nem kötelező, de a szinkronizáláshoz és a csoportkönyvtárakhoz szükséges |
+| **Tartalomtípus** | Bibliográfiai adatok, csatolt fájlok (PDF, kép, hang), jegyzetek |
+| **Ingyenes tárhely** | 300 MB online tárhely a szinkronizáláshoz |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet a Canvas-tananyag `03_01`–`03_04` oldalain alapul. A képernyőképek
+(2–20. ábra) a szerző Word-változatából kerültek be; a Canvas-oldalak képei külső
+(`canvas.elte.hu`) hivatkozások voltak, és az IMSCC-exportban nem szerepeltek.
+**A képek a Zotero 6-os változatáról készültek** – ha a program azóta megjelent
+változata más menüelrendezést használ, a képeket és a hozzájuk tartozó
+lépésleírásokat frissíteni kell. Kiegészítendő még: esettanulmány és a
+*Korall*-stílus Zotero-stílusfájljának kezelése.
+:::
+
+## Miről szól ez a fejezet?
+
+Ebben a fejezetben a Zotero hivatkozáskezelő programmal ismerkedünk meg:
+telepítjük, létrehozzuk a könyvtárunkat, bibliográfiai adatokat viszünk be
+manuálisan és automatikusan, végül a szövegszerkesztőben lábjegyzetet és
+irodalomjegyzéket készítünk vele. A cél az, hogy a félév további részében – és a
+szakdolgozatában – ne kézzel gépelje be a hivatkozásait.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. önállóan telepíti a Zotero asztali alkalmazást, a böngészőbővítményt és a
+   szövegszerkesztő-bővítményt, és beállítja a szinkronizálást;
+2. gyűjteményeket és algyűjteményeket hoz létre, és ezekbe rendezi a
+   bibliográfiai tételeket;
+3. bibliográfiai adatokat rögzít háromféle módon: manuálisan, ISBN vagy DOI
+   alapján, illetve böngészőből (Google Scholar) mentve;
+4. a szövegszerkesztőben lábjegyzetes hivatkozást szúr be, és automatikusan
+   irodalomjegyzéket generál;
+5. felismeri és javítja a Google Scholarból importált tételek tipikus hibáit
+   (ékezetek, vezeték- és keresztnév sorrendje, hiányzó adatok).
+:::
+
+## Bevezetés
+
+Egy szemináriumi dolgozat húsz hivatkozásánál még elképzelhető, hogy kézzel
+gépeli be mindegyiket. Egy szakdolgozat kétszáz hivatkozásánál ez már nemcsak
+fárasztó, hanem hibaforrás is: elcsúszik a sorszámozás, kimarad egy tétel az
+irodalomjegyzékből, egy szerző neve háromféle alakban szerepel. A
+hivatkozáskezelő programok pontosan ezt a problémát oldják meg.
+
+Mire használhatók a hivatkozáskezelők?
+
+- Összegyűjthetjük velük a dokumentumok bibliográfiai adatait.
+- Az összegyűjtött adatokat mappákba rendezhetjük és később visszakereshetjük.
+- Az összegyűjtött adatokból bibliográfiát, irodalomjegyzéket készíthetünk.
+- Tudományos munkánkban hivatkozásokat – szövegközi, lábjegyzet és végjegyzet
+  formájában is – készíthetünk és menedzselhetünk velük.
+- Csatolmányokat is tárolhatunk: szöveget, képet, videót stb.
+
+Hivatkozáskezelő például az **EndNote**, a **Zotero** és a **Mendeley**. Ezek
+közül a kurzus keretében a Zotero használatával ismerkedünk meg.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: hivatkozáskezelő rendszer**
+
+Olyan szoftver, amely a bibliográfiai adatok gyűjtésére, rendszerezésére és
+tárolására szolgál, és amely a szövegszerkesztővel együttműködve automatikusan
+generálja a szövegközi hivatkozásokat, a lábjegyzeteket és az irodalomjegyzéket
+a kiválasztott hivatkozási stílus szerint.
+:::
+
+A Zotero ingyenes, böngészőfüggetlen, online és offline is használható
+hivatkozáskezelő, amely rendelkezik szövegszerkesztőbe és böngészőbe épülő
+bővítménnyel (plug-in). A Zotero 300 MB online tárhelyet biztosít az adatok több
+számítógép közötti szinkronizálásához.
+
+Használatával egy kattintással elintézhető a különböző irodalmak bibliográfiai
+adatainak lementése, és egyszerűsödik a tanulmányok szerkesztésekor a
+hivatkozások kezelése. A program használatával nem nekünk kell bevinni az egyes
+hivatkozásokat; emellett a hivatkozások sorszámozása és az irodalomjegyzék
+összeállítása is automatikusan történik.
+
+![**1. ábra.** A Zotero négy lépése: egyszer rögzíti a tételt, utána bárhányszor felhasználja.](images/zotero2/01-zotero-korfolyam.svg)
+
+## 1. A Zotero letöltése és telepítése
+
+A Zotero használatához egyrészt a számítógépünkre letöltött programra, másrészt a
+szövegszerkesztőbe és a böngészőbe beépülő bővítményekre van szükségünk. A
+letöltéshez látogassunk el a <https://www.zotero.org/download/> oldalra.
+
+![**2. ábra.** A Zotero letöltőoldala. A bal oldali gomb magát a programot, a jobb oldali a böngészőbővítményt (Zotero Connector) tölti le – mindkettőre szükség van. *(Képernyőkép, Zotero 6.)*](images/zotero2/02-letoltooldal.png)
+
+A letöltőfelület felismeri a számítógépünk operációs rendszerét és a használt
+böngészőt is, így az ezekhez megfelelő bővítményeket ajánlja fel. Töltsük le
+mind a Windows- vagy macOS-változatot, mind a böngészőbővítményt.
+
+### 1.1 A böngészőbővítmény letöltése
+
+A böngészőbővítmény letöltésekor egy felugró ablakban engedélyeznünk kell annak
+telepítését. Kövessük a felugró ablakok utasításait, és adjuk hozzá a bővítményt.
+
+![**3. ábra.** A böngésző engedélykérése a bővítmény telepítéséhez. A „Telepítés folytatása” gombbal engedélyezzük. *(Képernyőkép, Zotero 6.)*](images/zotero2/03-bongeszo-bovitmeny.png)
+
+A későbbiekben szükség esetén a böngésző „Kiegészítők” ikonjára kattintva
+kezelhetjük a letelepített bővítményt.
+
+### 1.2 Online Zotero-fiók regisztrálása
+
+A letöltés után célszerű egy online Zotero-fiókot is regisztrálnunk, mivel ez
+300 MB ingyenes tárhelyet biztosít számunkra, így más számítógépről is elérhetjük
+az adatainkat. Az online felület emellett együttműködési lehetőséget is biztosít:
+ha többen közösen dolgozunk egy kutatáson, a hivatkozáslistát közösen is
+építhetjük és kezelhetjük.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Fontos, hogy **létező e-mail-címmel** regisztráljunk, mert befejező lépésként az
+e-mail-fiókunkban meg kell erősítenünk a regisztrációnkat.
+:::
+
+Ezt követően a `zotero.org` felületén belépve, majd a menüsávban a **Web Library**
+menüpontra kattintva láthatjuk a felhőbe szinkronizált mappáinkat.
+
+![**4. ábra.** A `zotero.org` menüsávja belépés után. A **Web Library** menüpont vezet a felhőbe szinkronizált könyvtárhoz; mellette jobbra a saját felhasználónév látszik. *(Képernyőkép, Zotero 6.)*](images/zotero2/04-regisztracio.png)
+
+![**5. ábra.** A Web Library felülete. A bal oldali fában a saját gyűjtemények, középen a tételek listája – ugyanaz a tartalom, amit a gépre telepített program mutat. *(Képernyőkép, Zotero 6.)*](images/zotero2/05-web-library.png)
+
+### 1.3 A Zotero program telepítése
+
+A Zotero programot a számítógépünkön a „Letöltések” között található *setup*
+fájlra kattintva és annak utasításait végrehajtva telepíthetjük. A beállítás
+során célszerű a „Standard” lehetőséget kiválasztani. Ezzel le is telepítettük a
+Zoterót a számítógépünkre.
+
+![**6. ábra.** A telepített Zotero program első indításkor. Bal oldalt a könyvtárszerkezet (Teljes könyvtár, Saját publikációk, Duplikált elemek, Besorolatlan elemek, Kuka), középen az üdvözlő szöveg. *(Képernyőkép, Zotero 6.)*](images/zotero2/06-telepites.png)
+
+### 1.4 A szövegszerkesztő-bővítmény telepítése
+
+A Zotero bővítményt a szövegszerkesztőbe az alábbi módon telepíthetjük:
+
+1. A Zotero programon belül a **Szerkesztés**, majd a **Beállítások** menüpontra
+   kattintunk.
+2. Ezután a **Hivatkozás** menüben a **Szövegszerkesztők** almenüben tudjuk
+   kiválasztani, hogy mely szövegszerkesztőbe szeretnénk elvégezni a telepítést.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A telepítés során célszerű bepipálni **„A klasszikus Add Citation ablak”**
+jelölőnégyzetet, mert így a hivatkozások beszúrásakor egy felugró ablakból
+választhatjuk ki azokat – ez sokkal áttekinthetőbb, mint a gyorskeresős
+megoldás.
+:::
+
+![**7. ábra.** Első lépés: a **Szerkesztés** menü **Beállítások** menüpontja. *(Képernyőkép, Zotero 6.)*](images/zotero2/07-klasszikus-ablak.png)
+
+![**8. ábra.** Második lépés: a **Hivatkozás** ikon **Szövegszerkesztők** fülén látszik, hogy a Word-bővítmény telepítve van-e. Alul található „A klasszikus Add Citation ablak használata” jelölőnégyzet. *(Képernyőkép, Zotero 6.)*](images/zotero2/08-szovegszerkeszto-bovitmeny.png)
+
+A telepítés után a szövegszerkesztőben önálló Zotero eszköztár jön létre.
+
+![**9. ábra.** A Word **Zotero** menüszalagja a telepítés után: Add/Edit Citation, Add/Edit Bibliography, Insert Note, Document Preferences, Refresh, Unlink Citations. *(Képernyőkép, Zotero 6.)*](images/zotero2/09-zotero-eszkoztar.png)
+
+### 1.5 A szinkronizálás beállítása
+
+Ahhoz, hogy a Zotero programban vagy az online felületen gyűjtött
+hivatkozásainkat több számítógépen vagy másokkal együttműködésben
+használhassuk, szükséges, hogy beállítsuk a szinkronizálást.
+
+Ehhez nyissuk meg a Zotero programot, majd a **Szerkesztés** menü **Beállítások**
+almenüjében válasszuk a **Szinkronizálás** ikont. Adjuk meg az online regisztráció
+során használt felhasználónevünket és jelszavunkat, majd kattintsunk a
+szinkronizálás beállítására. Ezt követően a Zotero automatikusan szinkronizálja a
+könyvtárainkban történő változásokat.
+
+![**10. ábra.** A **Szinkronizálás** fül a Zotero beállításai között. Ide kerül az online regisztrációnál megadott felhasználónév és jelszó. *(Képernyőkép, Zotero 6.)*](images/zotero2/10-szinkronizalas.png)
+
+## 2. Bibliográfiai adatok elhelyezése a Zotero-könyvtárban
+
+A Zotero-könyvtárunk felépítése hasonló a számítógép fájlkezelőjéhez. A
+könyvtáron belül létrehozhatunk **gyűjteményeket** és **algyűjteményeket**,
+amelyekben elhelyezhetjük a felhasznált irodalmak bibliográfiai adatait, de
+besorolás nélkül is felvehetünk elemeket, amelyeket majd később kategorizálunk.
+
+Gyűjtemény létrehozásához kattintsunk a sárga mappa ikonra, majd nevezzük el a
+gyűjteményünket. Az egér jobb gombjával a gyűjtemény nevére kattintva
+létrehozhatunk algyűjteményt, átnevezhetjük, esetleg törölhetjük a
+gyűjteményünket.
+
+![**11. ábra.** Új gyűjtemény létrehozása a bal felső sarokban lévő sárga mappa ikonnal. A példában a gyűjtemény neve „Szeminariumi_dolgozatok”. *(Képernyőkép, Zotero 6.)*](images/zotero2/11-gyujtemeny.png)
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: gyűjtemény (collection)**
+
+A Zoteróban tematikus mappa, amellyel a bibliográfiai tételek rendszerezhetők.
+Egy tétel több gyűjteményben is szerepelhet – a gyűjtemények nem másolatot,
+hanem hivatkozást tartalmaznak ugyanarra a tételre.
+:::
+
+### 2.1 Manuális felvitel
+
+A bibliográfiai adatok elhelyezésére több lehetőségünk is van. Egyrészt
+felvehetjük azokat manuálisan. Ebben az esetben azt a gyűjteményt kijelölve,
+ahová az elemet menteni szeretnénk, a felső menüsor **Fájl** menüjére kattintva,
+majd az **Új elem** almenüpontot választva megadhatjuk, hogy milyen típusú adatot
+(könyv, folyóiratcikk, tanulmánykötetben megjelent tanulmány stb.) szeretnénk
+rögzíteni.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A típus kiválasztásánál járjunk el gondosan**, mert a hivatkozások
+készítésénél a Zotero ezt az információt használja a hivatkozás egyes elemeinek
+megfelelő megjelenítéséhez. Ha egy tanulmánykötetben megjelent tanulmányt
+„könyvként” rögzít, a lábjegyzet formátuma hibás lesz.
+:::
+
+A megjelenő adatlapon rögzíthetjük az adott könyv vagy tanulmány bibliográfiai
+adatait. Itt nem szükséges valamennyi mezőt kitölteni, csak azokat, amelyekre az
+általunk használt hivatkozási rendszerben szükség van. Az **Info** fül mellett
+található **Jegyzetek** fül pedig arra ad lehetőséget, hogy az adott művel
+kapcsolatosan saját jegyzeteket is elmentsünk magunknak.
+
+![**12. ábra.** A **Fájl → Új elem** almenü dokumentumtípus-listája. Az első öt (Dokumentum, Folyóiratcikk, Könyv, Könyvfejezet, Újságcikk) a leggyakoribb; alatta betűrendben a többi típus, köztük a Kézirat, a Levél és a Szakdolgozat. *(Képernyőkép, Zotero 6.)*](images/zotero2/12-uj-elem.png)
+
+### 2.2 Felvitel ISBN vagy DOI alapján
+
+A Zotero arra is lehetőséget biztosít, hogy amennyiben ismerjük egy könyv
+ISBN-számát vagy egy tanulmány DOI-azonosítóját, akkor internetkapcsolat mellett
+– arra rákeresve – annak adatai automatikusan bekerüljenek a gyűjteményünkbe.
+(Az ISBN-ről és a DOI-ról részletesen lásd a
+[Szerzői és dokumentumazonosítók](#orcid-doi) fejezetet.)
+
+![**13. ábra.** Felvitel azonosító alapján: a varázspálca ikonra kattintva megjelenő mezőbe ISBN, DOI, PMID, arXiv ID vagy ADS Bibcode írható. *(Képernyőkép, Zotero 6.)*](images/zotero2/13-isbn-doi.png)
+
+### 2.3 Import a Google Scholarból
+
+A másik automatikus lehetőség, ha az adatokat a
+[Google Scholar](https://scholar.google.hu/) felületéről importáljuk a
+gyűjteményünkbe. Ehhez először indítsuk el a Zotero programot a számítógépen,
+majd a Google Scholar felületén írjuk be a keresett szerző nevét vagy a mű címét,
+és végezzük el a keresést.
+
+Ezt követően kattintsunk a **Save to Zotero** ikonra, majd pipáljuk be azt a
+tételt, amelyet menteni szeretnénk, és kattintsunk az **OK** gombra. A felugró
+ablakban kiválaszthatjuk, melyik Zotero-mappába szeretnénk menteni az adott
+tételt.
+
+![**14. ábra.** Import a Google Scholarból. A böngésző eszköztárában megjelenő Zotero-ikonra kattintva felugró ablakban pipálhatjuk ki a menteni kívánt tételeket, majd az **OK** gombbal mentünk. *(Képernyőkép, Zotero 6.)*](images/zotero2/14-scholar-import.png)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Az importált adatokat mindig ellenőrizze!**
+
+A Zotero felületére visszatérve láthatjuk, hogy néhány ékezetes karakter hibásan
+importálódott – ezeket manuálisan javíthatjuk. Ugyanezt a javítást kell
+elvégeznünk, ha a szerzők nevei rossz vezetéknév/keresztnév sorrendben kerültek
+rögzítésre a Google Scholarban, és így rosszul importálódtak. Ezen felül szükség
+esetén az adatokat is kiegészíthetjük az adott elem információs lapján.
+:::
+
+Ha a Google Scholar felületén linkelt PDF-tartalom is volt, az szintén bekerül a
+gyűjteményünkbe. Ezt a PDF-et a mű címére kattintva hívhatjuk elő, és külön
+lapfülön nyílik meg.
+
+![**15. ábra.** Az importált tétel a gyűjteményben. A sor végén álló piros jel mutatja a csatolt PDF-et, a jobb oldali adatlapon pedig látszik, hogy a Zotero mely mezőket töltötte ki és melyeket hagyta üresen – ezeket kell kézzel pótolni. *(Képernyőkép, Zotero 6.)*](images/zotero2/15-pdf-csatolmany.png)
+
+## 3. A Zotero használata szövegszerkesztőben
+
+Dolgozat vagy publikáció készítése közben a szövegszerkesztő mellett nyissuk meg
+a Zotero programot is a számítógépünkön. Álljunk oda a kurzorral, ahol
+hivatkozást szeretnénk elhelyezni a szövegben. Ezt követően kattintsunk a
+**Zotero** menüre, majd az **Add/Edit Citation** almenüre.
+
+![**16. ábra.** Az **Add/Edit Citation** gomb a Word Zotero menüszalagján. A kurzor ott áll a szövegben, ahová a hivatkozás kerül. *(Képernyőkép, Zotero 6.)*](images/zotero2/16-add-citation.png)
+
+A felugró ablakban adjuk meg a szükséges beállításokat: a hivatkozás stílusát,
+nyelvét, illetve azt, hogy a hivatkozásainkat automatikusan szeretnénk-e
+frissíteni. Emellett azt is állítsuk be, hogy **lábjegyzeteket** vagy
+végjegyzeteket szeretnénk-e használni. Ezt természetesen csak egy dokumentum első
+hivatkozásánál szükséges megtennünk; emellett fontos tudni, hogy ezek a
+beállítások később módosíthatók.
+
+![**17. ábra.** A **Dokumentum beállításai** ablak: hivatkozási stílus, nyelv, valamint a lábjegyzet/végjegyzet választása. A „Stílusok kezelése” hivatkozással további stílusok importálhatók. *(Képernyőkép, Zotero 6.)*](images/zotero2/17-stilus-beallitas.png)
+
+A leggyakrabban használt hivatkozási stílusokat alapértelmezetten megtaláljuk a
+Zotero stíluslistájában. Ha más stílust szeretnénk használni, a stílusok kezelése
+menüre kattintva további stílusokat importálhatunk. Arra is lehetőségünk van,
+hogy egy Zotero-stílusfájlt letöltve – például egy folyóirat honlapjáról –
+importáljuk azt.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A magyar történettudományi munkák nagyrészt **lábjegyzetes hivatkozási módot**
+(és nem szövegközi jegyzeteket) használnak a szövegben, teljes irodalomjegyzéket
+pedig a dolgozat, tanulmány vagy kötet végén tüntetik fel. A Zoteróban ezért
+mindenképpen a **lábjegyzet** opciót válassza. Az így kapott eredményt azután az
+előírt formátumra kell finomítani.
+:::
+
+Miután ezeket az adatokat megadtuk, a felugró ablakba kezdjük el beírni a
+keresett hivatkozás adatait (például a szerző nevét), majd a felajánlott
+lehetőségekből válasszuk ki a megfelelő tételt. Miután ez megtörtént, arra is
+lehetőségünk van, hogy ugyanahhoz a jegyzethez több vagy később újabb
+hivatkozást helyezzünk el.
+
+![**18. ábra.** A klasszikus helyett a gyorskeresős beviteli sáv: a szerző nevének beírására a Zotero felajánlja a könyvtár találatait. *(Képernyőkép, Zotero 6.)*](images/zotero2/18-hivatkozas-kereses.png)
+
+![**19. ábra.** Ugyanabba a jegyzetbe több hivatkozás is tehető: a beviteli sávban egymás mellett áll a két kiválasztott tétel. *(Képernyőkép, Zotero 6.)*](images/zotero2/19-tobb-hivatkozas.png)
+
+Ha a dolgozat végére értünk, és el szeretnénk készíteni annak hivatkozáslistáját,
+nincs más dolgunk, mint az **Add/Edit Bibliography** gombra kattintani, és a
+Zotero automatikusan létrehozza a beállított stílusú bibliográfiát.
+
+![**20. ábra.** Az **Add/Edit Bibliography** gombbal a Zotero a dokumentum végére beszúrja a beállított stílusú irodalomjegyzéket. *(Képernyőkép, Zotero 6.)*](images/zotero2/20-bibliografia.png)
+
+Ha a létrehozott bibliográfiában vagy a hivatkozásokban kisebb módosításokat
+szeretnénk tenni, azt megtehetjük: kicserélhetünk írásjeleket, javíthatunk
+elírásokat.
+
+::: {.szerkesztoi}
+## Esettanulmány
+
+[Szerkesztői megjegyzés]{.cimke}
+A gyakorlati sablon szerint ide fél–egy oldalas esettanulmány tartozik. A
+Canvas-tananyag ilyet nem tartalmaz. Javasolt kiindulópont: egy tízeleműre
+tervezett szemináriumi bibliográfia felépítése három forrásból (könyvtári
+katalógus, Google Scholar, REAL), a tipikus importálási hibák javításával, majd
+a kész lábjegyzetes szöveg exportjával.
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Saját Zotero-könyvtár felépítése**
+
+a) Telepítse a Zoterót, a böngészőbővítményt és a szövegszerkesztő-bővítményt,
+   és állítsa be a szinkronizálást.
+
+b) Hozzon létre egy gyűjteményt a saját szemináriumi témájának nevével, és benne
+   két algyűjteményt: „Források” és „Szakirodalom”.
+
+c) Vigyen fel **hat** tételt, mindhárom módszerrel kettőt-kettőt:
+   manuálisan; ISBN vagy DOI alapján; a Google Scholarból mentve.
+
+d) Ellenőrizze és javítsa az importált tételek adatait (ékezetek, névsorrend,
+   dokumentumtípus).
+
+e) Egy üres dokumentumban szúrjon be három lábjegyzetes hivatkozást, majd
+   generálja le az irodalomjegyzéket.
+
+*Elvárt formátum:* a kész dokumentum (DOCX vagy PDF), valamint egy képernyőkép a
+Zotero-könyvtár szerkezetéről.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Hibakeresés**
+
+Mentsen le a Google Scholarból egy magyar szerzőtől származó, ékezetes címmel
+rendelkező tanulmányt. Hasonlítsa össze a Zoteróba importált adatokat az eredeti
+megjelenés adataival (folyóirat honlapja vagy [MTMT](#mtmt)).
+
+Készítsen táblázatot arról, mely mezőkben talált eltérést, és mi volt a hiba
+típusa (hiányzó adat, karakterhiba, rossz névsorrend, rossz dokumentumtípus).
+
+*Elvárt formátum:* táblázat + két-három mondatos tanulság.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a hivatkozáskezelő rendszer fő célja?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A bibliográfiai adatok rendszerezése, valamint a hivatkozások és az
+irodalomjegyzék automatikus generálása a választott stílus szerint.</p>
+</details>
+
+**2. Igaz-e, hogy a Zotero csak online, internetkapcsolattal használható?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem. A Zotero telepíthető asztali alkalmazás, offline is működik; az
+internetkapcsolat a szinkronizáláshoz, az ISBN/DOI alapú felvitelhez és a
+böngészőből mentéshez kell.</p>
+</details>
+
+**3. Hogyan lehet bibliográfiai adatokat gyűjteni a Zoteróba böngészés közben?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A Zotero böngészőbővítményével (Zotero Connector): a találati oldalon a
+<em>Save to Zotero</em> ikonra kattintva, majd a menteni kívánt tételt kijelölve
+és a célgyűjteményt megadva.</p>
+</details>
+
+**4. Miért fontos a dokumentumtípus helyes megadása?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a Zotero ez alapján állítja össze a hivatkozás elemeit. Rossz típusnál
+(pl. tanulmánykötetbeli tanulmány „könyvként”) a lábjegyzet és az
+irodalomjegyzék formátuma is hibás lesz.</p>
+</details>
+
+**5. Mit érdemes ellenőrizni egy Google Scholarból importált tételnél?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az ékezetes karaktereket, a szerzők vezeték- és keresztnevének sorrendjét, a
+dokumentumtípust, valamint a hiányzó megjelenési adatokat (kiadó, hely,
+oldalszám).</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben telepítettük és beállítottuk a Zoterót, létrehoztuk a saját
+könyvtárszerkezetünket, és háromféle módon vittünk fel bibliográfiai adatokat:
+manuálisan, azonosító (ISBN, DOI) alapján, valamint böngészőből mentve. Láttuk,
+hogy az automatikus import kényelmes, de mindig ellenőrzést igényel. Végül a
+szövegszerkesztőben lábjegyzetes hivatkozásokat szúrtunk be, és automatikusan
+generáltunk irodalomjegyzéket.
+
+A Zotero a kurzus egészében használható: minden további fejezetben, amikor egy
+adatbázisban találatot talál, azonnal rögzítse a tételt – így a félév végére
+készen áll egy karbantartott, saját bibliográfiája.
+
+## Kulcsfogalmak
+
+**algyűjtemény** – Gyűjteményen belüli mappa a Zoteróban, a tételek finomabb
+tematikus bontására.
+
+**gyűjtemény (collection)** – Tematikus mappa a Zoteróban a bibliográfiai
+tételek rendszerezésére.
+
+**hivatkozáskezelő rendszer** – Szoftver, amely bibliográfiai adatokat gyűjt és
+rendszerez, és a szövegszerkesztővel együttműködve automatikusan generálja a
+hivatkozásokat és az irodalomjegyzéket.
+
+**hivatkozási stílus** – Formai szabályrendszer, amely meghatározza a
+hivatkozások és az irodalomjegyzék felépítését (pl. *Korall*, APA, Chicago).
+
+**Zotero Connector** – A Zotero böngészőbővítménye, amellyel egy kattintással
+menthetők a webes felületeken talált tételek bibliográfiai adatai.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Zotero – a program saját dokumentációja és súgója.
+  <https://www.zotero.org/support/> (elérve: 2026. 08. 20.)
+
+## Linkek és eszközök
+
+- Zotero – <https://www.zotero.org/> – elérve: 2026. 08. 20.
+- Zotero letöltés – <https://www.zotero.org/download/> – elérve: 2026. 08. 20.
+- Google Scholar – <https://scholar.google.hu/> – elérve: 2026. 08. 20.

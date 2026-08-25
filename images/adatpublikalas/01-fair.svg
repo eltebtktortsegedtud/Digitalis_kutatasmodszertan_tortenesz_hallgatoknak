@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A FAIR négy alapelve történeti adatra értelmezve, és egy döntési segédlet arról, melyik repozitóriumot érdemes választani.">
+<title>FAIR és a repozitóriumválasztás</title>
+
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="1.89">NÉGY BETŰ – NÉGY KÖVETELMÉNY AZ ADATPUBLIKÁCIÓRA</text>
+
+<rect x="24" y="46" width="212" height="150" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="130" y="76" text-anchor="middle" font-size="32.4" font-weight="bold" fill="#2b6cb0">F</text>
+<text x="130" y="98" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#1f2933">Findable</text>
+<text x="130" y="116" text-anchor="middle" font-size="15.5" font-style="italic" fill="#5c6b7a">megtalálható</text>
+<text x="40" y="142" font-size="15.5" fill="#1f2933">Tartós azonosító (DOI),</text>
+<text x="40" y="160" font-size="15.5" fill="#1f2933">részletes metaadat,</text>
+<text x="40" y="178" font-size="15.5" fill="#1f2933">indexált repozitórium.</text>
+
+<rect x="244" y="46" width="212" height="150" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+<text x="350" y="76" text-anchor="middle" font-size="32.4" font-weight="bold" fill="#2f855a">A</text>
+<text x="350" y="98" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#1f2933">Accessible</text>
+<text x="350" y="116" text-anchor="middle" font-size="15.5" font-style="italic" fill="#5c6b7a">hozzáférhető</text>
+<text x="260" y="142" font-size="15.5" fill="#1f2933">Nyílt URL, szabványos</text>
+<text x="260" y="160" font-size="15.5" fill="#1f2933">protokoll, szükség</text>
+<text x="260" y="178" font-size="15.5" fill="#1f2933">szerinti hitelesítés.</text>
+
+<rect x="464" y="46" width="212" height="150" rx="6" fill="#fdf0e7" stroke="#c05621" stroke-width="2"/>
+<text x="570" y="76" text-anchor="middle" font-size="32.4" font-weight="bold" fill="#c05621">I</text>
+<text x="570" y="98" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#1f2933">Interoperable</text>
+<text x="570" y="116" text-anchor="middle" font-size="15.5" font-style="italic" fill="#5c6b7a">interoperábilis</text>
+<text x="480" y="142" font-size="15.5" fill="#1f2933">Nyílt formátum (CSV,</text>
+<text x="480" y="160" font-size="15.5" fill="#1f2933">JSON, TEI-XML),</text>
+<text x="480" y="178" font-size="15.5" fill="#1f2933">szabványos vokabulárium.</text>
+
+<rect x="684" y="46" width="212" height="150" rx="6" fill="#f3eefc" stroke="#6b46c1" stroke-width="2"/>
+<text x="790" y="76" text-anchor="middle" font-size="32.4" font-weight="bold" fill="#6b46c1">R</text>
+<text x="790" y="98" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#1f2933">Reusable</text>
+<text x="790" y="116" text-anchor="middle" font-size="15.5" font-style="italic" fill="#5c6b7a">újrahasználható</text>
+<text x="700" y="142" font-size="15.5" fill="#1f2933">Világos licenc, részletes</text>
+<text x="700" y="160" font-size="15.5" fill="#1f2933">dokumentáció,</text>
+<text x="700" y="178" font-size="15.5" fill="#1f2933">provenance-információ.</text>
+
+<rect x="24" y="208" width="872" height="52" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.6"/>
+<text x="40" y="230" font-size="16.9" font-weight="bold" fill="#c53030">A FAIR nem azonos a teljesen nyílt hozzáféréssel.</text>
+<text x="40" y="250" font-size="16.9" fill="#1f2933">Szenzitív adat is lehet FAIR: a rekord létezéséről lehet tudni akkor is, ha maga az adat csak kérésre érhető el.</text>
+
+<line x1="24" y1="284" x2="896" y2="284" stroke="#d7dee5"/>
+
+<text x="24" y="308" font-size="17.6" font-weight="bold" fill="#1f2933">Hova tegyem? – ökölszabály</text>
+
+<rect x="24" y="322" width="282" height="102" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.4"/>
+<text x="40" y="346" font-size="16.9" font-weight="bold" fill="#2b6cb0">ZENODO</text>
+<text x="40" y="370" font-size="15.5" fill="#1f2933">Kisebb-közepes prozopográfiai</text>
+<text x="40" y="388" font-size="15.5" fill="#1f2933">vagy forrásközlő adatbázis.</text>
+<text x="40" y="412" font-size="14.9" font-style="italic" fill="#5c6b7a">Ingyenes, DOI-t ad, verziókezel.</text>
+
+<rect x="318" y="322" width="282" height="102" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.4"/>
+<text x="334" y="346" font-size="16.9" font-weight="bold" fill="#2f855a">CLARIN</text>
+<text x="334" y="370" font-size="15.5" fill="#1f2933">Nyelvtechnológiai vagy</text>
+<text x="334" y="388" font-size="15.5" fill="#1f2933">TEI-XML korpusz.</text>
+<text x="334" y="412" font-size="14.9" font-style="italic" fill="#5c6b7a">Korpuszszabványokkal.</text>
+
+<rect x="612" y="322" width="284" height="102" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.4"/>
+<text x="628" y="346" font-size="16.9" font-weight="bold" fill="#c05621">OSF</text>
+<text x="628" y="370" font-size="15.5" fill="#1f2933">Preregisztrált kutatás, teljes</text>
+<text x="628" y="388" font-size="15.5" fill="#1f2933">projekt kezelése.</text>
+<text x="628" y="412" font-size="14.9" font-style="italic" fill="#5c6b7a">Projektfókuszú.</text>
+
+<rect x="24" y="438" width="872" height="66" rx="5" fill="#fdf0e7" stroke="#c05621" stroke-width="1.6"/>
+<text x="40" y="462" font-size="16.9" font-weight="bold" fill="#c05621">Amit sokan elrontanak</text>
+<text x="40" y="486" font-size="16.9" fill="#1f2933">A <tspan font-weight="bold">GitHub önmagában nem adatrepozitórium</tspan>: nem ad DOI-t, és nem vállal hosszú távú megőrzést.</text>
+</svg>

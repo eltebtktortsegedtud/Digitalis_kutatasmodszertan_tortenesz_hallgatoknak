@@ -1,0 +1,673 @@
+# Mi a forrás? {#mi-a-forras}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas), [Szakirodalomkeresés](#szakirodalomkereses) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet szövege a `sablon/Mintafejezet_MiAForras.docx` fájlból származik, amely
+a szerzőtársaknak készült **kitöltött mintafejezet** (szerzőként „Példa Anna,
+Példa Béla” szerepelt benne). A szöveg tartalmilag kész, ezért a könyv v0.1
+változatába bekerült – de **a szerzőség tisztázása szükséges**, mielőtt a
+tankönyv nyilvánossá válik.
+
+Két helyen szerkesztői beavatkozás történt: (1) az ajánlott irodalomból
+eltávolítottuk a „Példa Anna: A digitalizált sajtó mint történeti forrás”
+tételt, mert az a mintafejezet fiktív, helykitöltő hivatkozása volt;
+(2) a linkgyűjtemény két URL-jét a Canvas-tananyagban ellenőrzött címekre
+javítottuk.
+
+**Ez a fejezet a kötet mintafejezete.** Rajta próbáljuk ki a szemléltetés
+eszközeit, mielőtt a többi fejezetre kiterjesztenénk: négy ábra
+(`images/mi-a-forras/`, SVG-ben szerkeszthető) és egy interaktív gyakorló
+egészíti ki a szöveget. A gyakorló csak a HTML-változatban működik; a Word- és
+nyomtatott változatba táblázatos feladat kerül a helyére, a megoldókulcs pedig
+az oktatói segédletben van. Ha a megoldás beválik, a következő jelöltek:
+[Mi az adatbázis?](#mi-az-adatbazis) és
+[Hogyan épül fel egy történeti kutatás?](#tortenetikutatas).
+:::
+
+## Miről szól ez a fejezet?
+
+Ez a fejezet tisztázza a történeti kutatás egyik alapfogalmát: a forrás fogalmát.
+Megnézzük, mit ért a történész forráson, miben különbözik a forrás a
+szakirodalomtól, hogyan osztályozzuk a forrásokat, és mit jelent mindez a
+digitális korban, amikor a forrás többnyire egy közvetítő rétegen – egy
+digitalizált változaton vagy egy adatbázis-rekordon – keresztül kerül elénk. A
+fejezet anyaga a tankönyv további részeinek (forráskezelő eszközök, digitális
+adatbázisok, OCR, MI-eszközök) fogalmi alapját adja.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. meghatározza, mit ért a forrás fogalmán a történeti kutatás, és
+   megkülönbözteti a forrást a feldolgozó szakirodalomtól;
+2. egy adott történeti dokumentumról eldönti, hogy elsődleges, másodlagos vagy
+   harmadlagos forrásnak tekinthető-e a saját kutatási kérdése szempontjából, és
+   érvel a besorolása mellett;
+3. felismeri a digitalizált és a born-digital források közötti különbségeket, és
+   tudja, milyen kérdéseket kell feltennie egy digitális közvetítésű forrással
+   szemben;
+4. a forráskritika alapfogalmait – külső kritika, belső kritika, autopszia,
+   reprezentativitás – egy konkrét forrásra alkalmazva használja;
+5. elhelyezi a digitalizálási és OCR-folyamatot mint új forráskritikai
+   szempontot a hagyományos forráskritika kontextusában.
+:::
+
+## Bevezetés
+
+Képzelje el, hogy a következő helyzetben találja magát. Egy szemináriumi
+dolgozaton dolgozik az 1848-as forradalom vidéki visszhangjáról. A könyvtárban
+kezébe akad egy 1898-ban megjelent monográfia, amely részletesen tárgyalja az
+eseményeket; az interneten talál egy 2010-es szakcikket; a Hungaricanán előhúz
+egy 1848-as helyi újságcikket; egy másik adatbázisban talál egy korabeli rendelet
+betűhű átiratát; és találkozik egy 21. századi Wikipédia-szócikkel. Melyikre
+alapozhatja a dolgozatát? Mi közöttük a különbség? Mit jelent egyáltalán, hogy az
+egyik „elsődleges forrás”, a másik „szakirodalom”, a harmadik valami közöttes?
+
+Ez a fejezet azt mutatja meg, hogyan gondolkodjon a forrásairól. Nem újdonságot
+tár fel – a forrás fogalma a történetírás 19. századi szakmává válása óta a
+központi módszertani kérdés. De a digitális korban a forrás fogalma új
+rétegekkel egészült ki: az eredeti dokumentum és Ön között egy közvetítő réteg
+(digitalizálás, OCR, adatbázis-szerkesztés) is áll, és ez a réteg új típusú
+forráskritikai kérdéseket vet fel.
+
+A fejezet négy részre oszlik. Először a forrás fogalmát tisztázzuk, és
+elhatároljuk a szakirodalomtól. Másodszor a klasszikus tipológiát (elsődleges,
+másodlagos, harmadlagos forrás) tárgyaljuk, hangsúlyozva, hogy a besorolás
+kontextusfüggő. Harmadszor megnézzük, mit jelent mindez a digitális korban.
+Negyedszer a forráskritika alapfogalmait elevenítjük fel, és kibővítjük a
+digitális közvetítésre vonatkozó szempontokkal.
+
+## 1. A forrás fogalmának meghatározása
+
+A történeti kutatásban a **forrás** minden olyan dokumentum, tárgy vagy emlék,
+amely a múltról közvetlen vagy közvetett információt hordoz, és amelynek alapján
+a történész következtetéseket vonhat le.[^forras1] Ez a definíció szándékosan
+tág. Forrás lehet egy oklevél, egy levéltári akta, egy újságcikk, egy fénykép,
+egy közhasználati tárgy, egy épületmaradvány, egy szóbeli visszaemlékezés, egy
+hivatali napló, egy népdal – bármi, amit a múlt rajta hagyott a jelenen.
+
+[^forras1]: A historiográfiai szakirodalom szóhasználata nem teljesen egységes; a „kútfő” és a „forrás” fogalmát részben szinonimaként, részben sajátos jelentésárnyalattal használják. Lásd erről részletesen: Kerepeszki Róbert – Schrek Katalin (szerk.): *Bevezetés a történelemtudományba és a történelemkutatás módszereibe.* Pécs, Kronosz, 2023.
+
+A fontos azonban nem a forrás formátuma vagy típusa, hanem a viszonya a kutatási
+kérdéshez. Egy forrás akkor forrás, ha a kérdéshez érdemi információt tartalmaz,
+és ha a történész képes ezt az információt kritikai eszközökkel kibontani. A
+fenti tárgyak közül egyik sem önmagában „forrás”: forrássá akkor válnak, amikor
+egy konkrét kérdéssel közeledünk hozzájuk. Egy 18. századi anyakönyvi bejegyzés
+forrás, ha demográfiai kérdést kutatunk; egy konkrét lakos életét vagy egy adott
+pap kéziratára jellemző jelölésrendszert is feltárhatunk belőle – más-más kérdés
+mellett ugyanaz a dokumentum más szerepet kap.
+
+Ez a relacionális, kérdéshez kötött felfogás a modern történetírás egyik
+alapeszméje. A 19. században a források inkább a múlt „nyomaiként” jelentek meg,
+amelyeket a történész feltár és „beszéltet”; a 20. századtól, különösen a francia
+Annales-iskola hatására, a hangsúly egyre inkább arra terelődött, hogy a forrás
+nem önmagában „beszél”, hanem a történész kérdésén keresztül szólal meg. A két
+felfogás nem zárja ki egymást; a modern gyakorlatban együtt élnek.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: forrás**
+
+A történeti kutatásban minden olyan dokumentum, tárgy vagy emlék, amely a
+múltról közvetlen vagy közvetett információt hordoz, és amelynek alapján a
+történész – kritikai eszközökkel – következtetéseket vonhat le a múltra
+vonatkozóan. A forrásként való azonosítás kérdésfüggő: ugyanaz a dokumentum más
+kutatási kérdésnél más szerepet kap.
+:::
+
+### 1.1 Forrás és szakirodalom
+
+A forrás fogalma akkor válik élesen elhatárolhatóvá, ha szembeállítjuk a
+szakirodalommal. A **szakirodalom** (vagy: feldolgozó irodalom) olyan írott
+munka, amelyet egy későbbi szerző készített arról, amit a forrásokban talált. A
+szakirodalom maga is forrás lehet, ha a kutatási kérdésünk éppen a szerző
+munkájára vagy a szerzőjét körülvevő tudományos kontextusra vonatkozik – de
+tipikusan nem így használjuk.
+
+A megkülönböztetés gyakorlati jelentősége az, hogy a két típushoz másfajta
+kritikai eszközöket kell alkalmaznunk. A forrással szemben a fő kérdés: miről
+árulkodik az általa fennmaradt információ a múltról, és mi torzítja azt? A
+szakirodalommal szemben a fő kérdés: a szerző milyen forrásokra támaszkodott,
+milyen módszerrel dolgozott, hogyan értelmezte az anyagát, és mi a viszonyom az ő
+értelmezésével?
+
+Egy konkrét példán szemléltetve: ha az 1848-as forradalomról ír dolgozatot, akkor
+egy 1898-as monográfia szakirodalom (egy korabeli történész feldolgozása). Egy
+1848-ban megjelent korabeli újságcikk azonban forrás – a kortárs észlelés és
+közvélemény fennmaradt nyoma. Még akkor is, ha az újságcikk maga is
+interpretáció (a szerkesztő szemszöge), forrás abban az értelemben, hogy
+közvetlenül a vizsgált korból származik.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Tipikus hiba: a határvonalak elmosása**
+
+Kezdő kutatóknál gyakori, hogy a szakirodalmat forrásként idézik („mert régi”,
+vagy „mert egy könyvben láttam”). Egy 1898-as monográfia nem azonos egy 1848-as
+oklevéllel csak azért, mert mindkettő „régi”. Ha a kérdés a 19. század végi
+történetírásra vonatkozik, akkor a monográfia is lehet forrás – de ez kivétel, és
+tudatos választás eredménye, nem a hivatkozás kényelmes rövidítése.
+:::
+
+![**1. ábra.** Forrás vagy szakirodalom? A besorolást a kutatási kérdés dönti el, nem a dokumentum kora.](images/mi-a-forras/01-forras-vagy-szakirodalom.svg)
+
+## 2. Források típusai: elsődleges, másodlagos, harmadlagos
+
+A források klasszikus tipológiája három fokozatot különböztet meg attól függően,
+hogy a forrás milyen távolságra áll a vizsgált eseménytől vagy
+jelenségtől.[^forras2] A felosztás nem szabálykönyv, hanem orientáló keret, amely
+segít a forráskezelési stratégia kialakításában.
+
+[^forras2]: A felosztás nem mindig egyértelmű: ugyanaz a dokumentum kutatási kérdéstől függően elsődleges és másodlagos forrás is lehet. Egy 19. század végi történeti munka például másodlagos forrás az általa tárgyalt középkori eseményekre nézve, de elsődleges forrás a 19. század végi történetírói gondolkodásra.
+
+![**2. ábra.** A három fokozat az eseménytől való távolság szerint. Minden lépés egy újabb értelmezői réteget iktat a kutató és az esemény közé.](images/mi-a-forras/02-forrastipusok.svg)
+
+### 2.1 Elsődleges forrás
+
+**Elsődleges** (vagy: primer) forrás az, amely közvetlenül a vizsgált korszakból
+vagy eseményből származik. Lehet az esemény szereplőjétől, résztvevőjétől vagy
+közvetlen szemtanújától; lehet a kor egy hivatalos vagy magántermészetű
+dokumentuma; lehet a kor tárgyi emléke. A lényeg, hogy nem rétegződik közé egy
+későbbi értelmezés.
+
+Példák: egy 1848-as kiáltvány, egy korabeli újságcikk, egy levél, egy hivatali
+jegyzőkönyv, egy fénykép, egy hangfelvétel, egy közhasználati tárgy, egy
+régészeti lelet, egy korabeli térkép. A személyes visszaemlékezések (memoár,
+oral history) ugyancsak elsődleges források, de sajátos torzítással: az emlékezet
+nem rögzít hűen, hanem rekonstruál, és a leírás időpontja és az emlékezett
+esemény között hosszú idő telhet el.
+
+### 2.2 Másodlagos forrás
+
+**Másodlagos** (vagy: szekunder) forrás az, amelyet egy későbbi szerző készített
+az elsődleges források alapján. Tipikusan szakirodalom: monográfia,
+szaktanulmány, tankönyv. A másodlagos forrás már értelmezést is tartalmaz, ezért
+használata óvatosabb eljárást igényel, mint az elsődlegesé.
+
+Példák: egy 1898-as történeti monográfia az 1848-as forradalomról; egy 2020-as
+szakcikk Mátyás király udvaráról; egy egyetemi jegyzet, amely egy témakör
+irodalmát foglalja össze.
+
+### 2.3 Harmadlagos forrás
+
+**Harmadlagos** (tercier) forrás az, amely a másodlagos irodalmat foglalja össze.
+Tipikusan kézikönyv, lexikon, Wikipédia-szócikk, oktatóanyag. Ezeket
+tájékozódásra használjuk, de tudományos hivatkozásként ritkán szerepelnek; az
+ezek által közvetített tudást vissza kell vezetnünk a másodlagos vagy elsődleges
+forrásig.
+
+Példák: a *Magyar Nagylexikon* szócikkei, egy Wikipédia-szócikk, egy
+középiskolai tankönyv egy adott témáról, egy átfogó kézikönyv.
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Ugyanaz a dokumentum, más-más szerep**
+
+Egy 1898-ban megjelent történeti monográfia az 1848-as forradalomról másodlagos
+forrás, ha az 1848-as eseményeket kutatja: a szerző az elsődleges forrásokra
+támaszkodva értelmezett. Ugyanaz a monográfia azonban elsődleges forrás, ha a
+19. század végi történetírást vagy az 1848-as emlékezetpolitikát kutatja – most
+maga a könyv lesz a vizsgálat tárgya. A forrástípus tehát mindig a kutatási
+kérdés függvénye, nem a dokumentum belső tulajdonsága.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A típushatárok elmosódása**
+
+A három kategória nem éles. Egy 19. század végi szöveggyűjtemény, amely
+középkori okleveleket közöl betűhű átiratban, egyszerre tartalmaz elsődleges
+anyagot (az átírt oklevelet) és másodlagos tevékenységet (a szerkesztői
+beavatkozást, a magyarázó jegyzeteket). Egy oral history interjú elsődleges
+forrás (közvetlenül az emlékezőtől), de a benne elmondottak más-más eseményekre
+vonatkozóan más-más fokú közvetlenséggel bírnak – saját élmény kontra hallott
+történet. A típushatárok elmosódása nem a tipológia gyengesége, hanem
+emlékeztető arra, hogy minden konkrét forrást konkrét kérdéssel kell
+szembesíteni.
+:::
+
+## 3. A forrás a digitális korban
+
+A 21. század történésze a forrásai túlnyomó többségét nem eredetiben, hanem
+digitális közvetítésen keresztül látja. Egy középkori oklevelet
+Hungaricana-rekordként, egy 19. századi újságcikket OCR-rel ellátott PDF-ben, egy
+20. századi fényképet közösségimédia-megosztásban. Ez a helyzet két új kérdést
+vet fel: hogyan viszonyuljunk a digitalizált forráshoz, és hogyan a kifejezetten
+digitális (born-digital) forrásokhoz?
+
+### 3.1 Digitalizált forrás: új forma, nem új forrás
+
+A digitalizált forrás esetében a fontos megkülönböztetés a következő: az eredeti
+forrás (mondjuk egy 1873-as újságszám) létezik a maga anyagi valóságában –
+papírja, tintája, fizikai sérülései, gyűrődései. A digitalizált változat ennek
+egy szelete: a szöveg és a kép, optikai felvételen rögzítve, gyakran tovább
+feldolgozva (OCR-rel, metaadatozással, adatbázis-szerkesztéssel).
+
+Ami eltűnik a digitalizálás során: az anyagi minőség, a papír színe és
+textúrája, a tinta árnyalata, a fizikai kontextus (hogy ez az újságpéldány hova
+volt összehajtva, kinek a könyvtárában volt). Ami megmarad: a szövegi tartalom és
+a vizuális szerkezet.
+
+Ez egyrészt rendkívüli kényelmet ad: az otthoni íróasztal mellől hozzáférhet egy
+kassai folyóirathoz, amelyet különben csak Kassán lehetne kézbe vennie. Másrészt
+új kritikai kérdéseket vet fel: pontos-e a digitalizálás (nincs-e hiányos oldal)?
+Pontos-e az OCR (mit ír át, és mit ferdít)? Tényleg a teljes forrásanyag van-e
+benne, vagy szelektált? A digitalizált változat tehát nem helyettesíti az eredeti
+forrást – kiegészíti, és új típusú forráskritikát kíván.
+
+### 3.2 Born-digital források
+
+A **born-digital** források azok, amelyek soha nem léteztek analóg
+formában.[^forras3] Ide tartozik egy e-mail, egy közösségimédia-bejegyzés, egy
+digitális közigazgatási dokumentum, egy weboldal, egy elektronikus ügyirat. A
+born-digital forrásokról szóló forráskritikai diskurzus jelenleg formálódik; a
+hagyományos eszközök egy részét kell adaptálni, más részét pedig újat kidolgozni.
+Egy nyomtatott újságnál tudjuk, mi tartozik a forráshoz (a papír, a betűk); egy
+weboldalnál ez nem egyértelmű: a HTML-kód is, a megjelenített kép is, a
+beágyazott szkriptek is – és időben változnak.
+
+[^forras3]: A „born-digital” kifejezés azt a jelenséget írja le, hogy egy forrás már digitális formában jött létre – nem volt korábbi, analóg verziója. Például egy e-mail, egy közösségimédia-bejegyzés vagy egy digitálisan kiállított közigazgatási dokumentum.
+
+Egy fontos szempont: a born-digital források törékenyek. Egy 19. századi
+újságpéldány két évszázad alatt anyagilag fennmaradhat; egy 2010-es
+közösségimédia-bejegyzés egyetlen szerverhiba vagy fióktörlés után megszűnik. A
+digitális forrásmegőrzés (*digital preservation*) önálló tudományterület, amely
+ezt a problémát célozza.
+
+### 3.3 Remediáció: a közvetítés rétegei
+
+A digitalizálás során egy közvetítési folyamat zajlik le: az eredeti közeg (pl.
+papír) átkerül egy másik közegbe (pl. képfájl, OCR-szöveg, adatbázis-rekord). Ezt
+a folyamatot a médiaelmélet **remediációnak** nevezi.[^forras4]
+
+[^forras4]: A „remediáció” fogalmát Jay David Bolter és Richard Grusin vezette be *Remediation: Understanding New Media* (Cambridge, MA, MIT Press, 1999) c. munkájukban. A fogalom azt írja le, hogy egy médium tartalma egy másik médiumba kerül át, miközben az eredeti és az új közeg sajátosságai egyaránt nyomot hagynak rajta.
+
+A remediáció során minden közegnek nyoma marad: a digitalizált sajtóoldal nem „a
+sajtó”, hanem „a sajtó képfájlban + az OCR-szöveg + a Hungaricana-felület”.
+Mindhárom réteg hozzátehet és elvehet az eredeti forráshoz: a képfájl elveszti a
+tapintható minőséget, az OCR hibákat ad hozzá, a Hungaricana-felület új
+kontextust teremt (gyűjteményi besorolás, kereshetőség). A forráskritika ezért a
+digitális korban többrétegű: a forrásra és a közvetítő rétegekre egyaránt
+kérdezünk.
+
+![**3. ábra.** A remediáció rétegei. Minden közvetítő lépés elvesz valamit az eredetiből, és hozzátesz valamit, ami nem volt benne.](images/mi-a-forras/03-remediacio.svg)
+
+Az ábrát érdemes visszafelé is olvasni. Ha a Hungaricanán talál egy cikket,
+Ön a legalsó rétegnél kezd, és onnan kell visszakövetkeztetnie az eredetire.
+A kérdés minden szinten ugyanaz: **mit nem látok innen?**
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Tipikus hiba: a digitalizált változat mint új forrás**
+
+Ha egy Hungaricana-találatra hivatkozik, **ne** úgy idézze, mintha a Hungaricana
+lenne a forrás. A forrás továbbra is az eredeti újság, könyv vagy irat; a
+Hungaricana csak közvetítő. A helyes hivatkozás az eredeti forrás bibliográfiai
+adatait tartalmazza (folyóirat, dátum, oldalszám), és kiegészítésként jelzi, hogy
+digitalizált példányát a Hungaricanán érte el a megadott perzisztens linken.
+:::
+
+## 4. Forráskritika
+
+A forráskritika a történész munkájának alapja: nem hisszük el a forrásnak,
+kérdezünk tőle. A klasszikus forráskritika két nagy szempontot különböztet meg: a
+külső (formai) és a belső (tartalmi) kritikát.
+
+![**4. ábra.** A forráskritika négy kérdéscsoportja. Nem sorrend: minden forrásra mind a négyet alkalmazzuk.](images/mi-a-forras/04-forraskritika.svg)
+
+### 4.1 Külső kritika
+
+A **külső kritika** azt vizsgálja, valódi-e a forrás, mikor keletkezett, ki
+készítette. Egy középkori oklevélnél ez fizikai-paleográfiai vizsgálatot jelent:
+a pergamen, a tinta, a kéz, a pecsét vizsgálatát. Egy 19. századi újságnál a
+kérdés ritkábban a valódiság, gyakrabban a datálás pontossága és a kiadás
+körülményei. A digitális korban a külső kritikához új szempontok társulnak: a
+digitalizálás dátuma, az OCR minősége, az adatbázis-szerkesztés módja.
+
+### 4.2 Belső kritika
+
+A **belső kritika** a tartalom hitelességét és megbízhatóságát vizsgálja. A fő
+kérdések: mit állít a forrás? Honnan tudhatta a szerző azt, amit állít? Mi az
+érdeke abban, hogy így állítsa? Milyen torzítást vihet bele a saját nézőpontja,
+vallási vagy politikai elkötelezettsége, érzelmi viszonya az eseményhez? A belső
+kritika a forrás „szubjektivitásának” feltárása.
+
+### 4.3 Reprezentativitás
+
+A források halmazának **reprezentativitására** is figyelnünk kell. Egy
+folyóiratcikk-halmazból csak azt látjuk, amit a folyóirat közölt; nem látjuk, mit
+nem közölt. Egy levéltári fond csak azokat az iratokat tartalmazza, amelyeket
+valamely intézmény keletkeztetett és megőrzött. A reprezentativitás kérdése: a
+fennmaradt forráshalmaz mit reprezentál, és mit hagy ki? Egy szegényebb
+társadalmi réteg hangja gyakran egyszerűen azért hiányzik, mert nem termeltek,
+vagy nem maradt fenn rájuk vonatkozó forrás.
+
+### 4.4 Autopszia és közvetítés
+
+Az **autopszia** elve azt mondja: lehetőleg eredetiben lássa a forrást, ne
+másolatban.[^forras5] A digitális korban ez nem mindig kivitelezhető: az
+eredetit őrző intézmény talán másik országban van, vagy a forrás nem
+hozzáférhető. Ilyenkor a digitalizált változatra kell hagyatkoznunk – de
+tudatosan, jelölve a hivatkozásban, hogy közvetítésen keresztül láttuk. Ha
+kritikus mondanivaló múlik egy szövegrészleten (például egy szó szerinti idézeten
+vagy egy paleográfiai részleten), akkor az eredeti dokumentumot kell ellenőrizni.
+
+[^forras5]: Az autopszia a görög „önmaga látása” kifejezésből ered, és a forrásra alkalmazva azt jelenti: a kutató maga, eredetiben látta-e a forrást, vagy másodkézből, közvetítve. A levéltári és bibliográfiai gyakorlatban a hivatkozás végén szokták jelölni.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: autopszia**
+
+A forráskritika elve, amely szerint a kutató lehetőleg eredetiben, és nem
+közvetítésen keresztül vizsgálja a forrást. A magyar és nemzetközi gyakorlatban a
+hivatkozás végén szokták jelölni, ha a kutató nem látta eredetiben a forrást.
+:::
+
+## Gyakorlás: forrás-e, és milyen? {#forras-gyakorlo}
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="forrasGyakorlo">
+<p class="gyakorlo-fejlec">Nyolc eset. A dokumentumok <strong>párban</strong> szerepelnek: ugyanaz a dokumentum kétszer, két különböző kutatási kérdéssel. Figyelje meg, mikor változik meg a helyes válasz.</p>
+<div class="gyakorlo-allapot"><span id="fgHaladas">1 / 8</span> · helyes: <span id="fgPont">0</span></div>
+<div class="gyakorlo-kartya">
+<div class="gyakorlo-cimke">A DOKUMENTUM</div>
+<p class="gyakorlo-dok" id="fgDok"></p>
+<div class="gyakorlo-cimke">A KUTATÁSI KÉRDÉS</div>
+<p class="gyakorlo-kerdes" id="fgKerdes"></p>
+</div>
+<div class="gyakorlo-gombok" id="fgGombok"></div>
+<div class="gyakorlo-valasz" id="fgValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="fgTovabb" hidden>Következő eset &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="fgUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var esetek=[
+{dok:"Kossuth Lajos 1848. július 11-i beszéde, ahogy a Közlöny másnapi száma közölte.",kerdes:"Milyen érvekkel kérte Kossuth a haderő megajánlását?",helyes:"elsodleges",magyarazat:"A beszéd a vizsgált korból származik, és közvetlenül a vizsgált eseményről szól. Hogy újságban maradt fenn, nem iktat közé későbbi értelmezői réteget – de a szerkesztői közlés maga is forráskritikai kérdés."},
+{dok:"Kossuth Lajos 1848. július 11-i beszéde, ahogy a Közlöny másnapi száma közölte.",kerdes:"Hogyan tudósított a Közlöny az országgyűlésről 1848 nyarán?",helyes:"elsodleges",magyarazat:"Szintén elsődleges – de már nem a beszéd, hanem <em>a lap</em> a vizsgálat tárgya. Ugyanaz a dokumentum, más elemzési egység: most a tudósítás módja, a kihagyások és a hangsúlyok az adat."},
+{dok:"Horváth Mihály: Magyarország függetlenségi harczának története. Genf, 1865.",kerdes:"Mi történt 1849 tavaszán a hadszíntéren?",helyes:"masodlagos",magyarazat:"Horváth későbbi szerzőként, elsődleges források alapján írta meg az eseményeket. Vitapartner, nem az elemzés tárgya – noha maga is résztvevő volt, ami külön forráskritikai kérdés."},
+{dok:"Horváth Mihály: Magyarország függetlenségi harczának története. Genf, 1865.",kerdes:"Hogyan formálta az emigráció 1848 emlékezetét az 1860-as években?",helyes:"elsodleges",magyarazat:"Most elsődleges. A kérdés nem 1849-re, hanem az 1860-as évek emlékezetpolitikájára vonatkozik – ehhez képest a könyv korabeli, közvetlen nyom. Ugyanaz a kötet, ellentétes besorolás."},
+{dok:"A Wikipédia „Magyar szabadságharc” szócikke.",kerdes:"Mikor volt a világosi fegyverletétel?",helyes:"harmadlagos",magyarazat:"A szócikk a másodlagos irodalmat foglalja össze. Tájékozódásra jó, hivatkozásnak nem – a benne talált állítást vissza kell vezetni a másodlagos vagy elsődleges forrásig."},
+{dok:"A Wikipédia „Magyar szabadságharc” szócikke.",kerdes:"Hogyan alakult a szócikk szövege 2010 és 2024 között?",helyes:"elsodleges",magyarazat:"Elsődleges – born-digital forrásként. A szerkesztési előzmény közvetlen nyoma annak, hogyan alakult a téma online reprezentációja. A forrás itt a laptörténet, nem a mai szöveg, és a hivatkozáshoz a verzióazonosító kell."},
+{dok:"Egy 2019-es szaktanulmány, amely 1200 tanácsi jegyzőkönyvet dolgoz fel statisztikailag.",kerdes:"Milyen ügytípusok kerültek leggyakrabban a tanácsülések elé?",helyes:"masodlagos",magyarazat:"A szerző az elsődleges anyagot már feldolgozta és értelmezte. Használható, de az adatait ellenőrizni kell – és érdemes megnézni, milyen beválogatási döntéseket hozott."},
+{dok:"Egy 1970-es években készült oral history interjú egy 1944-es eseményről.",kerdes:"Mi történt az adott településen 1944 őszén?",helyes:"elsodleges",magyarazat:"Elsődleges, de sajátos torzítással: az emlékezet nem rögzít, hanem rekonstruál, és az interjú és az esemény között harminc év telt el. Az elsődlegesség nem jelent megbízhatóságot – ez két külön kérdés."}
+];
+var cimkek={elsodleges:"Elsődleges forrás",masodlagos:"Másodlagos forrás",harmadlagos:"Harmadlagos forrás"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var dokE=el("fgDok"),kerdesE=el("fgKerdes"),gombokE=el("fgGombok"),valaszE=el("fgValasz");
+var tovabbE=el("fgTovabb"),ujraE=el("fgUjra"),haladasE=el("fgHaladas"),pontE=el("fgPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+dokE.textContent=e.dok;
+kerdesE.textContent=e.kerdes;
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.helyes);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.helyes]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A válasz: "+cimkek[e.helyes]+".</strong> "+e.magyarazat;
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". Ha valamelyik páron tévedett, nézze meg, hogy a <em>kérdés</em> változott-e meg, vagy a dokumentum.</p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Forrás-e, és milyen?**
+
+Döntse el minden sorról, hogy a megadott kutatási kérdés mellett elsődleges,
+másodlagos vagy harmadlagos forrásról van-e szó. Figyelje meg, hogy ugyanaz a
+dokumentum kétszer szerepel, más-más kérdéssel.
+
+| # | A dokumentum | A kutatási kérdés |
+|---|---|---|
+| 1 | Kossuth 1848. július 11-i beszéde a Közlöny másnapi számában | Milyen érvekkel kérte a haderő megajánlását? |
+| 2 | *ugyanaz* | Hogyan tudósított a Közlöny az országgyűlésről 1848 nyarán? |
+| 3 | Horváth Mihály: *Magyarország függetlenségi harczának története* (1865) | Mi történt 1849 tavaszán a hadszíntéren? |
+| 4 | *ugyanaz* | Hogyan formálta az emigráció 1848 emlékezetét az 1860-as években? |
+| 5 | A Wikipédia „Magyar szabadságharc” szócikke | Mikor volt a világosi fegyverletétel? |
+| 6 | *ugyanaz* | Hogyan alakult a szócikk szövege 2010 és 2024 között? |
+| 7 | 2019-es szaktanulmány 1200 tanácsi jegyzőkönyv statisztikai feldolgozásával | Milyen ügytípusok kerültek a tanácsülések elé? |
+| 8 | 1970-es évekbeli oral history interjú egy 1944-es eseményről | Mi történt a településen 1944 őszén? |
+:::
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**A Tripartitum mint forrás**
+
+Werbőczy István 1517-ben kiadott munkája, a *Tripartitum* (Hármaskönyv) a magyar
+jogtörténet egyik központi dokumentuma. A modern kutató több formában is
+találkozhat vele: az 1517-es eredeti kiadás (egy-két fennmaradt példánnyal);
+19. századi nyomtatott újrakiadások; modern, tudományos szövegkiadások; a
+Hungaricanán digitalizált változatok; szakirodalmi feldolgozások és
+lexikonszócikkek.
+
+Tegyük fel, hogy a kérdésünk a 16. századi magyar jogi gondolkodás: ekkor az
+1517-es eredeti kiadás elsődleges forrás, a 19. századi újrakiadás is
+„elsődleges-szerű” (mert a szöveghez férhetünk hozzá), a Hungaricana-rekord pedig
+egy közvetítő réteg. Ha viszont a kérdésünk a 19. század végi magyar jogtörténet
+recepciója, akkor a 19. századi újrakiadás vagy a vele kapcsolatos
+kommentárirodalom maga az elsődleges forrás – mert most a 19. század végi
+diskurzust vizsgáljuk.
+
+Az esettanulmány tanulsága: ugyanaz a dokumentum a kutatási kérdéstől függően
+teljesen más szerepet kap. A forráskritika első lépése tehát nem a dokumentum,
+hanem a kérdés tisztázása. A digitális közvetítés ezt a műveletet egyszerre
+megkönnyíti (hozzáférhetővé tesz olyan forrásokat, amelyeket másképp nem érnénk
+el) és bonyolítja (egy újabb értelmezési réteget ad hozzá).
+:::
+
+## Reflexiós feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Forrásportfólió**
+
+Válasszon ki egy lehetséges szakdolgozati témát, vagy ha még nincs, akkor egy
+konkrét történeti kérdést, ami érdekli. (Például: „Hogyan változott a kassai
+polgárság összetétele 1850–1890 között?” vagy „Hogyan reagált egy adott vidéki
+közösség egy adott eseményre?”)
+
+Soroljon fel **három** különböző típusú forrást, amelyet a kérdés
+megválaszolásához használhatna. Mindegyik forrásnál:
+
+a) Jelölje meg, elsődleges, másodlagos vagy harmadlagos forrásnak tekintené-e a
+   **saját** kutatási kérdése szempontjából.
+
+b) Érveljen egy mondatban a besorolás mellett.
+
+c) Jegyezzen fel egy konkrét forráskritikai kérdést, amelyet az adott forrással
+   szemben fel kell tennie (lehet külső vagy belső kritikai szempontból).
+
+d) Ha a forráshoz csak digitális közvetítésen keresztül férne hozzá, írjon egy
+   mondatban arról is, hogy ez milyen plusz kérdést vet fel.
+
+*Elvárt formátum:* féloldalas (kb. 300 szavas) szöveges elemzés, strukturált
+felsorolásban a három forrás és a négy szempont.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a fő különbség az elsődleges és a másodlagos forrás között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az elsődleges forrás közvetlenül a vizsgált korszakból vagy eseményből
+származik, és nem rétegződik közé egy későbbi értelmezés. A másodlagos forrás egy
+későbbi szerző által, elsődleges források alapján készült feldolgozás, amely már
+értelmezést is tartalmaz.</p>
+</details>
+
+**2. Egy 19. századi újságcikket egy 1848-as eseményről elsődlegesnek vagy
+másodlagosnak tekintene? Indokoljon!**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Elsődleges forrásnak: maga az újságcikk a 19. századi diskurzus része, és bár
+interpretációt is tartalmaz, közvetlenül a kor terméke – nem rétegződik közé egy
+későbbi feldolgozás. A kortárs észlelés és a közvélemény fennmaradt nyoma.</p>
+</details>
+
+**3. Mit jelent a külső kritika és mit a belső kritika?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A külső kritika a forrás formai és anyagi sajátosságait vizsgálja: valódi-e,
+mikor keletkezett, ki készítette. A belső kritika a tartalom hitelességét és
+megbízhatóságát vizsgálja: mit állít, honnan tudhatta, milyen érdek vagy nézőpont
+torzíthatja a beszámolóját.</p>
+</details>
+
+**4. Mi a born-digital forrás, és miért különbözik a digitalizált forrástól?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A born-digital forrás már digitálisan jött létre, soha nem létezett analóg
+formában (pl. e-mail, közösségimédia-bejegyzés). A digitalizált forrás eredetileg
+analóg volt, és csak utólag került digitális formába. A különbség forráskritikai
+szempontból fontos: a born-digital forrásnál nincs „eredeti analóg változat”,
+amihez visszanyúlhatnánk.</p>
+</details>
+
+**5. Miért lehet probléma, ha egy idézetet csak a Hungaricana OCR-szövegéből vesz
+át?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az OCR algoritmikus átirat, hibákkal – a kép típusú forrásból automatikusan
+generált szöveg nem pontos. Egy szó szerinti idézet OCR-szövegből vétele esetén a
+hibák bekerülhetnek a saját dolgozatába, és a forrás eredeti szövege torzul. Az
+idézetet az oldalképen kell ellenőriznie.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben megnéztük, mit ért a történeti kutatás a forrás fogalmán:
+minden olyan dokumentumot, tárgyat vagy emléket, amely a múltról közvetlen vagy
+közvetett információt hordoz, és amelynek alapján a történész – kritikai
+eszközökkel – következtetéseket vonhat le. Láttuk, hogy a forrásbesorolás
+(elsődleges, másodlagos, harmadlagos) nem a dokumentum belső tulajdonsága, hanem
+a kutatási kérdés függvénye: ugyanaz a dokumentum más kérdésnél más szerepet kap.
+Megvizsgáltuk, mit jelent a forrás fogalma a digitális korban – különbséget
+tettünk digitalizált és born-digital források között, és láttuk, hogy a
+digitalizálás új forráskritikai szempontokat (remediáció, OCR-hiba,
+adatbázis-szerkesztés) vezet be. Végül felelevenítettük a forráskritika
+alapfogalmait.
+
+A tankönyv további részeiben a most tisztázott fogalmakra építünk: a következő
+fejezetekben konkrét digitális adatbázisok és eszközök kerülnek terítékre
+(Zotero, ELP, LIR, OCR-eszközök, Hungaricana), és minden egyes esetben vissza
+fogjuk látni a fenti kategóriákat – a forrás és a szakirodalom
+megkülönböztetését, az elsődleges/másodlagos felosztást, a remediáció kérdését és
+a forráskritikai szempontokat.
+
+## Kulcsfogalmak
+
+**autopszia** – A forráskritika elve, amely szerint a kutató lehetőleg
+eredetiben, és nem közvetítésen keresztül vizsgálja a forrást.
+
+**belső kritika** – A forráskritika része, amely a forrás tartalmi hitelességét
+és megbízhatóságát vizsgálja: mit állít, honnan tudhatta a szerző, milyen érdek
+vagy nézőpont torzíthatja.
+
+**born-digital forrás** – Olyan forrás, amely már eleve digitális formában jött
+létre, és nem volt korábbi analóg verziója (pl. e-mail,
+közösségimédia-bejegyzés).
+
+**digitalizált forrás** – Olyan forrás, amelyet eredetileg analóg formában
+(papíron, tárgyként) hoztak létre, és utólag digitalizáltak (szkennelés, OCR,
+metaadatozás).
+
+**elsődleges forrás** – Olyan forrás, amely közvetlenül a vizsgált korszakból
+vagy eseményből származik, és nem rétegződik közé egy későbbi értelmezés.
+
+**forrás** – Minden olyan dokumentum, tárgy vagy emlék, amely a múltról közvetlen
+vagy közvetett információt hordoz, és amelynek alapján a történész
+következtetéseket vonhat le. A forrásként való azonosítás kérdésfüggő.
+
+**forráskritika** – Az a módszertani eljárás, amellyel a történész a forrásokhoz
+kapcsolódó kérdéseket szisztematikusan felteszi (mikor, ki, miért, mit állít,
+milyen torzítással).
+
+**harmadlagos forrás** – Olyan forrás, amely a másodlagos irodalmat foglalja
+össze (kézikönyv, lexikon, Wikipédia-szócikk). Tudományos hivatkozásra ritkán
+használjuk.
+
+**külső kritika** – A forráskritika része, amely a forrás formai és anyagi
+sajátosságait vizsgálja: valódi-e, mikor keletkezett, ki készítette.
+
+**másodlagos forrás** – Olyan forrás, amelyet egy későbbi szerző készített az
+elsődleges források alapján, és amely már értelmezést is tartalmaz (monográfia,
+szakcikk, tankönyv).
+
+**remediáció** – Az a folyamat, amelynek során egy közeg tartalma egy másik
+közegbe kerül át (pl. papír → digitális kép → OCR-szöveg), és amelynek során az
+eredeti és az új közeg sajátosságai egyaránt nyomot hagynak a forráson.
+
+**reprezentativitás** – A forráskritika része, amely arra kérdez rá, hogy a
+fennmaradt forráshalmaz mit reprezentál a múltból, és mit hagy ki.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Kerepeszki Róbert – Schrek Katalin (szerk.): *Bevezetés a történelemtudományba
+  és a történelemkutatás módszereibe.* Pécs, Kronosz, 2023.
+- Bolter, Jay David – Grusin, Richard: *Remediation: Understanding New Media.*
+  Cambridge, MA, MIT Press, 1999.
+
+### Ajánlott irodalom {-}
+
+- Romsics Ignác: *A történész igazsága és a múlt megismerhetősége.* Budapest,
+  Osiris, 2018. (A forrás fogalmának fejezetei.)
+- Owens, Trevor: *The Theory and Craft of Digital Preservation.* Baltimore,
+  Johns Hopkins University Press, 2018. (Born-digital forrásokról.)
+
+## Linkek és eszközök
+
+- ELTE BTK Digitális Bölcsészet Tanszék – <https://elte-dh.hu/> – elérve: 2026. 08. 20.
+- *Digitális Bölcsészet* folyóirat – <https://ojs.elte.hu/digitalisbolcseszet/index> – elérve: 2026. 08. 20.
+- Hungaricana Közgyűjteményi Portál – <https://www.hungaricana.hu/hu/> – elérve: 2026. 08. 20.

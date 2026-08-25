@@ -1,0 +1,574 @@
+# Adat a történettudományban {#adat}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [Digitális bölcsészet](#digitalis-bolcseszet) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ez a fejezet a tartalomjegyzék **V. ernyőfejezete** („Adat a történettudományban
+– statisztika, archontológia, szöveg mint adat”), amely a IV. rész
+adatbázis-fejezeteit vezeti be fogalmilag.
+
+Anyaga a szerkesztő másik, online tankönyvéből származik:
+
+> Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+> Segédtudományai Tanszék, 2026. 2. fejezet.
+> <https://ringorsolya.github.io/adat_tortenettudomany/>
+
+A forrásszöveg MA/PhD-szintű; a jelen változat BA-hallgatóknak rövidítve és
+átszerkesztve készült, a tankönyv sablonja szerint (tanulási célok, dobozok,
+feladatok). **A két kötet közötti átfedést és munkamegosztást tisztázni kell**:
+a mostani fejezet a fogalmi keretet adja, a részletes módszertan a másik
+kötetben marad.
+:::
+
+## Miről szól ez a fejezet?
+
+A könyv eddigi fejezetei *forrásokról* szóltak: hogyan találjuk meg és hogyan
+értékeljük őket. Ez a fejezet egy lépéssel tovább megy, és azt kérdezi: mi
+történik akkor, amikor a forrásból **adat** lesz. Tisztázzuk a forrás és az adat
+különbségét, megnézzük, miért nem semleges egyetlen adatgyűjtés sem, és
+áttekintjük azt a három adattípust, amellyel a történész dolgozik. Ez a fejezet
+adja a fogalmi keretet a következő, konkrét adatbázisokat bemutató
+fejezetekhez.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti a forrás és az adat fogalmát, és példán bemutatja, hogy
+   ugyanabból a forrásból más kutatási kérdés más adatot állít elő;
+2. saját szavaival elmagyarázza a *capta* fogalmát, és megindokolja, miért
+   pontosabb a bölcsészettudományokban, mint a *data*;
+3. egy megadott történeti forráson (pl. népszámlálás) azonosít legalább három
+   olyan döntést, amely az adatot konstruálttá teszi;
+4. megkülönbözteti a három adattípust (forrásban lévő adat, adatbázisba
+   rendezhető adat, szöveg mint adat), és mindegyikhez példát hoz;
+5. felsorolja az adat-életciklus öt fázisát, és mindegyikhez megfogalmaz egy
+   kritikai kérdést.
+:::
+
+## Bevezetés
+
+Napjainkra hatalmas mennyiségű történeti forrásanyag vált elérhetővé és
+kereshetővé különböző digitális gyűjteményekben – az [Arcanum Digitális
+Tudománytárban](https://adt.arcanum.com/hu/), a
+[Hungaricanán](#hungaricana) vagy az
+[AdatbázisokOnline](https://adatbazisokonline.mnl.gov.hu/) felületén.
+
+A digitalizált szövegek és a hozzájuk rendelt metaadatok elemzése nagyban
+megkönnyíti a forrásokhoz való hozzáférést, de egyben új kihívásokat is támaszt.
+Lehetőséget ad ugyanis a *big data*, illetve *big text* jellegű megközelítés
+történettudományi kiterjesztésére – ehhez azonban a források újfajta
+megközelítése, feldolgozásukhoz pedig újfajta módszertan szükséges.
+
+A digitális módszerek alkalmazása alapvető kérdéseket vet fel arról, hogyan
+viszonyulunk forrásainkhoz, milyen interpretációs döntéseket hozunk már az
+adatgyűjtés kezdeti fázisában, és milyen etikai következményekkel járnak ezek a
+döntések. A fejezet három kérdéskör mentén halad:
+
+1. Mi a különbség az adat és a forrás között, és miért fontos ez a
+   megkülönböztetés?
+2. Milyen típusú adatokkal dolgozik a digitális történész, és milyen módszertani
+   kihívásokat vetnek fel ezek?
+3. Hogyan kell kritikusan viszonyulni a saját adatainkhoz?
+
+## 1. Forrás és adat: egy alapvető megkülönböztetés
+
+### 1.1 Fogalmi különbségtétel
+
+A hétköznapi nyelvhasználatban az „adat” és a „forrás” gyakran felcserélhető
+fogalmak. A digitális módszertanban azonban kritikus különbséget kell tennünk
+közöttük, mert ez alapvetően meghatározza a kutatásunk jellegét és értelmezési
+kereteit.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: forrás (source)**
+
+A történeti dokumentum maga – levél, irat, újságcikk, fénykép –, amely
+információt hordoz a múltról. (Részletesen lásd a [Mi a forrás?](#mi-a-forras)
+fejezetet.)
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: adat (data)**
+
+Strukturált információ, amelyet **mi nyerünk ki** a forrásból a kutatási
+kérdéseink és elméleti kereteink alapján. Az adat mindig interpretáció eredménye:
+kategorizálás és értékelés terméke.
+:::
+
+A különbség nem pusztán fogalmi játék. Minden adat-előállítási folyamat döntések
+sorozatát jelenti: mit számítunk relevánsnak, milyen kategóriákat használunk, mit
+hagyunk figyelmen kívül, és kinek az érdekét szolgálja az adatgyűjtés módja.
+
+Figyelje meg a párhuzamot: a [Mi a forrás?](#mi-a-forras) fejezetben azt láttuk,
+hogy egy dokumentum akkor válik forrássá, amikor egy konkrét kérdéssel közeledünk
+hozzá. Ugyanez igaz az adatra is – csak itt a kérdés nemcsak kiválasztja, hanem
+egyenesen **létrehozza** azt, amivel dolgozunk.
+
+### 1.2 Capta, nem data
+
+Johanna Drucker azt javasolja, hogy a *data* helyett használjuk a **capta**
+kifejezést a bölcsészettudományokban.[^adat1] A különbségtétel nem csupán
+terminológiai precizitás kérdése, hanem ismeretelméleti állásfoglalás.
+
+[^adat1]: Drucker, Johanna: Humanities Approaches to Graphical Display. *Digital Humanities Quarterly* 5. (2011) 1. sz. <http://www.digitalhumanities.org/dhq/vol/5/1/000091/000091.html>
+
+A *data* szó latinul azt jelenti: „adott”. Az etimológia azt sugallja, hogy az
+információ „ott van” a világban, passzívan várva a felfedezésre. Ez a felfogás
+
+- elrejti az aktív interpretációs munkát,
+- semlegességet és objektivitást sugall,
+- természetessé teszi a kutató döntéseit,
+- láthatatlanná teszi a hatalmi viszonyokat.
+
+A *capta* ezzel szemben azt jelenti: „vett, választott”. A kifejezés kifejezetten
+elismeri, hogy
+
+- az adatot **mi konstruáljuk**, nem „adja magát”,
+- minden adat **aktív válogatás** eredménye,
+- a kutatói döntéseknek **politikai és etikai** következményeik vannak,
+- a kategóriák **nem semlegesek**, hanem értékeket tükröznek.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: capta**
+
+Johanna Drucker fogalma: a bölcsészettudományi „adat” pontosabb megnevezése.
+Arra emlékeztet, hogy az adat soha nem „nyers”, hanem mindig már interpretációs
+kereteken keresztül feldolgozott – minden adatgyűjtési aktus egyben
+interpretációs aktus is.
+:::
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**A népszámlálás mint konstruált adat**
+
+Vegyük az 1880-as magyarországi népszámlálást. Első látásra objektív statisztikai
+adat: számok, nevek, foglalkozások, háztartások. Közelebbről nézve azonban
+interpretációs döntések rendszere.
+
+**Ki számít „lakosnak”?** Bejelentett lakóhellyel rendelkezők: igen. Vándorló
+életmódú közösségek: nem. Hajléktalanok: nem. Ideiglenesen tartózkodók: nem.
+Katonák, foglyok: kérdéses.
+
+**Milyen kategóriákat használtak?**
+
+- *Nem:* férfi / nő.
+- *Foglalkozás:* előre definiált lista. De mi van a nem hivatalos munkákkal? A
+  női háztartási munkával?
+- *Nemzetiség:* „anyanyelv” alapján. De mi van a kétnyelvűekkel? A vegyes
+  családokkal?
+- *Családi állapot:* nős, hajadon, özvegy. De mi van az együttélő párokkal?
+
+**Mit számoltak?** Életkort, foglalkozást, vallást, műveltséget.
+
+**Mit nem számoltak?** Jövedelmet, vagyont, egészségi állapotot, társadalmi
+kapcsolatokat.
+
+**Ki gyűjtötte és miért?** Az állami adminisztráció. Céljai: katonai toborzás,
+adóztatás, nemzetiségi politika. Az érintett közösségek nem vettek részt a
+kategóriák kialakításában.
+
+A népszámlálás tehát nem „adja magát”, hanem egy adott politikai, közigazgatási
+és tudományos logika szerint **konstruált** adathalmaz. Amikor használjuk,
+reflektálnunk kell ezekre a döntésekre és hosszú távú hatásaikra.
+
+**Miért fontos ez Önnek?** Mert ha egy dolgozatban azt írja, hogy „1880-ban X
+ember élt Y foglalkozásból”, valójában azt írja: „az akkori állam kategóriái és
+felvételi szabályai szerint X embert soroltak Y-ba”. A kettő nem ugyanaz – és a
+különbséget a dolgozatban jelölni kell.
+:::
+
+## 2. Az adat-életciklus
+
+Drucker öt tevékenységet azonosít, amelyek átívelnek a teljes digitális kutatási
+folyamaton. Mindegyikhez tartozik egy kritikai kérdés, amelyet fel kell tennünk.
+
+| Fázis | Mit jelent? | A kritikai kérdés |
+|---|---|---|
+| **1. Közvetítés** | Analóg anyagok digitális formában elérhetővé tétele, vagy digitálisan született anyagok létrehozása | Mit veszítünk a digitalizálás során? Ki dönt a prioritásokról? |
+| **2. Adatformálás / modellezés** | Értékek kivonása egy jelenségből; a komplex anyag redukciója számítási formátumra | Milyen kategóriákat használunk, és honnan származnak? Mit hagyunk ki? |
+| **3. Feldolgozás / elemzés** | Automatizált számolás, rendezés, elemzés | Milyen kulturális feltevéseket tartalmaznak az algoritmusok? |
+| **4. Bemutatás** | Vizualizáció, térkép, diagram, cikk, kiállítás | Milyen narratívát közvetít? Mit mutat és mit rejt el? |
+| **5. Fenntarthatóság** | Hosszú távú megőrzés és archiválás | Ki őrzi meg az adatot? Kinek az érdeke a megőrzés? |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A feldolgozás a „fekete doboz”**
+
+Drucker figyelmeztetése szerint a feldolgozás gyakran a digitális bölcsész
+munkájának fekete doboza, mert nagy részét készen kapott eszközökkel végezzük,
+amelyek működése láthatatlan vagy érthetetlen a felhasználó számára.
+
+Ebből három tanulság következik:
+
+1. **Az algoritmusok nem objektívek.** Minden algoritmus tükrözi azokat az
+   értékeket és feltevéseket, amelyeket beleépítettek.
+2. **Az automatizálás nem semleges.** A hatékonyság gyakran elfedi a
+   döntéseket és a torzításokat.
+3. **A számítás nem helyettesíti az interpretációt.**
+
+Ez ugyanaz az elv, amit a [Digitális bölcsészet](#digitalis-bolcseszet)
+fejezetben **eszközkritikának** neveztünk – itt csak az adat oldaláról nézzük.
+:::
+
+![**1. ábra.** A forrástól az adatig vezető öt lépés, és a kritikai kérdés, amelyet mindegyiknél fel kell tenni.](images/adat/01-forrastol-adatig.svg)
+
+## 3. Három adattípus a történészi kutatásban
+
+A történész háromféle adattal találkozik. Nem minden kutatás tartalmazza
+mindhármat, de a megkülönböztetés megértése kritikus a helyes módszertanhoz.
+
+### 3.1 Forrásban lévő adat
+
+Olyan információ, amely **már adatként jött létre** a forrás keletkezésekor. Két
+alfajtája van:
+
+**Strukturált adat** – táblázatos formában létezik (sorok, oszlopok), számszerű
+vagy kategoriális értékeket tartalmaz, közvetlenül beilleszthető adatbázisba.
+Például: népszámlálási táblák, költségvetések, statisztikai kimutatások.
+
+**Strukturálatlan adat** – szöveg, kép vagy hang formájában; nincs előre
+definiált struktúrája, „adatszerűvé” kell alakítani. Például: levelezés,
+feljegyzések, sajtóanyagok.
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Tipikus forrásban lévő adatok**
+
+Népszámlálások és népességi statisztikák; gazdasági statisztikák (árak, bérek,
+termelési adatok); költségvetések, számadások, könyvelési iratok; választási
+eredmények; halálozási és születési nyilvántartások; iskolai beiratkozási
+adatok; meteorológiai mérések; földmérési adatok.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A kvantitatív történettudomány rövid története**
+
+A 20. század elejéig a történetírás tisztán leíró volt, kvantifikáció nélkül,
+filológiai és szövegkritikai módszertannal.
+
+Az **Annales-fordulat** (1920–30-as évek) hozta a paradigmaváltást: a
+történetírás szakított a szorosan vett filológiai módszertannal, és elkezdte
+kihasználni a mérésben rejlő elemzési lehetőségeket – elsősorban a gazdaság- és
+társadalomtörténetben, statisztikai adatsorok bevonásával.
+
+Az 1970-es években Magyarországon is megindult a diskurzus. Felismerték, hogy a
+számítógép használata nemcsak olyan források feldolgozását teszi lehetővé,
+amelyekre manuálisan nem lenne mód, hanem egyben a forrásokból kinyerhető
+információk körét is bővíti.
+
+A kvantitatív használatnak három típusa különíthető el: **illusztratív
+használat** (hagyományos narratíva, a statisztika illusztráció – ez a
+leggyakoribb); **kliometrikus történetírás** (közgazdasági modellek tesztelése
+történeti anyagon); **retrospektív mérlegek** (nemzetgazdasági statisztikákra
+épül, de lényeges szerepet tulajdonít a konkrét történeti eseményeknek is).
+:::
+
+### 3.2 Adatbázisba rendezhető adat
+
+Olyan információ, amelyet **mi strukturálunk** a forrásokból adatbázissá, a
+kutatási kérdéseinknek megfelelően. A forrásban nincs táblázatos formában: mi
+határozzuk meg a mezőket, kategóriákat, relációkat. **Az adatmodell maga is
+interpretáció.**
+
+Tipikus formái:
+
+- **Prozopográfia** – kollektív életrajz: sok személy strukturált adatainak
+  gyűjtése és elemzése. Célja történelmi csoportok, hálózatok vagy társadalmi
+  rétegek megismerése.
+- **Archontológia** – hivatalviselők, tisztségek, adminisztratív pozíciók
+  adatbázisa. Célja intézményi struktúrák és hatalmi viszonyok feltérképezése.
+  (Működő magyar példa: az [Állambiztonsági archontológia](#archontologia).)
+- **Hálózatelemzés** – ki kapcsolódik kihez, mikor, milyen típusú kapcsolattal.
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Miből lehet adatbázist építeni?**
+
+Levelezés → feladó / címzett / dátum / helyszín / téma. Parlamenti képviselők →
+név / párt / mandátum / szavazatok / felszólalások. Színházi előadások → darab /
+rendező / színészek / helyszín / dátum / kritikák. Perek → felek / bírók / vádak
+/ ítéletek. Tudományos publikációk → szerző / intézmény / téma / hivatkozások.
+:::
+
+Az adatmodell megalkotása döntések sorozata. Amikor eldöntjük, mely mezők
+kerüljenek az adatbázisba, **mi határozzuk meg, mi számít fontosnak**:
+
+1. Milyen entitásokat veszünk fel? Csak személyeket – vagy intézményeket,
+   eseményeket, helyeket, műveket is?
+2. Milyen mezőket rögzítünk? Név, születési év, foglalkozás – de miért nem mást?
+3. Milyen relációkat tartunk számon? Családi? Munkahelyi? Tanár–diák?
+4. Hogyan kategorizálunk? A foglalkozás előre definiált listából jön vagy szabad
+   szöveg?
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Minden mezőválasztás egyszerre mutat meg és rejt el valamit.**
+
+Ha például az 1950-es évek magyar színésznőiről építünk adatbázist, a
+„végzettség” mező a képzettséget mutatja – de elrejti az informális tanulást. A
+„politikai hovatartozás” mező a karrierlehetőségeket magyarázza – de nem
+különbözteti meg a valós meggyőződést a kényszertől. A „szerepek száma” az
+aktivitást méri – de nem mondja meg, mekkora szerepekről volt szó.
+
+Az adatmodell sosem semleges: mindig tükrözi a kutató döntéseit, értékeit és
+korlátait. Ezért kell a dolgozatban **dokumentálni**, milyen modellel dolgozott.
+:::
+
+Az adatbázis-építés gyakorlati lépéseit az
+[Adatbázisépítés saját adatokon](#adatbazisepites) fejezet mutatja be.
+
+### 3.3 Szöveg mint adat
+
+Nagy mennyiségű szöveg számítógépes elemzése – amit Franco Moretti **távoli
+olvasásnak** (*distant reading*) nevezett, szembeállítva a hagyományos „közeli
+olvasással” (*close reading*).
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: távoli olvasás (distant reading)**
+
+Olyan megközelítés, amely nem minden egyes szöveget olvas el egyenként, hanem
+nagy szövegmennyiségben keres mintázatokat statisztikai módszerekkel és
+számítógépes algoritmusokkal. Célja olyan kapcsolatok, párhuzamok, ismétlődő
+minták és ciklusok feltárása, amelyeket a korlátozott szoros olvasás nem képes
+felszínre hozni.
+:::
+
+Miért van erre szükség? Mert a szövegmennyiség emberi léptékkel kezelhetetlen.
+2010-ig egyedül a Google 15 millió könyvet digitalizált – a világon valaha
+megjelent összes könyv körülbelül 12 százalékát. Aki csak a 2000 után megjelent
+angol nyelvű könyveket akarná elolvasni, percenként 200 szavas tempóval,
+megszakítás nélkül **80 évig** olvasna.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A szövegelemző eszközök nem „értik” a szöveget**
+
+Matematikai modellek, amelyek statisztikai kapcsolatokat keresnek. Négy
+kritikus kérdést mindig fel kell tenni:
+
+1. **Mit „számol” a gép?** Szavak gyakoriságát, együttes előfordulását – de mi
+   van az implicit jelentésekkel, a hallgatások jelentőségével?
+2. **Kulturális és nyelvi torzítás.** Az algoritmusok jellemzően angol nyelvű
+   korpuszokon tanultak – mennyire működnek magyarul?
+3. **A „fekete doboz” probléma.** Hogyan és miért azonosít a gép egy témát?
+4. **Az interpretáció felelőssége.** A gép mintázatokat talál – de **mi** nevezzük
+   el őket, **mi** értelmezzük, és **mi** vonjuk le a következtetéseket.
+
+Bár a modellezés során elveszítjük magát a szöveget, az absztrakció új típusú
+összefüggéseket, folyamatokat és struktúrákat világíthat meg. A digitális
+forradalom új kutatási **eszközöket** ad – de ezek eszközök, nem célok.
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy anyakönyvi bejegyzésből hogyan lesz adat – és mi vész el közben?**
+
+Vegyünk egy 1873-as halotti anyakönyvi bejegyzést. Az eredeti irat egy kézzel
+írt sor, amelyben ez áll: *„Kovács János, 43 éves, napszámos, kolerában, aug. 12."*
+
+**Ami adattá válik:**
+
+| Mező | Érték |
+|---|---|
+| név | Kovács János |
+| életkor | 43 |
+| foglalkozás | napszámos |
+| halálok | kolera |
+| dátum | 1873-08-12 |
+
+Öt mező, öt tiszta érték. Ezer ilyen sorból már **járványgörbe rajzolható**,
+korfa készíthető, foglalkozási megoszlás számolható. Ez az adattá alakítás
+haszna: a sorok **összeadhatóvá** válnak.
+
+**Ami elveszik:**
+
+- **A kézírás.** Ki vezette a könyvet? Milyen ütemben, milyen gondossággal? A
+  romló íráskép egy járvány tetőpontján önmagában is forrás.
+- **A bizonytalanság.** A „43 éves" a bejelentő becslése lehetett. Az adatbázis
+  cellájában viszont ez ugyanolyan biztosnak látszik, mint bármi más.
+- **A besorolás mögötti döntés.** A „kolerában" a korabeli orvosi vagy laikus
+  diagnózis, nem mai értelemben vett halálok. Aki ezt mai kategóriaként kezeli,
+  visszavetíti a jelent a múltba.
+- **A kontextus.** Az eredeti sor mellett és alatt más bejegyzések állnak.
+  Hogy aznap hány halálesetet jegyeztek be, csak az eredeti lapon látszik.
+
+**A módszertani tanulság.** Az adattá alakítás **értelmezés**, nem másolás – és
+minden értelmezés veszteséges. Ez nem érv ellene: e nélkül nem lehetne ezer
+bejegyzést egyszerre vizsgálni. De azt jelenti, hogy
+
+1. **az adatbázis mellé dokumentáció kell**, amely rögzíti, milyen döntések
+   mentén készült (lásd [Adatpublikálás](#adatpublikalas));
+2. **a bizonytalanságot külön mezőben** érdemes rögzíteni, nem beleolvasztani az
+   értékbe;
+3. **az eredeti irathoz vissza kell tudni jutni** – ezért kell minden rekordhoz
+   a [levéltári jelzet](#leveltari-rendszer).
+
+**Ugyanez a probléma nagyban.** Az [AdatbázisokOnline](#aol) kézírásfelismeréssel
+készült adatbázisai pontosan ezt csinálják gépi úton, több millió rekordon – és
+ott a bizonytalanság már nem emberi becslés, hanem **valószínűségi érték**.
+:::
+
+## Reflexiós feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Forrásból adat**
+
+Válasszon egy konkrét történeti forrást, amelyhez hozzáfér (lehet a
+[Hungaricanáról](#hungaricana), az [ELP](#elp)-ről vagy a saját
+szakdolgozati anyagából).
+
+a) Írja le egy mondatban, mi a forrás.
+
+b) Fogalmazzon meg **két különböző** kutatási kérdést hozzá.
+
+c) Mindkét kérdéshez adja meg, milyen **adatot** nyerne ki belőle: milyen
+   mezőket rögzítene egy táblázatban.
+
+d) Egy bekezdésben mutassa be, miben tér el a két adatkészlet – és mit mond ez a
+   forrás és az adat viszonyáról.
+
+*Elvárt formátum:* két kis táblázat + egy bekezdésnyi (kb. 150 szavas) elemzés.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Capta-elemzés**
+
+Keressen egy 19. vagy 20. századi magyar statisztikai kiadványt (népszámlálási
+kötet, iparstatisztika, iskolai kimutatás) valamelyik digitális gyűjteményben.
+
+a) Nézze meg a kategóriarendszerét: milyen kategóriákat használ?
+
+b) Azonosítson **három olyan döntést**, amely a kategóriák mögött áll (kit sorol
+   hova, kit hagy ki, mit nem mér).
+
+c) Mindegyikhez írja le egy mondatban, hogy ez a döntés mit tesz láthatóvá és mit
+   rejt el.
+
+d) Zárja azzal, hogy ha ma Ön gyűjtene adatot ugyanerről a jelenségről, mit
+   csinálna másképp – és miért.
+
+*Elvárt formátum:* kb. 300 szavas elemzés, a forrás pontos hivatkozásával.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a különbség a forrás és az adat között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A forrás maga a történeti dokumentum, amely információt hordoz a múltról. Az
+adat strukturált információ, amelyet a kutató nyer ki a forrásból a saját
+kérdései és elméleti kerete alapján – tehát mindig interpretáció, kategorizálás
+és értékelés eredménye.</p>
+</details>
+
+**2. Miért javasolja Drucker a *capta* kifejezést a *data* helyett?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a <em>data</em> („adott”) azt sugallja, hogy az információ eleve ott van a
+világban, és passzívan várja a felfedezést – ezzel elrejti az aktív
+interpretációs munkát és a kutatói döntések értékterheltségét. A <em>capta</em>
+(„vett, választott”) kifejezetten elismeri, hogy az adatot mi konstruáljuk.</p>
+</details>
+
+**3. Mi a három adattípus, amellyel a történész dolgozik?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Forrásban lévő adat (amely már adatként jött létre – strukturált vagy
+strukturálatlan); adatbázisba rendezhető adat (amelyet mi strukturálunk a
+forrásból); szöveg mint adat (nagy szövegmennyiség számítógépes elemzése).</p>
+</details>
+
+**4. Mit jelent a távoli olvasás, és mi a korlátja?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nagy szövegmennyiségben keres mintázatokat statisztikai módszerekkel, ahelyett
+hogy minden szöveget egyenként elolvasnánk. Korlátja, hogy az eszközök nem
+„értik” a szöveget: csak statisztikai kapcsolatokat találnak, az elnevezés, az
+értelmezés és a következtetés a kutató felelőssége marad.</p>
+</details>
+
+**5. Miért nem semleges egy adatmodell?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert minden mezőválasztás egyszerre mutat meg és rejt el valamit: a kutató
+dönti el, mely entitásokat, mezőket, relációkat és kategóriákat veszi fel. Ezek a
+döntések a kutatási kérdéseket, előfeltevéseket és korlátokat tükrözik.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben elválasztottuk a forrás és az adat fogalmát, és láttuk, hogy
+az adat soha nem „nyers”: mindig a kutató kérdésén és kategóriáin keresztül jön
+létre. Ezt fejezi ki Drucker *capta* fogalma, amelyet az 1880-as népszámlálás
+példáján konkretizáltunk. Áttekintettük az adat-életciklus öt fázisát és a
+hozzájuk tartozó kritikai kérdéseket, végül elkülönítettük a három adattípust:
+a forrásban lévő, az adatbázisba rendezhető és a szövegként kezelt adatot.
+
+A következő fejezetek konkrét adatbázisokat mutatnak be. Amikor ezeket használja,
+mindig tartsa fejben az itt tanult kérdést: **ki, milyen kérdés alapján, milyen
+kategóriákkal állította elő azt, amit most találatként lát?**
+
+## Kulcsfogalmak
+
+**adat (data)** – Strukturált információ, amelyet a kutató a forrásból nyer ki a
+kutatási kérdései és elméleti keretei alapján; mindig interpretáció eredménye.
+
+**archontológia** – Hivatalviselők, tisztségek és adminisztratív pozíciók
+adatbázisa; célja intézményi struktúrák és hatalmi viszonyok feltérképezése.
+
+**capta** – Drucker fogalma az adat pontosabb megnevezésére: hangsúlyozza, hogy
+az adatot a kutató konstruálja, nem pedig „adott”.
+
+**distant reading (távoli olvasás)** – Nagy szövegmennyiségben statisztikai
+módszerekkel mintázatokat kereső megközelítés, a szoros olvasás ellenpárja.
+
+**kliometria** – Közgazdasági modellek tesztelése történeti anyagon.
+
+**prozopográfia** – Kollektív életrajz: sok személy strukturált adatainak
+gyűjtése és elemzése egy csoport, hálózat vagy társadalmi réteg megismerése
+céljából.
+
+**strukturált adat** – Táblázatos formában, előre definiált mezőkkel létező
+adat.
+
+**strukturálatlan adat** – Szöveg, kép vagy hang formájában létező, előre
+definiált struktúra nélküli információ.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+  Segédtudományai Tanszék, 2026. 2. fejezet.
+  <https://ringorsolya.github.io/adat_tortenettudomany/>
+- Drucker, Johanna: Humanities Approaches to Graphical Display. *Digital
+  Humanities Quarterly* 5. (2011) 1. sz. (A *capta* fogalmához.)
+
+### Ajánlott irodalom {-}
+
+- Moretti, Franco: *Distant Reading.* London – New York, Verso, 2013.
+
+## Linkek és eszközök
+
+- Arcanum Digitális Tudománytár – <https://adt.arcanum.com/hu/> – elérve: 2026. 08. 20.
+- Hungaricana – <https://hungaricana.hu/> – elérve: 2026. 08. 20.
+- AdatbázisokOnline – <https://adatbazisokonline.mnl.gov.hu/> – elérve: 2026. 08. 20.
+- Ring Orsolya: *Adat a történettudományban* (online tankönyv) – <https://ringorsolya.github.io/adat_tortenettudomany/> – elérve: 2026. 08. 20.

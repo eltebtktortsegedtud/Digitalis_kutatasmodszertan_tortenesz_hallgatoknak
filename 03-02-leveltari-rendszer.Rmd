@@ -1,0 +1,761 @@
+# A magyar levéltári rendszer és a levéltári források {#leveltari-rendszer}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ez a fejezet a v0.1 összeállítása után készült, **áttekintő fejezetként** az
+[ELP](#elp) és a [LIR](#lir) elé: azokat a fogalmakat és intézményi
+összefüggéseket vezeti be, amelyeket a két felületet bemutató fejezet már
+ismertnek tételez fel. A jogszabályi hivatkozások az **1995. évi LXVI.
+törvény** hatályos szövegén alapulnak (Nemzeti Jogszabálytár, elérve: 2026. 08. 22.).
+
+**Amit pótolni kell:** képernyőképek és fotók (levéltári raktár, kutatóterem,
+egy valódi segédlet), valamint egy **valós levéltári jelzet** végigvezetése egy
+konkrét iraton – a 2. ábra jelzetpéldája a szerkezetet mutatja, nem létező
+tételt. Érdemes továbbá egy levéltáros kollégával lektoráltatni.
+:::
+
+## Miről szól ez a fejezet?
+
+Az eddigi fejezetek szakirodalmat kerestek: könyvet, tanulmányt, cikket. Ez a
+fejezet átvezet a **forráshoz**. Nem egy felületet mutat be, hanem azt a
+rendszert, amelyben a magyar levéltári források elhelyezkednek: hogyan kerül egy
+irat a levéltárba, milyen rendben őrzik, melyik levéltárban keresse, és mit
+kutathat belőle egyáltalán.
+
+Erre azért van szükség, mert a következő két fejezet – az [ELP](#elp) és a
+[LIR](#lir) – **keresőfelületeket** mutat be, azok pedig ennek a rendszernek a
+logikáját képezik le. Aki nem tudja, mi a fond, annak a keresőfelület
+használhatatlan lesz.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. saját szavaival elmagyarázza, hogyan lesz egy hivatali iratból levéltári
+   forrás, és megnevezi azt a lépést, ahol a forrásbázis határa eldől;
+2. megkülönbözteti a **fond**, **állag**, **sorozat**, **tétel** és **darab**
+   szintjeit, és megmondja, mit tartalmaz egy levéltári jelzet;
+3. megfogalmazza a **proveniencia elvét**, és megindokolja, miért nem lehet
+   levéltárban „témára” keresni úgy, mint egy könyvtári katalógusban;
+4. egy megadott kutatási témához megnevezi, **melyik levéltárban** kellene
+   keresnie, és megindokolja a választását;
+5. eldönti egy iratról, hogy a **30 éves** korlát és a **védelmi idő** alapján
+   kutatható-e, és megnevezi a három kivételes utat;
+6. megnevezi azokat az online felületeket, amelyeken a magyar levéltári
+   nyilvántartások és digitalizált anyagok kereshetők.
+:::
+
+## Bevezetés
+
+Egy hallgató, aki először lép be egy levéltárba, rendszerint azt a kérdést hozza
+magával, amit a könyvtárban megtanult: *„Van itt valami a témámról?"* Ez a
+kérdés a levéltárban nem célravezető – nem azért, mert a levéltáros nem
+segítőkész, hanem mert a levéltári anyag általában nem téma szerint van
+rendezve.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A könyvtár és a levéltár között három lényegi különbség van:**
+
+| | Könyvtár | Levéltár |
+|---|---|---|
+| **Mit őriz?** | *sokszorosított* kiadványt: ugyanaz a kötet máshol is megvan | *egyedi* iratot: ha elpusztul, nincs másik példány |
+| **Hogyan rendezi?** | téma és szerző szerint, szabadon átcsoportosítható | az iratképző szerv szerint, a keletkezés rendjét megőrizve |
+| **Mire keres?** | a *műre*: cím, szerző, tárgyszó | a *kontextusra*: melyik hivatal, melyik ügy, melyik év |
+
+A leggyakoribb kezdő hiba ebből fakad: a hallgató beírja a témáját a levéltári
+keresőbe, nulla találatot kap, és azt hiszi, nincs forrás. Pedig a forrás
+gyakran ott van – csak nem a téma nevén.
+:::
+
+## 1. Hogyan lesz egy hivatali iratból történeti forrás?
+
+Az iratok nem azért keletkeznek, hogy a történész olvassa őket. Egy adóügy, egy
+építési engedély, egy fegyelmi eljárás iratai azért jöttek létre, mert **egy
+ügyet el kellett intézni**. Az út a hivatali íróasztaltól a kutatóteremig
+hosszú, és több ponton emberi döntés szakítja meg.
+
+![**1. ábra.** Az irat útja a hivatali irodától a kutatóteremig.](images/leveltar/01-irat-utja.svg)
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Négy fogalom a törvényből**
+
+- **közirat**: minden olyan irat, amely közfeladatot ellátó szerv irattári
+  anyagába tartozik vagy tartozott – a keletkezés idejétől és az őrzés helyétől
+  függetlenül (3. § d);
+- **irattári anyag**: a szervnél maradó, tartalmuk miatt átmeneti vagy végleges
+  megőrzést igénylő, **szervesen összetartozó** iratok összessége (3. § f);
+- **maradandó értékű irat**: az az irat, amely a történelmi múlt kutatásához, a
+  közfeladatok ellátásához vagy az állampolgári jogok érvényesítéséhez
+  nélkülözhetetlen, **más forrásból nem vagy csak részlegesen megismerhető**
+  adatot tartalmaz (3. § j);
+- **levéltári anyag**: az irattári anyagnak, illetve a természetes személyek
+  iratainak a levéltárban őrzött, maradandó értékű része (3. § k).
+
+*Forrás: 1995. évi LXVI. törvény a köziratokról, a közlevéltárakról és a
+magánlevéltári anyag védelméről.*
+:::
+
+A folyamat két pontja érdemel külön figyelmet.
+
+**A selejtezés.** Nem minden irat marad fenn – és ez nem véletlen, hanem
+szabályozott döntés. Az **irattári terv** előre meghatározza, mely iratfajták
+selejtezhetők ki és mennyi idő után, illetve melyek nem selejtezhetők soha.
+
+**A levéltárba adás határideje.** A nem selejtezhető köziratok teljes és lezárt
+évfolyamait a keletkezés naptári évétől számított **tizenötödik év végéig** kell
+az illetékes közlevéltárnak átadni (12. § (1)). Ez a határidő indokolt esetben
+meghosszabbítható.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A selejtezés mint forráskritikai kérdés**
+
+Amikor egy szakdolgozó azt tapasztalja, hogy „erről nincs forrás", a válasz
+gyakran nem a levéltárban, hanem a **selejtezésnél** van. Ami ott
+megsemmisült, arról soha nem lesz kutatás.
+
+Ez nem csupán technikai részlet, hanem **historiográfiai kérdés**: az, hogy egy
+korszakban mit ítéltek megőrzésre méltónak, maga is forrás – a korszak
+értékrendjéről szól. A hivatali működés apró, ismétlődő nyomai (segélykérelmek,
+panaszok, nyugták) rendszerint kiselejtezhetőnek minősülnek, miközben épp ezek
+mutatnák meg a hétköznapi ember és az állam találkozását.
+
+**Ezért fontos a mintavétel** (3. § v): a levéltár olyan iratokból is átvehet
+darabokat, amelyek egyébként selejtezésre kerülnének, ha az irattári tétel
+egészének megőrzése nem indokolt, de egyes ügyiratok megtartása szükséges. A
+történész számára ez azt jelenti, hogy egy sorozat **töredéke** is fennmaradhat
+– de akkor tudni kell, hogy az nem teljes, és nem is véletlen minta.
+:::
+
+## 2. A levéltári rend: fond, állag, sorozat, tétel, darab
+
+A levéltári anyagot **hierarchikus rendben** tartják nyilván. Ez a rend nem a
+történész kérdéseit követi, hanem az iratkeletkezés rendjét.
+
+![**2. ábra.** A levéltári hierarchia öt szintje és a jelzet felépítése.](images/leveltar/02-hierarchia.svg)
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: proveniencia elve (a származás elve)**
+
+A levéltári rendezés alapelve: **egy iratképző szerv iratanyagát nem szabad
+összekeverni más szervek irataival**, és meg kell őrizni azt a belső rendet,
+amelyben az a szerv az iratait tartotta.
+
+Ebből következik, hogy a levéltári struktúra legfelső szintje a **fond**: egy
+iratképző szerv – például egy vármegyei közgyűlés, egy minisztérium, egy
+bíróság – szervesen összetartozó iratanyaga.
+:::
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: pertinencia elve (a vonatkozás elve)**
+
+A proveniencia ellentéte: az iratokat nem az iratképző szerv szerint, hanem
+**tárgyuk, keletkezési helyük vagy idejük szerint** rendezik – vagyis aszerint,
+hogy *mire vonatkoznak*. A 19. századi levéltári gyakorlatban ez volt az
+uralkodó rendezési elv; ma a proveniencia a fő szabály, a pertinencia pedig a
+kivétel.
+
+**Hol találkozik vele mégis?** Két jellegzetes helyen:
+
+- **Középkori oklevelek.** A Magyar Nemzeti Levéltár *Diplomatikai Levéltár*
+  (DL) gyűjteménye nem iratképzők szerint áll, hanem egyetlen, folyamatosan
+  számozott oklevélsorozat – mert az oklevelek az évszázadok során elszakadtak
+  az eredeti őrzőjüktől. Itt tehát **darabszinten**, tárgy szerint keres.
+- **Építészeti és műszaki tervek.** A tervtárak anyagát rendszerint az
+  **épület vagy a helyrajzi szám** szerint rendezik, nem a tervező hivatal
+  szerint – mert a használót az érdekli, melyik házról van szó.
+
+Amit ebből gyakorlatilag tudni kell: ha egy gyűjtemény pertinencia szerint van
+rendezve, akkor **kivételesen mégis lehet tárgyra keresni** – de ez a kivétel,
+és a fondszerkezetű anyag túlnyomó többségénél nem működik.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ezért nincs „kolera" nevű fond.** Ha az 1873-as kolerajárványt kutatja, nem
+azt kell keresnie, hogy hol van a járványról szóló iratcsomó. Azt kell
+kitalálnia, hogy **melyik hivatal járt el a járvány ügyében** – az alispán? a
+vármegyei közgyűlés? a tiszti főorvos? a település elöljárósága? –, és annak a
+szervnek a fondjában kell keresnie.
+
+Ez a lépés a levéltári kutatás legnehezebb és legfontosabb mozzanata. Egy
+mondatban: **előbb a szervet találja meg, aztán az iratot.**
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A jelzet a hivatkozás.** Egy levéltári iratra nem lehet úgy hivatkozni, ahogy
+egy könyvre: nincs szerzője, címlapja és oldalszáma. A hivatkozás maga a
+**jelzet**, amely a hierarchia szintjeit sorolja fel: ország, intézmény,
+tagintézmény, fond, állag, sorozat – és szükség szerint a tétel vagy az
+iktatószám.
+
+Jegyzeteléskor **a jelzetet írja fel először**, még mielőtt elkezdi olvasni az
+iratot. Utólag visszakeresni sokkal drágább, mint előre feljegyezni. A pontos
+hivatkozási formákról az [ELP](#elp) és a [LIR](#lir) fejezet ad példákat.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Nyilvántartás vagy segédadatbázis?**
+
+A levéltári anyagot kétféle elektronikus rendszer teszi kereshetővé, és ezeket
+nem szabad összekeverni:
+
+- a **levéltári nyilvántartó rendszer** a levéltár *hivatalos* nyilvántartását
+  tartalmazza, a levéltárban kialakított rendet követve – ilyen az [ELP](#elp)
+  és a [LIR](#lir);
+- a **segédadatbázis** ettől a rendtől eltérhet: tematikus, tárgyi vagy időrendi
+  gyűjteményeket hozhat létre, például egy korszakra vagy egy eseményre – ilyen
+  az [AdatbázisokOnline](#aol) legtöbb adatbázisa és az
+  [Állambiztonsági archontológia](#archontologia).
+
+**Miért számít ez a hivatkozásnál?** Mert a segédadatbázis a levéltári anyag
+*feldolgozása*, nem maga az irat. Ha egy adatbázisban talált adatra hivatkozik,
+jelölje meg az adatbázist **és** az eredeti irat jelzetét is – az adatbázis
+ugyanis változhat, javíthatják, újraindexelhetik.
+:::
+
+## 3. Melyik levéltárba menjen?
+
+A magyar levéltári rendszert a levéltári törvény két nagy csoportra osztja:
+**közlevéltárakra** és **nyilvános magánlevéltárakra**.
+
+![**3. ábra.** A magyar levéltári rendszer intézményei.](images/leveltar/03-rendszer.svg)
+
+### 3.1 Általános levéltárak
+
+A törvény szerint két **általános levéltár** van: a **Magyar Nemzeti Levéltár** és a **Budapest Főváros
+Önkormányzata által fenntartott levéltár** (16. § (2)). A nemzeti levéltár a
+Magyar Nemzeti Levéltár (16. § (3)).
+
+Az MNL **központi általános levéltár, vármegyei szervezeti egységekkel
+(tagintézményekkel)** (17. § (1)). Vagyis az Országos Levéltár és a vármegyei
+levéltárak egyetlen intézmény részei, közös keresőfelülettel.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Budapest Főváros Levéltára (BFL) nem az MNL része.** Önálló általános
+levéltár, amelynek **fenntartója Budapest Főváros Önkormányzata**. Ez a gyakorlatban azt
+jelenti, hogy egy budapesti közigazgatási, bírósági vagy cégügy iratai **nem**
+az MNL-ben, hanem a BFL-ben vannak.
+
+Az [ELP](#elp) éppen ezért a két intézmény **közös** felülete – nem azért, mert
+összetartoznak, hanem mert megállapodtak a közös szolgáltatásban.
+:::
+
+### 3.2 Állami szaklevéltárak
+
+Az **állami szaklevéltár** egy-egy szakterület iratanyagát őrzi. A törvény
+tételesen felsorolja őket (19. § (1)): a **Hadtörténelmi Levéltár**, a
+**Földügyi és Távérzékelési Levéltár**, a **Környezetvédelmi és Vízügyi
+Levéltár**, az **Állambiztonsági Szolgálatok Történeti Levéltára (ÁBTL)**, a
+**VERITAS Történetkutató Intézet és Levéltár**, valamint az állam által
+fenntartott tudományos, kulturális vagy egészségügyi intézmények levéltárai.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+A [LIR](#lir) fejezetben bemutatott rendszert az Állambiztonsági Szolgálatok
+Történeti Levéltára üzemelteti – ez önálló állami szaklevéltár. Ugyanígy önálló
+a Hadtörténelmi Levéltár is.
+
+Ez a különbség a gyakorlatban is számít: **más a kutatási rend, más a
+jogosultsági rendszer, más a keresőfelület.**
+:::
+
+### 3.3 További közlevéltárak
+
+- **Felsőoktatási levéltárak** (19/A. §) – például az ELTE Egyetemi Levéltára:
+  itt vannak a beiratkozási és vizsgaanyagok, a kari és rektori iratok, a
+  doktori eljárások dokumentumai. Egyetem- és tudománytörténeti, valamint
+  prozopográfiai kutatáshoz nélkülözhetetlenek.
+- **Települési és nemzetiségi önkormányzati levéltárak** (20. §).
+- **Köztestületek, közalapítványok és egyéb közfeladatot ellátó szervek
+  levéltárai** (21. §) – például az MTA Levéltára.
+
+### 3.4 Nyilvános magánlevéltárak
+
+A **nyilvános magánlevéltár** (30. §) nem közfeladatot ellátó szerv
+fenntartásában működik, mégis nyilvánosan kutatható. A történész számára ezek
+közül a legfontosabbak az **egyházi levéltárak**.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ha családfát vagy helytörténetet kutat, előbb-utóbb egyházi levéltárba is eljut.**
+Az állami anyakönyvezés Magyarországon **1895. október 1-jén** indult; az azt
+megelőző időszak születési, házassági és halálozási bejegyzései a felekezetek
+anyakönyveiben találhatók, amelyeket az egyházi levéltárak őriznek.
+
+A digitalizált anyakönyvekről és a családfakutatás menetéről a
+[Családfakutatás](#csaladfakutatas) fejezet szól.
+:::
+
+## 4. Mit kutathat, és mit nem?
+
+A levéltári anyag kutathatóságát törvény szabályozza. **Két feltételnek kell egyszerre teljesülnie:** elég régi-e az
+**irat**, és – ha személyes adatot tartalmaz – letelt-e az **érintett védelmi
+ideje**.
+
+![**4. ábra.** A kutathatóság két feltétele és a védelmi idő számítása.](images/leveltar/04-kutathato.svg)
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**A két szabály**
+
+**1. A harmincéves korlát.** A közlevéltárban őrzött, a keletkezés naptári évétől
+számított **harminc éven túli** levéltári anyagban – a 24. és 25. §-ban
+meghatározott korlátozásokkal – kutatás végezhető (22. § (1)). Harminc éven
+belül is folytatható kutatás, ha ahhoz az átadó szerv hozzájárul.
+
+**2. A védelmi idő.** Ha törvény másként nem rendelkezik, a személyes adatot
+tartalmazó levéltári anyag az érintett **halálozási évét követő harminc év**
+után kutatható. Ha a halálozás ténye és ideje nem ismert, **a születéstől
+számított kilencven év**; ha sem a születés, sem a halálozás ideje nem ismert,
+**az irat keletkezésétől számított hatvan év** után (24. § (1)).
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért három különböző szám?**
+
+Első ránézésre önkényesnek tűnik, hogy 30, 90 vagy 60 év. Valójában mindhárom
+ugyanazt a célt szolgálja: **azt az időpontot közelíteni, amikor az érintett
+személyiségi jogai már nem sérülhetnek.**
+
+- Ha tudjuk a halálozás évét, abból lehet kiindulni: +30 év.
+- Ha nem tudjuk, de a születést igen, akkor a törvény egy hosszú
+  élettartamot feltételez, és ahhoz ad ráhagyást: 90 év a születéstől.
+- Ha egyiket sem tudjuk, csak maga az irat marad támpontnak: 60 év.
+
+**A logika tehát a bizonytalansággal együtt nő**: minél kevesebbet tudunk az
+emberről, annál óvatosabb a szabály. Ez a gondolat visszatér az
+[adatkezelés és adatvédelem](#adatvedelem) fejezetben is.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A két feltétel közül a szigorúbb dönt.** Egy
+1960-ban keletkezett irat 1990 óta elmúlt harmincéves; ha viszont egy 1945-ben
+született, ma is élő személy adatait tartalmazza, a védelmi idő miatt akkor sem
+kutatható szabadon.
+
+A gyakorlatban ez a 20. századi témák – személyzeti anyagok, egészségügyi
+iratok, rendőrségi és bírósági ügyek – kutatásánál fontos.
+:::
+
+A törvény **három lehetőséget** ad a védelmi időn belüli kutatásra (24. § (2)):
+
+1. **anonimizált másolat**, ha a kutatás így is elvégezhető – a kérelmező
+   költségére;
+2. **hozzájárulás**: az érintett, halála után pedig bármely örököse
+   beleegyezik;
+3. **tudományos célú kutatás** – feltéve, hogy a 22. § (1) szerinti harminc év
+   már eltelt –, írásbeli **támogató állásfoglalás** egy tudományos kutatást
+   rendeltetésszerűen végző közfeladatot ellátó szervtől (például egyetemtől
+   vagy kutatóintézettől) és a kutatási cél igazolása mellett.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A harmadik út felelősséggel jár.** A tudományos célú
+kutatáshoz a kutatónak nyilatkoznia kell, és **a megismert személyes adatokkal
+nem bánhat szabadon**: nem hozhatja nyilvánosságra, nem adhatja tovább, és a
+publikációban is csak úgy használhatja, ahogy a nyilatkozat engedi.
+
+Ez nem formaság. Egy szakdolgozat, amely azonosítható élő személyek
+egészségügyi vagy büntetőügyi adatait közli, jogsértő – függetlenül attól, hogy
+a hallgató jóhiszeműen járt el.
+:::
+
+Vannak esetek, amikor a kutatás **egyáltalán nem engedélyezhető** (25. §):
+minősített adat esetén az érvényességi idő lejártáig; nemzetközi
+kötelezettségvállalás körében keletkezett vagy külföldi szerv által átadott
+iratoknál; illetve olyan, köziratnak nem minősülő anyagban, amelynél az átadó
+kikötötte a korlátozást. A kutatási kérelem megtagadását a levéltár **köteles
+írásban megindokolni** (25. § (3)), és jogorvoslatnak is helye van (29. §).
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A látogatói jegy.** A kutatás megkezdése előtt a levéltár látogatói jegyet ad
+ki, és nyilvántartásba veszi a kutató adatait (23. §). Ez ingyenes, de
+**ügyintézést igényel**, és nem minden levéltárban azonos a menete.
+Szemináriumi vagy szakdolgozati kutatás tervezésekor számoljon rá egy külön
+alkalommal – és nézze meg előre a levéltár nyitvatartását, mert a
+kutatószolgálatok gyakran tartanak nyári zárvatartást.
+:::
+
+## 5. Hol keresse online?
+
+A levéltári kutatás ma nem a kutatóteremben kezdődik, hanem otthon: a
+nyilvántartások és a digitalizált anyag jelentős része online kereshető.
+
+| Felület | Mit ad? | Melyik fejezet? |
+|---|---|---|
+| **Elektronikus Levéltári Portál (ELP)** | az MNL és a BFL nyilvántartása és digitális állománya, kutatói kérésekkel | [ELP](#elp) |
+| **Levéltári Információs Rendszer (LIR)** | az ÁBTL nyilvántartása, személykeresővel | [LIR](#lir) |
+| **AdatbázisokOnline** | az MNL adatbázis-gyűjtő felülete: tételes, kereshető adatok | [AdatbázisokOnline](#aol) |
+| **Hungaricana** | digitalizált levéltári, könyvtári és múzeumi anyag közös portálja | [Hungaricana](#hungaricana) |
+
+![**5. ábra.** Melyik levéltári felületen mit keresünk – és mit jelent, ha valamelyikben nincs találat.](images/leveltar/05-melyik-felulet.svg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A mesterséges intelligencia és a levéltári jelzetek.** A Magyar Nemzeti
+Levéltár Kutatószolgálata 2026. augusztus 19-én közleményt adott ki arról, hogy
+a mesterséges intelligencia „gyakran szolgáltat téves vagy valótlan
+információkat, ezért az általa adott válaszok nem tekinthetőek önmagukban
+hiteles forrásnak", és kéri a kutatókat, hogy elsődlegesen a **hivatalos
+levéltári nyilvántartásokat és segédleteket** használják.
+
+Ez a figyelmeztetés nagyon is konkrét jelenségre válaszol: a nyelvi modellek
+**valósnak látszó, de nem létező levéltári jelzeteket** állítanak elő. Egy jelzet
+formailag mindig helyesnek fog tűnni – ellenőrizni csak a nyilvántartásban
+lehet. A jelenségről bővebben a
+[Mesterséges intelligencia](#mi) fejezet szól.
+
+*Forrás: MNL Kutatószolgálat, „Közlemény a mesterséges intelligencia
+használatáról a kutatás során", 2026. 08. 19.*
+:::
+
+## Gyakorlás: melyik levéltárba menne? {#leveltar-gyakorlo}
+
+Nyolc kutatási helyzet. Döntse el mindegyikről, melyik levéltár őrzi az
+iratot – és mindig azt kérdezze magától: **melyik szerv járt el az ügyben?**
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="leveltarGyakorlo">
+<div class="gyakorlo-allapot"><span id="lvHaladas">1 / 8</span> · helyes: <span id="lvPont">0</span></div>
+<div class="gyakorlo-kartya">
+<div class="gyakorlo-cimke">A KUTATÁSI HELYZET</div>
+<p class="gyakorlo-dok" id="lvEset"></p>
+</div>
+<div class="gyakorlo-gombok" id="lvGombok"></div>
+<div class="gyakorlo-valasz" id="lvValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="lvTovabb" hidden>Következő &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="lvUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var esetek=[
+{e:"Egy zalai falu 1873-as kolerajárványáról szeretne írni, a vármegyei intézkedések alapján.",h:"mnlvm",m:"Az MNL vármegyei tagintézménye. A vármegyei közigazgatás – alispán, közgyűlés, tiszti főorvos – iratai oda kerültek. Előbb azt kell eldönteni, melyik szerv járt el, és annak a fondját kell megnyitni."},
+{e:"Egy budapesti bérház 1930-as építési engedélyének iratait keresi.",h:"bfl",m:"Budapest Főváros Levéltára. Az építési ügyekben a fővárosi, illetve a kerületi hatóság járt el, ezek iratai pedig a BFL-be kerültek – nem az MNL-be, mert a BFL önálló általános levéltár."},
+{e:"Egy 1955-ös ügynökjelentést keres egy megfigyelt személyről.",h:"abtl",m:"Az Állambiztonsági Szolgálatok Történeti Levéltára (ÁBTL). Önálló állami szaklevéltár, saját keresőfelülettel: ez a LIR. A személyes adatok miatt itt a védelmi idő szabályai különösen fontosak."},
+{e:"Egy dédapja 1916-os katonai szolgálatának adatait szeretné megtudni.",h:"hadtort",m:"A Hadtörténelmi Levéltár. A honvédelmi szervek iratai állami szaklevéltárba kerülnek, nem az általános levéltárba."},
+{e:"Egy 1850-es keresztelés adatait keresi egy Somogy vármegyei faluban.",h:"egyhazi",m:"Egyházi levéltár. Az állami anyakönyvezés csak 1895. október 1-jén indult, előtte a felekezetek vezettek anyakönyvet – ezek nyilvános magánlevéltárban vannak."},
+{e:"Azt szeretné megtudni, kik doktoráltak a budapesti tudományegyetemen 1910-ben.",h:"felsookt",m:"Felsőoktatási levéltár – ez esetben az ELTE Egyetemi Levéltára. A beiratkozási, vizsga- és doktori anyagok itt vannak; prozopográfiai kutatás alapforrásai."},
+{e:"Egy minisztériumi rendelet előkészítő iratait keresi 1968-ból.",h:"mnlol",m:"Az MNL Országos Levéltára. A központi államigazgatási szervek – így a minisztériumok – iratai az MNL illetékességébe tartoznak, országos szinten."},
+{e:"Egy vidéki város 1970-es tanácsülési jegyzőkönyveit keresi.",h:"mnlvm",m:"Az MNL vármegyei tagintézménye. A helyi tanácsok iratai a vármegyei szintű tagintézménybe kerültek – kivéve Budapestet, ahol a BFL az illetékes."}
+];
+var cimkek={mnlol:"MNL Országos Levéltára",mnlvm:"MNL vármegyei tagintézmény",bfl:"Budapest Főváros Levéltára",abtl:"ÁBTL",hadtort:"Hadtörténelmi Levéltár",felsookt:"Felsőoktatási levéltár",egyhazi:"Egyházi levéltár"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var esetE=el("lvEset"),gombokE=el("lvGombok"),valaszE=el("lvValasz");
+var tovabbE=el("lvTovabb"),ujraE=el("lvUjra"),haladasE=el("lvHaladas"),pontE=el("lvPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+esetE.textContent=e.e;
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.h);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.h]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A válasz: "+cimkek[e.h]+".</strong> "+e.m;
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". A vezérfonal: <em>előbb a szervet találja meg, aztán az iratot.</em> Ha tudja, melyik hivatal járt el az ügyben, azzal már azt is tudja, melyik levéltárba menjen.</p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Melyik levéltárba menne?**
+
+Döntse el minden helyzetről, melyik levéltár őrzi az iratot: **MNL Országos
+Levéltára**, **MNL vármegyei tagintézmény**, **Budapest Főváros Levéltára**,
+**ÁBTL**, **Hadtörténelmi Levéltár**, **felsőoktatási levéltár** vagy **egyházi
+levéltár**. Indokolja egy mondatban, melyik szerv járt el az ügyben.
+
+| # | A kutatási helyzet |
+|---|---|
+| 1 | Egy zalai falu 1873-as kolerajárványa a vármegyei intézkedések alapján. |
+| 2 | Egy budapesti bérház 1930-as építési engedélye. |
+| 3 | Egy 1955-ös ügynökjelentés egy megfigyelt személyről. |
+| 4 | Egy dédapa 1916-os katonai szolgálatának adatai. |
+| 5 | Egy 1850-es keresztelés egy somogyi faluban. |
+| 6 | Kik doktoráltak a budapesti tudományegyetemen 1910-ben? |
+| 7 | Egy minisztériumi rendelet előkészítő iratai 1968-ból. |
+| 8 | Egy vidéki város 1970-es tanácsülési jegyzőkönyvei. |
+:::
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy kérdés útja a kutatási tervtől az iratig**
+
+Egy hallgató témája: *hogyan reagált a helyi közigazgatás egy 19. századi
+járványra*. Nézzük meg, milyen lépéseken kell végigmennie.
+
+**1. lépés – a kérdésből szerv lesz.** „Ki intézkedett járvány idején?" A 19.
+századi vármegyében ez az **alispán** és a **vármegyei közgyűlés**, egészségügyi
+kérdésekben a **tiszti főorvos**, települési szinten az **elöljáróság**. Már itt
+kiderül, hogy nem egy, hanem több iratképző szerv jön szóba.
+
+**2. lépés – a szervből levéltár lesz.** Mindegyik vármegyei szerv, tehát az
+**MNL adott vármegyei tagintézménye** az illetékes. Ha a járvány egy budapesti
+kerületet is érintett, ott a **BFL**.
+
+**3. lépés – a levéltárból fond lesz.** A nyilvántartásban meg kell keresni az
+adott szerv fondját, azon belül a megfelelő állagot és sorozatot – például a
+közgyűlési jegyzőkönyveket vagy az alispáni iratokat.
+
+**4. lépés – a fondból jelzet lesz.** A kiválasztott egység jelzetét fel kell
+jegyezni: ez lesz a hivatkozás, és ezzel lehet kikérni az iratot.
+
+**5. lépés – ellenőrzés a kutathatóságra.** 1873-as anyagról van szó: a 30 éves
+korlát rég letelt, és a védelmi idő is – a 60 éves szabály alapján biztosan.
+Szabadon kutatható.
+
+**Mi történt volna, ha a hallgató a „kolera" szót írja be egy keresőbe?**
+Kaphatott volna találatokat – tárgyszóval ellátott adatbázistételeket vagy
+digitalizált sajtóanyagot –, de a **vármegyei intézkedésekhez** csak a szerv
+felől juthat el. A kereső a jó kérdés *után* jön, nem helyette.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a különbség a közirat és a levéltári anyag között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A <strong>közirat</strong> minden olyan irat, amely közfeladatot ellátó szerv
+irattári anyagába tartozik vagy tartozott. A <strong>levéltári anyag</strong>
+ennek – és a természetes személyek iratainak – a levéltárban őrzött,
+<strong>maradandó értékű</strong> része. Minden levéltári anyag volt egyszer
+irat, de nem minden iratból lesz levéltári anyag.</p>
+</details>
+
+**2. Melyik lépésnél dől el, hogy egy irat egyáltalán fennmarad-e? Miért nevezzük
+ezt forráskritikai kérdésnek?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A <strong>selejtezésnél</strong>. Forráskritikai kérdés, mert az, hogy egy
+korszakban mit ítéltek megőrzésre méltónak, maga is történeti információ – és
+mert a selejtezés szabja meg a kutatható forrásbázis határát.</p>
+</details>
+
+**3. Hány éven belül kell a nem selejtezhető köziratokat levéltárba adni?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A keletkezés naptári évétől számított <strong>tizenötödik év végéig</strong>
+(12. § (1)), indokolt esetben meghosszabbítható határidővel.</p>
+</details>
+
+**4. Sorolja fel a levéltári hierarchia öt szintjét a legfelsőtől a legalsóig.**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p><strong>Fond – állag – sorozat – tétel – darab.</strong></p>
+</details>
+
+**5. Fogalmazza meg egy mondatban a proveniencia elvét, és mondjon rá egy
+következményt a keresésre nézve.**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Egy iratképző szerv anyagát nem szabad más szervek irataival összekeverni, és
+meg kell őrizni a szerv saját rendjét. Következmény: nem témára, hanem
+<strong>iratképző szervre</strong> kell keresni – előbb a hivatalt kell
+megtalálni.</p>
+</details>
+
+**6. Mikor rendezik az iratokat mégis tárgy szerint, és mi ennek a neve?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Ez a <strong>pertinencia elve</strong>. Ma kivételes; jellemzően a középkori
+oklevélgyűjteményeknél (például a Diplomatikai Levéltárnál) és a tervtáraknál
+találkozni vele, ahol az iratok elszakadtak az eredeti iratképzőjüktől, vagy
+ahol a használót az épület, nem a tervező hivatal érdekli.</p>
+</details>
+
+**7. Miért nem az MNL része Budapest Főváros Levéltára?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert önálló <strong>általános levéltár</strong>, amelynek fenntartója
+Budapest Főváros Önkormányzata (16. § (2)). Az ELP azért közös felület, mert a
+két intézmény megállapodott a közös szolgáltatásban.</p>
+</details>
+
+**8. Melyik levéltár őrzi az állambiztonsági iratokat, és milyen
+intézménytípusba tartozik?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az <strong>Állambiztonsági Szolgálatok Történeti Levéltára (ÁBTL)</strong>,
+amely <strong>állami szaklevéltár</strong> (19. § (1)).</p>
+</details>
+
+**9. Hány év a védelmi idő, ha az érintett halálozásának ideje nem ismert, a
+születéséé viszont igen?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p><strong>Kilencven év a születéstől</strong> (24. § (1)).</p>
+</details>
+
+**10. Nevezze meg a védelmi időn belüli kutatás három lehetséges útját.**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p><strong>Anonimizált másolat</strong>; az érintett vagy örököse
+<strong>hozzájárulása</strong>; <strong>tudományos célú kutatás</strong>
+támogató állásfoglalással, ha a harminc év már letelt (24. § (2)).</p>
+</details>
+
+**11. Hol vannak az 1895 előtti anyakönyvek, és miért?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az <strong>egyházi levéltárakban</strong>, mert az állami anyakönyvezés csak
+<strong>1895. október 1-jén</strong> indult; azelőtt a felekezetek vezették az
+anyakönyveket.</p>
+</details>
+
+## Összefoglalás
+
+A levéltári kutatás abban különbözik a könyvtáritól, hogy nem a *műre*, hanem a
+**kontextusra** kérdez. Az iratok egyediek, nem téma szerint, hanem az
+iratképző szerv szerint rendezettek, és a hozzájuk vezető út mindig ugyanaz:
+előbb a **szervet** kell megtalálni, aztán a **fondot**, végül a **jelzetet**.
+
+A magyar levéltári rendszerben a közlevéltárak – az általános levéltárak (MNL és
+BFL), az állami szaklevéltárak, a felsőoktatási, önkormányzati és köztestületi
+levéltárak – mellett a **nyilvános magánlevéltárak**, mindenekelőtt az egyházi
+levéltárak őrzik a történeti forrásanyagot.
+
+A kutathatóságot két szabály együtt határozza meg: a **harmincéves** korlát és a
+személyes adatokra vonatkozó **védelmi idő** (30 / 90 / 60 év). Ez utóbbin belül
+is van kutatási lehetőség, de felelősséggel jár.
+
+A következő két fejezet azokat a felületeket mutatja be, amelyeken ez a rendszer
+online kereshetővé válik: az [ELP](#elp) az MNL és a BFL, a [LIR](#lir) az ÁBTL
+nyilvántartását.
+
+## Kulcsfogalmak
+
+
+**közirat** – Minden olyan irat, amely közfeladatot ellátó szerv irattári
+anyagába tartozik vagy tartozott, a keletkezés idejétől és az őrzés helyétől
+függetlenül.
+
+**maradandó értékű irat** – Olyan irat, amely a történelmi múlt kutatásához, a
+közfeladatok ellátásához vagy az állampolgári jogok érvényesítéséhez
+nélkülözhetetlen, más forrásból nem vagy csak részlegesen megismerhető adatot
+tartalmaz.
+
+**levéltári anyag** – Az irattári anyagnak, továbbá a természetes személyek
+iratainak levéltárban őrzött maradandó értékű része, valamint a védetté
+nyilvánított maradandó értékű magánirat.
+
+**selejtezés** – Az iratok meghatározott rend szerinti kiválogatása és
+megsemmisítése; a kutatható forrásbázis határa itt dől el.
+
+**proveniencia elve** – A levéltári rendezés alapelve: egy iratképző szerv
+anyagát nem szabad más szervek irataival összekeverni, és meg kell őrizni a
+szerv saját belső rendjét.
+
+**pertinencia elve** – A proveniencia ellentéte: az iratok tárgy, hely vagy idő
+szerinti rendezése. Ma kivételes; jellemzően a középkori oklevélgyűjteményeknél
+és a tervtáraknál találkozni vele.
+
+**fond** – Egy iratképző szerv szervesen összetartozó iratanyaga; a levéltári
+rendszerezés legfelső szintje.
+
+**levéltári jelzet** – Az iratanyag szabványos azonosítója, amely az
+országkódot, az intézmény azonosítóját és a hierarchia szintjeit tartalmazza;
+levéltári forrásra ezzel kell hivatkozni.
+
+**közlevéltár** – A nem selejtezhető köziratokkal kapcsolatos levéltári
+feladatokat végző, közfeladatot ellátó szerv által fenntartott levéltár.
+
+**nyilvános magánlevéltár** – Nem közfeladatot ellátó szerv vagy természetes
+személy által fenntartott, nyilvánosan kutatható levéltár; legfontosabb
+csoportjuk az egyházi levéltáraké.
+
+**védelmi idő** – A személyes adatot tartalmazó levéltári anyag kutatási
+korlátozása: az érintett halálozási évét követő 30 év, illetve – ha a halálozás
+nem ismert – a születéstől számított 90 év, ha egyik sem ismert, az irat
+keletkezésétől számított 60 év.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- **1995. évi LXVI. törvény** a köziratokról, a közlevéltárakról és a
+  magánlevéltári anyag védelméről. Nemzeti Jogszabálytár,
+  <https://njt.hu/jogszabaly/1995-66-00-00> (elérve: 2026. 08. 22.).
+- **Magyar Nemzeti Levéltár Kutatószolgálata**: *Közlemény a mesterséges
+  intelligencia használatáról a kutatás során.* 2026. 08. 19.
+  <https://mnl.gov.hu/> (elérve: 2026. 08. 22.).
+
+### Ajánlott irodalom {-}
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+**Ide levéltártani szakirodalom kell.** Javasolt kiegészítés: egy hazai
+levéltártani kézikönyv, a levéltári segédletekről szóló módszertani irodalom,
+valamint a *Levéltári Közlemények* és a *Levéltári Szemle* vonatkozó tanulmányai.
+A **Magyarországi levéltárak kiadványai** gyűjtemény a Hungaricanán érhető el:
+<https://library.hungaricana.hu/hu/collection/magyarorszagi_leveltarak_kiadvanyai/>
+:::
+
+## Linkek és eszközök
+
+| Név | URL | Mire jó? |
+|---|---|---|
+| Elektronikus Levéltári Portál | <https://www.eleveltar.hu/> | az MNL és a BFL nyilvántartása, kutatói kérések |
+| Magyar Nemzeti Levéltár | <https://mnl.gov.hu/> | az intézmény és tagintézményei, hírek, kutatószolgálat |
+| AdatbázisokOnline | <https://adatbazisokonline.mnl.gov.hu/> | az MNL adatbázis-gyűjtő felülete |
+| Hungaricana | <https://hungaricana.hu/> | digitalizált levéltári, könyvtári és múzeumi anyag |
+| Magyarországi levéltárak kiadványai | <https://library.hungaricana.hu/hu/collection/magyarorszagi_leveltarak_kiadvanyai/> | levéltári segédletek és kiadványok |
+| Nemzeti Jogszabálytár | <https://njt.hu/> | a levéltári törvény hatályos szövege |

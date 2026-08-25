@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A Széchényi Híd tizennégy gyűjteménye három családban: katalógusok, klasszikus digitális szolgáltatások és új generációs gyűjtemények.">
+<title>Mi van a Széchényi Híd mögött?</title>
+<defs><marker id="o1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="15.6" font-weight="bold" fill="#5c6b7a" letter-spacing="1.82">EGY KERESÉS – A NEMZETI KÖNYVTÁR TIZENNÉGY GYŰJTEMÉNYE</text>
+
+<rect x="290" y="42" width="340" height="44" rx="6" fill="#5b4e77"/>
+<text x="460" y="70" text-anchor="middle" font-size="19.5" font-weight="bold" fill="#ffffff" letter-spacing="1.30">SZÉCHÉNYI HÍD</text>
+<text x="646" y="60" font-size="15.0" fill="#5c6b7a">4 milliónál több rekord</text>
+<text x="646" y="77" font-size="15.0" fill="#5c6b7a">egyetlen keresőmezőből</text>
+
+<path d="M380,90 L170,124" fill="none" stroke="#5c6b7a" stroke-width="1.5" marker-end="url(#o1)"/>
+<path d="M460,90 L460,124" fill="none" stroke="#5c6b7a" stroke-width="1.5" marker-end="url(#o1)"/>
+<path d="M540,90 L750,124" fill="none" stroke="#5c6b7a" stroke-width="1.5" marker-end="url(#o1)"/>
+
+<rect x="24" y="132" width="278" height="248" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+<text x="163" y="158" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#2f855a" letter-spacing="1.04">1. KATALÓGUSOK</text>
+<text x="163" y="176" text-anchor="middle" font-size="14.3" fill="#5c6b7a">mi létezik, és hol van meg?</text>
+<text x="42" y="204" font-size="16.3" font-weight="bold" fill="#1f2933">OSZK-katalógus</text>
+<text x="42" y="220" font-size="15.0" fill="#5c6b7a">a nemzeti könyvtár állománya</text>
+<text x="42" y="244" font-size="16.3" font-weight="bold" fill="#1f2933">KSZK-katalógus</text>
+<text x="42" y="260" font-size="15.0" fill="#5c6b7a">Könyvtártudományi Szakkönyvtár</text>
+<text x="42" y="284" font-size="16.3" font-weight="bold" fill="#1f2933">Kézirattári katalógus</text>
+<text x="42" y="300" font-size="15.0" fill="#5c6b7a">kéziratok, hagyatékok</text>
+<text x="42" y="332" font-size="15.0" font-style="italic" fill="#2f855a">Ide tartozik a kötelespéldány:</text>
+<text x="42" y="349" font-size="15.0" font-style="italic" fill="#2f855a">minden Magyarországon megjelent</text>
+<text x="42" y="366" font-size="15.0" font-style="italic" fill="#2f855a">kiadványból ide is kerül egy példány.</text>
+
+<rect x="320" y="132" width="278" height="248" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="459" y="158" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#2b6cb0" letter-spacing="1.04">2. KLASSZIKUS DIGITÁLIS</text>
+<text x="459" y="176" text-anchor="middle" font-size="14.3" fill="#5c6b7a">amit teljes szöveggel elolvashat</text>
+<text x="338" y="204" font-size="16.3" font-weight="bold" fill="#1f2933">MEK</text>
+<text x="338" y="220" font-size="15.0" fill="#5c6b7a">Magyar Elektronikus Könyvtár</text>
+<text x="338" y="244" font-size="16.3" font-weight="bold" fill="#1f2933">EPA</text>
+<text x="338" y="260" font-size="15.0" fill="#5c6b7a">Elektronikus Periodikaarchívum</text>
+<text x="338" y="284" font-size="16.3" font-weight="bold" fill="#1f2933">DKA</text>
+<text x="338" y="300" font-size="15.0" fill="#5c6b7a">Digitális Képarchívum</text>
+<text x="338" y="324" font-size="16.3" font-weight="bold" fill="#1f2933">Bibliotheca Corvina Virtualis</text>
+<text x="338" y="340" font-size="15.0" fill="#5c6b7a">a digitalizált corvinák</text>
+<text x="338" y="356" font-size="15.0" font-style="italic" fill="#2b6cb0">Az EPA 2026 első felében</text>
+<text x="338" y="372" font-size="15.0" font-style="italic" fill="#2b6cb0">6,5 millió oldallal nőtt.</text>
+
+<rect x="616" y="132" width="278" height="248" rx="6" fill="#f3eefc" stroke="#6b46c1" stroke-width="2"/>
+<text x="755" y="158" text-anchor="middle" font-size="16.3" font-weight="bold" fill="#6b46c1" letter-spacing="1.04">3. ÚJ GENERÁCIÓS</text>
+<text x="755" y="176" text-anchor="middle" font-size="14.3" fill="#5c6b7a">különgyűjteményi forrásanyag</text>
+<text x="634" y="198" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Copia</tspan> – digitális kézirattár</text>
+<text x="634" y="219" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Fotótér</tspan> – történeti fényképek</text>
+<text x="634" y="240" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Földabrosz</tspan> – térképek</text>
+<text x="634" y="261" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Hangtár</tspan> – gramofonfelvételek</text>
+<text x="634" y="282" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Könyvjegytár</tspan> – ex librisek</text>
+<text x="634" y="303" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Nevezetes apróságok</tspan> –</text>
+<text x="644" y="319" font-size="15.0" fill="#1f2933">plakát, röplap, aprónyomtatvány</text>
+<text x="634" y="340" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">Régi Ritka</tspan> – RMK, metszet, röplap</text>
+<text x="634" y="362" font-size="15.0" font-style="italic" fill="#6b46c1">Eredetiben csak külön engedéllyel</text>
+<text x="634" y="377" font-size="15.0" font-style="italic" fill="#6b46c1">kutatható dokumentumok.</text>
+
+<line x1="24" y1="404" x2="894" y2="404" stroke="#d7dee5"/>
+<text x="24" y="428" font-size="16.9" font-weight="bold" fill="#1f2933">Miért érdemes ezt észben tartani?</text>
+<text x="24" y="452" font-size="16.3" fill="#1f2933">A harmadik oszlop tartalma <tspan font-style="italic">forrás</tspan>, nem szakirodalom: plakát, röplap, fénykép, kézirat, ex libris.</text>
+<text x="24" y="472" font-size="16.3" fill="#1f2933">Egy szemináriumi dolgozathoz itt talál olyan anyagot, amit sem a Google, sem egy egyetemi</text>
+<text x="24" y="492" font-size="16.3" fill="#1f2933">katalógus nem hoz ki.</text>
+<text x="24" y="522" font-size="15.6" font-style="italic" fill="#5c6b7a">A Széchényi Híd 2026 nyarán indult. A gyűjteménylistát és a rekordszámot a szolgáltatás saját</text>
+<text x="24" y="540" font-size="15.6" font-style="italic" fill="#5c6b7a">ismertetője és az OSZK 2026. július 20-i közleménye alapján rögzítettük; ellenőrizve: 2026. 08. 22.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" width="920" height="480" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A digitális történettudomány a digitális bölcsészet egyik ága; mellettük áll a digitális kulturális örökség, amely nem módszer, hanem tartalom.">
+<title>Három fogalom viszonya</title>
+
+<text x="24" y="26" font-size="15.6" font-weight="bold" fill="#5c6b7a" letter-spacing="1.82">KÉT FOGALOM EGYMÁSBAN – A HARMADIK MELLETTÜK ÁLL</text>
+
+<rect x="24" y="48" width="520" height="216" rx="8" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2.4"/>
+<text x="44" y="78" font-size="19.5" font-weight="bold" fill="#2b6cb0">DIGITÁLIS BÖLCSÉSZET</text>
+<text x="44" y="100" font-size="15.6" fill="#1f2933">Digitális eszközök használata a bölcsészet-</text>
+<text x="44" y="118" font-size="15.6" fill="#1f2933">tudományokban – irodalom, nyelvészet,</text>
+<text x="44" y="136" font-size="15.6" fill="#1f2933">művészettörténet, néprajz, történelem.</text>
+
+<rect x="44" y="152" width="480" height="96" rx="6" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="64" y="180" font-size="18.2" font-weight="bold" fill="#2b6cb0">DIGITÁLIS TÖRTÉNETTUDOMÁNY</text>
+<text x="64" y="202" font-size="15.6" fill="#1f2933">Ugyanez, a <tspan font-weight="bold">történeti kutatásra</tspan> szakosodva:</text>
+<text x="64" y="220" font-size="15.6" fill="#1f2933">levéltári források, adatbázisok, történeti térképek,</text>
+<text x="64" y="238" font-size="15.6" fill="#1f2933">prozopográfia, hálózatelemzés.</text>
+
+<rect x="568" y="48" width="328" height="216" rx="8" fill="#fdf0e7" stroke="#c05621" stroke-width="2.4"/>
+<text x="588" y="78" font-size="19.5" font-weight="bold" fill="#c05621">DIGITÁLIS KULTURÁLIS</text>
+<text x="588" y="98" font-size="19.5" font-weight="bold" fill="#c05621">ÖRÖKSÉG</text>
+<text x="588" y="124" font-size="15.6" fill="#1f2933">Nem módszer, hanem <tspan font-weight="bold">tartalom</tspan>:</text>
+<text x="588" y="142" font-size="15.6" fill="#1f2933">a közgyűjtemények digitalizált</text>
+<text x="588" y="160" font-size="15.6" fill="#1f2933">anyaga és az azt közzétevő</text>
+<text x="588" y="178" font-size="15.6" fill="#1f2933">platformok.</text>
+<text x="588" y="206" font-size="15.6" font-style="italic" fill="#c05621">Két meghatározó platform:</text>
+<text x="588" y="226" font-size="16.3" font-weight="bold" fill="#1f2933">Europeana · Hungaricana</text>
+
+<text x="24" y="296" font-size="16.9" font-weight="bold" fill="#1f2933">Miért nem mindegy, melyiket mondjuk?</text>
+
+<rect x="24" y="310" width="430" height="76" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.4"/>
+<text x="40" y="334" font-size="15.6" fill="#1f2933">A <tspan font-weight="bold">digitális bölcsészet</tspan> a tágabb keret: közös</text>
+<text x="40" y="352" font-size="15.6" fill="#1f2933">eszközök, közös módszertani viták, közös</text>
+<text x="40" y="370" font-size="15.6" fill="#1f2933">konferenciák és folyóiratok.</text>
+
+<rect x="466" y="310" width="430" height="76" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.4"/>
+<text x="482" y="334" font-size="15.6" fill="#1f2933">A <tspan font-weight="bold">digitális történettudomány</tspan> ezen belül a</text>
+<text x="482" y="352" font-size="15.6" fill="#1f2933">saját kérdéseit teszi fel: a forráskritikáét, a</text>
+<text x="482" y="370" font-size="15.6" fill="#1f2933">reprezentativitásét, a jelzetét, a hivatkozásét.</text>
+
+<rect x="24" y="400" width="872" height="62" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.6"/>
+<text x="40" y="424" font-size="16.3" font-weight="bold" fill="#c53030">A legfontosabb, ami mindháromra igaz</text>
+<text x="40" y="448" font-size="16.3" fill="#1f2933">A digitális eszköz <tspan font-weight="bold">nem váltja ki</tspan> a forráskritikát, hanem kiegészíti – ezt nevezzük <tspan font-weight="bold">eszközkritikának</tspan>.</text>
+</svg>

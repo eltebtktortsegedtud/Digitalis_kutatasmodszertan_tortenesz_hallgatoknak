@@ -1,0 +1,26 @@
+# Fordítási melléktermékek – ezek a forrásból bármikor előállnak
+_preview/
+_publikalas/
+_book/
+_bookdown_files/
+
+# Python
+__pycache__/
+*.pyc
+
+# A pandoc alapsablonjából generált köztes fájl (a sablon.docx viszont
+# verziókövetett, mert az a bemenet)
+eszkozok/_alap-reference.docx
+
+# Operációs rendszer
+.DS_Store
+Thumbs.db
+
+# Megoldókulcsok – NEM kerülhetnek nyilvános repóba. A fájl maga is ezt írja:
+# „Kérjük, ne ossza meg a hallgatókkal.” Az oktatóknak külön kell eljuttatni.
+oktatoi-segedlet.md
+
+# Szerkesztői munkapéldányok, korrektúrázott Word-fájlok
+*_korr*.docx
+~$*
+_site/

@@ -1,0 +1,1189 @@
+# Könyvtári keresőfelületek: katalógusok és közös keresők {#szakirodalomkereses}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas) |
+| **Folytatás** | [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet a Canvas-tananyag `02_01`, `02_04`, `02_05` és `02_08` oldalain
+alapul, kiegészítve a szerkesztő 2026. augusztusi, dokumentált próbakereséseivel.
+
+**A fejezet 2026 augusztusában kettévált**, mert egyetlen fejezetben már
+nyolcezer szónál is többet tett ki. Itt a **kiadványszintű** keresés szerepel:
+a nemzeti könyvtár, a közkönyvtárak és az egyetemi könyvtárak katalógusai. A
+**cikkszintű és a nemzetközi** keresés – MATARKA, Google Scholar, JSTOR – önálló
+fejezetbe került: [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses).
+
+A tartalomjegyzék szerint ide tartozna a **MOKKA** részletes bemutatása is; ahhoz
+nincs anyag a mappában. Képernyőképek pótlása szükséges: a Canvas-anyag képei
+külső (canvas.elte.hu) hivatkozások, amelyek az exportban nem szerepelnek.
+:::
+
+## Miről szól ez a fejezet?
+
+A kutatás második lépése – a kutatási kérdés megfogalmazása után – a szakirodalom
+feltárása. Ez a fejezet azokat a felületeket mutatja be, amelyek a **kiadvány
+egészéről** tudnak: megvan-e egy könyv, hol van meg, és kikölcsönözhető-e.
+Három nagy felületet mutat be közelről – a nemzeti könyvtár
+[Széchényi Hídját](#oszk), az [ELTEfindet](#eltefind) és az
+[EDIT](#edit) repozitóriumot –, mert ezek logikája a többi magyar könyvtári
+felületre is átvihető.
+
+A **cikkekre** irányuló és a nemzetközi keresés a következő fejezetben
+következik: [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses).
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönbözteti a könyvtári katalógust, a repozitóriumot és a közös keresőt
+   (discovery), és megnevezi, melyiket milyen kérdéshez érdemes választani;
+2. önállóan lefuttat egy keresést az ELTE könyvtári katalógusában, és
+   megállapítja, hogy egy kötet kölcsönözhető-e vagy csak helyben olvasható;
+3. tudatosan választ mezőt: megkülönbözteti a szabad szavas, a pontos kifejezéses
+   és a **tárgyszavas** keresést, és megindokolja, mikor melyik való;
+4. alkalmazza a könyvtári keresők operátorait (csonkolás, elmosódó keresés,
+   tartomány, logikai operátorok);
+5. megnevezi a nemzeti könyvtár gyűjteményeit, és megmondja, melyikben milyen
+   típusú **forrás** található.
+:::
+
+## Bevezetés
+
+A kutatásmódszertan egyik alapvető eleme a tudományos források
+hatékony felkutatása, rendszerezése és felhasználása. A történeti kutatás során
+számos olyan online eszköz áll rendelkezésre, amelyek segítenek a releváns
+szakirodalom és források elérésében, valamint a megfelelő hivatkozások
+kezelésében.
+
+Három eszköztípust érdemes megkülönböztetni, mert más-más kérdésre adnak
+választ:
+
+- a **könyvtári katalógus** arra válaszol, hogy *hol van meg fizikailag* egy mű,
+  és kölcsönözhető-e;
+- a **repozitórium** arra, hogy *elérhető-e teljes szöveggel* egy publikáció;
+- a **tudományos keresőmotor** arra, hogy *létezik-e egyáltalán* irodalom egy
+  témában, és ki idézte.
+
+Jó kutatói gyakorlat mindhármat használni, mert egyikük sem teljes. Ez a
+fejezet az első kettőt tárgyalja ebben a sorrendben; a harmadikkal, a
+tudományos keresőmotorokkal a
+[Cikkszintű és nemzetközi keresés](#cikkszintu-kereses) fejezet foglalkozik.
+
+## 1. Könyvtári keresőfelületek
+
+A könyvtári keresőfelületek elengedhetetlen eszközök a történészhallgatók
+számára, mivel segítségükkel gyorsan és hatékonyan megtalálhatók a releváns
+nyomtatott és digitális források.
+
+### 2.1 Országos Széchényi Könyvtár: a Széchényi Híd {#oszk}
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ez az alfejezet a szolgáltatás saját ismertetője és súgója, az OSZK 2026.
+július 20-i közleménye, valamint a szerkesztő próbakeresései alapján készült,
+**2026. augusztus 22-i állapot szerint**. A **Széchényi Híd 2026 nyarán
+indult**, tehát friss szolgáltatás – a tételszámok és a gyűjteménylista
+félévente frissítendő, és a felület változásait a következő kiadásban követni
+kell. Képernyőképek pótlása szükséges.
+:::
+
+**Az eszköz alapadatai**
+
+| | |
+|---|---|
+| **Eszköz neve** | Széchényi Híd (az OSZK közös keresőfelülete) |
+| **URL** | <https://szechenyihid.oszk.hu/> |
+| **Üzemeltető** | Országos Széchényi Könyvtár |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül kereshető |
+| **Regisztráció** | Csak a kényelmi funkciókhoz (mentett listák, keresési előzmények). **Nem azonos a könyvtári beiratkozással.** |
+| **Tartalomtípus** | Könyv, időszaki kiadvány, cikk, kézirat, kotta, térkép, plakát, kisnyomtatvány, fénykép, hangfelvétel, ex libris, metszet |
+| **Időkörök** | A középkori kódexektől napjainkig |
+| **Méret** | 14 gyűjtemény, összesen több mint 4 millió rekord (2026. 07.) |
+
+Az **Országos Széchényi Könyvtár** Magyarország **nemzeti könyvtára**. Ez nem
+rangsor kérdése: a nemzeti könyvtárnak törvényben rögzített feladata, hogy a
+**hungarikát** – a Magyarországon megjelent, a magyar nyelvű és a magyar
+vonatkozású kiadványokat – teljességre törekedve gyűjtse és megőrizze.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: kötelespéldány**
+
+Jogszabályi kötelezettség, amelynek alapján a kiadóknak minden Magyarországon
+megjelent kiadványból ingyenes példányt kell beszolgáltatniuk – ezek egyike a
+nemzeti könyvtárba kerül.
+
+**Miért fontos ez a történésznek?** Mert ebből következik, hogy az OSZK
+katalógusa nem válogatás, hanem – elvben – **teljes lista**. Ha egy magyar
+kiadványt itt sem talál meg, akkor jó eséllyel valóban nem létezik olyan
+címen. Ez az egyetlen olyan magyar katalógus, amelynél a **nulla találat
+tényleg érv**.
+:::
+
+#### 2.1.1 Mi van a Széchényi Híd mögött?
+
+Az OSZK 2026 nyarán indította el a **Széchényi Hidat**, amely egyetlen
+keresőmezőből teszi kereshetővé a katalógusait és a digitális
+tartalomszolgáltatásait. Korábban ezek külön felületek voltak, és a
+felhasználóknak előre kellett tudniuk, melyikben érdemes keresniük – épp ezt a döntéskényszert
+szünteti meg a Híd.
+
+![**1. ábra.** A Széchényi Híd nyitóoldala. *(Képernyőkép, 2026. 08. 23.)*](images/oszk/03-nyitooldal.jpg)
+
+![**2. ábra.** A Széchényi Híd tizennégy gyűjteménye három családban.](images/oszk/01-szechenyi-hid.svg)
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A harmadik oszlop a legfontosabb egy történésznek.** A *Copia*, a *Fotótér*,
+a *Földabrosz*, a *Hangtár*, a *Könyvjegytár*, a *Nevezetes apróságok* és a
+*Régi Ritka* nem szakirodalmat, hanem **forrást** ad közre: kéziratot, fényképet,
+térképet, plakátot, röplapot, aprónyomtatványt, hangfelvételt.
+
+Ezek jórészt olyan dokumentumok, amelyeket eredetiben csak külön kutatási
+engedéllyel lehetne kézbe venni.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Mit jelent a 2026-os tartalombővítés?**
+
+Az OSZK közleménye szerint a könyvtár 2026 nyaráig **15 millió oldalnyi új
+digitális tartalmat** tett elérhetővé. A történész számára ebből három tétel
+számít igazán:
+
+- az **EPA** közel **6,5 millió oldallal** bővült: több mint hétszáz
+  periodikacím, közel félmillió lapszám – a 19. század közepétől az 1950-es
+  évek elejéig terjedő **helyi sajtó** Erdélyből, a Felvidékről, a Délvidékről,
+  Kárpátaljáról és több vármegyéből, **teljes szöveggel kutathatóan**;
+- ugyanitt vált elérhetővé a **Magyar Távirati Iroda 1945–1987 közötti
+  híranyaga**, önmagában több mint másfél millió oldal;
+- a **MEK**-be bekerült Szabó Károly *Régi Magyar Könyvtár*-bibliográfiája
+  alapján az 1531 és 1711 között megjelent magyar nyelvű művek közel **1300
+  tétele**.
+
+A helyi sajtó teljes szövegű kereshetősége módszertani fordulat: eddig ehhez az
+anyaghoz mikrofilmolvasó gépek kellettek. **Ez ugyanakkor új forráskritikai
+kötelezettséget is jelent** – a teljes szövegű keresés OCR-en alapul, amelynek
+hibáiról a [Digitalizálás és OCR](#ocr) fejezet szól.
+:::
+
+#### 2.1.2 A keresőmezők – és egy különleges
+
+A Híd mezőválasztója hét lehetőséget kínál: *Minden mező*, *Cím*, *Szerző*,
+*Tárgyszó*, *Jelzet*, *ISBN/ISSN* – és **Possessor**. Az összetett keresésben
+ehhez jön még a *Kiadó* és a *Sorozat*.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: possessor (birtokosbejegyzés)**
+
+Egy régi könyv vagy kézirat **korábbi tulajdonosa**, akit rendszerint a kötetbe
+írt tulajdonosi bejegyzés, ex libris vagy szuperexlibris azonosít. A
+katalogizálók ezt külön mezőben rögzítik.
+
+**Mire jó?** Arra, hogy ne a *tartalom*, hanem a **könyv sorsa** felől lehessen
+kérdezni: mi volt egy főúri könyvtárban, mit olvasott egy adott család, hogyan
+szóródott szét egy gyűjtemény. Ez a könyvtörténet és az olvasmánytörténet
+alapkérdése.
+:::
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Keresés tulajdonosra**
+
+A `Apponyi` keresőszó a **Possessor** mezőben 2026. augusztus 22-én **14
+találatot** adott. Köztük:
+
+> „Jani Panonii (Pannonii) episcopi quinquecclesiensis (Pécs) de vita et
+> laudibus epistola Baptistae Guarini Veronensis. Ferrariae 1467."
+> — *Poss.: Apponyi gyűjtemény*, kézirat
+
+Vagyis: egyetlen mezőváltással előhívható, mi került a nemzeti könyvtárba gróf
+**Apponyi Sándor** gyűjteményéből. Ugyanez a keresés semmit nem adna a *Minden
+mező* beállításban értelmezhető formában, mert ott a szó szerzőként és címként
+is találatot hozna.
+:::
+
+#### 2.1.3 A tárgyszó, amely hidat épít
+
+Ugyanazt a keresést háromféleképpen is le lehet futtatni, és a három eredmény
+egészen mást mutat. Az alábbi próbát a Széchényi Hídon és – összevetésül – az
+[EDIT](#edit) repozitóriumban is elvégeztük; az EDIT-ről a 2.3.6. alfejezetben
+lesz szó részletesen.
+
+![**3. ábra.** Ugyanaz a három keresés két gyűjteményben – és egy tétel, amelyet csak a tárgyszó talál meg.](images/oszk/02-targyszo-hidja.svg)
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy román nyelvű könyv, amelyet magyarul keresve talál meg**
+
+| Ahogy kerestem | EDIT | Széchényi Híd |
+|---|---:|---:|
+| `Dózsa György` (minden mező) | 594 | **463** |
+| `"Dózsa György"` (pontos kifejezés) | 252 | **400** |
+| Tárgyszó = `"Dózsa György"` | 0 | **218** |
+
+A nemzeti könyvtárban tehát **218 olyan tétel** van, amelyről egy katalogizáló
+kimondta: *ez Dózsa Györgyről szól*. A találati lista első tétele pedig ez:
+
+> **Gheorghe Doja** / Chirtoacǎ, Pavel. [s.l.] : Editura Partidului, 1946.
+> 20 p. Nyelv: **román**. Sorozat: *Luptǎtori pentru libertatea poporului
+> Român*. Jelzet: 21.362/1, OSZK Törzsgyűjtemény.
+> **Tárgyszó: Dózsa > György**
+
+**Álljunk meg itt egy pillanatra.** Ennek a könyvnek a címében nem szerepel az,
+hogy „Dózsa György" – a címe románul van. Szabad szavas kereséssel, magyar
+keresőszóval **soha nem került volna elő**. Azért találjuk meg mégis, mert egy
+könyvtáros a feldolgozáskor hozzáírta a magyar névalakot mint tárgyszót.
+
+A tárgyszó itt tehát nem szűkítő, hanem **híd két nyelv között**.
+
+**És ez még nem minden.** A rekord „Hasonló tételek" listája további román
+nyelvű Dózsa-irodalmat kínál: *Doja : poem* (Székely János), *Coroana pentru
+Doja* (Ardeleanu Aurel Gheorghe), *Războiul ţărănesc din anul 1514 de sub
+conducerea lui Gheorghe Doja* (Pascu Ştefan). Egy magyar szakirodalmi keresés
+ezt a réteget teljesen elveszítené – pedig egy Dózsa-dolgozatban a román
+recepció önálló kérdés.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A tárgyszó nem varázsszó.** Ugyanaz a példa mutatja a korlátját is: az
+EDIT-ben nulla találat jött, mert ott senki nem adott ilyen tárgyszót. A
+tárgyszó **emberi munka eredménye**, és csak ott van, ahol elvégezték. Minél
+nagyobb és régebbi egy katalógus, annál megbízhatóbb; egy frissen épített
+repozitóriumban gyakran hiányzik.
+:::
+
+#### 2.1.4 Gyakorlás: melyik OSZK-gyűjteményben keresne? {#oszk-gyakorlo}
+
+Hat kutatási helyzet. A Híd egyszerre keres mindenben – de érdemes tudni, hogy
+melyik gyűjteményből jön a válasz, mert a *Tartalomszolgáltatás* fazettával
+egyből oda lehet szűkíteni.
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="oszkGyakorlo">
+<div class="gyakorlo-allapot"><span id="ozHaladas">1 / 6</span> · helyes: <span id="ozPont">0</span></div>
+<div class="gyakorlo-kartya">
+<div class="gyakorlo-cimke">A KUTATÁSI HELYZET</div>
+<p class="gyakorlo-dok" id="ozEset"></p>
+</div>
+<div class="gyakorlo-gombok" id="ozGombok"></div>
+<div class="gyakorlo-valasz" id="ozValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="ozTovabb" hidden>Következő &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="ozUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var esetek=[
+{e:"Egy 1908-as kolozsvári napilap cikkére lenne szüksége egy helyi eseményről.",h:"epa",m:"Az Elektronikus Periodikaarchívum. A 2026-os bővítés éppen az erdélyi, felvidéki, délvidéki és kárpátaljai helyi sajtót tette teljes szöveggel kutathatóvá a 19. század közepétől az 1950-es évek elejéig."},
+{e:"Egy 1650-es évekbeli magyar nyelvű nyomtatvány szövegét szeretné elolvasni.",h:"regi",m:"A Régi Ritka szolgáltatás közli az 1711-ig megjelent magyar nyelvű régi nyomtatványokat (RMK I.), a metszet- és a röplapgyűjteménnyel együtt. Ezek eredetiben csak külön kutatási engedéllyel tanulmányozhatók."},
+{e:"Egy 19. századi író levelezését keresi, kéziratban.",h:"copia",m:"A Copia a nemzeti könyvtár digitális kézirattára: levelezések, naplók, kötetes kéziratok, kéziratos kották. A Babits-levélhagyaték feldolgozásával indult, és mintegy 10 600 kéziratos dokumentumot tesz távolról elérhetővé."},
+{e:"Az 1956-os forradalom napjaiban készült röplapokat és falragaszokat keres.",h:"aprosag",m:"A Nevezetes apróságok szolgáltatásban van az 1956-os gyűjtemény: a forradalom napjaiban és a megtorlás idején keletkezett szöveges nyomtatványok, plakátok, aprónyomtatványok."},
+{e:"Egy 1930-as évekbeli magyar település utcaképét szeretné látni korabeli fényképen.",h:"foto",m:"A Fotótér a Történeti Fénykép- és Interjútár 600 000 fényképéből ad válogatást: városképek, enteriőrök, eseményfotók és portrék az 1840-es évektől a 20. század derekáig. Képre a Digitális Képarchívum is jó lehet."},
+{e:"Ellenőrizni szeretné, megjelent-e valaha Magyarországon egy adott címmel könyv.",h:"katalogus",m:"Az OSZK-katalógus. A kötelespéldány-rendszer miatt ez az egyetlen olyan magyar katalógus, ahol a nulla találat komoly érv amellett, hogy a kiadvány nem létezik."}
+];
+var cimkek={katalogus:"OSZK-katalógus",epa:"EPA (periodikaarchívum)",copia:"Copia (kézirattár)",regi:"Régi Ritka",aprosag:"Nevezetes apróságok",foto:"Fotótér / Képarchívum"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var esetE=el("ozEset"),gombokE=el("ozGombok"),valaszE=el("ozValasz");
+var tovabbE=el("ozTovabb"),ujraE=el("ozUjra"),haladasE=el("ozHaladas"),pontE=el("ozPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+esetE.textContent=e.e;
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.h);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.h]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A válasz: "+cimkek[e.h]+".</strong> "+e.m;
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". A Széchényi Híd egyszerre keres mindenben, tehát a rossz tipp sem végzetes – de ha tudja, melyik gyűjteményt várja, a Tartalomszolgáltatás fazettával egy kattintással odaszűkíthet.</p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Melyik OSZK-gyűjteményben keresne?**
+
+Döntse el minden helyzetről, melyik gyűjtemény adja a választ: **OSZK-katalógus**,
+**EPA**, **Copia**, **Régi Ritka**, **Nevezetes apróságok** vagy
+**Fotótér / Digitális Képarchívum**.
+
+| # | A kutatási helyzet |
+|---|---|
+| 1 | Egy 1908-as kolozsvári napilap cikke egy helyi eseményről. |
+| 2 | Egy 1650-es évekbeli magyar nyelvű nyomtatvány szövege. |
+| 3 | Egy 19. századi író levelezése kéziratban. |
+| 4 | Az 1956-os forradalom röplapjai és falragaszai. |
+| 5 | Egy település utcaképe korabeli fényképen, az 1930-as évekből. |
+| 6 | Megjelent-e valaha Magyarországon egy adott címmel könyv? |
+:::
+:::
+
+#### 2.1.5 A többi OSZK-adatbázis
+
+A Híd nem fed le mindent. Ezek külön felületen érhetők el:
+
+| Adatbázis | Mit tartalmaz? | URL |
+|---|---|---|
+| **NEKTÁR** | az OSZK központi online katalógusa (az OSZK, a Könyvtártudományi Szakkönyvtár és az MNM Könyvtára állománya) | <https://nektar.oszk.hu/> |
+| **MNB** | Magyar Nemzeti Bibliográfia – a hungarikát leíró nemzeti bibliográfiák közös felülete | <https://mnb.oszk.hu/> |
+| **HUMANUS** | humán tudományi cikkbibliográfia | <https://humanus.oszk.hu/> |
+| **dHUpla** | digitális bölcsészeti publikálási környezet szöveges források közreadására | – |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A **HUMANUS** a [MATARKA](#matarka) testvérfelülete: szintén cikkszintű, de
+humán tudományi tanulmányokra fókuszál, és **könyvfejezeteket is** feldolgoz –
+ami a MATARKA vakfoltja. Ha egy témára a MATARKA keveset ad, érdemes itt is
+megnézni.
+:::
+
+#### 2.1.6 Amit érdemes tudni a felület használatáról
+
+A Híd ugyanazon a keresőmotoron alapul, mint az [ELTEfind](#eltefind) – a két
+felület súgója az **operátorokról szó szerint azonos**. Amit a 2.3-as
+alfejezetben megtanul (`*`, `?`, `~`, `[… TO …]`, `AND`/`OR`/`NOT`), az itt
+ugyanúgy működik. Ez általánosítható tapasztalat: **a magyar könyvtári
+felületek nagy része ugyanarra a szoftvercsaládra épül.**
+
+A találati listát bal oldali **fazettákkal** lehet szűkíteni:
+*Tartalomszolgáltatás* (melyik gyűjteményből jött), *Dokumentumtípus*,
+*Részgyűjtemény*, *Lelőhely*, *Szerző*, *Nyelv* és *Megjelenés éve*.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A felület legveszélyesebb tulajdonsága: a szűrők megmaradnak.** A
+szolgáltatás saját ismertetője mondja ki: ha a szűrőket nem törli, és a
+logóra kattintva visszatér a kezdőoldalra, **a szűrők érvényben maradnak**, és
+az új keresés is csak azon a leszűkített halmazon fut.
+
+A gyakorlati következmény: fél órával később nulla találatot kap valamire, ami
+biztosan létezik – mert egy régen elfelejtett „kézirat" szűrő még mindig aktív.
+**Új keresés előtt mindig nézze meg a találati lista fölötti szűrősávot**, és
+használja a „Szűrők törlése" gombot.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Három funkció, amit érdemes kihasználni:
+
+1. **Permalink.** Minden tételnek van állandó hivatkozása – ezt tegye a
+   jegyzetébe, ne a böngésző címsorából másolt URL-t, mert az a keresési
+   munkamenethez kötődik.
+2. **Exportálás.** A tételek és a mentett listák több formátumba
+   exportálhatók, és a rendszer **Zotero-kompatibilis** (lásd a
+   [Zotero](#zotero) fejezetet).
+3. **Keresési előzmények.** Bejelentkezve visszanézhető, milyen kifejezéssel és
+   milyen szűrőkkel keresett, és hány találatot kapott. A keresések elmenthetők
+   és újrafuttathatók – ez a **kutatás megismételhetőségének** eszköze.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A regisztráció nem beiratkozás.** A Széchényi Hídon létrehozott fiók a
+kényelmi funkciókhoz kell, és teljesen független az OSZK olvasói
+nyilvántartásától. Ha eredeti dokumentumot szeretne kézbe venni, **be kell
+iratkoznia** – ez személyesen intézhető a Budavári Palota F épületében.
+:::
+
+### 2.2 Fővárosi Szabó Ervin Könyvtár (FSZEK)
+
+A **Fővárosi Szabó Ervin Könyvtár** Budapest legnagyobb közkönyvtári hálózata.
+Történészhallgatóként két okból érdemes ismernie: van benne olyan anyag, ami
+egyetemi könyvtárban nincs, és a **Budapest Gyűjtemény** miatt a fővárostörténeti
+témák megkerülhetetlen kiindulópontja.
+
+**Az eszköz alapadatai**
+
+| | |
+|---|---|
+| **Eszköz neve** | FSZEK Online (a hálózat közös katalógusa) |
+| **URL** | <https://fszekonline.fszek.hu/> |
+| **Üzemeltető** | Fővárosi Szabó Ervin Könyvtár |
+| **Hozzáférés** | Keresés regisztráció nélkül; kölcsönzéshez és a távoli adatbázis-eléréshez beiratkozás kell |
+| **Tartalomtípus** | Könyv, folyóirat, hangzó és zenei anyag, helyismereti dokumentumok |
+| **Keresési szempontok** | Szerző, cím, tárgyszó, kiadó, tárgykör, adathordozó, szereplő |
+
+**Amit a katalógus tud.** A FSZEK Online a hálózat összes tagkönyvtárának
+állományát egyben keresi. A találati lista bal oldalán álló szűkítők (személy,
+dokumentumtípus, forrás, elektronikus hozzáférés, könyvtár, kiadó) mindegyike
+mellett ott a találatszám – ez a szűkítés a leggyakrabban kihagyott lépés.
+
+![**4. ábra.** A FSZEK Online találati listája. A bal oldali szűkítők melletti szám mutatja, hány találat esik rájuk. *(Képernyőkép, 2026. 08. 24.)*](images/fszek/01-talalati-lista.jpg)
+
+**A példányadatok.** Minden találatnál
+lenyitható a **példánylista**, és abban ott áll, hogy melyik tagkönyvtárban,
+melyik szinten vagy raktárban, milyen jelzettel és milyen státusszal (kölcsönözhető,
+helyben olvasható, kikölcsönzött) van meg a kötet. Ezt érdemes megnézni, **mielőtt**
+elindul: egy többkötetes műnél gyakran csak néhány kötet van kint a polcon, a
+többi raktári kérést igényel.
+
+![**5. ábra.** A példányadatok kinyitva. A jelzettel lehet a polcon megtalálni a kötetet vagy raktári kérést leadni. *(Képernyőkép, 2026. 08. 24.)*](images/fszek/02-peldanyadatok.jpg)
+
+A könyvtár emellett az **EBSCO Discovery Service** (EDS) felületét is
+szolgáltatja, amely a katalóguson túl az előfizetett adatbázisokat is egy
+kérdéssel szólítja meg – ugyanaz a *discovery*-logika, mint az
+[ELTEfind](#eltefind) esetében.
+
+**A különgyűjtemények.** A történeti kutatás szempontjából az egyik legfontosabb a
+**Budapest Gyűjtemény** (<https://fszek.hu/budapest>): a főváros történetére
+vonatkozó könyvek, folyóiratok, térképek, metszetek és aprónyomtatványok
+gyűjteménye. Emellett külön gyűjtemény foglalkozik a
+szociológiával (<https://fszek.hu/sociology>) – ez a 20. századi
+társadalomtörténeti témáknál hasznos –, valamint a zenei anyaggal
+(<https://fszek.hu/music>).
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Mikor menjen ide az egyetemi könyvtár helyett?**
+
+Ha a témája **Budapesthez** kötődik (városrészek, intézmények, közlekedés,
+lakásviszonyok, helyi sajtó), a Budapest Gyűjtemény olyan aprónyomtatványokat és
+helyismereti anyagot őriz, amely az egyetemi katalógusban nem szerepel. Fordítva
+is igaz: szakmonográfiákat és külföldi szakirodalmat elsősorban az
+[ELTEfind](#eltefind)-ben keressen.
+:::
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A leírás a könyvtár saját ismertetőiből és a szerkesztő próbakereséséből
+készült, **2026. augusztus 24-i állapot szerint**; a felület megnevezései, a
+gyűjteményi aloldalak és a találatszámok félévente ellenőrizendők.
+**Kiegészítendő:** képernyőkép a Budapest Gyűjtemény saját oldaláról.
+:::
+
+### 2.3 ELTE Egyetemi Könyvtár és Levéltár: az ELTEfind {#eltefind}
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ez az alfejezet a felület saját súgójából, űrlapjaiból és a szerkesztő
+próbakereséseiből készült, **2026. augusztus 22-i állapot szerint**.
+**Két korlátot érdemes tudni.** Egyrészt a próbakeresés napján az ELTEfind
+keresője órákon át adatbázishibát adott, ezért a találatszámos esettanulmány
+nem az ELTEfind-ben, hanem a vele közös indexben lévő **EDIT**-ben készült –
+a tanulság ugyanaz, de az ELTEfind-es változat pótlása javasolt. Másrészt a
+képernyőképek hiányoznak. A tételszámok félévente frissítendők.
+:::
+
+Az **ELTE Egyetemi Könyvtár** az ország egyik legrégebbi és legnagyobb egyetemi
+könyvtára; állományát az egyetem közös keresőfelületén, az **ELTEfind**-en
+lehet elérni. Ez a felület a hallgatók legelső és legtöbbet használt kutatási
+eszköze, ezért érdemes közelebbről megnézni – nem azért, mert bonyolult, hanem
+mert **a látszólag egyszerű keresőmező mögött három különböző adatbázis van**,
+és a legtöbb sikertelen keresés ebből a félreértésből fakad.
+
+**Az eszköz alapadatai**
+
+| | |
+|---|---|
+| **Eszköz neve** | ELTEfind (az ELTE közös keresőfelülete) |
+| **URL** | <https://opac.elte.hu/> |
+| **Üzemeltető** | ELTE Egyetemi Könyvtári Szolgálat |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül kereshető |
+| **Regisztráció** | ELTE-s azonosítóval: kölcsönzés hosszabbítása, előjegyzés, raktári kérés, beszerzési javaslat |
+| **Tartalomtípus** | Könyv, folyóirat, folyóiratcikk, kézirat, kisnyomtatvány, disszertáció, szakdolgozat, térkép, e-könyv |
+| **Időkörök** | Ősnyomtatványoktól napjainkig |
+| **Méret** | 41 lelőhely állománya + az EDIT repozitórium + az előfizetett adatbázisok |
+
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: közös kereső (discovery)**
+
+Olyan keresőfelület, amely több, egymástól független adatbázist szólít meg
+egyetlen űrlapról. Nem egyetlen nagy adatbázisról van szó: a felület a
+kérdést továbbítja, majd a válaszokat egységes formában jeleníti meg. Az
+ELTEfind az egyetem könyvtári rekordjait, az [EDIT](#edit) repozitórium
+tételeit és az előfizetett adatbázisokat fogja össze így.
+:::
+
+#### 2.3.1 Három fül, három adatbázis
+
+A keresőmező fölött három fül van, és **ez a legfontosabb tudnivaló az egész
+felületről**: a fülek nem nézetek ugyanazon a találathalmazon, hanem külön
+adatbázisok. Amit az egyikben nem talál meg, azt a másikban még megtalálhatja.
+
+![**6. ábra.** Egy keresőmező, három index. A fül dönti el, melyik adatbázis kapja meg a kérdést.](images/eltefind/01-harom-index.svg)
+
+Az is látszik az ábrán, hogy **a kereshető mezők fülenként eltérnek**. A
+saját katalógusban tárgyszóra és ISBN-re is kereshet, a külső adatbázisokban
+csak négy mező áll rendelkezésre. Ennek egyszerű oka van: a külső index nem az
+ELTE-é, tehát csak azt tudja, amit a szolgáltató átad belőle.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A nulla találat nem bizonyíték.** Ha egy fülön nem jön ki semmi, az arról a
+fülről szól, nem a világról. Váltson fület, mielőtt azt a következtetést vonja
+le, hogy „ez nincs meg sehol”.
+
+Ugyanez fordítva is igaz: ha a *Külső adatbázisokban* fülön talál egy
+tanulmányt, az **nem jelenti azt, hogy a könyvtárban is megvan** – az egy
+előfizetett online tartalom, amelyhez egyetemi belépés kell.
+:::
+
+#### 2.3.2 Mit tud, amit a Google nem?
+
+Egy katalógus nem attól hasznos, hogy sok találatot ad, hanem attól, hogy
+**megmondja, hol van a kötet, és kikölcsönözhető-e**. Emellett három olyan
+keresési lehetősége van, amelyet érdemes külön kiemelni, mert a hallgatók
+szinte soha nem használják őket.
+
+| Mező | Mit csinál? | Mikor való? |
+|---|---|---|
+| **Tárgyszó** | nem a szövegben keres, hanem abban, amit a katalogizáló írt be témaként | ha *a témáról szóló* műveket keres, nem a szót említőket |
+| **Tartalomjegyzék** | a kötet tartalomjegyzékében keres | tanulmánykötetek egy-egy fejezetének megtalálására |
+| **Jelzet** | a raktári jelre keres | ha a polcon egymás mellett álló műveket akarja átnézni |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A Tartalomjegyzék mező a felület legalulértékeltebb funkciója.** Egy
+tanulmánykötet katalógusrekordjában a kötet címe szerepel – a benne lévő húsz
+tanulmányé nem. Ha viszont a könyvtár feldolgozta a tartalomjegyzéket, akkor
+erre a mezőre keresve **kötetben elrejtett fejezeteket** talál meg. Ez félúton
+van a katalógus és a [MATARKA](#matarka) között: nem cikkszintű index, de
+belelát a kötetbe.
+:::
+
+#### 2.3.3 Az összetett keresés
+
+Az **Összetett** (`Search/Advanced`) űrlapon a keresés több sorból épül fel, és
+a sorok **ÉS / VAGY / ÉS NEM** viszonyba állíthatók egymással. A keresőmezők
+száma nincs korlátozva, és több **keresőcsoport** is felvehető: a csoportokon
+belüli és a csoportok közötti viszony külön állítható.
+
+A felület saját súgója egy jó példát ad arra, mire kell ez. „Kína **vagy** India
+történetéről szóló könyvek” esetén egyetlen sorba írva mindhárom szót csak
+azokat kapná meg, amelyek **mindkét** országról szólnak. A megoldás: az első
+csoportba `India` és `Kína` *vagy* viszonyban, a második csoportba `történet`,
+a csoportok között pedig „minden csoport”.
+
+Négy szűkítő is rendelkezésre áll, és ezek mutatják meg igazán, hogy ez egy
+**történészeknek való** katalógus:
+
+| Szűkítő | Mit kínál? | Miért érdekes? |
+|---|---|---|
+| **Nyelv** | kb. 100 nyelv | van benne **akkád, sumér, kopt, óegyiptomi, ógörög, egyházi szláv, óangol, ófelnémet** – ez egy ókortudományi és medievisztikai gyűjtemény lenyomata |
+| **Dokumentumtípus** | 18 típus | **kézirat, kisnyomtatvány, oklevél, disszertáció, folyóiratcikk, térkép** – nem csak könyv |
+| **Különgyűjtemény** | 17 gyűjtemény | **ősnyomtatvány, antikva, kódex, Céhlevél gyűjtemény, Hevenesi, Kaprinai, Pray, Rariora Hungarica, Régi Magyar Könyvtár, Szekfű Gyula hagyatéka** |
+| **Lelőhely** | 41 hely | a kari és intézeti könyvtáraktól az **EDIT repozitóriumig** |
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Egy hiba a szűkítőlistában – és mit tanulhatunk belőle**
+
+A *Különgyűjtemény* legördülő listájában a gyűjteménynevek között ott áll ez a
+tétel is:
+
+> `[Paris] : Éditions des Quatre jeudis, 1958-1959 ; Strasbourg : Éditions
+> Européa, 1960-1961 ; Paris : G.-P. Maisonneuve et Larose, 1962-1970`
+
+Ez nyilvánvalóan nem gyűjteménynév, hanem **egy kiadási adat, amely rossz
+mezőbe került** a katalogizálás során. Egyetlen elgépelt rekord, és a felület
+azonnal felkínálja szűkítési lehetőségként.
+
+Miért érdemes ezt megnézni? Mert megmutatja, **hogyan működik egy fazetta**: a
+felület nem előre megírt listát mutat, hanem *összegyűjti, milyen értékek
+szerepelnek abban a mezőben az adatbázisban*. Ha egy érték rossz helyre kerül,
+az nem elrejtőzik, hanem **kiül a felületre**. Ugyanezt a jelenséget látta az
+[AdatbázisokOnline](#aol) helynévállapotainál is.
+
+A tanulság a kutatásra nézve: a szűkítők nem hatóságok. Egy 0 találat jelentheti
+azt, hogy nincs ilyen – és azt is, hogy másik mezőbe írták be.
+:::
+
+![**7. ábra.** Az ELTEfind összetett keresője. *(Képernyőkép, 2026. 08. 23.)*](images/eltefind/03-osszetett.jpg)
+
+#### 2.3.4 Operátorok: amivel a keresés élesíthető
+
+A felület a súgójában közli a használható operátorokat. Ezek nem az ELTEfind
+sajátjai: a legtöbb könyvtári és tudományos keresőben ugyanígy működnek, tehát
+amit itt megtanul, azt máshol is használni fogja.
+
+| Jel | Mit csinál? | Példa | Mikor való? |
+|---|---|---|---|
+| `*` | nulla vagy több karaktert helyettesít | `kult*` → kultúra, kultúrák, kulturális | ragozott alakok együtt |
+| `?` | egyetlen karaktert helyettesít | `sz?n` → szán, szén, szín | bizonytalan betű |
+| `"…"` | pontos kifejezés | `"magyaros verselés"` | ha a szavaknak együtt kell állniuk |
+| `~` | elmosódó (fuzzy) keresés | `Tchaikovsky~` | **eltérő névátírásokra** |
+| `"…"~N` | közelítő keresés: a szavak legfeljebb N szó távolságra | `"magyaros verselés"~3` | ha köztük más is állhat |
+| `[… TO …]` | tartomány | `[1902 TO 1914]` | évkörre szűkítés |
+| `AND` `OR` `NOT` | logikai operátorok, **csupa nagybetűvel** | `magyaros NOT verselés` | kizárás, alternatívák |
+| `+` `-` | kötelező, illetve tiltott szó | `+filoxéra borászat` | egy szó mindenképp kelljen |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A `~` a történész leghasznosabb eszköze a régi neveknél.** Egy 19. századi szerző
+neve leírható két-három írásmóddal is (`Tchaikovsky`, `Csajkovszkij`,
+`Tschaikowsky`), és a katalógusban nem feltétlenül az szerepel, amit Ön beír.
+A `Csajkovszkij~` alakra keresve a rendszer a hasonló írásmódokat is behozza.
+A hasonlóság szigora 0 és 1 között állítható: `Csajkovszkij~0.8` szigorúbb,
+kevesebb, de pontosabb találatot ad.
+
+**A `NOT` önmagában nem működik.** Kell elé egy állító tag: a `NOT magyaros`
+üres eredményt ad, a `verselés NOT magyaros` viszont működik.
+:::
+
+#### 2.3.5 Egy név, három keresési mód
+
+Az alábbi próbakeresés az [EDIT](#edit)-ben készült – ez ugyanaz a tételkör,
+amely az ELTEfind első fülén is bent van, és a tanulság minden katalógusra áll.
+
+![**8. ábra.** Ugyanaz a név három keresési móddal. A csökkenő számok mindegyike jó hír.](images/eltefind/02-dozsa-tolcser.svg)
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**594 – 252 – 0**
+
+A `Dózsa György` keresés az EDIT-ben 2026. augusztus 22-én a következőt adta:
+
+| Ahogy kerestem | Találat |
+|---|---:|
+| `Dózsa György` (szabadon, minden mezőben) | **594** |
+| `"Dózsa György"` (idézőjelben, pontos kifejezésként) | **252** |
+| Tárgyszó = `Dózsa György` | **0** |
+
+**Az első szám a legrosszabb.** Idézőjel nélkül a rendszer két külön szót keres,
+és a `György` önmagában is találat: minden György nevű szerző, szereplő és
+címszereplő bekerül.
+
+**A második szám már kifejezésre szűkít – és mégis félrevezető.** A találati
+lista élén ilyen tételek állnak: *Az új gazdaság térnyerése Budapest
+városközpontjában*, *Mezőváros és szecesszió*, *Fejezetek a magyar testnevelés
+történetéből*. Egyik sem Dózsa Györgyről szól. A **Dózsa György út** és a
+**Dózsa** nevű sportegyesületek miatt kerültek be.
+
+**A harmadik szám a legőszintébb: nulla.** Az EDIT-ben **egyetlen tétel sincs,
+amelynél a katalogizáló azt a tárgyszót adta volna, hogy a mű Dózsa Györgyről
+szól**. Vagyis: a 594 találat *mind* mellékes említés.
+
+Miért fontos ez? Mert a nulla itt **hasznos válasz**. Öt perc alatt kiderült,
+hogy ebben a gyűjteményben nincs mit keresni a témában, és tovább lehet lépni
+egy másik felületre. Aki csak az 594-et látja, az órákat tölt el egy üres
+lelőhely átlapozásával.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Karakterlánc vagy személy?**
+
+A keresőmotor `Dózsa György` esetén **karakterláncot** keres. Nem tudja, hogy a
+parasztvezér, a róla elnevezett utca és a róla elnevezett sportklub három
+különböző dolog – csak azt látja, hogy ugyanaz a tizenkét karakter.
+
+Ezt a különbséget a könyvtári világban a **besorolási adat** (authority record)
+teszi meg: egy azonosítóval ellátott tétel, amely rögzíti, hogy *ez a Dózsa
+György* az 1470 körül született parasztvezér, és felsorolja a névváltozatait.
+A tárgyszó és a szerzőnév ilyen ellenőrzött mezők – ezért ad más eredményt a
+rájuk irányuló keresés, mint a szabad szöveges.
+
+Ugyanez a gondolat tér vissza az [ORCID és DOI](#orcid-doi) fejezetben (a
+kutatók és a publikációk azonosítói), és ez az alapja annak, amit az
+[adatbázisokról](#mi-az-adatbazis) szóló fejezet **entitásnak** nevez.
+:::
+
+#### 2.3.6 Az EDIT: az ELTE saját repozitóriuma {#edit}
+
+Az **EDIT** (ELTE Digitális Intézményi Tudástár) az egyetemen keletkezett és az
+egyetem által digitalizált dokumentumok tárhelye. Nem különálló világ: rekordjai
+az ELTEfind első fülén is megjelennek – a *Lelőhely* szűkítőben önálló
+lelőhelyként szerepel.
+
+**Az eszköz alapadatai**
+
+| | |
+|---|---|
+| **Eszköz neve** | EDIT – ELTE Digitális Intézményi Tudástár |
+| **URL** | <https://edit.elte.hu/> |
+| **Üzemeltető** | ELTE Egyetemi Könyvtár és Levéltár |
+| **Hozzáférés** | Ingyenes; a tételek túlnyomó része nyilvános |
+| **Regisztráció** | Csak feltöltéshez és egyes zárt tételekhez |
+| **Tartalomtípus** | Publikációk, disszertációk, egyetemi kiadványok, oklevelek, kéziratok, kisnyomtatványok, metszetek, fényképek, videók |
+| **Időkörök** | Középkori oklevelektől napjainkig |
+| **Méret** | 10 kategória, kb. 76 500 tétel (2026. 08.) |
+
+
+Tíz kategóriából áll; a tételszámok 2026. augusztus 22-én a következők voltak:
+
+| Kategória | Tétel |
+|---|---:|
+| Muzeális gyűjtemények, E-könyvtár | 31 113 |
+| ELTE Folyóiratok, kiadványok | 20 608 |
+| Publikációk | 16 886 |
+| Disszertációk (ELTE PHD) | 5 052 |
+| Egyetemi Fotótár | 900 |
+| Oktatási anyagok | 778 |
+| Könyvtári és levéltári dokumentumtár | 598 |
+| Szabadalmak, pályázati termékek | 392 |
+| Videotár | 171 |
+| Kutatástámogatás | 96 |
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Egy gyűjtemény arca a böngészőlistáiban**
+
+Az EDIT nyitóoldalán ott a szerzők és a tárgyszavak gyakorisági listája. A
+leggyakoribb „szerzők” 2026 augusztusában ezek voltak:
+
+> Mátyás (Magyarország: király ; 1443–1490) I. – **393** ·
+> Lipót (Magyarország: király, 1640–1705) I. – **303** ·
+> Zsigmond (Magyarország: király, Luxemburgi, 1368–1437) – **271**
+
+A leggyakoribb tárgyszavak pedig: **Kaprinai (7614)**, *19. sz.* (6622),
+**portré** (6196), **kisnyomtatvány** (5180), *doktori disszertáció* (3442).
+
+Ez első ránézésre furcsa: miért középkori és kora újkori uralkodók az egyetemi
+repozitórium leggyakoribb „szerzői”? Azért, mert a legnagyobb kategória a
+**muzeális gyűjtemény**: oklevelek, kéziratok, kisnyomtatványok, metszetek. Egy
+oklevél „szerzője” a kiállító uralkodó.
+
+**A tanulság módszertani.** A böngészőlisták nem a gyűjtemény fontossági
+sorrendjét mutatják, hanem azt, **mit digitalizáltak eddig**. Aki ebből arra
+következtetne, hogy az ELTE-n Mátyás király a legkutatottabb téma, az a
+digitalizálási döntéseket olvasná tudománytörténetnek. Ugyanez a csapda a
+[Fortepan](#fortepan) és az [Arcanum](#arcanum) statisztikáinál is.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Az EDIT-ben a **Tárgyszó szerinti szűkítés** külön menüpont („Témakör szerinti
+keresés”), és a találati lista oldalán is ott van fazettaként. Ha egy szabad
+szavas keresés használhatatlanul sok találatot ad, ez az első lépés a
+szűkítéshez – ahogy azt a fenti esettanulmány is mutatja.
+:::
+
+#### 2.3.7 Böngészés és a bejelentkezés
+
+A keresésen kívül **betűrendes böngészés** is van: témakör, szerző és cím
+szerint. Ez akkor hasznos, amikor még nem tudja, milyen szóra kellene keresnie
+– a lista megmutatja, milyen tárgyszavak léteznek egyáltalán.
+
+Bejelentkezés után a felület a kutatás adminisztratív részét is kezeli:
+kölcsönzés hosszabbítása, előjegyzés, raktári kérés és beszerzési javaslat. A
+találatok menthetők, exportálhatók, címkézhetők és megoszthatók; az exportált
+hivatkozás közvetlenül betölthető a [Zotero](#zotero) programba.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ha áll a katalógus.** Az online felületek időnként hibáznak – ennek az
+alfejezetnek a próbakeresései is elmaradtak egy adatbázishiba miatt. Ilyenkor
+nem kell leállni a kutatással:
+
+1. Nézze meg ugyanazt a **[MOKKA](https://mokka.hu/)** vagy a
+   **[WorldCat](https://search.worldcat.org/)** felületén – a bibliográfiai
+   adat ugyanaz, csak a példányadat nem.
+2. Az ELTE digitális anyagához használja közvetlenül az **[EDIT](#edit)**-et.
+3. **Jegyezze fel, mikor és mit nem sikerült lefuttatni.** Ha a szakdolgozata
+   egy keresés eredményére hivatkozik, a keresés dátuma a hivatkozás része.
+:::
+
+#### 2.3.8 Gyakorlás: élesítse a keresést! {#operator-gyakorlo}
+
+Nyolc keresési helyzet. Mindegyiknél egy fogás segít – döntse el, melyik.
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="operatorGyakorlo">
+<div class="gyakorlo-allapot"><span id="opHaladas">1 / 8</span> · helyes: <span id="opPont">0</span></div>
+<div class="gyakorlo-kartya">
+<div class="gyakorlo-cimke">A KERESÉSI HELYZET</div>
+<p class="gyakorlo-dok" id="opEset"></p>
+</div>
+<div class="gyakorlo-gombok" id="opGombok"></div>
+<div class="gyakorlo-valasz" id="opValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="opTovabb" hidden>Következő &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="opUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var esetek=[
+{e:"A kultúra, kultúrák és kulturális alakok mind érdeklik, de háromszor nem szeretne keresni.",h:"csonkol",m:"A <code>kult*</code> alak a szótő után bármennyi karaktert megenged. Magyar nyelvű keresésnél ez a leggyakrabban használt fogás, mert a ragozás miatt ugyanaz a szó sokféle alakban áll a címekben."},
+{e:"Egy 19. századi szerző nevét többféle írásmóddal is átírhatták, és nem tudja, a katalógusban melyik szerepel.",h:"fuzzy",m:"A név után írt hullámjel elmosódó (fuzzy) keresést indít: a rendszer a hasonló írásmódokat is behozza. A szigor állítható, a magasabb érték kevesebb, de pontosabb találatot ad."},
+{e:"Csak az első világháború előtti bő évtizedben megjelent kiadványok érdeklik.",h:"tartomany",m:"Szögletes zárójelben megadott tartomány – a súgó példája szerint évszámot tartalmazó mezőnél is működik. Az összetett keresés űrlapján ugyanez külön mezőpárként is kitölthető."},
+{e:"Két szónak egymás mellett kell állnia, különben rengeteg találat jön, ahol a két szó a rekord két végén van.",h:"idezojel",m:"Idézőjelbe téve a keresőkifejezés pontos kifejezésként működik. Ez volt a fejezet esettanulmányának második lépése: 594 találatból 252 lett tőle."},
+{e:"A keresett névre rengeteg sporttörténeti találat jön, azok viszont egyáltalán nem kellenek.",h:"kizar",m:"Kizáró operátor kell: a NOT vagy a mínuszjel. A NOT-ot mindig nagybetűvel kell írni, és nem állhat önmagában – kell elé egy állító tag is."},
+{e:"Nem az érdekli, hol említik a témát, hanem az, hogy melyik mű szól róla.",h:"mezo",m:"Váltson a Tárgyszó mezőre. Ez ellenőrzött mező: azt tartalmazza, amit a katalogizáló írt be témaként. A szabad szöveges keresés említéseket hoz, a tárgyszó azt, amiről a mű szól."},
+{e:"Egy tanulmánykötetben sejt egy fejezetet a témájáról, de a kötet címe egészen másról szól.",h:"mezo",m:"Itt a Tartalomjegyzék mező segít, ha a könyvtár feldolgozta a kötet tartalomjegyzékét. Ez a felület legalulértékeltebb funkciója: félúton van a katalógus és a cikkszintű index között."},
+{e:"Az első fülön nulla találat jött, pedig biztos benne, hogy létezik a témában előfizetett nemzetközi tanulmány.",h:"ful",m:"Nem az operátorokon múlik: rossz adatbázisban keresett. A három fül három külön index; az előfizetett nemzetközi tartalom a Külső adatbázisokban fülön van. A nulla találat mindig arról a fülről szól, nem a világról."}
+];
+var cimkek={csonkol:"Csonkolás (*)",fuzzy:"Elmosódó keresés (~)",idezojel:"Pontos kifejezés (idézőjel)",tartomany:"Évkör-tartomány",kizar:"Kizárás (NOT vagy -)",mezo:"Mezőváltás (Tárgyszó / Tartalomjegyzék)",ful:"Fülváltás (másik adatbázis)"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var esetE=el("opEset"),gombokE=el("opGombok"),valaszE=el("opValasz");
+var tovabbE=el("opTovabb"),ujraE=el("opUjra"),haladasE=el("opHaladas"),pontE=el("opPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+esetE.textContent=e.e;
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.h);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.h]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A válasz: "+cimkek[e.h]+".</strong> "+e.m;
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". A vezérfonal: <em>előbb a mezőt és a fület válassza meg, csak utána nyúljon operátorhoz.</em> A legtöbb rossz találatot nem a hiányzó csillag okozza, hanem az, hogy rossz mezőben keresünk.</p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Élesítse a keresést!**
+
+Döntse el minden helyzetről, melyik fogás segít: **csonkolás (`*`)**, **elmosódó
+keresés (`~`)**, **pontos kifejezés (idézőjel)**, **évkör-tartomány**,
+**kizárás (`NOT` vagy `-`)**, **mezőváltás** (Tárgyszó vagy Tartalomjegyzék)
+vagy **fülváltás** (másik adatbázis). Indokolja egy mondatban.
+
+| # | A keresési helyzet |
+|---|---|
+| 1 | A kultúra, kultúrák és kulturális alakok mind érdeklik. |
+| 2 | Egy 19. századi szerző nevét többféle írásmóddal is átírhatták. |
+| 3 | Csak az első világháború előtti bő évtized kiadványai kellenek. |
+| 4 | Két szónak egymás mellett kell állnia. |
+| 5 | A névre rengeteg sporttörténeti találat jön, azok nem kellenek. |
+| 6 | Nem az érdekli, hol említik a témát, hanem az, hogy melyik mű szól róla. |
+| 7 | Egy tanulmánykötetben sejt egy fejezetet, de a kötet címe mást mond. |
+| 8 | Az első fülön nulla találat jött, pedig biztos, hogy van előfizetett tanulmány. |
+:::
+:::
+
+### 2.4 ELTE BTK Kari Könyvtár és Szekfű Gyula Könyvtár
+
+Az **ELTE BTK Könyvtára** és a **Szekfű Gyula Könyvtár** kifejezetten a
+bölcsészhallgatók és a történeti kutatások számára fontos gyűjteményeket
+tartalmaz.
+
+[ELTE BTK Kari Könyvtár](https://konyvtar.btk.elte.hu/):
+
+- a bölcsészettudományok teljes spektrumát lefedő szakirodalom;
+- elektronikus és nyomtatott források egyaránt elérhetők;
+- hozzáférés az egyetemi könyvtári adatbázisokhoz.
+
+[Szekfű Gyula Könyvtár](https://konyvtar.btk.elte.hu/szekfu-gyula-konyvtar):
+
+- a Történeti Intézet könyvtára, a történész hallgatók és kutatók egyik
+  legfontosabb forrásbázisa;
+- szakkönyvek, monográfiák, folyóiratok és egyéb történeti források;
+- az állomány kereshető az [ELTE Központi Könyvtár
+  katalógusán](https://opac.elte.hu/) keresztül.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A katalógustalálatnál mindig nézze meg a **példányadatokat**: a jelzetet, a
+lelőhelyet és a státuszt. Ebből derül ki, hogy a kötet kölcsönözhető-e vagy csak
+helyben olvasható – ez a szemináriumi munka tervezésénél gyakran fontosabb, mint
+maga a találat.
+:::
+
+### 2.5 További fontos magyar és nemzetközi keresőfelületek
+
+*(A magyar folyóiratcikkek kereséséről külön alfejezet szól: lásd
+[MATARKA](#matarka).)*
+
+- [**MOKKA (Magyar Országos Közös Katalógus)**](https://mokka.hu/) – több magyar
+  könyvtár állományának közös keresője;
+- [**WorldCat**](https://search.worldcat.org/) – nemzetközi könyvtári katalógus;
+- [**Europeana**](https://www.europeana.eu/hu) – európai digitalizált kulturális
+  források;
+- [**JSTOR**](https://www.jstor.org/), [**EBSCO**](https://www.ebsco.com/),
+  [**ProQuest**](https://www.proquest.com/) – tudományos cikkek és folyóiratok
+  elérésére szolgáló nemzetközi adatbázisok.
+
+## 2. Online repozitóriumok
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: online repozitórium**
+
+Olyan digitális archívum, amely tudományos publikációkat, kutatási anyagokat és
+forrásokat tesz szabadon vagy korlátozott hozzáféréssel elérhetővé. Lehet
+egyetemi adatbázis, nemzeti könyvtári gyűjtemény vagy tematikus történeti
+repozitórium.
+:::
+
+Történészek számára fontos repozitóriumok és gyűjtemények:
+
+- **Hungaricana** – magyar történeti források és digitalizált levéltári anyagok;
+- **Europeana** – az európai kulturális örökség digitális archívuma;
+- **MTMT (Magyar Tudományos Művek Tára)** – magyar kutatók publikációs
+  adatbázisa (lásd az [MTMT](#mtmt) fejezetet);
+- **REAL, Google Scholar, CORE, JSTOR** – nemzetközi és hazai tanulmányok
+  keresésére.
+
+A repozitóriumokról részletesebben a [Repozitóriumok](#repozitoriumok) fejezet
+szól.
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy tétel útja a katalógustól a polcig**
+
+Tegyük fel, hogy egy szemináriumi dolgozathoz szüksége van Hegyi Dolores *Polis
+és vallás. Bevezetés a görög vallástörténetbe* (Budapest, 2002) című kötetére.
+
+*Első lépés: létezik-e egyáltalán?* A [Széchényi Hídon](#oszk) a
+kötelespéldány-rendszer miatt szinte biztosan megvan – és ha ott sincs meg,
+akkor komoly az esély rá, hogy a cím vagy az évszám téves.
+
+*Második lépés: hol férek hozzá?* Az [ELTEfinden](#eltefind) rákeres a címre. A
+találat **példányadataiból** derül ki, hogy a Szekfű Gyula Könyvtárban megvan-e,
+és kölcsönözhető-e vagy csak helyben olvasható. Ha csak helyben olvasható, a
+munkatervét ehhez kell igazítania.
+
+*Harmadik lépés: mi van körülötte?* Nyissa meg a kötet **tárgyszavait**, és
+kattintson rájuk. Ez a katalógus legalulértékeltebb funkciója: a tárgyszó
+elvezet azokhoz a művekhez, amelyekről egy könyvtáros kimondta, hogy ugyanarról
+szólnak – akkor is, ha a címükben egészen más szerepel.
+
+*Negyedik lépés: rögzítés.* A tételt azonnal mentse el a [Zoteróba](#zotero) a
+katalógusból származó pontos bibliográfiai adatokkal. A katalógusból importált
+rekord megbízhatóbb, mint bármelyik webes forrásból származó.
+
+**A tanulság:** egyetlen felület nem elég önmagában. A nemzeti könyvtár arról ad választ,
+hogy *létezik-e*; az egyetemi katalógus arról, hogy *hozzáférek-e*; a tárgyszó
+pedig arról, hogy *mi tartozik még ide*.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Könyvtári keresés**
+
+Nézzen utána, hogy elérhetők-e az alábbi művek a Szekfű Gyula Könyvtárban. Ha
+igen, azt is írja oda, hogy az adott kötet kölcsönözhető-e vagy csak helyben
+olvasható.
+
+1. Hegyi Dolores: *Polis és vallás. Bevezetés a görög vallástörténetbe.*
+   Budapest, 2002.
+2. Kerényi Károly: *Görög mitológia.* Budapest, 1977.
+3. Buxton, Richard: *A görög mitológia világa.* Budapest, 2004.
+4. Sarkady János (szerk.): *Görög vallás. Görög istenek.* Budapest, 1974.
+5. Ogden, Daniel: *A Companion to Greek Religion.* Blackwell, 2007.
+
+*Elvárt formátum:* ötsoros táblázat (tétel – megvan-e – kölcsönözhető/helyben).
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Három keresés, három szám (20 perc)**
+
+Válasszon egy személyt vagy témát a saját érdeklődéséből, és futtassa le
+ugyanazt a keresőszót a [Széchényi Hídon](#oszk) háromféleképpen:
+
+a) szabadon, minden mezőben;
+b) idézőjelben, pontos kifejezésként;
+c) a **Tárgyszó** mezőben.
+
+Jegyezze fel a három találatszámot, és **egy-egy mondatban indokolja** a
+különbséget. Nézze meg a harmadik keresés első öt találatát: van-e köztük olyan,
+amelyre a szabad szavas keresés nem vezetett volna rá?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Bibliográfia összeállítása**
+
+Állítson össze egy három tételből álló bibliográfiát a „Török világ
+Magyarországon” című témához, pontos bibliográfiai adatokkal. Az egyes tételek
+mellett adja meg azt is, hogy elérhetők-e teljes szöveggel online, illetve
+megtalálhatók-e a Szekfű Gyula Könyvtárban.
+
+*Elvárt formátum:* háromtételes irodalomjegyzék *Korall*-stílusban, tételenként
+egy megjegyzéssorral.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi a különbség a könyvtári katalógus és a repozitórium között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A katalógus arról ad információt, hogy egy mű fizikailag hol érhető el és
+kölcsönözhető-e; a repozitórium a publikációk teljes szövegét teszi elérhetővé
+digitálisan.</p>
+</details>
+
+**2. Mit jelent, hogy a Széchényi Híd és az ELTEfind „közös kereső”?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Hogy több, egymástól független adatbázist szólítanak meg egyetlen űrlapról:
+a kérdést továbbítják, majd a válaszokat egységes formában jelenítik meg. Nem
+egyetlen nagy adatbázisról van szó – ezért fordulhat elő, hogy az egyik fülön
+nulla találat jön, a másikon pedig nem.</p>
+</details>
+
+**3. Miért mondható, hogy a nemzeti könyvtárban a nulla találat is érv?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A kötelespéldány-rendszer miatt minden Magyarországon megjelent kiadványból
+kerül példány a nemzeti könyvtárba, tehát a katalógusa nem válogatás, hanem –
+elvben – teljes lista. Ha egy magyar kiadvány ott sincs meg, jó eséllyel nem
+létezik olyan címen. Más katalógusoknál a nulla találat csak az adott
+gyűjteményről szól.</p>
+</details>
+
+**4. Mit ad a tárgyszavas keresés, amit a szabad szavas nem?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, amiről egy katalogizáló kimondta, hogy a mű <em>arról szól</em> – nem
+csupán azt, hogy a szó előfordul benne. Ellenőrzött mező, ezért nyelvtől és
+címadástól függetlenül működik: idegen nyelvű címmel megjelent művet is
+megtalál a magyar névalakkal.</p>
+</details>
+
+**5. Mire való a „Tartalomjegyzék” mező az összetett keresésben?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Tanulmánykötetekben elrejtett fejezetek megtalálására: a kötet
+tartalomjegyzékében keres. Félúton van a katalógus és a cikkszintű index között –
+nem cikkszintű, de belelát a kötetbe.</p>
+</details>
+
+## Összefoglalás
+
+A kiadványszintű keresésnek három alapfelülete van, és mindhárom más kérdésre
+válaszol. A **nemzeti könyvtár** ([Széchényi Híd](#oszk)) arról, hogy *létezik-e*
+egy magyar kiadvány – a kötelespéldány miatt itt a nulla találat is érv. Az
+**egyetemi katalógus** ([ELTEfind](#eltefind)) arról, hogy *hozzáférek-e*, és a
+példányadatokból az is kiderül, kölcsönözhető-e. A **repozitórium**
+([EDIT](#edit), [REAL](#repozitoriumok)) arról, hogy *elérhető-e teljes
+szöveggel*.
+
+Két fogás, amely mindhárom felületen működik. Az egyik a **mezőválasztás**: a
+tárgyszavas keresés mást ad, mint a szabad szavas – nem szűkítést, hanem más
+kérdést. A másik az **operátorok** ismerete: a csonkolás, az elmosódó keresés és
+a tartomány ugyanúgy működik a magyar könyvtári felületek nagy részén, mert
+közös szoftvercsaládra épülnek.
+
+A **cikkekre** irányuló keresés más eszközöket kíván – erről szól a következő
+fejezet: [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses).
+
+## Kulcsfogalmak
+
+**könyvtári katalógus** – Egy vagy több könyvtár állományának nyilvántartása;
+arról ad választ, hogy egy mű fizikailag hol érhető el és kölcsönözhető-e.
+
+**közös kereső (discovery)** – Olyan keresőfelület, amely több független
+adatbázist szólít meg egyetlen űrlapról, és a válaszokat egységes formában
+jeleníti meg.
+
+**kötelespéldány** – Jogszabályi kötelezettség, amelynek alapján minden
+Magyarországon megjelent kiadványból ingyenes példányt kell beszolgáltatni; ezért
+teljes a nemzeti könyvtár katalógusa.
+
+**tárgyszó** – Ellenőrzött mező, amely azt rögzíti, miről szól a mű – szemben a
+szabad szavas kereséssel, amely csak a szó előfordulását keresi.
+
+**possessor** – Egy régi könyv vagy kézirat korábbi tulajdonosa; a nemzeti
+könyvtár katalógusában önálló keresőmező.
+
+**online repozitórium** – Digitális archívum, amely tudományos publikációkat és
+forrásokat tesz szabadon vagy korlátozott hozzáféréssel elérhetővé.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Széchényi Híd – az OSZK közös keresőfelülete: „Ismertetés” és „Segítség a
+  kereséshez” oldal. <https://szechenyihid.oszk.hu/> (elérve: 2026. 08. 22.)
+- Országos Széchényi Könyvtár: *Katalógusok, adatbázisok.*
+  <https://www.oszk.hu/> (elérve: 2026. 08. 22.)
+- Az OSZK 2026. július 20-i közleménye a 15 millió oldalnyi tartalombővítésről.
+- ELTEfind – az ELTE közös keresőfelülete és súgóoldalai.
+  <https://opac.elte.hu/> (elérve: 2026. 08. 22.)
+- EDIT – ELTE Digitális Intézményi Tudástár. <https://edit.elte.hu/>
+  (elérve: 2026. 08. 22.)
+
+## Linkek és eszközök
+
+- OSZK – <https://www.oszk.hu> – elérve: 2026. 08. 20.
+- FSZEK – <https://www.fszek.hu> – elérve: 2026. 08. 20.
+- ELTE Egyetemi Könyvtár katalógusa – <https://opac.elte.hu/> – elérve: 2026. 08. 20.
+- ELTE BTK Kari Könyvtár – <https://konyvtar.btk.elte.hu/> – elérve: 2026. 08. 20.
+- Szekfű Gyula Könyvtár – <https://konyvtar.btk.elte.hu/szekfu-gyula-konyvtar> – elérve: 2026. 08. 20.
+- MOKKA – <https://mokka.hu/> – elérve: 2026. 08. 20.
+- WorldCat – <https://search.worldcat.org/> – elérve: 2026. 08. 20.
+- Google Scholar – <https://scholar.google.hu/> – elérve: 2026. 08. 20.
+- JSTOR – <https://www.jstor.org/> – elérve: 2026. 08. 20.
+- JSTOR súgó (angol) – <https://guides.jstor.org/c.php?g=1227490&p=9885780> – elérve: 2026. 08. 20.
+- EBSCO – <https://www.ebsco.com/> – elérve: 2026. 08. 20.
+- ProQuest – <https://www.proquest.com/> – elérve: 2026. 08. 20.

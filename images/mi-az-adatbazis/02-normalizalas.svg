@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="A mintaadatsor redundáns lapos táblája szétbontva három kapcsolódó táblára: SZEMÉLYEK, SZEREPEK és OSZTÁLYOK.">
+<title>A redundancia felszámolása: lapos táblából relációs szerkezet</title>
+<defs><marker id="nn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker>
+<marker id="nk2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f855a"/></marker></defs>
+
+<text x="24" y="24" font-size="15.6" font-weight="bold" fill="#c53030" letter-spacing="1.82">ELŐTTE – EGY LAPOS TÁBLA</text>
+<rect x="24" y="36" width="140" height="26" fill="#f2f4f7" stroke="#4a5568" stroke-width="1"/><text x="94" y="55" text-anchor="middle" font-size="15.0" font-weight="bold" fill="#1f2933">Név</text>
+<rect x="164" y="36" width="90" height="26" fill="#f2f4f7" stroke="#4a5568" stroke-width="1"/><text x="209" y="55" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">Születési év</text>
+<rect x="254" y="36" width="105" height="26" fill="#f2f4f7" stroke="#4a5568" stroke-width="1"/><text x="306" y="55" text-anchor="middle" font-size="15.0" font-weight="bold" fill="#1f2933">Szerep</text>
+<rect x="359" y="36" width="145" height="26" fill="#f2f4f7" stroke="#4a5568" stroke-width="1"/><text x="431" y="55" text-anchor="middle" font-size="15.0" font-weight="bold" fill="#1f2933">Osztály</text>
+
+<rect x="24" y="62" width="140" height="26" fill="#fdecec" stroke="#f0b4b4" stroke-width="1"/><text x="94" y="81" text-anchor="middle" font-size="15.0" fill="#c53030">Teleki József</text>
+<rect x="164" y="62" width="90" height="26" fill="#fdecec" stroke="#f0b4b4" stroke-width="1"/><text x="209" y="81" text-anchor="middle" font-size="15.0" fill="#c53030">1790</text>
+<rect x="254" y="62" width="105" height="26" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="306" y="81" text-anchor="middle" font-size="15.0" fill="#1f2933">elnök</text>
+<rect x="359" y="62" width="145" height="26" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="431" y="81" text-anchor="middle" font-size="14.3" fill="#1f2933">történettudományi</text>
+
+<rect x="24" y="88" width="140" height="26" fill="#fdecec" stroke="#f0b4b4" stroke-width="1"/><text x="94" y="107" text-anchor="middle" font-size="15.0" fill="#c53030">Teleki József</text>
+<rect x="164" y="88" width="90" height="26" fill="#fdecec" stroke="#f0b4b4" stroke-width="1"/><text x="209" y="107" text-anchor="middle" font-size="15.0" fill="#c53030">1790</text>
+<rect x="254" y="88" width="105" height="26" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="306" y="107" text-anchor="middle" font-size="15.0" fill="#1f2933">rendes tag</text>
+<rect x="359" y="88" width="145" height="26" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="431" y="107" text-anchor="middle" font-size="14.3" fill="#1f2933">történettudományi</text>
+
+<rect x="24" y="114" width="140" height="26" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="94" y="133" text-anchor="middle" font-size="15.0" fill="#1f2933">Horvát István</text>
+<rect x="164" y="114" width="90" height="26" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="209" y="133" text-anchor="middle" font-size="15.0" fill="#1f2933">1784</text>
+<rect x="254" y="114" width="105" height="26" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="306" y="133" text-anchor="middle" font-size="15.0" fill="#1f2933">rendes tag</text>
+<rect x="359" y="114" width="145" height="26" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="431" y="133" text-anchor="middle" font-size="14.3" fill="#1f2933">történettudományi</text>
+
+<text x="522" y="80" font-size="16.3" fill="#c53030">A pirossal jelölt személyadat</text>
+<text x="522" y="98" font-size="16.3" fill="#c53030">kétszer szerepel.</text>
+<text x="522" y="122" font-size="16.3" fill="#1f2933">Ha kiderül, hogy a születési év</text>
+<text x="522" y="140" font-size="16.3" fill="#1f2933">pontosításra szorul, két helyen kell</text>
+<text x="522" y="158" font-size="16.3" fill="#1f2933">javítani – ha egyet kihagyunk, ugyanaz</text>
+<text x="522" y="176" font-size="16.3" fill="#1f2933">a személy két évszámmal él tovább.</text>
+
+<path d="M300,150 L300,186" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#nn)"/>
+<text x="316" y="174" font-size="16.3" font-style="italic" fill="#5c6b7a">normalizálás</text>
+
+<text x="24" y="212" font-size="15.6" font-weight="bold" fill="#2f855a" letter-spacing="1.82">UTÁNA – HÁROM KAPCSOLÓDÓ TÁBLA</text>
+
+<text x="24" y="238" font-size="16.3" font-weight="bold" fill="#2b6cb0">SZEMÉLYEK</text>
+<rect x="24" y="246" width="96" height="24" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1"/><text x="72" y="263" text-anchor="middle" font-size="13.7" font-weight="bold" fill="#1f2933">Szemely_ID</text>
+<rect x="120" y="246" width="130" height="24" fill="#f2f4f7" stroke="#4a5568" stroke-width="1"/><text x="185" y="263" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">Név</text>
+<rect x="250" y="246" width="104" height="24" fill="#f2f4f7" stroke="#4a5568" stroke-width="1"/><text x="302" y="263" text-anchor="middle" font-size="13.7" font-weight="bold" fill="#1f2933">Születési év</text>
+<rect x="24" y="270" width="96" height="24" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1"/><text x="72" y="287" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">1</text>
+<rect x="120" y="270" width="130" height="24" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="185" y="287" text-anchor="middle" font-size="14.3" fill="#1f2933">Teleki József</text>
+<rect x="250" y="270" width="104" height="24" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="302" y="287" text-anchor="middle" font-size="14.3" fill="#1f2933">1790</text>
+<rect x="24" y="294" width="96" height="24" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1"/><text x="72" y="311" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">2</text>
+<rect x="120" y="294" width="130" height="24" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="185" y="311" text-anchor="middle" font-size="14.3" fill="#1f2933">Horvát István</text>
+<rect x="250" y="294" width="104" height="24" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="302" y="311" text-anchor="middle" font-size="14.3" fill="#1f2933">1784</text>
+<text x="196" y="340" font-size="15.0" font-style="italic" fill="#5c6b7a">egyszer szerepel – egy helyen javítható</text>
+
+<text x="24" y="372" font-size="16.3" font-weight="bold" fill="#2f855a">SZEREPEK</text>
+<rect x="24" y="380" width="86" height="24" fill="#ecf7f0" stroke="#2f855a" stroke-width="1"/><text x="67" y="397" text-anchor="middle" font-size="13.7" font-weight="bold" fill="#1f2933">Szerep_ID</text>
+<rect x="110" y="380" width="96" height="24" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1"/><text x="158" y="397" text-anchor="middle" font-size="13.7" font-weight="bold" fill="#1f2933">Szemely_ID</text>
+<rect x="206" y="380" width="100" height="24" fill="#f2f4f7" stroke="#4a5568" stroke-width="1"/><text x="256" y="397" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">Szerep</text>
+<rect x="306" y="380" width="94" height="24" fill="#fdf6e7" stroke="#b7791f" stroke-width="1"/><text x="353" y="397" text-anchor="middle" font-size="13.7" font-weight="bold" fill="#1f2933">Osztaly_ID</text>
+<rect x="24" y="404" width="86" height="24" fill="#ecf7f0" stroke="#2f855a" stroke-width="1"/><text x="67" y="421" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">101</text>
+<rect x="110" y="404" width="96" height="24" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1"/><text x="158" y="421" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">1</text>
+<rect x="206" y="404" width="100" height="24" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="256" y="421" text-anchor="middle" font-size="14.3" fill="#1f2933">elnök</text>
+<rect x="306" y="404" width="94" height="24" fill="#fdf6e7" stroke="#b7791f" stroke-width="1"/><text x="353" y="421" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">3</text>
+<rect x="24" y="428" width="86" height="24" fill="#ecf7f0" stroke="#2f855a" stroke-width="1"/><text x="67" y="445" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">102</text>
+<rect x="110" y="428" width="96" height="24" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1"/><text x="158" y="445" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">1</text>
+<rect x="206" y="428" width="100" height="24" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="256" y="445" text-anchor="middle" font-size="14.3" fill="#1f2933">rendes tag</text>
+<rect x="306" y="428" width="94" height="24" fill="#fdf6e7" stroke="#b7791f" stroke-width="1"/><text x="353" y="445" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">3</text>
+<rect x="24" y="452" width="86" height="24" fill="#ecf7f0" stroke="#2f855a" stroke-width="1"/><text x="67" y="469" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">103</text>
+<rect x="110" y="452" width="96" height="24" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1"/><text x="158" y="469" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">2</text>
+<rect x="206" y="452" width="100" height="24" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="256" y="469" text-anchor="middle" font-size="14.3" fill="#1f2933">rendes tag</text>
+<rect x="306" y="452" width="94" height="24" fill="#fdf6e7" stroke="#b7791f" stroke-width="1"/><text x="353" y="469" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">3</text>
+
+<text x="470" y="238" font-size="16.3" font-weight="bold" fill="#b7791f">OSZTÁLYOK</text>
+<rect x="470" y="246" width="94" height="24" fill="#fdf6e7" stroke="#b7791f" stroke-width="1"/><text x="517" y="263" text-anchor="middle" font-size="13.7" font-weight="bold" fill="#1f2933">Osztaly_ID</text>
+<rect x="564" y="246" width="164" height="24" fill="#f2f4f7" stroke="#4a5568" stroke-width="1"/><text x="646" y="263" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">Megnevezés</text>
+<rect x="470" y="270" width="94" height="24" fill="#fdf6e7" stroke="#b7791f" stroke-width="1"/><text x="517" y="287" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">1</text>
+<rect x="564" y="270" width="164" height="24" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="646" y="287" text-anchor="middle" font-size="14.3" fill="#1f2933">nyelvtudományi</text>
+<rect x="470" y="294" width="94" height="24" fill="#fdf6e7" stroke="#b7791f" stroke-width="1"/><text x="517" y="311" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">2</text>
+<rect x="564" y="294" width="164" height="24" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="646" y="311" text-anchor="middle" font-size="14.3" fill="#1f2933">filozófiai</text>
+<rect x="470" y="318" width="94" height="24" fill="#fdf6e7" stroke="#b7791f" stroke-width="1"/><text x="517" y="335" text-anchor="middle" font-size="14.3" font-weight="bold" fill="#1f2933">3</text>
+<rect x="564" y="318" width="164" height="24" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/><text x="646" y="335" text-anchor="middle" font-size="14.3" fill="#1f2933">történettudományi</text>
+
+<path d="M72,318 C72,346 158,348 158,376" fill="none" stroke="#2b6cb0" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#nk2)"/>
+<path d="M404,428 C444,412 466,382 466,346" fill="none" stroke="#b7791f" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#nk2)"/>
+
+<text x="756" y="270" font-size="15.6" font-weight="bold" fill="#5c6b7a">JELMAGYARÁZAT</text>
+<rect x="756" y="282" width="22" height="20" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1"/>
+<text x="786" y="297" font-size="15.0" fill="#1f2933">elsődleges kulcs</text>
+<text x="756" y="322" font-size="15.0" fill="#1f2933">szaggatott nyíl:</text>
+<text x="756" y="339" font-size="15.0" fill="#1f2933">idegen kulcs mutat</text>
+<text x="756" y="356" font-size="15.0" fill="#1f2933">a másik tábla</text>
+<text x="756" y="373" font-size="15.0" fill="#1f2933">elsődleges kulcsára</text>
+
+<line x1="24" y1="500" x2="876" y2="500" stroke="#d7dee5"/>
+<text x="24" y="524" font-size="16.9" font-style="italic" fill="#5c6b7a">Ugyanaz az információ – de minden adat pontosan egy helyen áll. Ezt nevezzük normalizálásnak.</text>
+<text x="24" y="544" font-size="16.9" font-style="italic" fill="#5c6b7a">Az „elnök, rendes tag" egyetlen cellája így két külön sorrá vált: mostantól szerepre lehet szűrni és statisztikát készíteni.</text>
+</svg>

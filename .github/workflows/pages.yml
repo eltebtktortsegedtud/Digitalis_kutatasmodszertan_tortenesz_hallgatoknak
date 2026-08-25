@@ -1,0 +1,65 @@
+name: A könyv fordítása és közzététele
+
+# Minden main-ági változtatásnál újrafordul és kikerül a GitHub Pages-re.
+# Pull requestnél csak lefordul (ellenőrzésképp), de nem publikálódik.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Egyszerre egy közzététel fusson; a folyamatban lévőt nem szakítjuk félbe
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  PANDOC_VERZIO: '3.1.3'
+
+jobs:
+  forditas:
+    name: Fordítás és ellenőrzés
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pandoc telepítése
+        run: |
+          wget -q "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERZIO}/pandoc-${PANDOC_VERZIO}-1-amd64.deb"
+          sudo dpkg -i "pandoc-${PANDOC_VERZIO}-1-amd64.deb"
+          pandoc --version | head -1
+
+      - name: Fordítás (olvasói kiadás, csak HTML)
+        run: bash eszkozok/build.sh --web
+
+      - name: Az oldal összeállítása
+        run: python3 eszkozok/oldal.py _site
+
+      - name: Böngészős füstteszt
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          node eszkozok/konyv_qa.mjs _site/index.html
+
+      - name: Az oldal feltöltése
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  kozzetetel:
+    name: Közzététel
+    if: github.event_name != 'pull_request'
+    needs: forditas
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,569 @@
+# Hungaricana Közgyűjteményi Portál {#hungaricana}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Mi a szakirodalom?](#szakirodalomkereses), [Mi a forrás?](#mi-a-forras) |
+| **Verzió / dátum** | v0.2 / 2026. augusztus |
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Hungaricana Közgyűjteményi Portál |
+| **URL** | <https://hungaricana.hu> |
+| **Üzemeltető** | Országgyűlési Könyvtár, partnerintézményekkel *(ellenőrizendő)* |
+| **Hozzáférés** | Ingyenes, nyilvános |
+| **Regisztráció** | Nem kötelező; csak mentett kereséshez és személyes gyűjteményhez szükséges |
+| **Tartalomtípus** | Digitalizált könyv, hírlap, levéltári irat, térkép, fénykép, plakát |
+| **Időkörök** | Kb. 16. század – 20. század közepe (gyűjteményenként eltérő) |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet szövege a `sablon/Mintafejezet_Hungaricana.docx` fájlból származik,
+amely a szerzőtársaknak készült **kitöltött mintafejezet** (szerzőként „Példa
+Anna, Példa Béla” szerepelt benne). A szöveg tartalmilag kész és jó minőségű,
+ezért a v0.1 változatba bekerült, de a következők tisztázása szükséges:
+
+1. **Szerzőség.** Ki jegyzi a fejezetet a végleges kiadásban?
+2. **Az esettanulmány példája illusztratív.** A mintafejezet lábjegyzete
+   kifejezetten jelzi, hogy a *Heves Megyei Hírlap* 1873. augusztus 17-i,
+   3. oldalán szereplő beszámoló **példaként szolgál** – a konkrét lapszámot,
+   oldalszámot és a perzisztens linket a tényleges keresés alapján kell
+   pótolni.
+3. **Eltávolított hivatkozás.** Az irodalomjegyzékből kivettük a „Példa Anna: A
+   Hungaricana portál és a digitális forráskutatás. *Korall* 23. (2022) 88. sz.
+   145–162.” tételt, mert a mintafejezet fiktív, helykitöltő hivatkozása volt.
+4. **Ellenőrizendő hivatkozások.** A mintafejezet ajánlott irodalmában két
+   további tétel szerepelt, amelyek adatait még nem sikerült ellenőrizni:
+   Drótos László (szerk.): *Digitális kulturális örökség.* Budapest, OSZK, 2020.;
+   Németh Renáta: A digitalizált sajtó mint történeti forrás. *Aetas* 35. (2020)
+   4. sz. 138–155. Ezeket az ellenőrzésig kivettük az irodalomjegyzékből.
+5. **Képek.** A fejezet négy képernyőképe még hiányzik; helyüket jelöltük.
+6. **Kereszthivatkozás.** Az eredeti szöveg az Arcanum Online (AOL) fejezetére
+   utalt előre; ez a fejezet még nem készült el, ezért az utalást átfogalmaztuk.
+:::
+
+## Miről szól ez a fejezet?
+
+Európai megfelelője az [Europeana](#europeana): ami a Hungaricana a magyar
+közgyűjteményeknek, azt teszi az Europeana több mint kétezer európai
+intézménynek. A két felület működési elve azonban különbözik, és ez a különbség
+tanulságos – lásd az [Europeana](#europeana) fejezet 1. szakaszát.
+
+A Hungaricana az [Arcanum](#arcanum) öt felületének egyike – az, amelyik a
+közgyűjtemények anyagát szolgáltatja. A többiről (könyvek, periodikumok,
+lexikonok, térképek) az [Az Arcanum adatbázisai](#arcanum) fejezet szól; ott
+található az a döntési ábra is, amely megmutatja, melyik dokumentumtípushoz
+melyik felület való.
+
+Ez a fejezet a Hungaricana Közgyűjteményi Portált mutatja be: egy ingyenes,
+online, magyar nyelvű forrásgyűjteményt, amely a magyar történész egyik
+leggyakrabban használt digitális munkaeszköze. Megismeri a portál gyűjteményeit,
+megtanulja, hogyan futtasson hatékony keresést, hogyan értékelje és hivatkozza a
+megtalált forrást, és hogy mikor érdemes inkább böngésznie, mintsem kulcsszóra
+keresnie.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. felismeri a Hungaricana portál főbb gyűjteménytípusait, és tudja, melyik
+   kutatási kérdéshez melyik gyűjteményt érdemes választani;
+2. önállóan futtat egyszerű, idézőjeles és szűrt kereséseket, és a szűrőket
+   logikus sorrendben szűkíti;
+3. egy Hungaricana-találatból *Korall*-stílusú lábjegyzetet és irodalomjegyzéki
+   tételt készít, a perzisztens link megadásával;
+4. kritikailag értékeli a digitalizált forrás és az eredeti dokumentum közötti
+   különbségeket, és tudja, mikor szükséges az eredetit megtekinteni;
+5. felismeri az OCR korlátait, és tudja, mikor érdemes böngészéssel keresni.
+:::
+
+## Bevezetés
+
+Tegyük fel, hogy egy szemináriumi dolgozaton dolgozik az 1872–1873-as európai
+kolerajárvány magyarországi hatásairól, és különösen érdekli Eger városa. A téma
+irodalma viszonylag szűk; szeretne saját maga is forrásokat keresni: korabeli
+újságokat, hatósági jelentéseket, esetleg fényképeket vagy térképeket. Negyven
+évvel ezelőtt ezért hetekig járta volna a megyei levéltárat és a könyvtárakat. Ma
+a Hungaricana portálon néhány óra alatt jelentős mennyiségű digitalizált forrás
+közé jut, amelyek között szövegesen, kulcsszó alapján is kereshet.
+
+Ez a fejezet végigvezeti Önt azon, mi a Hungaricana, milyen gyűjteményekből áll,
+hogyan érdemes benne keresni, és – ami talán a legfontosabb – hogyan ne tévessze
+össze a digitalizált találatot magával a forrással. A fejezet végén egy konkrét
+feladat keretében Ön is futtat majd egy keresést, és a találatot
+*Korall*-stílusú lábjegyzettel hivatkozza.
+
+## 1. Mi a Hungaricana?
+
+A **Hungaricana Közgyűjteményi Portál** (<https://hungaricana.hu>) magyar
+nyelvű, ingyenesen használható tartalomszolgáltatás, amely magyar közgyűjtemények
+– levéltárak, könyvtárak, múzeumok – digitalizált anyagait teszi egy helyen
+kereshetővé.[^hun1] A portál nem egyetlen homogén adatbázis: több, részben
+önálló, részben összekapcsolt gyűjtemény összefoglaló neve. Ez a szerkezet
+egyszerre erőssége és nehézsége: az erősség, hogy egyetlen kereséssel sokféle
+forrástípust talál; a nehézség, hogy egy találat értelmezéséhez tudnia kell,
+melyik gyűjteményből származik, és annak milyenek a sajátosságai.
+
+[^hun1]: A Hungaricana portál működésének koordinációját az Országgyűlési Könyvtár látja el; a fejlesztésben a Magyar Nemzeti Levéltár, az OSZK, a megyei levéltárak, illetve további közgyűjteményi partnerek is részt vesznek. Bővebben: <https://hungaricana.hu/hu/rolunk> (elérve: 2026. 04. 12.).
+
+A Hungaricana a 2010-es évek elején indult, és azóta folyamatosan bővül: új
+lapszámok, új levéltári fondok, új térképsorozatok kerülnek bele rendszeresen. Ez
+azt is jelenti, hogy egy néhány évvel ezelőtti tankönyvi leírás vagy egy korábbi
+keresés eredménye nem feltétlenül jeleníti meg a ma elérhető teljes anyagot. Ha
+tehát egy kutatási kérdéshez korábban nem talált forrást a portálon, érdemes
+újra próbálkozni.
+
+A portál egyik megkülönböztető vonása, hogy magyar nyelvű, magyar közgyűjteményi
+anyagokra fókuszál, és a használat semmilyen feltételhez nem kötött: bárki
+megnyithatja, és bárhonnan elérheti. Ez teszi kifejezetten alkalmassá hallgatói
+munkára. (Egy másik nagy magyar adatbázis, az Arcanum Digitális Tudománytár ezzel
+szemben előfizetésalapú, és bár az ELTE hallgatói intézményen keresztül elérik,
+használata feltételhez kötött.)
+
+A portál fontos jellemzője, hogy a feltöltött dokumentumok többségén **optikai
+karakterfelismerés (OCR)** futott, így nemcsak a metaadatban – a dokumentumról
+szóló adatban (szerző, cím, dátum) –, hanem magában a dokumentum szövegében is
+lehet kulcsszóra keresni. Ez óriási előny: a hagyományos katalóguskeresés csak
+addig segít, ameddig tudja, mit keres; a teljes szöveges keresés akkor is tud
+találatot adni, ha a kulcsszó csak egyetlen lap egyetlen oldalán szerepel. De az
+OCR egyúttal csapdát is rejt, amit a 3. szakaszban részletesen
+tárgyalunk.[^hun2]
+
+[^hun2]: Az optikai karakterfelismerés (OCR) minősége erősen függ a forrás állapotától, a felhasznált karakterkészlettől és a szkennelés felbontásától. A 19. század előtti, gót betűs vagy kézírásos szövegeknél jelentős hibaaránnyal kell számolni. Részletesen lásd a [Digitalizálás és OCR](#ocr) fejezetet.
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: optikai karakterfelismerés (OCR)**
+
+Olyan automatikus eljárás, amely egy kép típusú dokumentumból (például egy
+szkennelt újságoldalból) gépi olvasásra alkalmas szöveget állít elő. A találat
+minősége a forrás állapotától és a betűtípustól függ; régebbi vagy rossz
+minőségű forrásoknál hibás karakterek (például „c” helyett „e”) torzíthatják a
+keresést.
+:::
+
+## 2. A felület felépítése
+
+A Hungaricana kezdőoldala a fő gyűjteményeket csempék formájában jeleníti meg. A
+felület tetején központi keresőmező található, amely az összes gyűjteményben
+egyszerre keres; alatta menüsor a tematikus szűkítéshez (Könyvek, Sajtó,
+Levéltár, Térképek, Képcsarnok és további gyűjtemények). A bejelentkezés (jobb
+felső sarok) opcionális – anélkül is teljes értékűen lehet keresni és böngészni,
+csak a mentett kereséseket és a személyes gyűjteményt nem tudja használni.
+
+Az egyes gyűjtemények saját aloldallal és külön keresőfelülettel is
+rendelkeznek. Általában érdemes először a kezdőoldal központi keresőjével
+indítani, mert így rögtön látja, melyik gyűjteményben van releváns találat. Ha
+pedig már tudja, melyik gyűjteményben keres, akkor a gyűjtemény saját oldala
+finomabb szűrőket kínál (például konkrét folyóiratcím, konkrét levéltári fond).
+
+![**1. ábra.** A Hungaricana nyitóoldala. A központi kereső egyszerre kérdezi meg az összes gyűjteményt; a gyűjteménycsempék az „Adatbázisok” menüpont alatt vannak. *(Képernyőkép, 2026. 08. 24.)*](images/hungaricana/01-kezdolap.jpg)
+
+### 2.1 A főbb gyűjtemények
+
+A Hungaricana legfontosabb gyűjteményei eltérő forrástípust kínálnak, és más
+kérdésekhez illenek. Egy adott kutatási kérdéshez gyakran többet is érdemes
+egymás után végignézni.
+
+- **Könyvek** – monográfiák, évkönyvek, statisztikai kiadványok, levéltári
+  segédletek, törvénytárak. Akkor érdemes itt keresni, ha egy adott témáról
+  összefoglaló munkára vagy korabeli kiadványra van szüksége (például egy
+  19. századi vármegyei monográfiára).
+- **Sajtó** – a 18. század végétől a 20. század közepéig megjelent magyar
+  újságok, folyóiratok, hetilapok digitalizált lapszámai. A magyar helytörténeti,
+  esemény- és közvélemény-történeti kutatás egyik legfontosabb forrása. Itt
+  keres, ha az érdekli, hogyan írtak egy eseményről a kortársak.
+- **Levéltári dokumentumok** – egyes közgyűjtemények (Magyar Nemzeti Levéltár,
+  megyei levéltárak) digitalizált iratanyagai, jellemzően közgyűlési
+  jegyzőkönyvek, anyakönyvek, kataszteri iratok. Itt különösen figyelni kell az
+  iratok eredeti rendjére: fond, állag, sorozat, tétel.
+- **Térképek** – történeti térképek, várostérképek, az osztrák–magyar kataszteri
+  felmérés lapjai. Akkor különösen hasznos, ha térbeli folyamatokról ír
+  (városszerkezet, birtokstruktúra).
+- **Képcsarnok / DKA (Digitális Képarchívum)** – fényképek, képeslapok, plakátok,
+  metszetek. A vizuális forrásokat itt érdemes keresnie.
+- **További gyűjtemények** – például országgyűlési naplók, közlönyök. Ezeket
+  általában akkor keresi meg, ha a központi kereső ide irányítja.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Gyűjteményválasztási stratégia**
+
+Ha nem tudja, hol kezdje, először mindig a kezdőoldal központi keresőjébe írja be
+a kulcsszót – a találatok gyűjteményenként vannak csoportosítva, így rögtön
+látja, melyikben van releváns anyag. Ezután váltson át a legrelevánsabb
+gyűjtemény saját felületére, ott ugyanis pontosabb szűrőket talál.
+:::
+
+## 3. Keresés és böngészés
+
+A Hungaricanán háromféle módon kereshet: kulcsszóra a teljes szövegben
+(OCR-alapú), metaadat alapján (szerző, cím, kiadási év, gyűjteményjelölet),
+illetve böngészéssel (egy adott folyóirat lapszámait sorba haladva). A három
+módszer eltérő helyzetekben hatékony, és érdemes mindhárommal megbarátkozni.
+
+### 3.1 Egyszerű kulcsszavas keresés
+
+Ez a leggyakoribb keresési mód. A kezdőoldal központi mezőjébe beírja a
+kifejezést, és Entert nyom. A portál minden gyűjteményben átfut, és a találatokat
+gyűjteményenként csoportosítja. A találati listán a gyűjteményfülek között
+válthat.
+
+Pontosabb találathoz idézőjelbe teheti a kifejezést: a *kolerajárvány* keresés
+mindenhol talál, ahol a szó szerepel, viszont a *„kolerajárvány Eger”* pontos
+szókapcsolatként csak ott talál, ahol pontosan így szerepel a szöveg. (A magyar
+nyelvű forrásoknál ritka, hogy hosszú szókapcsolatok szóról szóra
+megismétlődnek, ezért az idézőjelet általában rövid, jellegzetes kifejezésekre
+érdemes használni: nevekre, intézménynévre, ritkább szavakra.)
+
+A kereső **nem érzékeny** a kis- és nagybetű különbségére, így nem fontos, hogyan
+írja be a kulcsszót. A magyar ékezetekre azonban érzékeny: a *kolera* és a
+*Kolera* ugyanazt találja, de a *kolerajarvany* (ékezet nélkül) nem ugyanazt,
+mint a *kolerajárvány*.
+
+![**2. ábra.** Egyszerű kulcsszavas keresés találati listája. A tételek nem gyűjteményenként csoportosítva állnak, hanem mindegyik mellett ott a gyűjtemény jelzése – a gyűjtemény szerinti bontást a bal oldali szűkítő adja. *(Képernyőkép, 2026. 08. 24.)*](images/hungaricana/02-talalati-lista.jpg)
+
+### 3.2 Szűrt keresés
+
+Az igazi munka a találati listán kezdődik. Egyetlen, jó kulcsszó gyakran több
+ezer találatot ad – a *kolerajárvány* keresés például 7038-at –, ez pedig
+kezelhetetlen. A találati lista bal oldalán **három szűkítő** áll, mindegyik
+külön ablakot nyit:
+
+- **Adatbázisok:** gyűjtemény szerint szűkít (Könyvtár – könyvtári
+  dokumentumok, levéltári iratok, helyi lapok, múzeumi kiadványok stb.;
+  Térképek; Levéltár). Ez a legfontosabb, mert **minden gyűjtemény mellett ott
+  áll, hány találat esik rá** – vagyis a szűkítő egyben eligazít, hol érdemes
+  keresni.
+- **Tartalomgazda:** annak az intézménynek a szerinti szűkítés, amely az adott
+  anyagot digitalizálta és szolgáltatja.
+- **Miben keresi?:** a kiválasztott gyűjteményen belüli további szűkítés. Amíg
+  nem választott gyűjteményt, ez üresen áll („Nincsenek megjeleníthető
+  szűkítők") – ezért érdemes az Adatbázisokkal kezdeni.
+
+A szűkítés az **Alkalmaz** gombbal lép életbe, a **Szűkítő törlése** pedig
+visszaállítja a teljes listát. Ha jó sorrendben szűkít – a legtágabbtól a
+legszűkebb felé –, néhány lépésben kezelhető, mondjuk 20–100 találatos listához
+jut, amelyet már egyenként át tud nézni. Ez az alapja a komoly
+Hungaricana-kutatásnak.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Külön időszak- és helyszűrő a közös találati listán nincs.** Ha évkörre vagy
+egy konkrét lapra akar szűkíteni, ahhoz az adott gyűjtemény **saját**
+keresőfelületére kell átmennie (például a Könyvtár vagy a Levéltár aloldalára).
+A közös kereső arra való, hogy megmutassa, *hol* van anyag – a finomhangolás a
+gyűjtemény saját felületén történik.
+:::
+
+![**3. ábra.** Az „Adatbázisok” szűkítő. A gyűjtemények melletti szám azt mutatja, hány találat esik rájuk – ebből derül ki, hol érdemes tovább keresni. *(Képernyőkép, 2026. 08. 24.)*](images/hungaricana/03-szukito.jpg)
+
+### 3.3 Böngészés
+
+Egy adott folyóirat vagy iratsorozat oldalán végig tudja lapozni a lapszámokat,
+vagy a levéltári segédlet hierarchiáján (fond → állag → sorozat → tétel) lefelé
+haladva eljuthat egy konkrét irathoz. Ez a módszer lassabb, de nem függ az OCR
+minőségétől.
+
+A böngészés három helyzetben kötelező vagy nagyon ajánlott:
+
+a) Ha a forrás 19. század előtti, gót betűs vagy kézzel írt, akkor a kulcsszavas
+   keresés gyakran nem talál meg olyan dokumentumot sem, amelyben valójában
+   szerepel a keresett szó – az OCR ezen a forrástípuson rosszul teljesít.
+b) Ha nincs konkrét kulcsszava, csak témája van – például egy folyóirat egy adott
+   évfolyamát szeretné átnézni rovatok szerint, hogy lássa, milyen témákkal
+   foglalkozott.
+c) Ha levéltári iratban keres, és tudja a jelzetet (fond/állag/sorozat) – ekkor
+   érdemes a hierarchián keresztül lemenni az iratig, mert a metaadat-keresés
+   gyorsabb és pontosabb, mint a teljes szöveges.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A keresés és az OCR-szöveg viszonya**
+
+A Hungaricana keresője az OCR által generált gépi szövegben keres, nem az
+oldalképen. Ez azt jelenti, hogy a találati lista pontossága az OCR pontosságától
+függ: ha az OCR „c”-t olvasott „e” helyett, a kulcsszó keresése nem találja meg
+az adott oldalt. Ennek korlátját nem lehet teljesen áthidalni, de néhány
+stratégia segít: (1) többféle alakot is kereshet (például *kolera* és *cholera*);
+(2) szűkítő szűrőket alkalmazhat, hogy a böngészéshez kezelhető halmazt kapjon;
+(3) szisztematikus böngészéssel kiegészítheti a kulcsszavas találatokat.
+:::
+
+## 4. A találatok kezelése
+
+Ha rákattint egy találatra, a portál átviszi az adott gyűjtemény saját
+olvasófelületére (a könyvtári anyagnál a `library.hungaricana.hu` címre), és
+megnyitja a dokumentumot azon az oldalon, ahol a keresett szó áll. A jobb
+oldalon az **oldalkép** látszik, a bal oldalon a kötet szerkezete (az
+*Oldalképek* fülön a lapozható oldalak, a *Tartalom* fülön a tartalomjegyzék),
+felül pedig a műveletek: keresés a köteten belül, letöltés, oldalszám,
+nagyítás.
+
+![**4. ábra.** Egy találat dokumentumnézete. A hivatkozás adatai a felső morzsamenüből olvashatók ki: sorozat / kötet / tanulmány, mellette a köteten belüli oldalszám. *(Képernyőkép, 2026. 08. 24.)*](images/hungaricana/04-dokumentumnezet.jpg)
+
+A találat oldalának három különösen fontos eleme van:
+
+- **A pontos hivatkozási adatok** – sorozat, kötet, szerző, cím, oldalszám,
+  illetve levéltári forrásnál a jelzet – a **felső morzsamenüből** és az
+  oldalszámmezőből olvashatók ki. Külön metaadatpanel nincs: az „i” gomb csak a
+  tartalomgazdát és a felhasználási feltételeket mutatja. Ezekre szüksége lesz a
+  hivatkozás összeállításához.
+- **A perzisztens (állandó) link** – a böngésző címsorában látható URL nem mindig
+  stabil, de a „Megosztás” menüpont alatt található permalink hosszú távon
+  érvényes. Ezt kell idéznie, nem a böngészési URL-t.[^hun3]
+- **Az oldalkép letöltése** – letöltheti JPEG/PNG-ben a saját jegyzeteihez.
+  Vigyázzon: a letöltött kép is a digitalizált változat, nem az eredeti
+  dokumentum. Ha publikálni akarja, ellenőrizze a portál szerzői jogi feltételeit.
+
+[^hun3]: A Hungaricana minden részletoldalához tartozik egy úgynevezett perzisztens (állandó) URL, amely a forrás hosszú távú azonosítására szolgál. Ezt – szemben a böngészési URL-lel – a „Megosztás” gomb alól érdemes másolni.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A találat nem azonos a forrással**
+
+A Hungaricanán talált oldalkép egy digitalizált másolat. A mellette megjelenő
+OCR-szöveg algoritmikus átirat – nem hivatkozható forrás. Mindig az oldalképet és
+a forrás eredeti bibliográfiai adatait (folyóirat, dátum, oldalszám, levéltári
+jelzet) idézze, és ha kritikus mondanivaló múlik egy szövegrészleten – például
+egy szó szerinti idézeten –, lehetőség szerint ellenőrizze az eredetit. A kettő
+közötti különbségről a [Mi a forrás?](#mi-a-forras) fejezet 3. szakasza
+részletesebben szól.
+:::
+
+## 5. Hogyan hivatkozzon Hungaricana-forrásra?
+
+A Hungaricana csak közvetítő: a tényleges forrás egy konkrét folyóirat, könyv
+vagy levéltári irat. A hivatkozást a forrás eredeti adatai szerint kell
+összeállítani, és csak utána, kiegészítésként érdemes jelezni, hogy a
+digitalizált példányt a Hungaricanán érte el. A *Korall* hivatkozási rendje
+szerint:
+
+**Sajtótermék idézése.** Lábjegyzetben első előforduláskor:
+„*Heves Megyei Hírlap*, 1873. augusztus 17. 3. (Hungaricana,
+https://hungaricana.hu/hu/…, elérve: 2026. 04. 12.)”. Az irodalomjegyzékben a
+folyóirat egészére hivatkozhat: „*Heves Megyei Hírlap* (1873). Eger.”
+
+**Könyv idézése.** Lábjegyzetben: „Szerző Vezetékneve Keresztneve: *Cím.* Hely,
+Kiadó, Év. Oldalszám. (Hungaricana, https://…, elérve: ÉÉÉÉ. HH. NN.)”. Az
+irodalomjegyzékben a hagyományos formátum + a perzisztens link.
+
+**Levéltári irat idézése.** Lábjegyzetben: „Magyar Nemzeti Levéltár Heves
+Vármegyei Levéltára, IV.401. fond, 2. állag, közgyűlési jegyzőkönyvek, 1873. évi
+234. sz. (Hungaricana, https://…, elérve: ÉÉÉÉ. HH. NN.)”. Az irodalomjegyzékben
+a teljes intézmény + fond hivatkozása.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Ha elakad**
+
+1. *„A keresett szó biztosan szerepel a forrásban, de nincs találat.”* →
+   Valószínűleg OCR-hiba; próbálja a kulcsszó más alakjával, vagy böngésszen.
+2. *„Túl sok találat, nem tudom kezelni.”* → Szűkítsen a bal oldali szűrőkkel,
+   gyűjtemény → időszak → cím sorrendben.
+3. *„A találati listán nem látom az időszaki szűrőt.”* → Ellenőrizze, hogy a
+   gyűjtemény-szűrőt már beállította; az időszaki szűrő csak akkor érhető el, ha
+   egyetlen gyűjteményre szűkítette a listát.
+4. *„A perzisztens link is változott.”* → Ritka, de előfordul; ekkor a metaadatok
+   alapján újra megkeresheti a forrást, és új linket másol.
+:::
+
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Az 1873-as kolerajárvány Egerben**
+
+*(A példa illusztratív: a keresési munkamenetet mutatja be. A konkrét lapszámok,
+oldalszámok és a perzisztens link a tényleges keresés alapján pótolandó.)*
+
+A kutatási kérdés a következő: hogyan reagált Eger városának közvéleménye és
+helyi hatósága az 1873-as kolerajárványra, és milyen intézkedéseket hozott? A
+kérdés helytörténeti, eseménytörténeti és közegészségügyi szempontból egyaránt
+értelmezhető.
+
+A megfelelő gyűjtemény a **Sajtó**: az 1872–1873 körül megjelent helyi és
+regionális újságok lapszámai itt elérhetők. A levéltári források (megyei
+közgyűlési jegyzőkönyvek) szintén relevánsak, és ezek egy része szintén a
+portálon van; jelen esettanulmány azonban a sajtóforrásokra fókuszál, mert ezek a
+közvélemény-történet szempontjából elsődlegesek.
+
+**Első lépés.** A kezdőoldal központi keresőjébe a *kolera* szót gépeljük be. A
+találati lista a Sajtó gyűjteményben több ezer találatot ad – ez túl sok,
+szűkíteni kell.
+
+**Második lépés.** A bal oldali szűrőpanelben a gyűjteményt Sajtóra szűkítjük, az
+időtartományt 1872–1874-re, a megjelenési helyet pedig – ha ilyen szűrő elérhető
+– Egerre vagy Heves vármegyére. Így a találatok száma néhány tucatra csökken,
+amit már egyenként át lehet nézni.
+
+**Harmadik lépés.** A listából kiválasztjuk a helyi lap 1873. augusztusi
+lapszámait, amelyek tematikusan közvetlenül a kérdéshez kapcsolódnak – a járvány
+Magyarországon ekkor érte el a csúcspontját.
+
+**Negyedik lépés.** Egy konkrét lapszámban megtaláljuk a városi tanács
+intézkedéseiről szóló beszámolót, amely leírja a piactéri kút használatának
+korlátozását, a fertőtlenítési előírásokat és a tanácsi rendelkezések
+közzétételének módját. A perzisztens linket a *Megosztás* menüpont alól másoljuk.
+
+**Reflexió.** Az OCR a *kolera* szót megbízhatóan megtalálta – a kor
+szempontjából modern betűtípus, viszonylag jó nyomásminőség. Érdemes azonban
+ellenőrizni a régies *cholera* alakot is, mert a 19. század közepén ez a
+helyesírás is használatban volt; további találatokat eredményezhet.
+
+A találatok kritikai értékelésénél fontos szempont, hogy a helyi újság nézőpontja
+a városi vezetés perspektíváját tükrözi – a járvány által érintett szegényebb
+lakosság hangja ebből a forrásból nem rekonstruálható; ehhez más források
+(anyakönyvek, esetleg visszaemlékezések) kellenek, amelyek más gyűjteményekben
+érhetők el. Ez a **reprezentativitás** kérdése, amelyről a
+[Mi a forrás?](#mi-a-forras) fejezet 4.3 szakasza szól.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat (kötelező) – Saját Hungaricana-keresés**
+
+Válasszon egy konkrét helytörténeti vagy eseménytörténeti kérdést, lehetőleg a
+saját lakhelyéhez vagy szülővárosához kapcsolódóan. Lehet például egy 19. századi
+tűzvész, egy választás, egy ünnepi esemény, egy járvány, egy iskola alapítása.
+
+a) Fogalmazzon meg egy legfeljebb két mondatos, konkrét kutatási kérdést.
+
+b) Indokolja meg egy bekezdésben, hogy melyik Hungaricana-gyűjteményben kezdi a
+   keresést, és miért.
+
+c) Futtasson legalább két különböző keresést a kérdéséhez kapcsolódóan, eltérő
+   kulcsszóval vagy eltérő szűrőkkel. Mindkét keresés esetében jegyezze fel a
+   beírt kulcsszót és a használt szűrőket.
+
+d) Válasszon ki egy releváns találatot, és mutassa be *Korall*-stílusú
+   lábjegyzettel és egy mondatos magyarázattal, miért fontos a kérdéséhez.
+
+*Elvárt formátum:* féloldalas (kb. 250–350 szavas) szöveg, plusz egy képernyőkép
+a kiválasztott találat részletes nézetéről.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat (kiegészítő) – OCR-kritika**
+
+A 3. szakaszban szó volt arról, hogy az OCR torzítja a teljes szöveges keresést.
+Most ennek nézzen utána a gyakorlatban: válasszon ki egy 19. század közepi vagy
+korábbi forrást a Hungaricana Sajtó vagy Könyvek gyűjteményéből, és hasonlítsa
+össze az oldalképet az alatta megjelenített OCR-szöveggel.
+
+a) Jelöljön meg három olyan szót, ahol az OCR egyértelműen hibásan ismerte fel a
+   karaktert.
+
+b) Egy bekezdésben írja le, milyen típusú hibák voltak (például „c” → „e”,
+   ékezet eltűnése, betűk összeolvadása).
+
+c) Fogalmazzon meg egy mondatot arról, hogy ez milyen következményekkel jár a
+   kulcsszavas keresésre.
+
+*Elvárt formátum:* egy bekezdésnyi (kb. 150 szavas) elemzés, plusz a forrás
+perzisztens linkje.
+:::
+
+## Önellenőrző kérdések
+
+**1. Milyen forrástípust keresne elsőként, ha egy 1880-as helyi választási
+kampány közvélemény-történetét írná, és miért?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A Hungaricana Sajtó gyűjteményét, mert a helyi újságok a közvélemény és a
+politikai diskurzus elsődleges forrásai. Kiegészítésként a megyei levéltár
+közgyűlési jegyzőkönyvei is szóba jönnek, ha azok elérhetők a portálon.</p>
+</details>
+
+**2. Miért nem érdemes a Hungaricana OCR-szövegét közvetlenül idézni?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert ez algoritmikus átirat, hibákkal; nem azonos a forrással. Az eredeti
+oldalképet és a hozzá tartozó bibliográfiai adatokat kell idézni; szó szerinti
+idézethez az oldalképen kell ellenőrizni a szöveget.</p>
+</details>
+
+**3. Mit jelent, ha egy 19. század előtti, gót betűs könyvben rákeres egy szóra,
+és a kereső nem talál semmit, holott biztosan szerepel benne?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az OCR a régies betűtípuson rosszul teljesít, ezért nem ismerte fel a
+kulcsszót. Ilyenkor érdemes a kötetet böngészéssel végignézni, vagy a kulcsszó
+alternatív alakjait (régies helyesírás, fonetikus változat) is kipróbálni.</p>
+</details>
+
+**4. Mire való a „Megosztás” menüpont alatti perzisztens link?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A forrás stabil, hosszú távon érvényes URL-je, amelyet hivatkozásban idézni
+kell. A böngésző címsorában szereplő keresési URL időnként változik, a
+perzisztens link nem.</p>
+</details>
+
+**5. Mi a logikus sorrend, ha egy túlságosan tág találati listát szeretne
+kezelhetővé szűkíteni?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A legtágabb kategóriától a legszűkebb felé haladva: először gyűjteményre
+(pl. Sajtó), majd időszakra (pl. 1873), majd címre (pl. egy konkrét folyóirat).
+Így néhány lépésben kezelhető listához jut.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben megismerte a Hungaricana Közgyűjteményi Portál szerkezetét és
+a benne elérhető legfontosabb gyűjteményeket; megtanulta, hogyan kombináljon
+kulcsszavas, szűrt és böngészési keresést; látta, hogy a digitalizált forrás miért
+nem azonos az eredetivel; és *Korall*-stílusban hivatkozott egy konkrét találatot.
+
+A portál tartalma átfedésben van más magyar adatbázisokéval – mindenekelőtt az
+Arcanum Digitális Tudománytáréval –, de a használati logikájuk és a hozzáférési
+feltételeik eltérnek. A különböző portálok tudatos kombinálása a magyar történeti
+kutatás egyik legfontosabb gyakorlati készsége.
+
+## Kulcsfogalmak
+
+**fond** – Levéltári alapfogalom: egy iratképző szerv (például egy minisztérium,
+egy megyei közgyűlés) iratainak szervesen összetartozó egysége; a levéltári
+rendszerezés legfelső szintje. A teljes hivatkozáshoz a fond mellett az állag, a
+sorozat és a tétel is szükséges.
+
+**közgyűjtemény** – Olyan intézmény (levéltár, könyvtár, múzeum), amely
+közfeladatként őriz és tesz hozzáférhetővé kulturális javakat.
+
+**metaadat** – Egy dokumentumról szóló, strukturált leíró adat (szerző, cím,
+dátum, jelzet, terjedelem); a katalogizálás alapja.
+
+**OCR (optikai karakterfelismerés)** – Kép típusú dokumentumból automatikusan
+előállított gépi szöveg; minősége a forrás állapotától, a betűtípustól és a
+szkennelési minőségtől függ.
+
+**perzisztens link** – Egy digitális dokumentum stabil, hosszú távon érvényes
+webcíme. A keresési vagy böngészési URL gyakran változó, a perzisztens link nem.
+
+**teljes szöveges keresés** – Olyan keresési mód, amely a dokumentum teljes
+szövegében (és nem csak a metaadatokban) keres. A Hungaricana esetében az
+OCR-szövegen alapul, ami egyúttal a hibaforrás is.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Hungaricana Közgyűjteményi Portál – „Rólunk” oldal.
+  <https://hungaricana.hu/hu/rolunk> (elérve: 2026. 04. 12.)
+
+## Linkek és eszközök
+
+- Hungaricana Közgyűjteményi Portál – <https://hungaricana.hu> – elérve: 2026. 04. 12.
+- A Hungaricana súgója – <https://hungaricana.hu/hu/segitseg> – elérve: 2026. 04. 12.
+- Arcanum Digitális Tudománytár – <https://adt.arcanum.com> – elérve: 2026. 04. 12.
+- Magyar Nemzeti Levéltár – Adatbázisok – <https://adatbazisokonline.mnl.gov.hu/> – elérve: 2026. 08. 20.

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" width="920" height="620" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="Az MI-használat három szabályozási szintje az ELTE-n: rektori utasítás, dékáni utasítás, a Történeti Intézet szabályzata; és ami ebből egy BA-s történészhallgatóra következik: tiltott, csak engedéllyel megengedett és dokumentálva megengedett használatok.">
+<title>Az MI-használat szabályozása az ELTE-n – és mit jelent ez egy BA-s hallgatónak</title>
+<defs><marker id="s1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="15.0" font-weight="bold" fill="#5c6b7a" letter-spacing="1.63">HÁROM SZABÁLYOZÁSI SZINT</text>
+<text x="452" y="26" font-size="15.0" font-weight="bold" fill="#5c6b7a" letter-spacing="1.63">AMIT EGY BA-S HALLGATÓNAK JELENT</text>
+
+<rect x="24" y="42" width="396" height="118" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="42" y="66" font-size="15.6" font-weight="bold" fill="#2b6cb0">1. EGYETEM – 4/2025. (X. 28.) rektori utasítás</text>
+<text x="42" y="90" font-size="14.4" fill="#1f2933">Az egész ELTE-re érvényes keret. Kimondja, hogy az MI</text>
+<text x="42" y="108" font-size="14.4" fill="#1f2933">kiegészítő eszköz, felsorolja a támogatott és a tiltott</text>
+<text x="42" y="126" font-size="14.4" fill="#1f2933">használatot, és megtiltja a személyes adatok bevitelét.</text>
+<text x="42" y="148" font-size="13.8" font-style="italic" fill="#2b6cb0">Zárthelyin és vizsgán az MI tilos.</text>
+
+<path d="M222,164 L222,182" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#s1)"/>
+
+<rect x="24" y="190" width="396" height="118" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="42" y="214" font-size="15.6" font-weight="bold" fill="#2b6cb0">2. KAR – II/2025 (XII. 12.) dékáni utasítás</text>
+<text x="42" y="238" font-size="14.4" fill="#1f2933">A BTK szabálya. Ez vezeti be a kötelező nyilatkozatot</text>
+<text x="42" y="256" font-size="14.4" fill="#1f2933">(1. sz. melléklet), és tiltja, hogy szerzői jogvédett vagy</text>
+<text x="42" y="274" font-size="14.4" fill="#1f2933">érzékeny tartalom kerüljön az MI bemenetére.</text>
+<text x="42" y="296" font-size="13.8" font-style="italic" fill="#2b6cb0">A dolgozatát szóban is meg kell tudnia védeni.</text>
+
+<path d="M222,312 L222,330" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#s1)"/>
+
+<rect x="24" y="338" width="396" height="136" rx="5" fill="#fdf0e7" stroke="#c05621" stroke-width="1.8"/>
+<text x="42" y="362" font-size="15.6" font-weight="bold" fill="#c05621">3. SZAK – a Történeti Intézet MI-szabályzata</text>
+<text x="42" y="386" font-size="14.4" fill="#1f2933">A történelem szakos képzésekre. A történettudomány</text>
+<text x="42" y="404" font-size="14.4" fill="#1f2933">sajátosságaira hivatkozva szándékosan szigorúbb, és</text>
+<text x="42" y="422" font-size="14.4" fill="#1f2933">képzési szintenként (BA/OT, illetve MA) különbözik.</text>
+<text x="42" y="444" font-size="14.4" fill="#1f2933">Kiindulópontja: a történeti gondolkodás – a forráskritika,</text>
+<text x="42" y="462" font-size="14.4" fill="#1f2933">az értelmezés és az érvelés – nem helyettesíthető.</text>
+
+<rect x="24" y="486" width="396" height="52" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.6"/>
+<text x="40" y="508" font-size="14.4" fill="#1f2933">Mindig a <tspan font-weight="bold">szűkebb</tspan> szabály az irányadó – és a kurzus</text>
+<text x="40" y="526" font-size="14.4" fill="#1f2933">tematikája ennél is szigorúbb lehet.</text>
+
+<rect x="452" y="42" width="444" height="176" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.8"/>
+<text x="470" y="66" font-size="15.6" font-weight="bold" fill="#c53030">TILOS</text>
+<text x="470" y="90" font-size="14.4" fill="#1f2933">• bármilyen szövegírás, vázlat- és struktúrakészítés</text>
+<text x="470" y="110" font-size="14.4" fill="#1f2933">• elsődleges források elemzése, összefoglalása</text>
+<text x="470" y="130" font-size="14.4" fill="#1f2933">• történeti értelmezés, érvelés, tézisek generálása</text>
+<text x="470" y="150" font-size="14.4" fill="#1f2933">• szakirodalom összefoglalása, kritikai értékelése</text>
+<text x="470" y="170" font-size="14.4" fill="#1f2933">• bibliográfia generálása – <tspan font-weight="bold">még ellenőrzéssel sem</tspan></text>
+<text x="470" y="196" font-size="13.8" font-style="italic" fill="#c53030">Ezek a plágiummal azonos megítélés alá esnek.</text>
+
+<rect x="452" y="232" width="444" height="146" rx="5" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.8"/>
+<text x="470" y="256" font-size="15.6" font-weight="bold" fill="#b7791f">CSAK OKTATÓI ELŐZETES ÍRÁSBELI ENGEDÉLLYEL</text>
+<text x="470" y="280" font-size="14.4" fill="#1f2933">• fogalmi tisztázás – 2–3 szakirodalmi forrással</text>
+<text x="482" y="300" font-size="14.4" fill="#1f2933">keresztellenőrizve, a válasz a szövegbe nem kerülhet</text>
+<text x="470" y="320" font-size="14.4" fill="#1f2933">• idegen nyelvű szöveg fordítása – szakmai ellenőrzéssel</text>
+<text x="470" y="340" font-size="14.4" fill="#1f2933">• kezdeti tájékozódás egy témában</text>
+<text x="470" y="362" font-size="13.8" font-style="italic" fill="#b7791f">Mindhárom esetben részletes dokumentáció kell.</text>
+
+<rect x="452" y="392" width="444" height="118" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.8"/>
+<text x="470" y="416" font-size="15.6" font-weight="bold" fill="#2f855a">DOKUMENTÁLVA MEGENGEDETT</text>
+<text x="470" y="440" font-size="14.4" fill="#1f2933">• helyesírás- és nyelvtanjavítás – csak ha a jelentés nem</text>
+<text x="482" y="458" font-size="14.4" fill="#1f2933">változik (szakkifejezést cserélni nem szabad)</text>
+<text x="470" y="478" font-size="14.4" fill="#1f2933">• technikai formázás: táblázat, grafikon, hivatkozási stílus</text>
+<text x="470" y="500" font-size="13.8" font-style="italic" fill="#2f855a">Egyszerűsített nyilatkozat elég.</text>
+
+<rect x="452" y="518" width="444" height="52" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.6"/>
+<text x="468" y="540" font-size="14.4" fill="#1f2933"><tspan font-weight="bold">Nyilatkozni akkor is kell, ha nem használt MI-t:</tspan> a</text>
+<text x="468" y="558" font-size="14.4" fill="#1f2933">nyilatkozatnak van „NEM használtam” rovata is.</text>
+
+<line x1="24" y1="588" x2="896" y2="588" stroke="#d7dee5"/>
+<text x="24" y="608" font-size="13.1" font-style="italic" fill="#5c6b7a">Forrás: 4/2025. (X. 28.) rektori utasítás; II/2025 (XII. 12.) dékáni utasítás; ELTE BTK Történeti Intézet MI használati szabályzata.</text>
+</svg>

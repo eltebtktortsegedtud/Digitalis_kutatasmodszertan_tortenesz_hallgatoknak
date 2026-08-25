@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="Az OCR útja a papírtól a kereshető szövegig: digitalizálás, kép-előfeldolgozás, karakterazonosítás, szöveggé alakítás; a kétrétegű PDF felépítése és a hibák belépési pontjai.">
+<title>Az OCR útja és a hibák belépési pontjai</title>
+<defs><marker id="o1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="12" font-weight="bold" fill="#5c6b7a" letter-spacing="1.4">A PAPÍRTÓL A KERESHETŐ SZÖVEGIG – ÉS AHOL A HIBA BELÉP</text>
+
+<rect x="24" y="48" width="150" height="70" rx="5" fill="#f7f9fb" stroke="#4a5568" stroke-width="1.8"/>
+<text x="99" y="76" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2933">PAPÍR</text>
+<text x="99" y="98" text-anchor="middle" font-size="11" fill="#5c6b7a">az eredeti dokumentum</text>
+<path d="M178,83 L200,83" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#o1)"/>
+
+<rect x="204" y="48" width="150" height="70" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="279" y="70" text-anchor="middle" font-size="12" font-weight="bold" fill="#2b6cb0">0. DIGITALIZÁLÁS</text>
+<text x="279" y="92" text-anchor="middle" font-size="11" fill="#1f2933">szkennelés, fotózás</text>
+<text x="279" y="109" text-anchor="middle" font-size="10" font-style="italic" fill="#5c6b7a">felbontás · szín · formátum</text>
+<path d="M358,83 L380,83" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#o1)"/>
+
+<rect x="384" y="48" width="150" height="70" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="459" y="70" text-anchor="middle" font-size="12" font-weight="bold" fill="#2b6cb0">1. ELŐFELDOLGOZÁS</text>
+<text x="459" y="92" text-anchor="middle" font-size="11" fill="#1f2933">kiegyenesítés, tisztítás</text>
+<text x="459" y="109" text-anchor="middle" font-size="10" font-style="italic" fill="#5c6b7a">élesebb betűk</text>
+<path d="M538,83 L560,83" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#o1)"/>
+
+<rect x="564" y="48" width="150" height="70" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="639" y="70" text-anchor="middle" font-size="12" font-weight="bold" fill="#2b6cb0">2. AZONOSÍTÁS</text>
+<text x="639" y="92" text-anchor="middle" font-size="11" fill="#1f2933">formák és vonalak</text>
+<text x="639" y="109" text-anchor="middle" font-size="10" font-style="italic" fill="#5c6b7a">mintaillesztés · vonáselemzés</text>
+<path d="M718,83 L740,83" fill="none" stroke="#5c6b7a" stroke-width="2" marker-end="url(#o1)"/>
+
+<rect x="744" y="48" width="152" height="70" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.8"/>
+<text x="820" y="70" text-anchor="middle" font-size="12" font-weight="bold" fill="#2f855a">3. SZÖVEGGÉ ALAKÍTÁS</text>
+<text x="820" y="92" text-anchor="middle" font-size="11" fill="#1f2933">karakterkódok (Unicode)</text>
+<text x="820" y="109" text-anchor="middle" font-size="10" font-style="italic" fill="#5c6b7a">innentől kereshető</text>
+
+<text x="24" y="152" font-size="13" font-weight="bold" fill="#1f2933">Az eredmény: a kétrétegű PDF</text>
+
+<rect x="24" y="166" width="430" height="120" rx="5" fill="#faf1e6" stroke="#8a5a2b" stroke-width="1.6"/>
+<text x="40" y="190" font-size="12" font-weight="bold" fill="#8a5a2b">1. RÉTEG – AMIT LÁT</text>
+<text x="40" y="212" font-size="12" fill="#1f2933">A dokumentum <tspan font-weight="bold">képe</tspan>: az eredeti oldal,</text>
+<text x="40" y="230" font-size="12" fill="#1f2933">a maga íráshibáival, foltjaival, pecsétjeivel.</text>
+<text x="40" y="256" font-size="12" font-style="italic" fill="#8a5a2b">Ez a hiteles: ezt idézze, ezt ellenőrizze.</text>
+
+<rect x="466" y="166" width="430" height="120" rx="5" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="482" y="190" font-size="12" font-weight="bold" fill="#2b6cb0">2. RÉTEG – AMIT A KERESŐ LÁT</text>
+<text x="482" y="212" font-size="12" fill="#1f2933">Az <tspan font-weight="bold">OCR-szöveg</tspan>: a gép olvasata,</text>
+<text x="482" y="230" font-size="12" fill="#1f2933">amely a kép mögött, láthatatlanul fekszik.</text>
+<text x="482" y="256" font-size="12" font-style="italic" fill="#2b6cb0">Ez a kereshető – és ez tévedhet.</text>
+
+<text x="460" y="308" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#c53030">A kettő nem azonos. Amit lát, az a kép; amit a kereső megtalál, az az OCR-szöveg.</text>
+
+<line x1="24" y1="330" x2="896" y2="330" stroke="#d7dee5"/>
+
+<text x="24" y="354" font-size="13" font-weight="bold" fill="#c53030">Hol lép be a hiba – és mit lehet vele kezdeni?</text>
+
+<rect x="24" y="368" width="284" height="96" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.5"/>
+<text x="40" y="390" font-size="12" font-weight="bold" fill="#c53030">A DIGITALIZÁLÁSNÁL</text>
+<text x="40" y="412" font-size="11.5" fill="#1f2933">Kis felbontás, ferde lap, rossz</text>
+<text x="40" y="430" font-size="11.5" fill="#1f2933">megvilágítás, tömörített formátum.</text>
+<text x="40" y="452" font-size="11.5" font-style="italic" fill="#5c6b7a">Javítható – de újra kell szkennelni.</text>
+
+<rect x="318" y="368" width="284" height="96" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.5"/>
+<text x="334" y="390" font-size="12" font-weight="bold" fill="#c53030">A FELISMERÉSNÉL</text>
+<text x="334" y="412" font-size="11.5" fill="#1f2933">Régi betűtípus, kézírás, ékezetek,</text>
+<text x="334" y="430" font-size="11.5" fill="#1f2933">törtvonalú nyomat, több hasáb.</text>
+<text x="334" y="452" font-size="11.5" font-style="italic" fill="#5c6b7a">Csak utólagos javítással orvosolható.</text>
+
+<rect x="612" y="368" width="284" height="96" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.5"/>
+<text x="628" y="390" font-size="12" font-weight="bold" fill="#c53030">A KERESÉSNÉL</text>
+<text x="628" y="412" font-size="11.5" fill="#1f2933">A találat a <tspan font-weight="bold">gép olvasatára</tspan> jön.</text>
+<text x="628" y="430" font-size="11.5" fill="#1f2933">Ami félreolvasva került be, azt</text>
+<text x="628" y="448" font-size="11.5" fill="#1f2933">nem találja meg – és nem tudja róla.</text>
+
+<rect x="24" y="478" width="872" height="46" rx="5" fill="#f7f9fb" stroke="#5c6b7a" stroke-width="1.4"/>
+<text x="40" y="506" font-size="12.5" fill="#1f2933">Ezért a <tspan font-weight="bold">nulla találat</tspan> egy OCR-es gyűjteményben soha nem bizonyíték arra, hogy a szó nincs benne az anyagban.</text>
+</svg>

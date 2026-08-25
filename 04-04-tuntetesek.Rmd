@@ -1,0 +1,388 @@
+# Tüntetések, demonstrációk 1988–1989 {#tuntetesek}
+
+| | |
+|---|---|
+| **Szerző(k)** | Havasi-Mészáros Dániel |
+| **Becsült feldolgozási idő** | 60 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Tüntetések, demonstrációk 1988–1989 |
+| **URL** | <https://tuntetes-archivum.hu> |
+| **Üzemeltető** | Állambiztonsági Szolgálatok Történeti Levéltára (ÁBTL) |
+| **Hozzáférés** | Ingyenes, regisztráció nem szükséges |
+| **Regisztráció** | Nem lehetséges |
+| **Tartalomtípus** | Újság, levéltári irat, fénykép, videó |
+| **Időkörök** | 1988–1989 |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet a `Fejezet_tuntetes_archivum.docx` kéziratból származik. Két
+szerkesztői beavatkozás történt: (1) a kéziratban a **tanulási célok** a
+fejezet tartalmához képest túl tágak voltak (a rendszerváltás
+eseménytörténetére vonatkoztak, nem az eszköz használatára) – ezeket a
+gyakorlati sablon szerint átfogalmaztuk, az eredetit alább jelöltük;
+(2) a kéziratban szereplő **megoldókulcsot** kivettük a tankönyvi szövegből,
+mert a Szerzőkalauz szerint az külön oktatói segédletbe tartozik – lásd az
+`oktatoi-segedlet.md` fájlt.
+
+**Kiegészítendő:** a „Figyelmeztetés” és a „Ha elakadsz” doboz a kéziratban
+kitöltetlen sablonszöveg maradt; kulcsfogalmak definíciói; felhasznált irodalom.
+:::
+
+## Miről szól ez a fejezet?
+
+Az Állambiztonsági Szolgálatok Történeti Levéltára (ÁBTL) a Történelemtanárok
+Egyletével (TTE) közösen abból a célból hívta életre ezt a honlapot, hogy
+bemutassa a rendszerváltást előidéző nagyobb megmozdulásokat. Ehhez kapcsolódóan
+az idővonal eseményeihez – sajnos nem mindhez – kérdések menüpont is készült.
+
+Jelen fejezetben a *Tüntetések, demonstrációk* oldalon keresztül kívánjuk
+bemutatni, hogy milyen források maradhatnak fenn egy 20. század végi
+tömegeseményről.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. önállóan böngészi az oldal idővonalát és eseménylistáját, és megtalálja egy
+   adott esemény forrásait;
+2. forrástípus szerint (dokumentum, kép, mozgókép) szűri egy esemény anyagát, és
+   megkülönbözteti a „válogatott” és az „összes” forrás nézetet;
+3. felsorolja, milyen forrástípusok maradhatnak fenn egy 20. századi
+   tömegeseményről, és mindegyikhez példát hoz az adatbázisból;
+4. egy adott eseményhez saját kutatási kérdést fogalmaz meg, és kiválasztja hozzá
+   a releváns forrásokat;
+5. helyesen hivatkozik az oldalon közzétett levéltári iratra, sajtócikkre és
+   beágyazott videóra.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+A kézirat eredeti tanulási céljai a rendszerváltás eseménytörténetére vonatkoztak
+(a nagyobb tömegtüntetések felsorolása, a kulcsfigurák azonosítása fotók alapján,
+kapcsolódó oldalak – Arcanum, Fortepan, Hungaricana, NAVA – megismerése). Ezek
+inkább a fejezethez kapcsolódó *tartalmi* célok; a gyakorlati sablon szerint a
+tanulási céloknak az eszközhasználatra kell vonatkozniuk. A szerkesztés során
+ezért átfogalmaztuk őket – a döntés a fejezet szerzőjével egyeztetendő.
+:::
+
+## Bevezetés
+
+A könyv eddigi adatbázis-fejezetei kereshető rendszereket mutattak be:
+keresőmezőt, szűrőket, találati listát. Ez a fejezet másfélét: egy **forrásközlő
+oldalt**, amelyen nincs keresés, csak böngészés – 19 esemény, mindegyikhez
+szerkesztői válogatásban összeállított forráscsomaggal.
+
+Ez a különbség nem technikai apróság. Egy keresőfelületen Ön dönti el, mit keres,
+és a rendszer felelőssége, hogy megtalálja. Egy forrásközlő oldalon a szerkesztők
+döntötték el, mi kerüljön egymás mellé – és éppen ez adja az értékét: az 1989.
+március 15-i tüntetéshez itt egyszerre látja az állambiztonsági iratot, a
+korabeli sajtócikket, a fényképet és a videót. Az ilyen összeállítás egy
+keresőfelületen soha nem állna elő magától.
+
+A fejezet ezért kettős célt szolgál: megtanítja az oldal használatát, és egyben
+azt is bemutatja, milyen forrástípusok maradhatnak fenn egy 20. század végi
+tömegeseményről.
+
+## 1. Mi a Tüntetések, demonstrációk 1988–1989?
+
+A honlapot 2018. 06. 18-án indította el[^tun1] az Állambiztonsági Szolgálatok
+Történeti Levéltára, és azóta is a nevezett intézmény üzemelteti. Célja, hogy
+bemutassa azokat az 1988–1989 között tartott tömegtüntetéseket és
+megmozdulásokat (jelenleg 19 eseményt), amelyek hozzájárultak a
+rendszerváltozáshoz. Célközönsége minden, a téma iránt fogékony állampolgár, de
+elsődlegesen végzős középiskolások és történelem szakos egyetemisták. A honlapon
+a demonstrációkhoz köthető alábbi forrástípusok lettek közreadva: állambiztonsági
+iratok, korabeli sajtótermékek, fénykép- és videóanyagok, tárgyi emlékek
+fotói.[^tun2]
+
+[^tun1]: <https://www.abtl.hu/hirek/elindult-a-tuntetesek-demonstraciok-1988-1989-oldal/> (elérve: 2026. 06. 11.)
+[^tun2]: <https://tuntetes-archivum.hu/impresszum> (elérve: 2026. 06. 11.)
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: idővonal**
+
+Olyan felhasználói felület, amely az eseményeket, tartalmakat vagy
+tevékenységeket időrendi sorrendben jeleníti meg.
+:::
+
+## 2. A felület felépítése
+
+Statikus weblapról van szó, amely 19 történést mutat be, így felépítése is
+meglehetősen egyszerű: egy nyitóoldalból és három fő menüpontból áll.
+
+![**1. ábra.** A Tüntetések, demonstrációk 1988–1989 kezdőoldala. *(Forrás: <https://tuntetes-archivum.hu/> – elérve: 2026. 06. 11.)*](images/tuntetesek/image1.jpeg)
+
+A főoldalon a fejléc alatt találhatók az alábbi menüpontok:
+
+- idővonal,
+- események,
+- impresszum.
+
+## 3. Keresés és böngészés
+
+Mivel ez forrásközlő oldal, nincs lehetőség keresésre, csak böngészésre.
+
+### 3.1 Az idővonal böngészése
+
+Az *Idővonal* menüpontra kattintva a felület ugyanaz marad, csak az oldal
+hiperhivatkozása változik meg. Az idővonalon a rendszerváltáshoz kapcsolódó
+tüntetések eseményei szerepelnek. A legkorábbi feldolgozott esemény az 1988.
+március 15-ei demonstráció, míg az oldal utolsó eseménye az 1989. december 18-án
+tartott kiállás volt a Ceaușescu-rendszer ellen harcoló emberekért.
+
+![**2. ábra.** Az idővonal aloldal. *(Forrás: <https://tuntetes-archivum.hu/idovonal> – elérve: 2026. 06. 11.)*](images/tuntetesek/image2.jpeg)
+
+### 3.2 Az Események menüpont
+
+Ebben a menüpontban ugyanazok az események szerepelnek, mint az idővonalon.
+
+![**3. ábra.** Az Események menüpont. (Nem rendelkezik saját URL-lel.). *(Forrás: <https://tuntetes-archivum.hu> – elérve: 2026. 06. 11.)*](images/tuntetesek/image3.jpeg)
+
+### 3.3 Egy adott esemény oldala
+
+Akár az idővonalról, akár az Események menüpontból választunk egy eseményt, arra
+kattintva ugyanazon a lapon nyílik meg. Itt végigolvasható az adott esemény rövid
+ismertetése, ettől jobbra pedig az eseményhez tartozó források. Alapértelmezetten
+a válogatott források jelennek meg kronológiai sorrendben, amelyek között
+forrástípus (képek, dokumentumok, mozgóképek) alapján is lehet szűrni.
+
+E szűrők mellett található egy kérdőjel ikon, amely a Történelemtanárok Egylete
+által megírt kérdéseket tartalmazza – amennyiben készültek azok. Az *összes
+forrás* szűrőt választva az eseményhez kapcsolódó összes forrás megjelenik, de
+ebben az esetben már nem lehet forrástípusra szűkíteni.
+
+![**4. ábra.** Az 1989. március 15-i esemény oldala. *(Forrás: <https://tuntetes-archivum.hu/1989.03.15> – elérve: 2026. 06. 11.)*](images/tuntetesek/image4.jpg)
+
+## 4. Egy esemény forrásai
+
+Egy adott eseménynél, ha a válogatott forrásoknál kiválasztjuk a fotó
+forrástípust, megjelennek a fotók.
+
+![**5. ábra.** 1989. március 15. – az esemény válogatott fotói. *(Forrás: <https://tuntetes-archivum.hu/1989.03.15> – elérve: 2026. 06. 11.)*](images/tuntetesek/image5.jpeg)
+
+Ha ezt követően egy tetszőleges fotóra kattintunk, megnyílik a lapozható galéria.
+Itt az előre-hátra nyilakkal tudunk navigálni. Egy adott fotót le is tudunk
+tölteni, de akár külön lapon megnyitva (kép megnyitása új lapon) a kép
+hivatkozását kimásolva is megosztható.
+
+![**6. ábra.** A válogatott fotók galériája. *(Forrás: <https://tuntetes-archivum.hu/1989.03.15> – elérve: 2026. 06. 11.)*](images/tuntetesek/image6.jpeg)
+
+Az iratok szűrőtípust választva megjelennek az írott források előképei.
+
+![**7. ábra.** 1989. március 15. – az esemény válogatott iratai. *(Forrás: <https://tuntetes-archivum.hu/1989.03.15> – elérve: 2026. 06. 11.)*](images/tuntetesek/image7.jpeg)
+
+Itt, ha egy adott dokumentumot kiválasztunk, az új lapon nyílik meg; annak
+URL-címe másolható és megosztható, de akár le is lehet tölteni az adott iratot.
+
+![**8. ábra.** „A Fidesz tervei” című irat. *(Forrás: <https://tuntetes-archivum.hu/1989.03.15> – elérve: 2026. 06. 11.)*](images/tuntetesek/image8.jpeg)
+
+A mozgóképek szűrőt használva a beágyazott videók előképei jelennek meg. Ezekre
+kattintva a mozgóképes tartalom új lapon nyílik meg, majd a videót az azt megosztó
+oldalon tudjuk lejátszani.
+
+![**9. ábra.** 1989. március 15. – az esemény válogatott videói. *(Forrás: <https://tuntetes-archivum.hu/1989.03.15> – elérve: 2026. 06. 11.)*](images/tuntetesek/image9.jpeg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A találat nem azonos a forrással**
+
+Az oldalon megjelenő irat egy digitalizált másolat: a hivatkozás alapja továbbra
+is az eredeti levéltári jelzet, illetve sajtócikknél a lap neve és megjelenési
+dátuma. Az oldal válogatott forrásokat közöl – vagyis szerkesztői válogatással
+dolgozik. Ha egy esemény teljes forrásbázisára van szüksége, az oldal
+kiindulópont, nem végpont.
+:::
+
+## 5. Hogyan hivatkozzon erre a forrásra?
+
+Az oldalon közzétett levéltári forrásokra a rajtuk feltüntetett jelzet megadásával
+lehet hivatkozni (például: ÁBTL – 2.7.1. – 45-78/3-13/1989.). Néhány esetben a
+levéltári jelzetek ma már pontosabbak: volt olyan irategyüttes, amely rendezésen
+esett át, de ezen az oldalon nem lett frissítve a tartalom.
+
+Folyóiratokra a periodika nevével és megjelenési dátumának megadásával lehet
+hivatkozni (például: *Népszabadság*, 1988. december 21.). A beágyazott videós
+anyagokra pedig az adott videó URL-címével és az elérés dátumával.
+
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Mi volt az 1989. március 15-ei tüntetés célja?**
+
+Az 1989. március 15-ei budapesti megemlékezés a rendszerváltás előtti időszak
+egyik legjelentősebb nyilvános politikai eseményének tekinthető. A korszak
+kutatásában gyakran felmerülő kérdés, hogy milyen politikai célokat és
+követeléseket fogalmaztak meg az ellenzéki szervezetek a demokratikus átmenet
+küszöbén. Ennek vizsgálatához a *Tüntetések, demonstrációk 1988–1989* online
+adatbázison közzétett forrásokat is érdemes használni. Az esettanulmány célja
+annak bemutatása, hogy az adatbázis segítségével miként azonosíthatók és
+elemezhetők az ellenzéki mozgalmak politikai üzenetei.
+
+A kutatás első lépéseként megnyitottuk az 1989. március 15-ei eseményt, majd a
+forrástípusoknál a dokumentumokra szűrtünk. Itt kiválasztottuk „Az ellenzék 12
+pontja” elnevezésű forrást (ÁBTL – 2.7.1. – 45-78/8-48/1989.), amely közvetlenül
+kapcsolódik a demonstráció politikai üzenetéhez.
+
+Az iratot olvasva azonosítható, hogy több olyan követelést tartalmaz, amelyek a
+korszak demokratikus ellenzékének alapvető célkitűzéseit tükrözik. Több pontjában
+gyakorlatilag az 1848-as márciusi ifjak által megfogalmazott követeléseket
+fogalmazza meg újból. Néhányat említve: sajtószabadság biztosítása, valamint a
+Magyarországon állomásozó idegen haderő kivonása. A párhuzamot felfedezve tisztán
+látszik, hogy a demonstráció célja nem csupán történelmi megemlékezés volt, hanem
+a fennálló politikai rendszer reformja és a demokratikus átalakulás is.
+
+Ezt követően a képekre szűrve olyan fényképeket kerestünk, amelyek a demonstráció
+vizuális üzeneteit mutatják be. Több felvételen megfigyelhetők a résztvevők által
+hordozott transzparensek és jelszavak, amelyek tartalmukban összhangban állnak az
+előbb vizsgált iratban lefektetett politikai követelésekkel. A szöveges és képi
+források együttes elemzése így megerősítette az előzetes megállapításokat.
+
+Az esettanulmány rámutat arra, hogy a *Tüntetések, demonstrációk 1988–1989*
+adatbázis nem csupán egyes események dokumentációját teszi elérhetővé, hanem
+lehetőséget biztosít különböző forrástípusok együttes vizsgálatára is. A példából
+látható, hogy egy jól körülhatárolt kutatási kérdés esetében elegendő lehet néhány
+forrás elemzése ahhoz, hogy érdemi következtetéseket vonhassunk le.
+:::
+
+## Gyakorlati feladat
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Az 1989. március 15-i demonstrációk forrásainak feltárása**
+
+A feladat célja, hogy megismerje a *Tüntetések, demonstrációk 1988–1989* online
+adatbázis használatát, valamint azokat a forrástípusokat, amelyek egy 20. századi
+tömegesemény kapcsán az utókorra maradhatnak – és hogy ezeket értelmezve önálló
+következtetések levonására legyen képes.
+
+Használandó oldal:
+[Tüntetések, demonstrációk 1988–1989 – 1989. március 15.](https://tuntetes-archivum.hu/1989.03.15)
+
+**a) Kutatási kérdés megfogalmazása.** Fogalmazzon meg egy saját, az 1989. március
+15-i eseményekhez kapcsolódó kutatási kérdést. Példák:
+
+- Milyen követeléseket fogalmaztak meg az ellenzéki szervezetek?
+- Hogyan jelent meg az 1956-os forradalom emléke az ünnepségeken?
+- Milyen szerepet játszottak a különböző ellenzéki szervezetek a rendezvény
+  megszervezésében?
+- Milyen jelszavak és transzparensek jelentek meg a demonstrációkon?
+
+**b) Keresés végrehajtása.** Az adatbázisban keressen legalább egy olyan forrást
+(dokumentumot, fényképet, videót), amely segít megválaszolni a választott
+kutatási kérdést. A keresés során: nyissa meg az esemény oldalát; a
+„Dokumentumok”, „Képek”, „Videók” vagy „Kérdések” szűrők segítségével böngéssze a
+rendelkezésre álló válogatott forrásokat; válasszon ki legalább egy releváns
+forrást; jegyezze fel a forrás címét (illetve, ha van, levéltári jelzetét) és
+típusát.
+
+**c) A találat bemutatása és értelmezése.** Mutassa be röviden a kiválasztott
+forrást. Térjen ki az alábbi szempontokra: Mi a forrás címe? Milyen típusú
+forrásról van szó? Ki készítette vagy hozta létre? Milyen információkat tartalmaz?
+Hogyan segít megválaszolni az Ön által megfogalmazott kutatási kérdést?
+
+**d) Forrásmegjelölés.** Hivatkozzon a felhasznált forrásokra az internetes
+tartalmakra vonatkozó szabályok betartásával.
+
+*Elvárt formátum:* kb. féloldalas (200–300 szavas) szöveg hivatkozásokkal.
+:::
+
+## Önellenőrző kérdések
+
+**1. Milyen típusú források érhetők el a Tüntetések, demonstrációk 1988–1989
+adatbázisban?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az adatbázisban többféle forrástípus található: dokumentumok, fényképek,
+videók, kronológiai adatok és az egyes eseményekhez kapcsolódó
+háttérinformációk.</p>
+</details>
+
+**2. Miért fontos a kutatás megkezdése előtt egy konkrét kutatási kérdés
+megfogalmazása?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A kutatási kérdés segít meghatározni, hogy milyen forrásokat érdemes keresni,
+és lehetővé teszi a rendelkezésre álló információk célzott feldolgozását és
+értelmezését.</p>
+</details>
+
+**3. Milyen előnye van a különböző forrástípusok együttes használatának?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A dokumentumok, fényképek és egyéb források együttes elemzése árnyaltabb képet
+ad a vizsgált eseményről, valamint lehetőséget biztosít az egyes információk
+kölcsönös ellenőrzésére és kiegészítésére.</p>
+</details>
+
+**4. Milyen információkat érdemes rögzíteni egy kiválasztott forrás
+bemutatásakor?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A forrás címét, levéltári irat esetén annak jelzetét, típusát, keletkezésének
+körülményeit, tartalmának rövid összefoglalását, valamint azt, hogy miként
+kapcsolódik a kutatási kérdéshez.</p>
+</details>
+
+**5. Lehet-e keresni az oldalon?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem: forrásközlő oldalról van szó, amelyen csak böngészésre van lehetőség –
+idővonalon vagy az Események menüponton keresztül.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben megismerhette a *Tüntetések, demonstrációk 1988–1989* online
+adatbázis alapvető használatát. Az esettanulmány és a gyakorlati feladat révén
+átfogó képet kaphatott arról, hogy egy 20. századi tömegesemény kapcsán milyen
+típusú források maradhattak fenn az utókor számára. A konkrét történeti kérdések
+megfogalmazása lehetővé tette a releváns források célzott feltárását, valamint
+azok tartalmi elemzését is.
+
+A fejezet hangsúlyozta a kutatási kérdés megfogalmazásának jelentőségét, továbbá a
+különböző forrástípusok együttes alkalmazásának előnyeit. A megszerzett ismeretek
+hozzájárulnak a digitális történeti források tudatos és kritikus használatához.
+
+## Kulcsfogalmak
+
+**idővonal** – Olyan felhasználói felület, amely az eseményeket időrendi
+sorrendben jeleníti meg.
+
+**forrásközlő oldal** – Olyan digitális felület, amely nem kereshető adatbázis,
+hanem szerkesztői válogatásban, böngészhető szerkezetben tesz közzé forrásokat.
+
+**válogatott forrás** – Az adott eseményhez a szerkesztők által kiemelt
+forrásanyag; megkülönböztetendő az „összes forrás” nézettől.
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A kéziratban a kulcsfogalmak között kiemelés nélkül szerepelt a „rendszerváltás”
+és a „tüntetés” szó, definíció nélkül. Ezek definiálása vagy elhagyása a szerző
+döntése.
+:::
+
+## Felhasznált és ajánlott irodalom
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A kéziratban ez a szekció kitöltetlen sablonszöveg maradt. Pótlása szükséges: az
+eszköz dokumentációja mellett legalább egy módszertani vagy korszaktörténeti
+tétel.
+:::
+
+## Linkek és eszközök
+
+- Tüntetések, demonstrációk 1988–1989 – <https://tuntetes-archivum.hu> – elérve: 2026. 06. 11.
+- Az oldal impresszuma – <https://tuntetes-archivum.hu/impresszum> – elérve: 2026. 06. 11.
+- ÁBTL hír az oldal indulásáról – <https://www.abtl.hu/hirek/elindult-a-tuntetesek-demonstraciok-1988-1989-oldal/> – elérve: 2026. 06. 11.

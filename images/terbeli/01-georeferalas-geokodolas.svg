@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A georeferálás egy digitalizált térképet illeszt koordináta-rendszerhez, a geokódolás egy szöveges címet alakít koordinátává; a két művelet iránya ellentétes.">
+<title>Georeferálás és geokódolás – két ellentétes irányú művelet</title>
+<defs><marker id="t1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2b6cb0"/></marker>
+<marker id="t2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c05621"/></marker></defs>
+
+<text x="24" y="26" font-size="15.0" font-weight="bold" fill="#5c6b7a" letter-spacing="1.75">KÉT MŰVELET, KÉT IRÁNY – ÉS KÉT KÜLÖNBÖZŐ HIBALEHETŐSÉG</text>
+
+<rect x="24" y="46" width="872" height="150" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="42" y="72" font-size="16.3" font-weight="bold" fill="#2b6cb0">GEOREFERÁLÁS</text>
+<text x="178" y="72" font-size="15.0" fill="#5c6b7a">a kiindulópont egy KÉP</text>
+
+<rect x="42" y="88" width="200" height="88" rx="5" fill="#ffffff" stroke="#8badd0"/>
+<text x="142" y="116" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#1f2933">digitalizált térkép</text>
+<text x="142" y="138" text-anchor="middle" font-size="14.4" fill="#5c6b7a">egy beszkennelt lap –</text>
+<text x="142" y="156" text-anchor="middle" font-size="14.4" fill="#5c6b7a">még csak kép, nincs helye</text>
+
+<path d="M250,132 L322,132" fill="none" stroke="#2b6cb0" stroke-width="2.2" marker-end="url(#t1)"/>
+<text x="286" y="122" text-anchor="middle" font-size="13.8" font-style="italic" fill="#2b6cb0">illesztés</text>
+
+<rect x="330" y="88" width="216" height="88" rx="5" fill="#ffffff" stroke="#8badd0"/>
+<text x="438" y="116" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#1f2933">koordinátákhoz kötött lap</text>
+<text x="438" y="138" text-anchor="middle" font-size="14.4" fill="#5c6b7a">minden pontja megfelel</text>
+<text x="438" y="156" text-anchor="middle" font-size="14.4" fill="#5c6b7a">egy valós koordinátának</text>
+
+<path d="M554,132 L626,132" fill="none" stroke="#2b6cb0" stroke-width="2.2" marker-end="url(#t1)"/>
+
+<rect x="634" y="88" width="244" height="88" rx="5" fill="#e6eef7" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="756" y="112" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#2b6cb0">MIT NYERÜNK VELE?</text>
+<text x="756" y="136" text-anchor="middle" font-size="15.0" fill="#1f2933">Két korszak térképe</text>
+<text x="756" y="154" text-anchor="middle" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">egymásra fektethető.</tspan></text>
+<text x="756" y="171" text-anchor="middle" font-size="13.8" font-style="italic" fill="#5c6b7a">Arcanum Térképek, Budapest Időgép</text>
+
+<rect x="24" y="212" width="872" height="150" rx="6" fill="#fdf0e7" stroke="#c05621" stroke-width="2"/>
+<text x="42" y="238" font-size="16.3" font-weight="bold" fill="#c05621">GEOKÓDOLÁS</text>
+<text x="178" y="238" font-size="15.0" fill="#5c6b7a">a kiindulópont egy ADAT</text>
+
+<rect x="42" y="254" width="200" height="88" rx="5" fill="#ffffff" stroke="#e0b088"/>
+<text x="142" y="280" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#1f2933">szöveges helymegjelölés</text>
+<text x="142" y="302" text-anchor="middle" font-size="14.4" font-family="'Courier New', monospace" fill="#5c6b7a">„Kossuth u. 12."</text>
+<text x="142" y="322" text-anchor="middle" font-size="14.4" fill="#5c6b7a">egy táblázat egyik cellája</text>
+
+<path d="M250,298 L322,298" fill="none" stroke="#c05621" stroke-width="2.2" marker-end="url(#t2)"/>
+<text x="286" y="288" text-anchor="middle" font-size="13.8" font-style="italic" fill="#c05621">feloldás</text>
+
+<rect x="330" y="254" width="216" height="88" rx="5" fill="#ffffff" stroke="#e0b088"/>
+<text x="438" y="280" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#1f2933">koordináta</text>
+<text x="438" y="302" text-anchor="middle" font-size="14.4" font-family="'Courier New', monospace" fill="#5c6b7a">47.4979, 19.0402</text>
+<text x="438" y="322" text-anchor="middle" font-size="14.4" fill="#5c6b7a">új mező a táblázatban</text>
+
+<path d="M554,298 L626,298" fill="none" stroke="#c05621" stroke-width="2.2" marker-end="url(#t2)"/>
+
+<rect x="634" y="254" width="244" height="88" rx="5" fill="#fbe6d5" stroke="#c05621" stroke-width="1.6"/>
+<text x="756" y="278" text-anchor="middle" font-size="15.6" font-weight="bold" fill="#c05621">MIT NYERÜNK VELE?</text>
+<text x="756" y="302" text-anchor="middle" font-size="15.0" fill="#1f2933">A táblázat sorai</text>
+<text x="756" y="320" text-anchor="middle" font-size="15.0" fill="#1f2933"><tspan font-weight="bold">térképre vihetők.</tspan></text>
+
+<line x1="24" y1="386" x2="896" y2="386" stroke="#d7dee5"/>
+<text x="24" y="410" font-size="16.3" font-weight="bold" fill="#c53030">A geokódolás három csapdája történeti anyagon</text>
+<text x="24" y="434" font-size="15.6" fill="#1f2933"><tspan font-weight="bold">1. Az utcanév megváltozott.</tspan> A mai jegyzék alapján futó feloldás nem talál – vagy rosszabb: egy másik</text>
+<text x="42" y="452" font-size="15.6" fill="#1f2933">város egyező nevű utcáját adja vissza.</text>
+<text x="24" y="474" font-size="15.6" fill="#1f2933"><tspan font-weight="bold">2. A házszámozás megváltozott.</tspan> Ugyanaz a házszám 1930-ban és ma nem ugyanaz az épület. Ha van,</text>
+<text x="42" y="492" font-size="15.6" fill="#1f2933">a <tspan font-weight="bold">helyrajzi szám</tspan> a biztosabb kapaszkodó.</text>
+<text x="24" y="514" font-size="15.6" fill="#1f2933"><tspan font-weight="bold">3. A pontosság látszata.</tspan> A hat tizedesjegy akkor is méteres pontosságot ígér, ha a forrásban csak</text>
+<text x="42" y="532" font-size="15.6" fill="#1f2933">annyi állt, hogy „Józsefváros”.</text>
+</svg>

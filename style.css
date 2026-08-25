@@ -1,0 +1,317 @@
+/* ------------------------------------------------------------------
+   Digitális kutatásmódszertan történészeknek – tankönyvstílus
+   A callout-dobozok a Szerzőkalauz hétféle doboztípusát képezik le.
+   ------------------------------------------------------------------ */
+
+:root {
+  --torzs:        #1f2933;
+  --halvany:      #5c6b7a;
+  --keret:        #d7dee5;
+  --def-fo:       #2b6cb0;
+  --def-hatter:   #ebf4fb;
+  --tipp-fo:      #2f855a;
+  --tipp-hatter:  #ecf7f0;
+  --fig-fo:       #b7791f;
+  --fig-hatter:   #fdf6e7;
+  --mely-fo:      #6b46c1;
+  --mely-hatter:  #f3eefc;
+  --pelda-fo:     #4a5568;
+  --pelda-hatter: #f2f4f7;
+  --eset-fo:      #2c7a7b;
+  --eset-hatter:  #e9f5f5;
+  --felad-fo:     #c05621;
+  --felad-hatter: #fdf0e7;
+  --cel-fo:       #2d3748;
+  --cel-hatter:   #eef1f5;
+}
+
+.book .book-body .page-inner section.normal {
+  color: var(--torzs);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.book .book-body .page-inner section.normal h1,
+.book .book-body .page-inner section.normal h2,
+.book .book-body .page-inner section.normal h3 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- közös dobozalap ---------- */
+
+.box {
+  border: 1px solid var(--keret);
+  border-left-width: 5px;
+  border-radius: 4px;
+  padding: 0.9em 1.15em 0.6em 1.15em;
+  margin: 1.6em 0;
+  font-size: 0.97em;
+}
+
+.box > p:first-child { margin-top: 0; }
+.box > p:last-child  { margin-bottom: 0.6em; }
+
+.box .cimke {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin-bottom: 0.45em;
+}
+
+/* ---------- típusonkénti színezés ---------- */
+
+.definicio      { border-left-color: var(--def-fo);   background: var(--def-hatter); }
+.definicio .cimke { color: var(--def-fo); }
+
+.tipp           { border-left-color: var(--tipp-fo);  background: var(--tipp-hatter); }
+.tipp .cimke    { color: var(--tipp-fo); }
+
+.figyelem       { border-left-color: var(--fig-fo);   background: var(--fig-hatter); }
+.figyelem .cimke{ color: var(--fig-fo); }
+
+.melyebben      { border-left-color: var(--mely-fo);  background: var(--mely-hatter); }
+.melyebben .cimke { color: var(--mely-fo); }
+
+.pelda          { border-left-color: var(--pelda-fo); background: var(--pelda-hatter); }
+.pelda .cimke   { color: var(--pelda-fo); }
+
+.esettanulmany  { border-left-color: var(--eset-fo);  background: var(--eset-hatter); }
+.esettanulmany .cimke { color: var(--eset-fo); }
+
+.feladat        { border-left-color: var(--felad-fo); background: var(--felad-hatter); }
+.feladat .cimke { color: var(--felad-fo); }
+
+.celok          { border-left-color: var(--cel-fo);   background: var(--cel-hatter); }
+.celok .cimke   { color: var(--cel-fo); }
+
+/* ---------- szerkesztői megjegyzés (nem tankönyvi tartalom) ---------- */
+
+.szerkesztoi {
+  border: 1px dashed #c53030;
+  background: #fff5f5;
+  border-radius: 4px;
+  padding: 0.85em 1.1em 0.6em 1.1em;
+  margin: 1.6em 0;
+  font-size: 0.92em;
+  color: #742a2a;
+}
+.szerkesztoi .cimke {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin-bottom: 0.4em;
+  color: #c53030;
+}
+
+/* ---------- fejezet-adatlap és eszköz-adatlap ---------- */
+
+.adatlap table,
+table.adatlap {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2em 0 1.8em 0;
+  font-size: 0.94em;
+}
+.adatlap table td,
+table.adatlap td {
+  border: 1px solid var(--keret);
+  padding: 0.45em 0.7em;
+  vertical-align: top;
+}
+.adatlap table td:first-child,
+table.adatlap td:first-child {
+  width: 32%;
+  background: #f7f9fb;
+  font-weight: 600;
+}
+
+/* ---------- önellenőrző kérdések: összecsukható válasz ---------- */
+
+details.valasz {
+  margin: 0.35em 0 1.1em 0;
+  border-left: 3px solid var(--keret);
+  padding-left: 0.9em;
+}
+details.valasz > summary {
+  cursor: pointer;
+  color: var(--def-fo);
+  font-size: 0.92em;
+  font-weight: 600;
+  list-style: none;
+}
+details.valasz > summary::before { content: "▸ "; }
+details.valasz[open] > summary::before { content: "▾ "; }
+details.valasz > p { margin: 0.5em 0 0 0; font-size: 0.96em; }
+
+/* ---------- ábraaláírás ---------- */
+
+p.caption, .figure p.caption {
+  font-size: 0.87em;
+  color: var(--halvany);
+  text-align: left;
+  margin-top: 0.4em;
+  line-height: 1.45;
+}
+
+img { max-width: 100%; border: 1px solid var(--keret); border-radius: 3px; }
+img.nokeret { border: none; }
+
+/* ---------- lábjegyzet ---------- */
+
+.footnotes { font-size: 0.9em; color: var(--halvany); }
+
+/* ---------- nyomtatás / PDF ---------- */
+
+@media print {
+  .box { break-inside: avoid; }
+  details.valasz { display: block; }
+  details.valasz > summary { display: none; }
+}
+
+/* ---------- ábrák ---------- */
+
+.book .book-body .page-inner section.normal img {
+  display: block;
+  max-width: 100%;
+  margin: 1.8em auto 0.6em auto;
+}
+
+.book .book-body .page-inner section.normal p > img + em,
+figcaption {
+  display: block;
+  text-align: center;
+  font-size: 0.88em;
+  color: var(--halvany);
+}
+
+/* ---------- interaktív gyakorló ---------- */
+
+/* a statikus (nyomtatott/Word) változat a weben rejtve marad */
+.statikus { display: none; }
+
+.gyakorlo {
+  border: 1px solid var(--keret);
+  border-left: 5px solid var(--felad-fo);
+  border-radius: 4px;
+  background: #fff;
+  padding: 1.1em 1.25em 1em 1.25em;
+  margin: 1.8em 0;
+}
+
+.gyakorlo-fejlec { margin: 0 0 0.9em 0; font-size: 0.95em; }
+
+.gyakorlo-allapot {
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--halvany);
+  margin-bottom: 0.7em;
+}
+
+.gyakorlo-kartya {
+  background: var(--felad-hatter);
+  border-radius: 4px;
+  padding: 0.9em 1.1em;
+  margin-bottom: 1em;
+}
+
+.gyakorlo-cimke {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  color: var(--felad-fo);
+  margin-bottom: 0.25em;
+}
+
+.gyakorlo-dok { margin: 0 0 0.9em 0; font-weight: 600; }
+.gyakorlo-kerdes { margin: 0; font-style: italic; }
+
+.gyakorlo-gombok { display: flex; flex-wrap: wrap; gap: 0.55em; }
+
+.gyakorlo-gomb {
+  flex: 1 1 auto;
+  min-width: 11em;
+  font: inherit;
+  font-size: 0.95em;
+  padding: 0.6em 0.9em;
+  border: 1px solid var(--keret);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--torzs);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.gyakorlo-gomb:hover:not(:disabled) { background: var(--felad-hatter); border-color: var(--felad-fo); }
+.gyakorlo-gomb:disabled { cursor: default; opacity: 0.75; }
+.gyakorlo-gomb.jo { background: var(--tipp-hatter); border-color: var(--tipp-fo); color: var(--tipp-fo); font-weight: 700; opacity: 1; }
+.gyakorlo-gomb.rossz { background: #fdecec; border-color: #c53030; color: #c53030; opacity: 1; }
+
+.gyakorlo-valasz {
+  margin-top: 1em;
+  padding: 0.85em 1.05em;
+  border-radius: 4px;
+  font-size: 0.95em;
+  line-height: 1.55;
+}
+
+.gyakorlo-valasz.talalat { background: var(--tipp-hatter); border-left: 4px solid var(--tipp-fo); }
+.gyakorlo-valasz.hiba { background: #fdf6e7; border-left: 4px solid var(--fig-fo); }
+.gyakorlo-zaras { margin: 0.8em 0 0 0; font-weight: 600; }
+
+.gyakorlo-lab { margin-top: 0.9em; display: flex; gap: 0.6em; }
+
+.gyakorlo-tovabb, .gyakorlo-ujra {
+  font: inherit;
+  font-size: 0.93em;
+  padding: 0.5em 1.1em;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 1px solid var(--felad-fo);
+  background: var(--felad-fo);
+  color: #fff;
+}
+
+.gyakorlo-ujra { background: #fff; color: var(--felad-fo); }
+
+.abra-alairas {
+  text-align: center;
+  font-size: 0.88em;
+  color: var(--halvany);
+  margin-top: 0.4em;
+}
+
+.gyakorlo-elesitve {
+  margin: 0.9em 0 0 0;
+  padding: 0.7em 0.9em;
+  background: #fff;
+  border-radius: 4px;
+  border-left: 3px solid var(--tipp-fo);
+  font-style: italic;
+}
+
+.gyakorlo-elesitve-cimke {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.09em;
+  color: var(--tipp-fo);
+  margin-bottom: 0.3em;
+}
+
+.gyakorlo svg { max-width: 100%; height: auto; }
+
+.gyakorlo-abra {
+  background: var(--felad-hatter);
+  border-radius: 4px;
+  padding: 0.8em 1em;
+  margin-bottom: 1em;
+}
+
+.gyakorlo-abra svg { display: block; max-width: 420px; margin: 0 auto; height: auto; }

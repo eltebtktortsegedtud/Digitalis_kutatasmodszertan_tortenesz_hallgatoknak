@@ -1,0 +1,489 @@
+# Filmhíradók Online: a mozgókép mint forrás {#filmhiradok}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 75 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [Fortepan](#fortepan) |
+| **Ajánlott utána** | [Digitális forráskiadás](#forraskiadas) – a hivatkozásról |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet a felület saját ismertetője és súgója, valamint a szerkesztő
+próbakeresései alapján készült, **2026. augusztus 22-i állapot szerint**.
+A tételszámok és az idővonal határai frissítendők.
+
+**Ellenőrizendő és pótlandó:** (1) képernyőképek; (2) az 1915, 1917 és 1920
+hiányzó évek magyarázatához filmtörténeti szakirodalom keresendő – a fejezet
+egyelőre csak a tényt rögzíti, magyarázatot nem ad; (3) a felhasználási
+feltételek pontos szövegét jogi lektorral érdemes átnézetni.
+:::
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Filmhíradók Online |
+| **URL** | <https://filmhiradokonline.hu/> |
+| **Üzemeltető** | Nemzeti Filmintézet Magyarország – Filmarchívum (indulásakor a Neumann Nonprofit Kft. és a NAVA) |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül nézhető |
+| **Regisztráció** | Csak hozzászóláshoz és saját („nézői”) címke megadásához |
+| **Tartalomtípus** | Magyar filmhíradók egyes híradásai („bejátszásai”), szöveges adatlappal |
+| **Időkörök** | Az idővonal **1913-tól 1991-ig** tart – 1915, 1917 és 1920 kihagyásával |
+| **Felhasználás** | „elsősorban oktatási, kutatási és közismereti célokat szolgál”; üzleti célú felhasználás csak a filmarchívum engedélyével |
+
+## Miről szól ez a fejezet?
+
+Az előző fejezet a fényképről szólt, ez a **mozgóképről** – pontosabban a
+mozgókép egy különleges fajtájáról: a **filmhíradóról**, amelyet 1913 és 1991
+között a magyar mozikban a nagyfilm előtt vetítettek.
+
+A filmhíradó kettős forrás. Egyfelől **tudósít**: valóban megtörtént eseményeket
+mutat, gyakran az egyetlen fennmaradt mozgóképes felvételen. Másfelől
+**maga is forrás a nyilvánosságról**: arról, hogy mit tartott a mindenkori
+hatalom bemutatásra érdemesnek, milyen szavakkal mondta el, és mit hagyott ki.
+A történész számára ez a második réteg legalább olyan érdekes, mint az első.
+
+A fejezet emellett egy technikai készséget is tanít: hogyan lehet **szövegesen
+keresni mozgóképben**.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megmondja, mi a filmhíradó, és miért kettős természetű forrás;
+2. eligazodjon a felület négy böngészési módja között (idő, témák, nevek,
+   helyek), és megválassza a kérdéséhez illőt;
+3. elmagyarázza, **mit keres** valójában a szabadszavas kereső – és miért nem a
+   képet;
+4. elolvassa egy filmhír adatlapját, és megkülönböztesse rajta a **korabeli**
+   és a **mai** eredetű mezőket;
+5. felismerje a **szakmai** és a **nézői címke** különbségét, és megítélje,
+   melyikre lehet hivatkozni;
+6. forráskritikai kérdéseket tegyen fel egy filmhíradó-részletnek: ki készítette,
+   milyen felügyelet alatt, kinek szánta, mit hallgat el.
+:::
+
+## Bevezetés
+
+**Mi a filmhíradó?**
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Filmhíradó**
+
+Rendszeresen – jellemzően hetente – készülő, mozikban a főfilm előtt vetített
+rövid összeállítás, amely több önálló híradásból („bejátszásból”) áll. A
+televízió elterjedése előtt ez volt az egyetlen mozgóképes hírműfaj.
+
+**Miért fontos ez a történésznek?** Mert állami vagy államilag felügyelt
+gyártásban készült, kötelezően vetítették, és a nézőszáma óriási volt. A
+filmhíradó tehát nem csupán dokumentum: **a korabeli hivatalos nyilvánosság
+egyik legfontosabb csatornája**.
+:::
+
+A magyar filmhíradók sorozatai a 20. század politikai fordulatait követték.
+A felületen a híradók a saját korabeli sorozatcímükkel szerepelnek – a
+próbakeresések során például a következők fordultak elő: *Magyar Híradó*,
+*Vörös Riport Film* (1919), *Magyar Világhíradó* (a két világháború között),
+*Mafirt Krónika* és *Heti Hírek* (1945 után), majd *Magyar Filmhíradó*.
+**Már a sorozatcímek változása is politikatörténeti forrás.**
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Az idővonal hiányai önmagukban is kérdést vetnek fel.**
+
+A főoldal idővonala **1913-tól 1991-ig** sorolja az éveket, de **három év
+egyszerűen hiányzik róla: 1915, 1917 és 1920**. Ez ellenőrizhető: az idővonalon
+a szám ott sincs, nem csak üres.
+
+Mit jelent ez? Óvatosan kell fogalmazni. A hiány jelentheti azt, hogy abban az
+évben nem készült híradó; azt, hogy készült, de nem maradt fenn; és azt is,
+hogy fennmaradt, de még nincs feldolgozva. **Ezt a kötet nem találja ki**: a
+válaszhoz filmtörténeti szakirodalom kell.
+
+Amit viszont máris le lehet szögezni: aki a felületen „nem talál semmit” egy
+évből, annak nem az évről, hanem **a gyűjteményről** tud meg valamit.
+:::
+
+## 1. A négy böngészési mód
+
+A felület súgója szerint négyféle rendezőelv áll rendelkezésre; ezekhez járul a
+szabadszavas keresés.
+
+| Böngészési mód | Mire jó? | Mikor válassza? |
+|---|---|---|
+| **Idő** (a főoldal „időgépe”) | év kiválasztása kattintással, hónap a gördítősávval | ha ismert **dátumú** eseményt keres |
+| **Témák** | tárgyi kategóriák szerinti lista | ha **jelenséget** kutat, nem eseményt |
+| **Nevek** | a híradásokban megnevezett személyek betűrendes listája | ha **egy emberhez** gyűjt anyagot |
+| **Helyek** | a híradásokban megnevezett helyszínek | ha **egy településhez** vagy régióhoz |
+| **Toplisták** | a legnézettebb filmhírek tematikus listái | recepciótörténeti kérdéshez, illetve tájékozódásra |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Az „idővonal” nem ugyanaz, mint a georeferált időgép.** A
+[Budapest Időgép](#idogep) térképeket fektet egymásra; itt az „időgép” csak a
+dátum szerinti böngészés felülete. Ugyanaz a szó, két különböző dolog – a
+digitális eszközök nevei gyakran megtévesztőek.
+:::
+
+## 2. Amit a kereső valójában keres
+
+Ez a fejezet legfontosabb technikai tudnivalója. A szabadszavas kereső **nem a
+képben** keres, hanem az egyes filmhírekhez rögzített **szövegekben** – köztük
+a felvételen elhangzó, illetve a képen megjelenő feliratok átiratában.
+
+Egy filmhír adatlapja a következő mezőket tartalmazza:
+
+| Mező | Mi ez? | Korabeli vagy mai? |
+|---|---|---|
+| **Inzertszöveg** | a néma híradók képre írt felirata, betűhív átiratban | **korabeli** |
+| **Elhangzó szöveg** | a narráció (a „kommentár”) átirata; néma tételnél: *[végig néma]* | **korabeli** |
+| **Kivonatos leírás** | a felvétel tartalmának rövid összefoglalása | **mai**, feldolgozói |
+| **Kapcsolódó témák** | tárgyi kategóriák | **mai** |
+| **Szakmai címkék** | a feldolgozók tárgyszavai | **mai** |
+| **Kapcsolódó helyek** | a híradásban szereplő helyszínek | **mai** besorolás |
+| **Személyek** | a híradásban megnevezett személyek | **mai** besorolás |
+| **Nyelv / Kiadó / Azonosító** | technikai és gyártói adatok | vegyes |
+| **Kapcsolódó linkek** | átvezetés a NAVA-hoz és az NDA-hoz | mai |
+
+![**1. ábra.** Egy filmhír adatlapjának mezői: melyik származik a korabeli filmről, és melyiket írta hozzá a mai feldolgozó.](images/filmhirado/01-adatlap-retegek.svg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A találat a szövegen alapul, nem a képen.**
+
+Ha rákeres egy fogalomra, és találatot kap, az azt jelenti, hogy **valaki
+kimondta vagy leírta** ezt a szót: vagy a korabeli narrátor, vagy a mai
+feldolgozó. Ebből két dolog következik.
+
+**Először:** amit a híradó megmutat, de nem nevez meg, azt a kereső nem találja
+meg. Egy tömegjelenetben látható tárgy, egy háttérben álló épület, egy
+felismerhető arc – ha nem került bele a szövegbe, nincs.
+
+**Másodszor:** a találat nyelve **a korabeli propaganda nyelve**. Ez nem hiba,
+hanem lehetőség: ha egy fogalomra keres rá, valójában azt vizsgálja, **mikor és
+hogyan beszéltek** róla. Ez a filmhíradó-adatbázis egyik legerősebb kutatási
+használata.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Kétféle címke egymás mellett**
+
+A felület a filmhírek mellett kétféle címkelistát vezet, és külön fülön mutatja
+őket: **Szakmai** és **Nézői**. Az elsőt a feldolgozók adják, a másodikat
+regisztrált felhasználók – a súgó szerint „a videókat elláthatja egyéni
+címkékkel is, regisztráció és belépés után”.
+
+A találati listán mindkettő látszik, külön sorban: *Címkék:* és *Nézői címkék:*.
+A próbakeresések során a nézői címkék mezője rendre üresen (`-`) állt – a
+közösségi címkézés tehát létező, de kevéssé kihasznált lehetőség.
+
+**Miért fontos ez?** Mert a kettő **nem azonos megbízhatóságú**. A szakmai
+címke az archívum állítása, hivatkozható. A nézői címke egy olvasó megjegyzése:
+hasznos ötletadó, de önmagában nem forrás. Ugyanez a különbség, mint a
+[Csillagos házak](#csillagoshazak) „Reflexiók” rovatában, vagy a
+[Fortepan](#fortepan) közösségi képazonosításaiban.
+
+A gyakorlatban: **használja mindkettőt a kereséshez, de csak a szakmait a
+hivatkozáshoz** – és a nézőit is csak akkor idézze, ha megnevezi, hogy honnan
+való.
+:::
+
+## 3. Amit egy hiányzó kópia tanít
+
+A találati listán olykor egy szürke, áthúzott képkocka jelenik meg, mellette a
+felirattal: **„Az eredeti kópia hiányzik”**. A tétel adatlapja megvan – dátum,
+sorozatcím, bejátszásszám, cím –, de a film maga nem nézhető meg.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Ez a legfontosabb dolog, amit ez az adatbázis megtanít.**
+
+A hiányzó kópiás rekord pontosan azt a különbséget mutatja meg, amelyet a
+[levéltári rendszerről](#leveltari-rendszer) szóló fejezet is tárgyal: **a
+nyilvántartás és a megőrzött anyag nem ugyanaz.** Az archívum tudja, hogy az a
+híradás létezett – a korabeli kísérőiratokból, a gyártási jegyzékekből –, de a
+filmszalag elveszett vagy megsemmisült.
+
+Ez a rekord tehát **negatív bizonyíték**: forrásként hivatkozható arra, hogy
+1924 áprilisában a *Magyar Híradó* 6. számának 2. bejátszása egy bizonyos
+eseményről szólt, még akkor is, ha a felvétel nem látható.
+
+**Csak azt kell megírni, hogy nem látta.** Aki egy ilyen tételre úgy hivatkozik,
+mintha megnézte volna a filmet, hamis állítást tesz a forráshasználatáról.
+:::
+
+## 4. Forráskritika: mit mutat és mit hallgat el a filmhíradó?
+
+A filmhíradó szerkesztett műfaj, és a szerkesztés nem véletlenszerű. A
+következő öt kérdést érdemes minden tételnél feltenni.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Öt kérdés egy filmhíradó-részlethez**
+
+1. **Ki gyártotta, és milyen felügyelet alatt?** A sorozatcím megmondja a
+   korszakot és többnyire a politikai keretet is. Ugyanaz az esemény
+   1938-ban és 1948-ban más hangsúlyt kap.
+2. **Kinek szánták?** Mozinézőknek, a főfilm előtt. Ez rövid, látványos,
+   könnyen érthető formát kényszerít – és megmagyarázza a hangvételt.
+3. **Mit mond a szöveg, és mit mutat a kép?** Nem mindig ugyanazt. Az
+   *Elhangzó szöveg* és a képen látható tartalom eltérése önmagában elemzendő
+   jelenség.
+4. **Mi nincs a felvételen?** A filmhíradó a bemutatható eseményekről szólt.
+   Ami hiányzik – sztrájk, hiány, kudarc, üldöztetés –, az szintén állítás.
+5. **Hányadik bejátszás?** A híradón belüli sorrend rangsor: ami elöl van, azt
+   tartották fontosabbnak.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A megtekintésszám nem forrásadat.** Az adatlapon szereplő
+„… megtekintés” a **mai** weboldal nézettségét mutatja, nem a korabeli
+mozilátogatottságot. Ugyanígy a „megosztás” és a „hozzászólás” is a mai
+recepcióról szól. Ezeket lehet elemezni – de akkor a **jelen** kutatásához,
+nem a múltéhoz.
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Ugyanaz a filmfelvétel két adatbázisban**
+
+A [Topotéma](#topotema) Andrássy út 60. adatlapján két filmhíradó-részlet
+szerepel. A próbát a szerkesztő 2026. augusztus 22-én végezte el.
+:::
+
+**1. lépés – amit a Topotéma ad.** A helyszín adatlapján, a *Videók* rovatban
+két tétel áll, a szerkesztők saját, leíró címével:
+
+- „Háborús bűnösök az Andrássy út 60. pincéjében és kihallgatásuk a 62.-ben
+  (1945. október, *Mafirt Krónika* 10.)”
+- „Háborús bűnösök beszállítása az Andrássy út 60.-ba (1945. október, *Heti
+  Hírek* 8.)”
+
+**2. lépés – rákeresés a filmhíradó-adatbázisban.** A `Andrássy út 60`
+keresőkifejezésre a Filmhíradók Online **2 találatot** ad – pontosan a két
+fenti híradást:
+
+| Dátum | Sorozat és bejátszás | A híradás **eredeti** címe |
+|---|---|---|
+| 1945. október | *Heti Hírek* 8/7. bejátszás | Háborús főbűnösök hazahozatala |
+| 1945. október | *Mafirt Krónika* 10/11. bejátszás | Megérkezett a háborús bűnösök második csoportja az Amerikai Egyesült Államokból |
+
+![**2. ábra.** A két találat az „Andrássy út 60” keresésre. *(Képernyőkép, 2026. 08. 23.)*](images/filmhirado/02-talalati-lista.jpg)
+
+**3. lépés – az összevetés.** Két dolog látszik azonnal.
+
+**A cím nem ugyanaz.** A Topotéma a helyszín felől nevezi meg a felvételt („az
+Andrássy út 60. pincéjében”), az archívum a korabeli, gyártáskori címet őrzi
+(„Háborús főbűnösök hazahozatala”). Egyik sem téves: **a kettő két különböző
+szempontból beszél ugyanarról a filmről**. Hivatkozáskor az eredeti címet kell
+használni, a leírót legfeljebb magyarázatként.
+
+**A találat a narrációra jön.** A keresés azért működött, mert az „Andrássy út
+60.” elhangzik vagy szerepel a híradás szövegében. Ha a felvételen csak
+*látszana* az épület, a kereső nem találta volna meg.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Miért érdemes mindkét adatbázist megnézni?**
+
+A Topotéma a **helyszínt** teszi rendezőelvvé: megmondja, melyik épületről van
+szó, és köré rakja az iratokat meg a visszaemlékezéseket. A Filmhíradók Online a
+**híradást** teszi rendezőelvvé: megadja a pontos sorozatcímet, a
+bejátszásszámot, a korabeli szöveget és a teljes tételt.
+
+A kettő együtt ad hivatkozható forrást: a hely felől megtaláljuk a filmet, a
+filmarchívumból megkapjuk a pontos azonosítóját. Ez ugyanaz a logika, mint a
+[térbeli adatbázisok](#terbeli-adatbazisok) fejezetének esettanulmányában – csak
+ott a cím, itt a felvétel a közös pont.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Korabeli vagy mai? (10 perc)**
+
+Nyisson meg egy tetszőleges filmhírt, és sorolja két oszlopba az adatlap
+mezőit: melyik származik a **korabeli filmről**, és melyiket írta hozzá a
+**mai feldolgozó**? Melyik oszlopban lévő adatot idézné szó szerint egy
+dolgozatban, és melyiket használná csak tájékozódásra?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Egy szó története (30 perc, írásbeli)**
+
+Válasszon egy fogalmat, amely a 20. századi magyar közbeszédben végig jelen
+volt (például: *munka*, *ifjúság*, *béke*, *modern*).
+
+a) Keressen rá a szabadszavas keresőben, és jegyezze fel a találatszámot.
+b) Nézzen meg három találatot **három különböző évtizedből**.
+c) Írja le, hogyan változik a szó **környezete**: milyen képek, milyen
+   jelzők, milyen szereplők társulnak hozzá.
+d) Fogalmazza meg egy mondatban, mit mond ez a korabeli nyilvánosságról – és
+   mit **nem** mond a korabeli valóságról.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Az ötödik kérdés (20 perc)**
+
+Válasszon egy teljes híradószámot (a filmhír adatlapján a *„Több filmhír ebből
+a híradóból”* sávval lehet a tételei között lépegetni).
+
+a) Írja fel a bejátszások sorrendjét és címét.
+b) Mi került az **első** helyre, és mi az **utolsóra**?
+c) Milyen témák hiányoznak, amelyeket Ön az adott hónapról tudva elvárt volna?
+d) Egy bekezdésben: mit mond a sorrend a híradó készítőinek fontossági
+   sorrendjéről?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**4. feladat – Két adatbázis, egy felvétel (25 perc)**
+
+Ismételje meg az esettanulmány próbáját egy másik helyszínnel.
+
+a) Keressen a [Topotémában](#topotema) olyan helyszínt, amelyhez film tartozik.
+b) Jegyezze fel, milyen **címmel** hivatkozik rá a Topotéma.
+c) Keresse meg ugyanazt a Filmhíradók Online-on, és írja fel a **sorozatcímet,
+   a szám és a bejátszás sorszámát**.
+d) Írja meg a hivatkozást úgy, ahogyan egy szemináriumi dolgozatba kerülne.
+:::
+
+## Önellenőrző kérdések
+
+**1. Miért kettős természetű forrás a filmhíradó?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert egyszerre tudósít megtörtént eseményekről – gyakran az egyetlen
+fennmaradt mozgóképes felvételen –, és maga is forrás a korabeli
+nyilvánosságról: arról, hogy mit tartottak bemutatásra érdemesnek, milyen
+szavakkal, és mit hagytak ki.</p>
+</details>
+
+**2. Mit keres valójában a szabadszavas kereső?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A filmhírekhez rögzített szövegeket: az inzertek átiratát, az elhangzó
+narráció szövegét és a mai feldolgozói leírásokat. A képet nem. Amit a felvétel
+megmutat, de nem nevez meg, arra nem lehet rákeresni.</p>
+</details>
+
+**3. Mi a különbség a szakmai és a nézői címke között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A szakmai címkét a feldolgozók adják: ez az archívum állítása, hivatkozható.
+A nézőit regisztrált felhasználók, belépés után: hasznos keresési ötlet, de
+önmagában nem forrás, és csak a származása megnevezésével idézhető.</p>
+</details>
+
+**4. Mire jó egy olyan rekord, amelynél „az eredeti kópia hiányzik”?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Arra, hogy dokumentálja: az adott híradás létezett, adott sorozatban, adott
+számmal és címmel – akkor is, ha a filmszalag nem maradt fenn. Ez hivatkozható
+adat, de a kutatónak meg kell írnia, hogy a felvételt magát nem látta.</p>
+</details>
+
+**5. Miért nem forrásadat a megtekintésszám?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a mai weboldal nézettségét mutatja, nem a korabeli mozilátogatottságot.
+Ugyanez igaz a megosztásokra és a hozzászólásokra: ezek a jelen recepciójáról
+szólnak, és csak arról használhatók bizonyítékként.</p>
+</details>
+
+**6. Mit tudunk meg abból, hogy az idővonalról hiányzik 1915, 1917 és 1920?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Elsősorban a gyűjteményről, nem az évekről. A hiány jelentheti azt, hogy nem
+készült híradó, azt, hogy nem maradt fenn, és azt is, hogy még nincs
+feldolgozva. A három lehetőség között csak filmtörténeti szakirodalom alapján
+lehet dönteni – az adatbázis önmagában nem dönti el.</p>
+</details>
+
+## Összefoglalás
+
+A **filmhíradó** 1913 és 1991 között a mozikban vetített, hetente megjelenő
+hírműfaj volt, amely önálló híradásokból („bejátszásokból”) állt. Kettős forrás:
+tudósít az eseményekről, és egyben dokumentálja a korabeli hivatalos
+nyilvánosságot.
+
+A **Filmhíradók Online** ezt az anyagot teszi ingyenesen elérhetővé,
+bejátszásonként, szöveges adatlappal. Négyféle böngészési mód – idő, témák,
+nevek, helyek –, valamint szabadszavas keresés áll rendelkezésre.
+
+A legfontosabb módszertani tudnivaló, hogy a kereső **a szövegben keres, nem a
+képben**: az inzertek és a narráció átiratában, illetve a mai feldolgozói
+leírásokban. Ebből következik, hogy a találatok nyelve a korabeli nyilvánosság
+nyelve – és hogy amit a felvétel mutat, de nem nevez meg, arra nem lehet
+rákeresni.
+
+Az adatlapon **korabeli** (inzertszöveg, elhangzó szöveg) és **mai**
+(kivonatos leírás, témák, címkék, személyek, helyek) eredetű mezők keverednek;
+a kettőt szét kell választani. A **szakmai** címke hivatkozható, a **nézői**
+csak megnevezett közlésként. A „hiányzó kópia” jelzésű rekordok pedig arra
+emlékeztetnek, hogy a nyilvántartás és a megőrzött anyag nem ugyanaz.
+
+## Kulcsfogalmak
+
+**filmhíradó** – Rendszeresen készülő, mozikban a főfilm előtt vetített
+összeállítás önálló híradásokból; a televízió elterjedése előtt az egyetlen
+mozgóképes hírműfaj.
+
+**bejátszás** – Egy filmhíradó-számon belüli önálló híradás; a Filmhíradók
+Online-on ez az adatbázis rekordegysége.
+
+**inzert (inzertszöveg)** – A néma filmhíradókban a képre írt felirat; a
+felületen betűhív átiratban szerepel, és kereshető.
+
+**elhangzó szöveg** – A hangos híradók narrációjának átirata; a korabeli
+nyilvánosság nyelvének közvetlen forrása.
+
+**szakmai címke** – Az archívum feldolgozói által adott tárgyszó; az intézmény
+állítása, hivatkozható.
+
+**nézői címke** – Regisztrált felhasználó által megadott címke; keresési
+segédlet, de nem forrásértékű állítás.
+
+**hiányzó kópia** – Olyan rekord, amelynek adatai ismertek, de a filmfelvétel
+nem maradt fenn; negatív bizonyítékként hivatkozható.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Filmhíradók Online. Nemzeti Filmintézet – Filmarchívum. <https://filmhiradokonline.hu/> (elérve: 2026. 08. 22.)
+- Filmhíradók Online: *Mi ez?* <https://filmhiradokonline.hu/intro.php> (elérve: 2026. 08. 22.)
+- Filmhíradók Online: *Segítség*. <https://filmhiradokonline.hu/help.php> (elérve: 2026. 08. 22.)
+- Topotéma: *Államvédelmi központ, vizsgálati szervek, kémelhárítás, pincefogdák. Andrássy út 60.* <https://topotema.hu/object/525> (elérve: 2026. 08. 22.)
+
+### Ajánlott irodalom {-}
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ide a magyar filmhíradó-történetről és a mozgókép forráskritikájáról szóló
+szakirodalom kívánkozik – ezt a szerkesztő nem veszi fel ellenőrizetlenül.
+Ugyanitt pótolandó az 1915, 1917 és 1920 hiányát magyarázó filmtörténeti
+hivatkozás.
+:::
+
+## Linkek és eszközök
+
+| Név | URL | Mire jó? |
+|---|---|---|
+| Filmhíradók Online | <https://filmhiradokonline.hu/> | magyar filmhíradók bejátszásonként, adatlappal |
+| NAVA – Nemzeti Audiovizuális Archívum | <https://nava.hu/> | a magyar audiovizuális kötelespéldány-archívum |
+| Nemzeti Filmintézet – Filmarchívum | <https://filmarchiv.hu/> | az üzemeltető intézmény |
+| Topotéma | <https://topotema.hu/> | helyszínek, egyes adatlapokon filmhíradó-részletekkel |
+| Fortepan | <https://fortepan.hu/> | állókép ugyanezekhez a korszakokhoz |

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="Egy filmhír adatlapjának mezői két csoportban: a korabeli filmből származó inzertszöveg és elhangzó szöveg, valamint a mai feldolgozó által hozzáírt kivonatos leírás, témák, címkék, helyek és személyek.">
+<title>Egy filmhír adatlapjának két rétege</title>
+<defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="1.89">EGY ADATLAP – DE KÉT KÜLÖNBÖZŐ KORBÓL SZÁRMAZÓ SZÖVEG</text>
+
+<rect x="24" y="46" width="430" height="32" rx="5" fill="#8a5a2b"/>
+<text x="239" y="68" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#ffffff" letter-spacing="0.81">A KORABELI FILMBŐL SZÁRMAZIK</text>
+
+<rect x="466" y="46" width="430" height="32" rx="5" fill="#2b6cb0"/>
+<text x="681" y="68" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#ffffff" letter-spacing="0.81">A MAI FELDOLGOZÓ ÍRTA HOZZÁ</text>
+
+<rect x="24" y="84" width="430" height="72" rx="4" fill="#faf1e6" stroke="#8a5a2b" stroke-width="1.6"/>
+<text x="40" y="106" font-size="16.9" font-weight="bold" fill="#1f2933">Inzertszöveg</text>
+<text x="40" y="126" font-size="15.5" fill="#5c6b7a">a néma híradó képre írt felirata, betűhív átiratban</text>
+<text x="40" y="146" font-size="15.5" font-style="italic" fill="#8a5a2b">idézhető szó szerint – korabeli szöveg</text>
+
+<rect x="24" y="162" width="430" height="72" rx="4" fill="#faf1e6" stroke="#8a5a2b" stroke-width="1.6"/>
+<text x="40" y="184" font-size="16.9" font-weight="bold" fill="#1f2933">Elhangzó szöveg</text>
+<text x="40" y="204" font-size="15.5" fill="#5c6b7a">a narráció átirata; néma tételnél: [végig néma]</text>
+<text x="40" y="224" font-size="15.5" font-style="italic" fill="#8a5a2b">a korabeli nyilvánosság nyelvének forrása</text>
+
+<rect x="466" y="84" width="430" height="56" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="482" y="106" font-size="16.9" font-weight="bold" fill="#1f2933">Kivonatos leírás</text>
+<text x="482" y="126" font-size="15.5" fill="#5c6b7a">mai összefoglaló a felvétel tartalmáról</text>
+
+<rect x="466" y="146" width="430" height="56" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="482" y="168" font-size="16.9" font-weight="bold" fill="#1f2933">Kapcsolódó témák · Szakmai címkék</text>
+<text x="482" y="188" font-size="15.5" fill="#5c6b7a">a feldolgozók tárgyszavai – hivatkozható</text>
+
+<rect x="466" y="208" width="430" height="56" rx="4" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="482" y="230" font-size="16.9" font-weight="bold" fill="#1f2933">Kapcsolódó helyek · Személyek</text>
+<text x="482" y="250" font-size="15.5" fill="#5c6b7a">mai besorolás a híradásban megnevezettekről</text>
+
+<rect x="24" y="240" width="430" height="52" rx="4" fill="#f7f9fb" stroke="#aab4be" stroke-width="1.4"/>
+<text x="40" y="262" font-size="16.9" font-weight="bold" fill="#1f2933">Nyelv · Kiadó · Azonosító</text>
+<text x="40" y="282" font-size="15.5" fill="#5c6b7a">technikai és gyártói adatok – vegyes eredetű</text>
+
+<rect x="466" y="270" width="430" height="52" rx="4" fill="#f0f2f4" stroke="#aab4be" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="482" y="292" font-size="16.9" font-weight="bold" fill="#5c6b7a">Nézői címkék</text>
+<text x="482" y="312" font-size="15.5" fill="#5c6b7a">felhasználók adják – keresési segédlet, nem forrás</text>
+
+<line x1="24" y1="344" x2="896" y2="344" stroke="#d7dee5"/>
+
+<text x="24" y="368" font-size="17.6" font-weight="bold" fill="#c53030">A kereső mindegyik mezőben keres – ezért a találat sosem „a képre” jön</text>
+
+<rect x="24" y="382" width="872" height="60" rx="5" fill="#fdecec" stroke="#c53030" stroke-width="1.6"/>
+<text x="40" y="404" font-size="16.9" fill="#1f2933">Ha talál valamit, az azt jelenti, hogy <tspan font-weight="bold">valaki kimondta vagy leírta</tspan> ezt a szót: a korabeli narrátor, vagy a mai</text>
+<text x="40" y="424" font-size="16.9" fill="#1f2933">feldolgozó. Amit a felvétel <tspan font-style="italic">megmutat</tspan>, de nem <tspan font-style="italic">megnevez</tspan>, arra nem lehet rákeresni.</text>
+
+<rect x="24" y="456" width="430" height="66" rx="5" fill="#ecf7f0" stroke="#2f855a" stroke-width="1.6"/>
+<text x="40" y="478" font-size="16.2" font-weight="bold" fill="#2f855a">EBBŐL LEHETŐSÉG IS LESZ</text>
+<text x="40" y="498" font-size="16.2" fill="#1f2933">Egy fogalomra keresve azt vizsgálja, <tspan font-weight="bold">mikor és</tspan></text>
+<text x="40" y="516" font-size="16.2" fill="#1f2933"><tspan font-weight="bold">hogyan beszéltek</tspan> róla a hivatalos nyilvánosságban.</text>
+
+<rect x="466" y="456" width="430" height="66" rx="5" fill="#fdf0e7" stroke="#c05621" stroke-width="1.6"/>
+<text x="482" y="478" font-size="16.2" font-weight="bold" fill="#c05621">ÉS EGY ÁLLANDÓ FIGYELMEZTETÉS</text>
+<text x="482" y="498" font-size="16.2" fill="#1f2933">A találatok nyelve a <tspan font-weight="bold">korabeli propaganda</tspan> nyelve.</text>
+<text x="482" y="516" font-size="16.2" fill="#1f2933">Ez leírás a nyilvánosságról, nem a valóságról.</text>
+</svg>

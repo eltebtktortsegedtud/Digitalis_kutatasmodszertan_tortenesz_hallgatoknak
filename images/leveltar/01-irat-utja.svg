@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="Az irat útja a hivatali irodától a kutatóteremig: keletkezés, irattár, selejtezés, levéltárba adás a tizenötödik év végéig, levéltári feldolgozás, kutatás.">
+<title>Hogyan lesz egy hivatali iratból levéltári forrás?</title>
+<defs><marker id="l1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker>
+<marker id="l2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c53030"/></marker></defs>
+
+<text x="24" y="26" font-size="16.2" font-weight="bold" fill="#5c6b7a" letter-spacing="1.89">HOGYAN LESZ EGY HIVATALI IRATBÓL TÖRTÉNETI FORRÁS?</text>
+
+<rect x="24" y="48" width="180" height="86" rx="6" fill="#f2f4f7" stroke="#4a5568" stroke-width="1.8"/>
+<text x="114" y="72" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#1f2933">1. KELETKEZÉS</text>
+<text x="114" y="94" text-anchor="middle" font-size="15.5" fill="#5c6b7a">a hivatal működése</text>
+<text x="114" y="110" text-anchor="middle" font-size="15.5" fill="#5c6b7a">közben – nem azért,</text>
+<text x="114" y="126" text-anchor="middle" font-size="15.5" fill="#5c6b7a">hogy megőrizzék</text>
+
+<path d="M208,91 L236,91" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#l1)"/>
+
+<rect x="240" y="48" width="180" height="86" rx="6" fill="#f2f4f7" stroke="#4a5568" stroke-width="1.8"/>
+<text x="330" y="72" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#1f2933">2. IRATTÁR</text>
+<text x="330" y="94" text-anchor="middle" font-size="15.5" fill="#5c6b7a">a szerv saját tárolója;</text>
+<text x="330" y="110" text-anchor="middle" font-size="15.5" fill="#5c6b7a">az irattári terv szerint</text>
+<text x="330" y="126" text-anchor="middle" font-size="15.5" fill="#5c6b7a">rendezve</text>
+
+<path d="M424,91 L452,91" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#l1)"/>
+
+<rect x="456" y="48" width="196" height="86" rx="6" fill="#fdf6e7" stroke="#b7791f" stroke-width="2"/>
+<text x="554" y="72" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#b7791f">3. SELEJTEZÉS</text>
+<text x="554" y="94" text-anchor="middle" font-size="15.5" fill="#1f2933">itt dől el, mi marad fenn</text>
+<text x="554" y="110" text-anchor="middle" font-size="15.5" fill="#1f2933">és mi semmisül meg</text>
+<text x="554" y="126" text-anchor="middle" font-size="15.5" font-style="italic" fill="#b7791f">– emberi döntés</text>
+
+<path d="M554,138 L554,168" fill="none" stroke="#c53030" stroke-width="1.8" marker-end="url(#l2)"/>
+<text x="566" y="162" font-size="15.5" font-style="italic" fill="#c53030">ami kiselejtezhető, megsemmisül</text>
+
+<path d="M656,91 L692,91" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#l1)"/>
+<text x="700" y="80" font-size="15.5" fill="#1f2933">maradandó</text>
+<text x="700" y="96" font-size="15.5" fill="#1f2933">értékű irat</text>
+
+<rect x="24" y="196" width="290" height="94" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+<text x="169" y="220" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#2f855a">4. LEVÉLTÁRBA ADÁS</text>
+<text x="42" y="244" font-size="15.5" fill="#1f2933">A nem selejtezhető köziratokat a</text>
+<text x="42" y="260" font-size="15.5" fill="#1f2933">keletkezés évétől számított</text>
+<text x="42" y="278" font-size="17.6" font-weight="bold" fill="#2f855a">15. év végéig kell átadni.</text>
+
+<path d="M318,243 L350,243" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#l1)"/>
+
+<rect x="354" y="196" width="272" height="94" rx="6" fill="#ecf7f0" stroke="#2f855a" stroke-width="2"/>
+<text x="490" y="220" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#2f855a">5. LEVÉLTÁRI FELDOLGOZÁS</text>
+<text x="372" y="244" font-size="15.5" fill="#1f2933">rendezés, nyilvántartásba vétel,</text>
+<text x="372" y="260" font-size="15.5" fill="#1f2933">segédletek készítése</text>
+<text x="372" y="278" font-size="15.5" font-style="italic" fill="#2f855a">– innentől van jelzete</text>
+
+<path d="M630,243 L662,243" fill="none" stroke="#5c6b7a" stroke-width="1.8" marker-end="url(#l1)"/>
+
+<rect x="666" y="196" width="230" height="94" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="781" y="220" text-anchor="middle" font-size="16.9" font-weight="bold" fill="#2b6cb0">6. KUTATÁS</text>
+<text x="684" y="244" font-size="15.5" fill="#1f2933">30 éven túli anyag,</text>
+<text x="684" y="260" font-size="15.5" fill="#1f2933">látogatói jeggyel,</text>
+<text x="684" y="278" font-size="15.5" fill="#1f2933">a védelmi idő korlátaival</text>
+
+<line x1="24" y1="316" x2="896" y2="316" stroke="#d7dee5"/>
+<text x="24" y="340" font-size="17.6" font-weight="bold" fill="#1f2933">Két dolog, amit ebből a folyamatból érdemes megjegyezni:</text>
+<text x="24" y="366" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">1.</tspan> A levéltári irat <tspan font-style="italic">nem azért keletkezett, hogy a történész olvassa.</tspan> Egy ügy intézése közben</text>
+<text x="42" y="384" font-size="16.9" fill="#1f2933">jött létre, egy hivatal saját logikája szerint – ezért kell hozzá forráskritika.</text>
+<text x="24" y="412" font-size="16.9" fill="#1f2933"><tspan font-weight="bold">2.</tspan> A selejtezés a <tspan font-style="italic">forrásbázis határa.</tspan> Ami ott megsemmisült, arról soha nem lesz kutatás. Amikor</text>
+<text x="42" y="430" font-size="16.9" fill="#1f2933">azt kérdezzük, „miért nincs erről forrás?”, a válasz gyakran itt, és nem a levéltárban van.</text>
+<text x="24" y="458" font-size="15.5" font-style="italic" fill="#5c6b7a">Jogszabályi alap: 1995. évi LXVI. törvény 3. §, 12. § (1), 22. § (1), 24. §.</text>
+</svg>

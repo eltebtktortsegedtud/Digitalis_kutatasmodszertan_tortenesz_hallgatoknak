@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="Georgia, 'Times New Roman', serif" role="img"
+ aria-label="A három kapcsolattípus akadémiai példákon: egy személy több tisztsége, a tagok és a folyóiratok sok-sok kapcsolata kapcsolótáblával, a tag és a székfoglalója egy az egyhez kapcsolata.">
+<title>Kapcsolattípusok a relációs modellben</title>
+<defs><marker id="k1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker></defs>
+
+<rect x="24" y="30" width="270" height="300" rx="6" fill="#ebf4fb" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="159" y="58" text-anchor="middle" font-size="24.0" font-weight="bold" fill="#2b6cb0">1 : N</text>
+<text x="159" y="80" text-anchor="middle" font-size="15.6" fill="#1f2933">egy a többhöz</text>
+<rect x="105" y="98" width="108" height="34" rx="4" fill="#ffffff" stroke="#4a5568"/>
+<text x="159" y="120" text-anchor="middle" font-size="15.0" fill="#1f2933">SZEMÉLY</text>
+<path d="M159,134 L159,150 L80,150 L80,166" fill="none" stroke="#5c6b7a" stroke-width="1.4" marker-end="url(#k1)"/>
+<path d="M159,134 L159,150 L159,166" fill="none" stroke="#5c6b7a" stroke-width="1.4" marker-end="url(#k1)"/>
+<path d="M159,134 L159,150 L238,150 L238,166" fill="none" stroke="#5c6b7a" stroke-width="1.4" marker-end="url(#k1)"/>
+<rect x="44" y="170" width="72" height="30" rx="4" fill="#ffffff" stroke="#4a5568"/>
+<text x="80" y="190" text-anchor="middle" font-size="13.2" fill="#1f2933">tisztség</text>
+<rect x="123" y="170" width="72" height="30" rx="4" fill="#ffffff" stroke="#4a5568"/>
+<text x="159" y="190" text-anchor="middle" font-size="13.2" fill="#1f2933">tisztség</text>
+<rect x="202" y="170" width="72" height="30" rx="4" fill="#ffffff" stroke="#4a5568"/>
+<text x="238" y="190" text-anchor="middle" font-size="13.2" fill="#1f2933">tisztség</text>
+<text x="159" y="238" text-anchor="middle" font-size="15.0" fill="#1f2933">Egy tag több tisztséget viselhet,</text>
+<text x="159" y="256" text-anchor="middle" font-size="15.0" fill="#1f2933">de egy tisztség egy személyé.</text>
+<text x="159" y="288" text-anchor="middle" font-size="14.4" font-style="italic" fill="#2b6cb0">Megoldás: idegen kulcs a</text>
+<text x="159" y="305" text-anchor="middle" font-size="14.4" font-style="italic" fill="#2b6cb0">„sok” oldali táblában.</text>
+
+<rect x="306" y="30" width="270" height="300" rx="6" fill="#fdf0e7" stroke="#c05621" stroke-width="1.8"/>
+<text x="441" y="58" text-anchor="middle" font-size="24.0" font-weight="bold" fill="#c05621">N : M</text>
+<text x="441" y="80" text-anchor="middle" font-size="15.6" fill="#1f2933">sok a sokhoz</text>
+<rect x="326" y="98" width="94" height="30" rx="4" fill="#ffffff" stroke="#4a5568"/>
+<text x="373" y="118" text-anchor="middle" font-size="13.8" fill="#1f2933">SZEMÉLY</text>
+<rect x="462" y="98" width="94" height="30" rx="4" fill="#ffffff" stroke="#4a5568"/>
+<text x="509" y="118" text-anchor="middle" font-size="13.8" fill="#1f2933">FOLYÓIRAT</text>
+<path d="M373,130 L373,152 L420,152" fill="none" stroke="#5c6b7a" stroke-width="1.4"/>
+<path d="M509,130 L509,152 L462,152" fill="none" stroke="#5c6b7a" stroke-width="1.4"/>
+<rect x="378" y="152" width="126" height="34" rx="4" fill="#f3eefc" stroke="#6b46c1" stroke-width="1.6"/>
+<text x="441" y="174" text-anchor="middle" font-size="13.8" font-weight="bold" fill="#6b46c1">PUBLIKÁCIÓK</text>
+<text x="441" y="206" text-anchor="middle" font-size="13.8" font-style="italic" fill="#5c6b7a">kapcsolótábla</text>
+<text x="441" y="238" text-anchor="middle" font-size="15.0" fill="#1f2933">Egy tag több folyóiratban publikál,</text>
+<text x="441" y="256" text-anchor="middle" font-size="15.0" fill="#1f2933">egy folyóiratba több tag ír.</text>
+<text x="441" y="288" text-anchor="middle" font-size="14.4" font-style="italic" fill="#c05621">Megoldás: harmadik tábla, amely</text>
+<text x="441" y="305" text-anchor="middle" font-size="14.4" font-style="italic" fill="#c05621">csak azonosítópárokat tárol.</text>
+
+<rect x="588" y="30" width="268" height="300" rx="6" fill="#f2f4f7" stroke="#4a5568" stroke-width="1.8"/>
+<text x="722" y="58" text-anchor="middle" font-size="24.0" font-weight="bold" fill="#4a5568">1 : 1</text>
+<text x="722" y="80" text-anchor="middle" font-size="15.6" fill="#1f2933">egy az egyhez</text>
+<rect x="608" y="98" width="104" height="30" rx="4" fill="#ffffff" stroke="#4a5568"/>
+<text x="660" y="118" text-anchor="middle" font-size="13.8" fill="#1f2933">TAG</text>
+<path d="M714,113 L730,113" fill="none" stroke="#5c6b7a" stroke-width="1.4" marker-end="url(#k1)"/>
+<rect x="734" y="98" width="104" height="30" rx="4" fill="#ffffff" stroke="#4a5568"/>
+<text x="786" y="118" text-anchor="middle" font-size="13.8" fill="#1f2933">SZÉKFOGLALÓ</text>
+<text x="722" y="238" text-anchor="middle" font-size="15.0" fill="#1f2933">Minden taghoz pontosan egy</text>
+<text x="722" y="256" text-anchor="middle" font-size="15.0" fill="#1f2933">székfoglaló tartozik, és fordítva.</text>
+<text x="722" y="288" text-anchor="middle" font-size="14.4" font-style="italic" fill="#4a5568">Ritka. Ha ilyet lát, kérdezze meg:</text>
+<text x="722" y="305" text-anchor="middle" font-size="14.4" font-style="italic" fill="#4a5568">miért nem egy tábla a kettő?</text>
+
+<line x1="24" y1="358" x2="856" y2="358" stroke="#d7dee5"/>
+<text x="440" y="382" text-anchor="middle" font-size="15.6" font-style="italic" fill="#5c6b7a">A kapcsolattípus meghatározása az adatmodellezés első lépése – ebből következik, hány táblára van szükség.</text>
+</svg>

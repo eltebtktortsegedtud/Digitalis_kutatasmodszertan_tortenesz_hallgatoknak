@@ -1,0 +1,499 @@
+# Fortepan: közösségi fotóarchívum {#fortepan}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 60 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [Europeana](#europeana) |
+| **Ajánlott utána** | [Filmhíradók Online](#filmhiradok) – ugyanez a kérdés mozgóképen |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A fejezet a felület saját ismertetője és a szerkesztő böngészése alapján
+készült, **2026. augusztus 21-i állapot szerint**.
+
+**Ellenőrizendő és pótlandó:** (1) képernyőképek; (2) a fotószám folyamatosan
+nő, félévente frissítendő; (3) a 4. szakasz (személyiségi jogok) megfogalmazását
+érdemes jogi szakértővel ellenőriztetni – a szöveg a kérdést veti fel, jogi
+tanácsot nem ad.
+:::
+
+## Az eszköz alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Fortepan |
+| **URL** | <https://fortepan.hu/> |
+| **Üzemeltető** | Fortepan (közösségi szerkesztőség, önkéntes szerkesztőkkel) |
+| **Hozzáférés** | **Teljesen ingyenes**, regisztráció nélkül böngészhető és nagy felbontásban letölthető |
+| **Regisztráció** | Nem szükséges |
+| **Licenc** | **CC BY-SA 3.0** – szabadon felhasználható a forrás megnevezésével, azonos feltételekkel továbbadva |
+| **Tartalomtípus** | Történeti fényképek: családi albumok, hagyatékok, hivatásos fotósok életművei, cégek fotódokumentációja |
+| **Időkörök** | A 19. század végétől a 20. század végéig |
+| **Méret** | 2026. 08.: **219 696** fénykép (2010-ben ötezerrel indult) |
+| **Fontos korlát** | A gyűjtemény **adományokból** áll, ezért nem reprezentatív mintája a magyar fényképtermésnek |
+
+## Miről szól ez a fejezet?
+
+Az eddigi adatbázis-fejezetek szöveges forrásokról szóltak. A Fortepan más: ez
+**fényképarchívum**, és ezzel egy olyan forrástípushoz vezet, amellyel a
+történészhallgatók ritkán tanulnak meg rendesen bánni.
+
+A fénykép csábító forrás, mert azt ígéri, hogy „így nézett ki". Valójában
+azonban ugyanolyan szerkesztett, nézőpontos és töredékes, mint bármely írott
+forrás – csak ezt nehezebb észrevenni rajta. A fejezet ezért két dolgot tanít
+egyszerre: hogyan használjuk a Fortepant, és hogyan kritizáljuk a fényképet mint
+forrást.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. jellemezze a Fortepan gyűjteményét: honnan származik az anyag, ki válogatja
+   és ki írja le;
+2. megtalálja a felületen a kutatási kérdéséhez illő képeket a különböző
+   böngészési módokkal;
+3. a Fortepan által kért **pontos formában** hivatkozzon egy fényképre, és
+   megmondja, mit enged a licenc;
+4. forráskritikai kérdéseket tegyen fel egy fényképnek: ki készítette, kinek,
+   mi maradt a képen kívül, mennyire megbízható a képaláírás;
+5. megkülönböztesse a szerzői jogi kérdést a személyiségi jogitól.
+:::
+
+## Bevezetés
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: Fortepan**
+
+Szabad felhasználású, közösségi fotóarchívum. A honlap 2010-ben indult ötezer,
+jórészt **lomtalanításokon talált** fényképpel; azóta több száz család, amatőr
+és hivatásos fotós, valamint közgyűjtemény bővítette. 2026 augusztusában
+**219 696** fényképet tartalmazott, ingyenesen letölthető jó minőségben.
+:::
+
+A gyűjtemény eredete magyarázza a jellegét. Nem egy intézmény tervezett
+gyarapítási politikája hozta létre, hanem **adományok** sorozata: hagyatékok,
+családi albumok, hivatásos fotósok életművei, cégek fotódokumentációi. A
+szerkesztőség válogat a beérkező anyagból, a leírásokat pedig **önkéntes
+szerkesztők** írják.
+
+Két-három havonta kerül fel újabb 2–3000 kép; ilyenkor gyakran több adományozó
+családi fotói keverednek, de az is előfordul, hogy egy szerző teljes
+fotóhagyatéka kerül fel egyben.
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Mit jelent ez a forrásbázisra nézve?**
+
+Az [Europeana](#europeana) fejezetben láttuk, hogy egy aggregátornál a
+gyűjtemény összetétele az intézmények csatlakozási hajlandóságától függ. A
+Fortepannál a torzítás más természetű, de éppolyan valóságos: **azt tartalmazza,
+amit valaki felajánlott és a szerkesztőség kiválasztott.**
+
+Ebből következik, hogy a Fortepan gyűjteménye nem reprezentatív mintája a
+magyar 20. századi fényképtermésnek. Felül vannak reprezentálva azok a
+társadalmi csoportok, amelyeknek volt fényképezőgépük és amelyek hagyatéka
+megmaradt; alul azok, akiknek nem volt, vagy akiknek a hagyatéka elpusztult.
+Ez pontosan a [Mi a forrás?](#mi-a-forras) fejezet **reprezentativitási**
+kérdése – csak képekre alkalmazva.
+:::
+
+![**1. ábra.** Egy fényképrekord a Fortepanon. *(Képernyőkép, 2026. 08. 23.)*](images/fortepan/01-rekord.jpg)
+
+## 1. Hogyan böngésszünk?
+
+A felület négy utat kínál:
+
+| Mód | Mire jó? |
+|---|---|
+| **Keresés** | kulcsszóra – a képaláírások szövegében |
+| **Idővonal** | évek szerinti sáv (nagyjából 1900-tól 1990-ig) |
+| **Térkép** | helyhez kötött képek földrajzi böngészése |
+| **Feltöltések / sorozatok** | egy-egy adományozó vagy hagyaték anyaga együtt |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A **sorozat szerinti böngészés** a leginkább alulhasznált mód, pedig
+kutatásmódszertanilag ez a legjobb. Egyetlen kép önmagában illusztráció; egy
+fotós teljes hagyatéka viszont **korpusz**: látszik belőle, mit fényképezett
+rendszeresen és mit soha, hogyan változott a témaválasztása, mikor hol járt.
+Ez már elemezhető anyag – és ez az, amit egy Google-képkeresés soha nem ad meg.
+:::
+
+### 1.1 A térképes felület {#fortepan-terkep}
+
+A **Térkép** menüpont (`fortepan.hu/hu/map/`) a helyhez köthető felvételeket
+mutatja térképen. Ugyanaz a kereső és ugyanaz az összetett kereső működik rajta,
+mint a klasszikus felületen, csak a találatok a helyükön jelennek meg.
+
+A felület megnyitásakor felugró ismertető négy dolgot mond el – és mind a négy
+fontos a forráskritika szempontjából:
+
+| Amit a felület kimond | Mit jelent ez a kutatásban? |
+|---|---|
+| „önkéntes szerkesztők munkájával építettük” | a helymeghatározás **közösségi munka**, nem intézményi adatrögzítés |
+| „elsősorban a budapesti fotóink” | a térkép **erősen Budapest-központú**, nem az ország egészét mutatja |
+| „több tízezer fényképről van szó” | a gyűjtemény **több mint kétszázezer** képéből csak egy rész van a térképen |
+| „Természetesen lehetnek tévedéseink, ezeket igyekszünk javítani” | a pontok egy része **bizonytalan**, és ezt a szerkesztők maguk mondják ki |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A térkép nem a gyűjtemény.** A felület saját ismertetője is így zárul: aki „a
+teljes gyűjteményt szeretné látni, akkor továbbra is a klasszikus Fortepan
+felületen érdemes böngésznie”.
+
+Ebből az következik, hogy a térképre **nem lehet mennyiségi állítást alapozni**.
+Ha egy településről nincs pont, abból nem következik, hogy nincs róla fénykép a
+Fortepanon – csak az, hogy azt a képet még nem helyezte el senki a térképen.
+Ugyanez fordítva is igaz: a budapesti sűrűség a **szerkesztői figyelem**
+eloszlását mutatja, nem a fényképezés történeti eloszlását.
+
+Ez pontosan az a hibalehetőség, amelyet a
+[Térbeli adatbázisok](#terbeli-adatbazisok) fejezet **gyűjtőköri hiánynak**
+nevez – szemben a történeti hiánnyal.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A térképnézet hivatkozható.** A böngésző címsorába a felület beírja az aktuális
+nézet középpontját és nagyítását – például `?gc=47.4979,19.0402&gz=12` –, így a
+link **ugyanoda nyílik meg** másnál is. Ha egy dolgozatban vagy órán egy konkrét
+környékre akarja irányítani az olvasót, ezt a címet másolja ki, ne csak a
+`map/` végződésűt.
+
+A képek **rekordjában** viszont nem szerepel koordináta: az adatlapon a
+*Leírás* (például „Magyarország, Budapest I., budai Vár” + „Dísz tér.”), az
+*Év*, a *Képszám*, a *Fotó adományozó* és a *Kulcsszavak* látszik. A
+helymeghatározás tehát **külön réteg**, amelyet a szerkesztők ehhez a szöveges
+leíráshoz rendelnek hozzá – vagyis a Fortepan térképe a
+[geokódolás](#terbeli-adatbazisok) tankönyvi példája.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A kulcsszavak is közösségi munkából nőnek.** A képek adatlapján a
+*Kulcsszavak* mező alatt ott a **„Kulcsszó hozzáadása”** gomb: bejelentkezett
+felhasználók bővíthetik a leírást.
+
+Ez ugyanaz a szerkezet, mint a [Filmhíradók Online](#filmhiradok)
+**szakmai** és **nézői címkéje**, vagy a [Csillagos házak](#csillagoshazak)
+„Reflexiók” rovata: az intézményi és a közösségi adat egymás mellett áll,
+és a kutatónak **külön kell tudnia kezelni a kettőt**. Kereséshez mindkettő jó;
+hivatkozáshoz azt kell megírni, melyikről van szó.
+:::
+
+## 2. A licenc: mit szabad vele csinálni?
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**A Fortepan licence: CC BY-SA 3.0**
+
+A képek **Creative Commons Nevezd meg! – Így add tovább!** licenc alatt
+érhetők el. Ez azt jelenti, hogy szabadon letöltheti, felhasználhatja,
+átdolgozhatja és akár kereskedelmi célra is használhatja őket – **két
+feltétellel**: nevezze meg a forrást, és ha átdolgozza, az eredményt ugyanilyen
+licenc alatt adja tovább.
+:::
+
+Ez a magyar internet egyik legszabadabb kulturális gyűjteménye, és ezért is
+érdemes kiemelten kezelni: dolgozathoz, előadáshoz, kiállításhoz, publikációhoz
+gond nélkül használható.
+
+## 3. Hogyan hivatkozzon rá?
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A Fortepan maga adja meg a hivatkozás formáját – használja azt.**
+
+A képaláírásokban gyakran ott áll: *„A kép forrását kérjük így adja meg:"* – és
+utána a pontos formula. Egy közgyűjteményből származó anyagnál ez így néz ki:
+
+> Fortepan / BFL XIV.380 Karafiáth Jenő iratai / Szekfű András adománya
+
+Vagyis a hivatkozás **három elemet** tartalmaz: a Fortepant mint közvetítőt, az
+eredeti őrző gyűjteményt és jelzetet, valamint az adományozót. Magánadománynál
+általában a rövidebb `Fortepan / [adományozó neve]` alak szerepel.
+
+Egészítse ki a **képazonosítóval** (a kép egyedi száma) és az elérés dátumával –
+így a hivatkozás visszakereshető.
+
+Ez nem formaság: a licenc **feltétele** a megnevezés. Aki elhagyja, megsérti a
+licencet.
+:::
+
+## 4. Két különböző jog
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A szerzői jog rendezett – a személyiségi jog nem feltétlenül.**
+
+A CC BY-SA licenc a **szerzői jogról** szól: arról, hogy a fotós (vagy
+jogutódja) hozzájárult a felhasználáshoz.
+
+A képen szereplő **emberek** joga ettől független kérdés. Egy 1960-as évekbeli
+utcaképen felismerhető emberek egy része ma is él. Az, hogy a fotós hagyatéka
+szabad licenc alá került, nem jelenti azt, hogy a képen szereplők hozzájárultak
+volna bármihez – ők jellemzően nem is tudtak a fényképezésről.
+
+**A gyakorlati szabály:** tudományos és oktatási felhasználásnál ez ritkán okoz
+problémát. Óvatosnak akkor kell lenni, ha a kép **azonosítható magánszemélyt**
+mutat érzékeny helyzetben, vagy ha a felhasználás olyan állítást sugall róla,
+amit nem lehet igazolni. Ilyenkor kérdezzen meg egy szakértőt.
+
+Ugyanez a kérdés merül fel az [Arcanum](#arcanum) arckeresésénél és az
+[Adatkezelés és adatvédelem](#adatvedelem) fejezetben.
+:::
+
+## 5. A fénykép mint forrás
+
+A Fortepan könnyű használata csábít arra, hogy a képeket puszta illusztrációként
+kezeljük. A történész munkája viszont akkor kezdődik, amikor a képhez ugyanazokat
+a kérdéseket teszi fel, mint egy irathoz.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Hat kérdés minden fényképhez**
+
+1. **Ki készítette, és minek?** Családi emlék, sajtófotó, hivatali dokumentáció,
+   megrendelt felvétel? A cél megszabja, mi került a képre.
+2. **Mikor és hol pontosan?** A képaláírás datálása néha becslés. Mire alapozza?
+3. **Mi van a képen kívül?** A fénykép kivágás: a fotós eldöntötte, mit hagy ki.
+4. **Beállított vagy spontán?** A szereplők tudtak-e a fényképezésről?
+5. **Kik hiányoznak?** Kik azok, akik nem szoktak képre kerülni?
+6. **Ki írta a képaláírást, és mikor?** A Fortepan leírásait **önkéntesek**
+   írják, gyakran évtizedekkel a felvétel után. Ez másodlagos információ.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A képaláírás nem a forrás része.** Ez a fejezet legfontosabb gyakorlati
+tanulsága. Amikor egy fortepanos képaláírás azt mondja, hogy „1937 · Budapest V.
+· Eötvös tér", akkor egy önkéntes szerkesztő megállapítását olvassa, nem a
+fényképen szereplő adatot.
+
+Az ilyen azonosítás gyakran nagyon jó – a közösség sokszor épületrészletből,
+villamosszámból vagy ruhadivatból következtet –, de **megállapítás marad**. Ha
+egy dolgozat érvelése a kép datálásán vagy helyszínén múlik, ellenőrizze
+független forrásból, és jelezze, honnan tudja.
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Egy képaláírás rétegei**
+
+Nézzünk meg egy tipikus fortepanos leírást (1938, Balatonkenese):
+
+> „Curling bemutató a Magyar Jogász Sportegyesület (MJSE) tagjainak a befagyott
+> Balaton jegén a Székesfővárosi tisztviselők üdülőtelepe (később Honvéd üdülő)
+> előtt."
+
+Bontsuk szét, mi micsoda:
+
+- **Amit a kép mutat:** emberek a jégen, egy épület a háttérben, téli öltözet.
+- **Amit az adományozó tudott:** ki van a képen, milyen alkalomból készült – ez
+  a családi vagy hivatali emlékezetből jön.
+- **Amit a szerkesztő tett hozzá:** az épület azonosítása és a *„(később Honvéd
+  üdülő)"* kiegészítés. Ez **utólagos tudás**, amely a felvétel idején nem
+  létezett.
+- **Amit a leírás nem mond meg:** ki fényképezett és miért; hogy a „bemutató"
+  szó a fotós, az adományozó vagy a szerkesztő szava-e.
+
+**A tanulság:** a képaláírás legalább három tudásréteget kever össze, és nem
+jelöli, melyik honnan való. Ha a kutatása szempontjából számít, melyik réteg
+melyik – például mert az esemény jellegére akar következtetni –, akkor a
+leírásra nem hagyatkozhat: vissza kell mennie az adományozóhoz, a
+közgyűjteményi jelzethez, vagy korabeli forráshoz.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Egy hagyaték mint korpusz (40 perc)**
+
+Válasszon a „Korábbi feltöltések" közül egy fotóhagyatékot (egy fotós vagy egy
+család anyagát).
+
+a) Nézzen át belőle legalább ötven képet, és készítsen listát arról, **mi a
+   visszatérő téma**.
+b) Mi az, ami feltűnően **hiányzik**? (Például: van-e munkahelyi kép? van-e
+   utcai jelenet? kik szerepelnek és kik nem?)
+c) Írjon fél oldalt arról, milyen kutatási kérdésre lenne alkalmas ez a
+   hagyaték – és milyenre nem.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Hivatkozásgyakorlat (15 perc)**
+
+Válasszon ki három képet: egyet magánadományból, egyet közgyűjteményi
+anyagból, egyet pedig egy nevesített fotós hagyatékából.
+
+a) Írja le mindháromhoz a szabályos hivatkozást a Fortepan által kért
+   formában, kiegészítve a képazonosítóval és az elérés dátumával.
+b) Mit tenne másképp, ha a képet egy nyomtatott kiadványban közölné?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – A hat kérdés alkalmazása (30 perc)**
+
+Válasszon egy képet, amely a szakdolgozati vagy szemináriumi témájához
+kapcsolódik, és futtassa végig rajta az 5. szakasz hat kérdését. Ahol nem tud
+válaszolni, írja oda, **honnan lehetne** megtudni.
+
+Végül fogalmazzon meg egy mondatot: mit **bizonyít** ez a kép, és mit csak
+**illusztrál**?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**4. feladat – Térkép vagy gyűjtemény? (20 perc)**
+
+Válasszon egy magyarországi települést, amely nem Budapest – lehetőleg olyat,
+amelyhez köze van.
+
+a) Nyissa meg a [Fortepan térképét](#fortepan-terkep), és nagyítson rá a
+   településre. Hány fényképet talál?
+b) Keressen rá ugyanarra a településnévre a **klasszikus** Fortepan
+   keresőjével is. Hány találatot kap?
+c) Ha a két szám eltér, magyarázza meg, miért – a térképes felület saját
+   ismertetője alapján.
+d) Fogalmazzon meg egy állítást, amelyet a térkép alapján **nem** tenne meg.
+:::
+
+## Önellenőrző kérdések
+
+**1. Honnan származik a Fortepan anyaga?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Adományokból: a honlap 2010-ben indult ötezer, jórészt lomtalanításokon
+talált fényképpel, azóta több száz család, amatőr és hivatásos fotós, valamint
+közgyűjtemény bővítette. A beérkező anyagból a szerkesztőség válogat, a
+leírásokat önkéntesek írják.</p>
+</details>
+
+**2. Miért nem reprezentatív a gyűjtemény?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert azt tartalmazza, amit valaki felajánlott és a szerkesztőség kiválasztott.
+Felül vannak reprezentálva azok a csoportok, amelyeknek volt fényképezőgépük és
+amelyek hagyatéka megmaradt. Mennyiségi következtetést tehát nem szabad rá
+alapozni.</p>
+</details>
+
+**3. Mit enged és mit követel a CC BY-SA licenc?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Enged: letöltést, felhasználást, átdolgozást, akár kereskedelmi célra is.
+Követel: a forrás megnevezését, és hogy az átdolgozott mű ugyanilyen licenc
+alatt kerüljön tovább. A megnevezés elhagyása licencsértés.</p>
+</details>
+
+**4. Mi a különbség a szerzői jog és a személyiségi jog között ebben a
+helyzetben?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A szerzői jog a fotós (vagy jogutódja) jogairól szól – ezt a licenc rendezi.
+A képen szereplő emberek személyiségi joga ettől független: ők jellemzően nem
+járultak hozzá semmihez. Tudományos és oktatási felhasználásnál ez ritkán okoz
+gondot, de azonosítható magánszemély érzékeny helyzetben történő ábrázolásánál
+óvatosság kell.</p>
+</details>
+
+**5. Miért nem része a képaláírás a forrásnak?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert utólag, önkéntes szerkesztők írták, gyakran évtizedekkel a felvétel után,
+és több tudásréteget kevernek: amit a kép mutat, amit az adományozó tudott, és
+amit a szerkesztő utólag azonosított. A leírás megállapítás, nem adat – ha az
+érvelés múlik rajta, ellenőrizni kell.</p>
+</details>
+
+**6. Miért érdemes hagyatékonként böngészni kép helyett?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert egyetlen kép illusztráció, egy teljes hagyaték viszont korpusz: látszik
+belőle, mit fényképezett a szerző rendszeresen és mit soha, hogyan változott a
+témaválasztása. Ez már elemezhető anyag.</p>
+</details>
+
+**7. Miért nem lehet a Fortepan térképére mennyiségi állítást alapozni?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a térképen a gyűjtemény több mint kétszázezer képéből csak „több
+tízezer” szerepel, a helymeghatározást önkéntes szerkesztők végzik, és a munka
+„elsősorban a budapesti fotókra” irányult. Ha egy településről nincs pont, abból
+nem következik, hogy nincs róla fénykép – csak az, hogy azt még nem helyezte el
+senki a térképen. A budapesti sűrűség a szerkesztői figyelem eloszlását mutatja,
+nem a fényképezés történeti eloszlását.</p>
+</details>
+
+## Összefoglalás
+
+A Fortepan több mint kétszázezer archív fényképet tesz szabadon
+felhasználhatóvá – a magyar internet egyik legértékesebb és legszabadabb
+gyűjteménye. A licenc (CC BY-SA) minden tudományos és oktatási felhasználást
+enged, cserébe a forrás megnevezését kéri; a pontos formulát maga az archívum
+adja meg.
+
+A **Térkép** menüpont a helyhez köthető felvételeket mutatja földrajzi
+nézetben, és a nézet hivatkozható címmel is rendelkezik. A felület saját
+ismertetője azonban kimondja, hogy önkéntes munkával épült, „elsősorban a
+budapesti fotókra” irányult, „több tízezer” képet tartalmaz a kétszázezerből, és
+hogy „lehetnek tévedéseink”. **A térkép tehát nem a gyűjtemény** – aki a
+teljeset akarja látni, a klasszikus felületen böngésszen.
+
+A fejezet két figyelmeztetést hangsúlyoz. Az egyik a gyűjteményről szól: az
+anyag **adományokból** áll, ezért nem reprezentatív – mennyiségi állítást nem
+lehet rá alapozni. A másik a képaláírásról: azt **önkéntesek írták utólag**,
+és legalább három tudásréteget kever össze. A fénykép attól, hogy „látszik
+rajta", nem lesz átlátszó forrás; ugyanúgy meg kell kérdezni tőle, ki készítette,
+kinek, és mi maradt a képen kívül.
+
+## Kulcsfogalmak
+
+**CC BY-SA** – Creative Commons „Nevezd meg! – Így add tovább!" licenc: szabad
+felhasználás a forrás megnevezésével, az átdolgozás pedig azonos licenc alatt
+adható tovább.
+
+**Fortepan** – Szabad felhasználású, közösségi fotóarchívum; anyaga adományokból
+áll, a leírásokat önkéntes szerkesztők írják.
+
+**fotóhagyaték** – Egy fotós vagy egy család teljes fennmaradt képanyaga;
+korpuszként elemezve többet mond, mint az egyes képek külön-külön.
+
+**képaláírás** – A képhez utólag rendelt leíró szöveg; nem a forrás része, hanem
+megállapítás, amely több tudásréteget kever.
+
+**személyiségi jog** – A képen szereplő ember joga a képmásához; független attól,
+hogy a fotós szerzői jogi értelemben hozzájárult-e a felhasználáshoz.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Fortepan – a honlap saját ismertetője, licencjelzése és képaláírásai; a
+  fejezetben szereplő adatok és példák a szerkesztő böngészéséből származnak –
+  elérve: 2026. 08. 21.
+- Fortepan Térkép – a felület megnyitáskor felugró saját ismertetője.
+  <https://fortepan.hu/hu/map/> – elérve: 2026. 08. 22.
+
+### Ajánlott irodalom {-}
+
+- Creative Commons – a licencek hivatalos ismertetője.
+  <https://creativecommons.org/licenses/>
+
+## Linkek és eszközök
+
+- Fortepan – <https://fortepan.hu/hu/> – elérve: 2026. 08. 21.
+- Fortepan – Rólunk – <https://fortepan.hu/hu/> („Rólunk" menüpont) – elérve: 2026. 08. 21.
+- Fortepan Térkép – <https://fortepan.hu/hu/map/> – elérve: 2026. 08. 22.
+- Heti Fortepan blog – <https://hetifortepan.capacenter.hu/> – elérve: 2026. 08. 21.
+- Creative Commons licencek – <https://creativecommons.org/licenses/> – elérve: 2026. 08. 21.

@@ -1,0 +1,704 @@
+# Adatbázisépítés saját adatokon (haladó) {#adatbazisepites}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Szint** | **Haladó / választható** – az oktató dönti el, része-e a kurzusnak |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Adat a történettudományban](#adat), [Mi az adatbázis?](#mi-az-adatbazis), [A táblázattól az adatbázisig](#tablazattol-adatbazisig), [Állambiztonsági archontológia](#archontologia) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ez a fejezet haladó anyag – nem minden kurzuson kötelező.**
+
+A IV. rész **fogalmi** fejezetei mindenkinek szólnak:
+[Adat a történettudományban](#adat) és
+[Mi az adatbázis?](#mi-az-adatbazis) – ezek nélkül a könyv többi
+adatbázis-fejezete sem érthető.
+
+**A gyakorlati kettő más.** Az előző fejezet
+([A táblázattól az adatbázisig](#tablazattol-adatbazisig)) azt mutatja meg,
+hogyan ne rontsa el a saját táblázatát; ez pedig azt, hogyan tervez meg valaki
+egy adatbázist a nulláról: hogyan azonosít entitásokat, hogyan dönt a mezőkről,
+hogyan tisztít adatot, és milyen jogi-etikai kockázatokat vállal közben. Ez
+**szakdolgozati vagy kutatási léptékű** feladat, és géptermi munkát igényel.
+
+Olvassa el akkor, ha
+(1) az oktatója a kurzus részévé tette;
+(2) a szakdolgozatához maga gyűjt adatot sok forrásból;
+(3) vagy egyszerűen érdekli, hogyan készül az, amit a IV. rész többi
+fejezetében kész felületként használt.
+
+Ha egyik sem áll fenn, nyugodtan lépjen tovább – a könyv további fejezetei nem
+építenek erre.
+:::
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A Canvas „Adatbázis-építési alapok” moduljának mind az öt oldala üres az
+exportban, és a projektmappában sincs hozzá kézirat. A fejezet ezért a szerkesztő
+másik online tankönyvéből származik:
+
+> Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+> Segédtudományai Tanszék, 2026. 9. fejezet („Prozopográfiai adatbázis építése —
+> lépésről lépésre”), az ElitData projekt tapasztalatai alapján.
+> <https://ringorsolya.github.io/adat_tortenettudomany/>
+
+A tartalomjegyzék szerint a fejezet felelőse Gyulai Kata.
+
+**Kiegészítendő:** (1) a névtér fogalma és a magyar névtéradatbázisok;
+(2) képernyőképek.
+
+*Pótolva:* az Excel-függvények és az MS Access gyakorlati bemutatása külön
+fejezetet kapott – lásd az ezt megelőző
+[A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig) fejezetet.
+
+*2026. 08. 24.:* a fejezet **haladó / választható** jelölést kapott, és a
+sorrendben a `04-07` mögé került. Indoklás: a fogalmi (`04-00c`) és a gyakorlati
+táblázatkezelő (`04-07`) anyag minden BA-s hallgatónak kell, az adatmodell
+nulláról való megtervezése viszont szakdolgozati léptékű feladat, amelyet az
+oktató súlyozhat. A könyv további fejezetei közül egy sem épít rá kötelezően
+(az [Adatpublikálás](#adatpublikalas) előfeltételként hivatkozza, de a saját
+1. feladatával kiváltható).
+A korábban hiányzó, BA-szinten elvégezhető mintafeladat is elkészült: a fejezet
+esettanulmánya és gyakorlatai a szerkesztő által összeállított
+**MTA-adatsoron** dolgoznak (lásd az alábbi *A minta-adatsor* szakaszt). Ezzel
+kikerültek a korábbi, anyakönyvi-levéltári ízű minták (`FÖLDMŰVES`, `HTB`),
+amelyek inkább a levéltárosi, mint a történészhallgatói gyakorlatot idézték.
+:::
+
+## Miről szól ez a fejezet?
+
+A könyv IV. része eddig kész adatbázisok *használatáról* szólt (a szerkezetük
+mögötti fogalmakat a [Mi az adatbázis?](#mi-az-adatbazis), a saját táblázat
+rendbetételét pedig az előző,
+[A táblázattól az adatbázisig](#tablazattol-adatbazisig) fejezet tárgyalta).
+Ez a fejezet az érem másik oldala: mi történik, ha Ön maga **tervez** adatbázist
+a saját forrásaiból.
+Végigvesszük a munkafolyamatot a kutatási kérdéstől az adattisztításig, és
+megnézzük, milyen döntések rejlenek egy adatmodell mögött.
+
+A fejezetnek van egy közvetett haszna is: aki maga is épített már adatbázist, az
+sokkal jobban érti, milyen döntések állnak egy találati lista mögött – ez az
+[eszközkritika](#digitalis-bolcseszet) gyakorlati alapja.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. eldönti egy konkrét kutatási helyzetről, hogy indokolt-e adatbázist építeni,
+   és indokolja a döntést;
+2. megfogalmazza egy adatbázis kutatási keretét a három alapkérdés mentén (ki,
+   milyen időszak, milyen kérdések);
+3. megtervez egy egyszerű relációs adatmodellt: entitásokat, attribútumokat és
+   kapcsolatokat azonosít;
+4. felismeri és kezeli az adattisztítás négy tipikus problémáját;
+5. megnevezi az adatbázis-építés etikai és jogi kockázatait, és javaslatot tesz
+   a kezelésükre.
+:::
+
+## Bevezetés
+
+Az [Adat a történettudományban](#adat) fejezetben azt írtuk: az adatbázisba
+rendezhető adatot **mi strukturáljuk** a forrásokból, és az adatmodell maga is
+interpretáció. Ez a fejezet ezt bontja ki gyakorlatra.
+
+### Mikor érdemes egyáltalán adatbázist építeni?
+
+Az adatbázis-megközelítés akkor indokolt, ha
+
+- a vizsgált személyek vagy esetek száma **meghaladja a néhány tucatot**, és
+- **többváltozós** adatokkal dolgozunk (nem egy-két jellemzővel személyenként),
+  továbbá
+- a kérdésünk **összehasonlításra, arányokra vagy kapcsolatokra** irányul.
+
+Ha mindössze tizenöt személyről gyűjt öt adatot, egy jól vezetett táblázat is
+elég. Ha viszont ezerötszáz személyről tizenöt adatot, akkor táblázatban
+kezelhetetlenné válik.
+
+## A minta-adatsor {#adatbazis-mintaadat}
+
+A fejezet gyakorlatai és esettanulmánya végig **ugyanazon az adatsoron**
+dolgoznak, hogy ne kelljen minden feladatnál új témába belegondolni:
+
+> **`mta-alapitok-1825-1850.xlsx`** – a Magyar Tudós Társaság alapítói és első
+> nemzedéke, **50 rekord**, 1825–1850. Összeállítva az MTA akadémikusi
+> adattárából (`akademikus.mtak.hu`), az MTA 200 oldalából (`mta200.hu`) és a
+> magyar Wikipédiából.
+
+Tizenkét oszlopa van: *Teljes név, Születési év, Halálozási év, Nem, Születési
+hely, Foglalkozás, Vallás, MTA szerep, MTA osztály, Választás éve, Forrás,
+Megjegyzés.*
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ez az adatsor szándékosan nem tiszta.**
+
+Ugyanaz a felekezet hat különböző írásmódban szerepel benne, a foglalkozások
+huszonhat különböző megnevezéssel. Nem hiba: pontosan így néz ki egy adatsor,
+amelyet több forrásból, kézzel gyűjtöttek össze – és a fejezet éppen ezzel
+dolgozik.
+
+Figyelje meg a *Forrás* oszlopot is: szerepel benne a Wikipédia. Ez önmagában
+nem tiltott – kiindulásnak jó –, de **a dolgozatba kerülő állítást vissza kell
+vezetni az akadémiai adattárra**. A forrás rögzítése épp azért fontos, hogy
+később látható legyen, mely adat honnan való, és melyik szorul még
+ellenőrzésre.
+:::
+
+## 1. A kutatási keret három kérdése
+
+Az adatgyűjtés előtt három kérdést kell tisztázni – és leírni, mert később ehhez
+tér vissza.
+
+**1. Ki kerül az adatbázisba?** A beválogatás kritériumai: pozíciók,
+intézmények, teljesítmény. A határokat pontosan rögzíteni kell, különben menet
+közben elmosódnak.
+
+**2. Milyen időszak?** Az időhatárok konzisztens alkalmazása a koherencia
+feltétele. („Aki 1950 és 1960 között *bármikor* betöltötte a pozíciót” – vagy
+„aki 1955-ben töltötte be”? A kettő egészen más adatbázis.)
+
+**3. Mik a fő kutatási kérdések?** Ezek határozzák meg az összegyűjtendő adatok
+körét. Adatot gyűjteni „minden esetre” nem lehet: a mezők számával exponenciálisan
+nő a munka.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Ez a három kérdés ugyanaz, mint amit a
+[Hogyan épül fel egy történeti kutatás?](#tortenetikutatas) fejezetben a kutatási
+kérdés élesítéséről tanult – csak most a **populáció** és a **mezőszerkezet**
+szintjén kell megválaszolnia. Ha a kutatási kérdése homályos, az adatbázisa is az
+lesz.
+:::
+
+## 2. Az adatmodell tervezése
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: relációs adatmodell**
+
+Olyan adatszerkezet, amely az információt több, egymással kapcsolatban álló
+táblába rendezi. Minden tábla egy **entitástípust** ír le (személy, intézmény,
+esemény), a táblák közötti **kapcsolatok** pedig azt, hogy ezek hogyan függenek
+össze.
+:::
+
+Egy prozopográfiai adatbázis tipikus táblaszerkezete:
+
+| Tábla | Funkció |
+|---|---|
+| **Személyek** | Személyazonosítás és alapadatok |
+| **Foglalkozások** | Karriertrajektóriák időpontokkal |
+| **Intézmények** | Iskolák, munkahelyek |
+| **Kapcsolatok** | Interperszonális relációk, típussal |
+| **Kódtáblák** | Feloldó táblák a standardizáláshoz (pl. vallás, foglalkozás) |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Miért nem elég egyetlen táblázat?**
+
+Mert egy személynek több foglalkozása lehet élete során, több iskolája, több
+kapcsolata. Ha ezt egy sorba akarja beszuszakolni, vagy oszlopokat kell
+sokszorozni („foglalkozás1”, „foglalkozás2”, „foglalkozás3”…), vagy egy cellába
+zsúfolni több értéket. Mindkettő kezelhetetlenné teszi az elemzést.
+
+A megoldás: külön tábla a foglalkozásoknak, amelyben minden sor egy
+személy–foglalkozás–időszak hármas.
+:::
+
+### 2.1 Az adatmodell mint interpretáció
+
+Amikor eldöntjük, mely mezők kerüljenek be, **mi határozzuk meg, mi számít
+fontosnak**. Négy döntési pont:
+
+1. **Milyen entitásokat veszünk fel?** Csak személyeket – vagy intézményeket,
+   eseményeket, helyeket, műveket is?
+2. **Milyen attribútumokat rögzítünk?** Név, születési év, foglalkozás – de miért
+   éppen ezeket?
+3. **Milyen relációkat tartunk számon?** Családi? Munkahelyi? Tanár–diák?
+   Levelezőpartner?
+4. **Hogyan kategorizálunk?** A foglalkozás előre definiált listából jön, vagy
+   szabad szöveg? A társadalmi státuszt hogyan modellezzük?
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Minden mezőválasztás egyszerre mutat meg és rejt el valamit.**
+
+| Mező | Mit mutat? | Mit rejt el? |
+|---|---|---|
+| Név | azonosítás | névváltoztatások |
+| Születési év | generáció, életkor | pontos dátum |
+| Származási hely | térbeli mobilitás | családi gyökerek |
+| Végzettség | képzettség | informális tanulás |
+| Politikai hovatartozás | karrierlehetőségek | valós meggyőződés vs. kényszer |
+
+Az adatmodell sosem semleges. Ezért kell a dolgozatban **dokumentálni**, milyen
+modellel dolgozott, és mit hagyott ki tudatosan.
+:::
+
+## 3. Források és adatgyűjtés
+
+Három forráskategória, eltérő megbízhatósággal és munkaigénnyel:
+
+| Forrástípus | Előny | Hátrány |
+|---|---|---|
+| Lexikonok, almanachok | gyors | hiányos |
+| Intézményi névsorok, nyilvántartások | megbízható | munkaigényes |
+| Levéltári iratok, anyakönyvek, önéletrajzok | pontos | időigényes |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Rögzítse a forrást és a bizonytalanságot is.**
+
+Minden adatnál érdemes egy külön mezőben feltüntetni, honnan származik, és ha
+bizonytalan, azt is. Így később visszakövethető, mely megállapítás mennyire
+megalapozott – és az adatbázis maga is forráskritikailag értékelhető marad.
+
+Ez az [Állambiztonsági archontológia](#archontologia) gyakorlata is: minden
+személy adatlapján szerepel a felhasznált források felsorolása.
+:::
+
+## 4. Adatbevitel és adattisztítás
+
+Az adatbevitel után jön a **legmunkaigényesebb szakasz**: az adattisztítás.
+
+Nézzük meg a minta-adatsor **Vallás** oszlopát. Ötven rekord, és első ránézésre
+rendben van – csakhogy tíz különböző értéket tartalmaz:
+
+| Nyers érték | Előfordulás |
+|---|---|
+| `rk` | 10 |
+| `katolikus` | 9 |
+| `református` | 8 |
+| `evangélikus` | 8 |
+| `r. kat.` | 5 |
+| `római katolikus` | 4 |
+| `r.k.` | 2 |
+| `ref.` | 2 |
+| `ev.` | 1 |
+| `r.kat.` | 1 |
+
+Tíz érték – **három felekezet**. A tisztítás feladata, hogy ez látszódjék is.
+
+### 4.1 Négy tipikus probléma és kezelése
+
+| Probléma | Példa a minta-adatsorból | Megoldás |
+|---|---|---|
+| **Rövidítések** | `rk`, `r.k.`, `r. kat.`, `ref.`, `ev.` | feloldás szabványosított szótár alapján |
+| **Kategorikus szórás** | `költő`, `poéta`, `író`, `drámaíró`, `regényíró` | hasonló értékek kanonikus kategóriába vonása (*Irodalmár*) |
+| **Karakterkészlet-hibák** | `ô` → `ő`, `û` → `ű` (régi fájlokból örökölve) | átkonvertálás kereséssel-cserével |
+| **Visszakövethetőség** | – | az eredeti adat megőrzése új oszlopban (verziózás) |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Hogyan derüljön ki, hány érték van valójában?**
+
+Ne szemre olvassa végig az ötven sort. Készítsen az oszlopból
+**gyakorisági kimutatást** – Excelben pivot táblával, vagy egyszerűen úgy, hogy
+kimásolja az oszlopot, alkalmazza a *Duplikátumok eltávolítása* parancsot, és
+megszámolja, mi maradt.
+
+Ez a fél perc az, ami megmutatja, hogy tíz értékkel áll szemben, nem hárommal.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Soha ne írja felül az eredeti adatot.**
+
+A tisztított értéket **új oszlopba** tegye, az eredetit hagyja meg. Két okból:
+egyrészt a harmonizálási döntés később hibásnak bizonyulhat, másrészt a
+forráshűség megköveteli, hogy vissza lehessen nézni, mi állt eredetileg a
+forrásban.
+
+Ez ugyanaz az elv, amit az [OCR](#ocr) fejezetben a nyers OCR-szövegről és az
+oldalképről mondtunk: a feldolgozott változat nem helyettesíti az eredetit.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A 80 százalék elve**
+
+A finomításnak nincs természetes vége: mindig lehet még egy kategóriát
+összevonni. A gyakorlati tapasztalat szerint **80 százalékos tisztaságtól már
+értelmes elemzéseket lehet végezni**. Aki a 100 százalékra vár, soha nem jut el
+az elemzésig.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**Ötven rekord és negyvenezer – ugyanaz a munka, más nagyságrendben**
+
+A minta-adatsor ötven sorát egy délután alatt kézzel meg lehet tisztítani. Hogy
+mit jelent ez nagyban, arra jó példa az **ElitData** projekt: ott a foglalkozási
+oszlop 3956 bejegyzésében az eredeti mintegy **3400 különböző írásmód** a
+tisztítás után **2390 egyedire** csökkent.
+
+Két dolog látszik ebből. Egyrészt: a probléma természete azonos, csak a
+mennyiség más – ugyanazokat a döntéseket kell meghozni. Másrészt: ott a
+tisztítás után is maradt 2390 érték. Nagy adatnál a cél nem a tökéletes
+kategóriarendszer, hanem az **elemezhetőség**.
+:::
+
+## 5. Technikai megvalósítás
+
+### 5.1 Hol tároljuk az adatot?
+
+| Rendszer | Mikor ideális? |
+|---|---|
+| **Táblázatkezelő (Excel, Google Sheets)** | néhány száz rekord, egyetlen tábla, egyszemélyes munka |
+| **SQLite** | egyszemélyes projekt, több tábla, egyszerű struktúra |
+| **PostgreSQL / Supabase** | többfelhasználós, webes hozzáférés |
+| **MySQL** | közepes projektek, széles támogatottság |
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Az MS Access kisebb, egyszemélyes projekteknél használható, **nagyobb
+projekteknél azonban nem ajánlott** – a megosztás, a verziókezelés és a hosszú
+távú fenntarthatóság mind problémás vele.
+:::
+
+Az Excel és az Access gyakorlati összehasonlítását, a táblaszerkezet tervezési
+szabályait és az importálás lépéseit lásd
+[A táblázattól az adatbázisig](#tablazattol-adatbazisig) fejezetben.
+
+### 5.2 Hogyan nézzük meg az adatot?
+
+Egy kutatói felület jellemzően négy nézetet kínál, és mindegyik más kutatási
+kérdéshez való:
+
+| Nézet | Mire használható? |
+|---|---|
+| **Keresés és személyprofil** | egyénekre vonatkozó információ összegyűjtése |
+| **Statisztikák** | csoportos trendek és arányok feltárása |
+| **Hálózat** | egy szereplő kapcsolatrendszere; intézményi kohorszok |
+| **Térkép** | földrajzi minták, tanulmányi és migrációs útvonalak |
+
+Figyelje meg, hogy ez ugyanaz a négy nézet, amelyet a
+[Budapest Időgép](#idogep) (térkép) és az
+[Állambiztonsági archontológia](#archontologia) (keresés, profil, hierarchia) is
+kínál – csak most Ön van a felület mögött.
+
+## 6. Mit lehet kezdeni a kész adatbázissal?
+
+- **Leíró statisztika** – demográfiai és foglalkozási összetétel.
+- **Hálózatelemzés** – kapcsolathálók, közösségek, endogámia.
+- **Longitudinális vizsgálat** – időbeli változások évtizedek szerint.
+- **Térbeli elemzés** – migrációs minták, regionális különbségek.
+- **Komparatív kutatás** – összehasonlítás más adatbázisokkal.
+
+Az eredmények bemutatásához lásd a
+[Kutatási eredmények vizualizálása](#vizualizacio) fejezetet.
+
+## 7. Kihívások, etika, jog
+
+### 7.1 Tipikus nehézségek
+
+| Probléma | Javasolt stratégia |
+|---|---|
+| Az adatgyűjtés időigénye | minimális szintről indulni, később bővíteni |
+| Forrásalapú adatheterogenitás | a forrás és a bizonytalanság rögzítése |
+| Véget nem érő finomítás | 80 százalékos tisztaságtól már lehet elemezni |
+| Technikai és szakmai kompetencia | interdiszciplináris csapatmunka |
+| Fenntartás, hosszú távú kezelés | verziókezelés, dokumentáció, archiválás |
+
+### 7.2 Etikai és jogi szempontok
+
+- **Élő személyekre vonatkozó adat.** GDPR-megfelelőség szükséges (lásd az
+  [Adatkezelés és adatvédelem](#adatvedelem) fejezetet).
+- **Forrásjog.** Levéltári anyag digitalizálása jogi engedélyt igényelhet.
+- **Hozzáférés-szabályozás.** El kell dönteni, hogy az adat a kutatói közösségnek
+  vagy a nyilvánosságnak szól-e.
+- **Citálhatóság.** DOI és ajánlott hivatkozási formátum szükséges az
+  újrafelhasználáshoz (lásd az [ORCID és DOI](#orcid-doi) fejezetet).
+
+## 8. A munkafolyamat összefoglalása
+
+1. A kutatási kérdések precíz megfogalmazása.
+2. A populáció definíciója és határainak rögzítése.
+3. A relációs adatmodell tervezése (entitások, attribútumok, kapcsolatok).
+4. A források összeállítása és a kódolási protokoll kialakítása.
+5. Adatbevitel az eredeti formában.
+6. Rendszeres tisztítás és harmonizálás – az eredeti megőrzésével.
+7. Az adatbázis technikai implementálása.
+8. Lekérdező és megjelenítő felületek.
+9. Elemzés, publikálás, hosszú távú archiválás.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A folyamat iteratív.** A tisztítási fázis hiányosságokat tárhat fel a
+modellben; az elemzés új adatgyűjtési szükségleteket vethet fel. Ne lineáris
+projektként tervezze, hanem körökben.
+:::
+
+## Esettanulmány
+
+::: {.box .esettanulmany}
+[Esettanulmány]{.cimke}
+**Milyen felekezetű volt az Akadémia első nemzedéke?**
+
+*A kérdés.* A reformkori magyar tudományos élet felekezeti összetétele régi
+történeti kérdés. Az ötven fős minta-adatsoron ez egyetlen szemináriumi óra
+alatt megválaszolható – ha a válasz előtt elvégezzük a tisztítást.
+
+**1. lépés – a nyers adat.** Készítsünk gyakorisági kimutatást a *Vallás*
+oszlopból. Az eredmény a 4. szakaszban látott tíz érték. Ha valaki innen olvas
+le következtetést, ezt látja: a leggyakoribb egyetlen érték az `rk` **10**
+előfordulással, míg a `református` és az `evangélikus` **8–8**, vagyis együtt
+16. Az elhamarkodott olvasat: *a protestánsok voltak többségben.*
+
+**2. lépés – harmonizálás.** Vonjuk össze a nyers értékeket kanonikus
+kategóriákba – új oszlopba, az eredeti megtartásával:
+
+| Kanonikus kategória | Mely nyers értékekből | Rekord |
+|---|---|---|
+| Római katolikus | `rk`, `katolikus`, `r. kat.`, `római katolikus`, `r.k.`, `r.kat.` | **31** |
+| Református | `református`, `ref.` | **10** |
+| Evangélikus | `evangélikus`, `ev.` | **9** |
+
+**3. lépés – a válasz.** 31 : 19. A római katolikusok **abszolút többségben**
+voltak – az elhamarkodott olvasat épp az ellenkezőjét sugallta.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ez a fejezet legfontosabb tanulsága.**
+
+A tisztítás nem kozmetika. Ebben a példában a **tisztítatlan adat rossz választ
+adott egy valódi történeti kérdésre** – és semmi nem jelezte, hogy baj van. A
+pivot tábla ugyanolyan magabiztosan kiírta a tíz sort, mint a hármat.
+:::
+
+**4. lépés – a másik oszlop.** Ugyanez a *Foglalkozás*sal: 26 nyers érték hét
+kanonikus kategóriává áll össze.
+
+| Kategória | Rekord |
+|---|---|
+| Tudós (történész, nyelvész, filozófus, matematikus, csillagász, fizikus…) | 18 |
+| Irodalmár (költő, poéta, író, drámaíró, regényíró, szerkesztő…) | 15 |
+| Politikus | 6 |
+| Főnemes (főispán, főnemes) | 4 |
+| Egyházi (pap, teológus) | 3 |
+| Orvos | 2 |
+| Jogász | 2 |
+
+A kép önmagáért beszél: a tudósok és az irodalmárok együtt a testület
+kétharmadát adják. A négy főnemes viszont – Széchenyi, Vay, Andrássy, Károlyi –
+éppen az **alapítók**: kevesen vannak, de nélkülük nincs Akadémia. A
+gyakoriság és a jelentőség nem ugyanaz.
+
+**5. lépés – amit a számoláson kívül észre kell venni.**
+
+- A *Nem* oszlopban mind az ötven rekord értéke `Férfi`. Egy oszlop, amelyben
+  egyetlen érték szerepel, elsőre feleslegesnek látszik – **pedig maga a
+  válasz**: az Akadémia első nemzedékében nem volt nő.
+- A *Választás éve* oszlopban 28 rekord az **1830-as** évet viseli. Ez nem
+  adathiba: ekkor alakult meg ténylegesen a testület.
+- Az *MTA osztály* oszlopban a legnépesebb a **nyelvtudományi** (18) – ami
+  egybevág az Akadémia eredeti, nyelvművelő küldetésével. Öt rekordnál `—`
+  szerepel: ők az igazgató tagok, akiknek nem volt osztályuk. A hiányt tehát
+  **nem** kell adathibaként javítani.
+
+*Záró reflexió.* Az egész elemzés két oszlopon és ötven soron futott. Nem a
+méret tette érdemivé, hanem az, hogy a kérdés előbb volt meg, mint a táblázat –
+és hogy a tisztítás előtti számot nem fogadtuk el válasznak.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Adattisztítás a minta-adatsoron (30 perc, gépteremben)**
+
+Nyissa meg a `mta-alapitok-1825-1850.xlsx` fájlt, és dolgozzon a
+**Foglalkozás** oszloppal. (A *Vallás* oszlopot az esettanulmány már
+végigvitte – most a másikat.)
+
+a) Készítsen gyakorisági kimutatást: hány **különböző** érték szerepel benne?
+
+b) Vonja össze őket kanonikus kategóriákba. A tisztított értéket **új
+   oszlopba** tegye, az eredetit hagyja meg.
+
+c) Írja le, hány kategóriára csökkentette a huszonhatot, és **mi alapján**
+   döntött.
+
+d) Melyik besorolásnál bizonytalan? Nézze meg például a `történetíró`, a
+   `philologus` és az `esztéta` értékeket: mindegyik egyértelműen egy
+   kategóriába tartozik?
+
+e) Mit veszítünk azzal, ha a `költő`, a `drámaíró` és a `szerkesztő` egyaránt
+   *Irodalmár* lesz? Fogalmazzon meg egy kutatási kérdést, amelyre az
+   összevont kategória **már nem** tud válaszolni.
+
+*Elvárt formátum:* a kitöltött táblázat + kb. 150 szavas reflexió.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Adatmodell tervezése papíron**
+
+A minta-adatsor egyetlen lapos tábla. Tervezze át **relációs modellé**.
+
+a) Nevezzen meg legalább **két entitást** és a köztük lévő kapcsolatot.
+   (Segítség: az *MTA szerep* oszlopban kilenc rekordnál két szerep szerepel
+   egy cellában – például „alapító, igazgató tag”. Egy személynek több szerepe
+   is lehetett, akár különböző években.)
+
+b) Soroljon fel entitásonként 5–7 attribútumot.
+
+c) Melyik oszlopból csinálna **kódtáblát**, és miért?
+
+d) Mindegyik attribútumnál írja le egy-egy szóban, **mit mutat meg** és **mit
+   rejt el**.
+
+e) Zárja azzal, hogy melyik attribútumot hagyta ki tudatosan, és miért.
+
+*Elvárt formátum:* egy ábra vagy vázlat a modellről + két táblázat + kb. 150
+szavas indoklás.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Bővítse az adatsort (45 perc)**
+
+Válasszon ki **öt** személyt a minta-adatsorból, és egészítse ki a rekordjukat
+egy új oszloppal: *Iskola* vagy *Egyetem*, ahol tanultak.
+
+a) Keresse meg az adatot ellenőrizhető forrásból – az MTA akadémikusi
+   adattárában (`akademikus.mtak.hu`), és ha ott nincs, az
+   [Arcanum Újságokban](#arcanum-forras) vagy a
+   [Hungaricanán](#hungaricana).
+
+b) Minden új adathoz **rögzítse a forrást** egy külön oszlopban.
+
+c) Hány személynél nem találta meg az adatot? Írja le, mit jelent ez a
+   populáció szempontjából: véletlenszerű a hiány, vagy összefügg valamivel
+   (például azzal, hogy ki mennyire ismert)?
+
+*Elvárt formátum:* az öt kiegészített sor + kb. 150 szavas reflexió a
+hiányokról.
+:::
+
+## Önellenőrző kérdések
+
+**1. Mikor indokolt adatbázist építeni táblázat helyett?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Ha az esetek száma meghaladja a néhány tucatot, többváltozós adatokkal
+dolgozunk, és a kérdésünk összehasonlításra, arányokra vagy kapcsolatokra
+irányul.</p>
+</details>
+
+**2. Mi a három keretkérdés az adatgyűjtés előtt?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Ki kerül az adatbázisba (beválogatási kritériumok); milyen időszakot fed le;
+és mik a fő kutatási kérdések, amelyek meghatározzák a gyűjtendő adatok
+körét.</p>
+</details>
+
+**3. Miért nem szabad felülírni az eredeti adatot tisztításkor?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a harmonizálási döntés később hibásnak bizonyulhat, és mert a
+forráshűség megköveteli, hogy visszanézhető legyen, mi állt eredetileg a
+forrásban. A tisztított érték új oszlopba kerül.</p>
+</details>
+
+**4. Mit jelent a „80 százalék elve”?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Hogy nagyjából 80 százalékos adattisztaságtól már értelmes elemzéseket lehet
+végezni; a tökéletességre várva soha nem jutnánk el az elemzésig.</p>
+</details>
+
+**5. Mit jelent, ha egy oszlopban mind az ötven rekord ugyanazt az értéket
+tartalmazza?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem feltétlenül azt, hogy az oszlop felesleges. A minta-adatsorban a
+<em>Nem</em> oszlop mind az ötven rekordnál <code>Férfi</code> – és ez maga a
+történeti megállapítás: az Akadémia első nemzedékében nem volt nő. A hiányzó
+változatosság is adat.</p>
+</details>
+
+**6. Miért adhat rossz választ a tisztítatlan adat?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a gyakorisági kimutatás az írásmódokat számolja, nem a kategóriákat. A
+minta-adatsor <em>Vallás</em> oszlopában a leggyakoribb egyetlen érték az
+<code>rk</code> (10), miközben a hat különböző írásmódú római katolikus tétel
+együtt 31 – vagyis abszolút többség. A nyers adatból ennek az ellenkezője
+látszik, és semmi nem jelzi, hogy baj van.</p>
+</details>
+
+**7. Miért mondjuk, hogy az adatmodell interpretáció?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert a kutató dönti el, mely entitásokat, attribútumokat, relációkat és
+kategóriákat veszi fel – és minden ilyen döntés egyszerre tesz láthatóvá és rejt
+el valamit a vizsgált jelenségből.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben végigvettük a saját adatbázis építésének teljes munkamenetét: a
+három keretkérdéstől az adatmodell tervezésén és a forrásválasztáson át az
+adattisztításig, a technikai megvalósításig és az etikai kérdésekig.
+
+A legfontosabb üzenet ugyanaz, mint az [Adat a történettudományban](#adat)
+fejezeté: **az adatmodell nem semleges.** Amikor Ön eldönti, mely mezők
+kerüljenek az adatbázisba, egyben azt is eldönti, mi lesz látható és mi marad
+láthatatlan a kutatásában. Ezt a döntést dokumentálni kell – a dolgozat
+módszertani része nélkül az adatbázis nem értékelhető.
+
+Az esettanulmány ezt egy konkrét számon mutatta meg: a minta-adatsor
+tisztítatlan felekezeti oszlopa **az ellenkezőjét sugallta** annak, ami a
+harmonizálás után kijött. A tisztítás tehát nem előkészület az elemzéshez –
+része az elemzésnek.
+
+És van egy fordított haszna is: aki maga is épített adatbázist, az soha többé nem
+néz úgy egy találati listára, mintha az „a valóság” lenne.
+
+## Kulcsfogalmak
+
+**adattisztítás (harmonizálás)** – Az adatbevitel utáni szakasz, amelyben az
+írásmódbeli, rövidítésbeli és kategorikus eltéréseket egységesítjük, az eredeti
+értékek megőrzése mellett.
+
+**attribútum** – Egy entitás jellemzője, az adatbázis egy mezője (például
+születési év).
+
+**entitás** – Az adatmodell egy önálló objektumtípusa (személy, intézmény,
+esemény, hely).
+
+**kódtábla** – Feloldó tábla, amely a szabad szöveges értékeket szabványosított
+kategóriákhoz rendeli.
+
+**reláció** – Két entitás közötti kapcsolat (például személy–intézmény,
+személy–személy).
+
+**relációs adatmodell** – Több, egymással kapcsolatban álló táblába rendezett
+adatszerkezet.
+
+**verziózás** – Az eredeti és a feldolgozott adat párhuzamos megőrzése a
+visszakövethetőség érdekében.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+  Segédtudományai Tanszék, 2026. 9. fejezet.
+  <https://ringorsolya.github.io/adat_tortenettudomany/>
+
+## Linkek és eszközök
+
+- **A fejezet minta-adatsora:** `mta-alapitok-1825-1850.xlsx` – a kötet
+  `adatok/` mappájában
+- MTA akadémikusi adattár – <https://akademikus.mtak.hu/> – elérve: 2026. 08. 24.
+- MTA 200 – <https://mta200.hu/> – elérve: 2026. 08. 24.
+- Ring Orsolya: *Adat a történettudományban* (online tankönyv) – <https://ringorsolya.github.io/adat_tortenettudomany/> – elérve: 2026. 08. 20.
+- Állambiztonsági archontológia (működő példa) – <https://www.abtl.hu/ords/archontologia/f?p=108:1> – elérve: 2026. 08. 20.

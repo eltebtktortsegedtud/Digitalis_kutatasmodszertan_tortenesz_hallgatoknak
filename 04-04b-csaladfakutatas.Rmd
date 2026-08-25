@@ -1,0 +1,501 @@
+# Családfakutatás: felületek és forráskritika {#csaladfakutatas}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [A magyar levéltári rendszer](#leveltari-rendszer), [AdatbázisokOnline](#aol) |
+| **Ajánlott utána** | [Adatkezelés és adatvédelem](#adatvedelem) – az élő személyek adatainak kezeléséhez |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A tartalomjegyzék szerint a fejezet felelőse **Selmeczi Péter**; a
+projektmappában nem volt hozzá kézirat. Ez a változat a felületek saját
+ismertetői és a szerkesztő böngészése alapján készült, **2026. augusztus 21-i
+állapot szerint**, hogy legyen mihez képest javítani.
+
+**Ellenőrizendő és pótlandó:** (1) képernyőképek; (2) az egyházi anyakönyvi
+portálok köre és lefedettsége (Matricula, FamilySearch, felekezeti gyűjtemények)
+tételesen ellenőrizendő – ez a fejezet legkevésbé kidolgozott része; (3) az
+adatvédelmi szakaszt **jogi szakértővel** kell átnézetni; a DNS-tesztről szóló
+szakasz a 2026. 08. 25-i korrektúra nyomán kikerült a fejezetből; (4) a MyHeritage szolgáltatásait csak a nyilvános oldalról ismerjük,
+előfizetés nélkül – a fizetős funkciók leírása kiegészítendő.
+
+A fejezet szándékosan **nem** ad lépésenkénti útmutatót egyik kereskedelmi
+szolgáltatáshoz sem: a tankönyv nem népszerűsít fizetős terméket. A hangsúly a
+forráskritikán és az adatvédelmen van.
+:::
+
+## Az eszközök alapadatai
+
+Ez a fejezet nem egy felületet mutat be, hanem egy kutatási utat, amelyen több
+szolgáltatás váltja egymást. A három legfontosabb adatai:
+
+| | |
+|---|---|
+| **Eszköz neve** | MACSE-adattárak (Magyar Családtörténet-kutató Egyesület) |
+| **URL** | <https://macse.hu/> |
+| **Üzemeltető** | Magyar Családtörténet-kutató Egyesület |
+| **Hozzáférés** | Ingyenes |
+| **Regisztráció** | Egyes adattárakhoz és a közösségi funkciókhoz ajánlott |
+| **Tartalomtípus** | **Közösségi indexek:** anyakönyvi kivonatok, névváltoztatási adattár, temetői és egyéb adattárak; a Gudenus-féle Magyar Főnemességi Adattár 2026. 08-ban **106 030** személlyel |
+| **Időkörök** | Túlnyomórészt a 18–20. század |
+| **Fontos korlát** | **Megtaláló eszköz, nem forrás.** Az adatokat önkéntesek vitték be; a talált tételt mindig vissza kell ellenőrizni az eredeti anyakönyvön |
+
+| | |
+|---|---|
+| **Eszköz neve** | MyHeritage |
+| **URL** | <https://www.myheritage.hu/> |
+| **Üzemeltető** | MyHeritage Ltd. |
+| **Hozzáférés** | **Előfizetéses**, ingyenes próbaidőszakkal; a keresés egy része regisztráció nélkül is fut |
+| **Regisztráció** | Szükséges |
+| **Tartalomtípus** | Nemzetközi rekordgyűjtemények, felhasználói családfák, DNS-teszt |
+| **Időkörök** | Országonként és gyűjteményenként eltérő |
+| **Fontos korlát** | A felhasználói fák **nem hivatkozható források**; a fizetős funkciókat a fejezet nem mutatja be, mert csak a nyilvános oldalt néztük meg |
+
+| | |
+|---|---|
+| **Eszköz neve** | MNL anyakönyvi adatbázisai (az [AdatbázisokOnline](#aol) részeként) |
+| **URL** | <https://adatbazisokonline.mnl.gov.hu/> |
+| **Üzemeltető** | Magyar Nemzeti Levéltár |
+| **Hozzáférés** | Ingyenes, regisztráció nélkül |
+| **Regisztráció** | Nem szükséges |
+| **Tartalomtípus** | Állami anyakönyvek és más levéltári nyilvántartások tételesen kereshető adatai |
+| **Időkörök** | Az állami anyakönyvezés **1895. október 1-jén** indult; az azt megelőző időszak az egyházi levéltárakban keresendő (lásd [A magyar levéltári rendszer](#leveltari-rendszer)) |
+
+
+## Miről szól ez a fejezet?
+
+A családfakutatás a legnépszerűbb amatőr történeti tevékenység, és a
+történelemszakos hallgatók gyakran ezzel kerülnek először kapcsolatba a
+levéltári anyaggal. Ez jó – de van egy jellegzetes veszélye is.
+
+A családfakutató felületek nagyon könnyűvé teszik, hogy valaki **kész adatot
+kapjon**: egy nevet, egy dátumot, egy felmenőt. Ez az adat azonban gyakran nem
+forrásból származik, hanem valaki más következtetéséből, amelyet ellenőrizetlenül
+másoltak tovább. A fejezet fő célja ezért nem az, hogy megtanítsa a
+felületeket használni, hanem hogy megmutassa, **hol kezdődik a bizonyíték**.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. megkülönböztesse a megtaláló eszközt, az anyakönyv digitális képét és az
+   eredeti forrást, és megmondja, melyik mit bizonyít;
+2. felsorolja a magyar családfakutatás legfontosabb online felületeit, és
+   megmondja, melyik mire való;
+3. ellenőrizzen egy indexből származó adatot az anyakönyvi képen;
+4. megnevezze a kereskedelmi genealógiai szolgáltatások adatvédelmi
+   kockázatait, különös tekintettel az élő személyek adataira;
+5. szabályosan hivatkozzon egy anyakönyvi bejegyzésre.
+:::
+
+## Bevezetés: a magyar anyakönyvezés két korszaka
+
+A családfakutatás forrásbázisát Magyarországon egy dátum vágja ketté.
+
+**1895 előtt** az anyakönyvezést a **felekezetek** végezték: a plébániák,
+gyülekezetek és hitközségek vezették a születési (keresztelési), házassági és
+halotti (temetési) anyakönyveket. Ezek nyelve gyakran latin vagy német, írása
+kézírás, formája felekezetenként eltérő.
+
+**1895. október 1-jétől** az **állami anyakönyvezés** kötelező: ettől kezdve
+állami anyakönyvvezetők vezetik a nyilvántartást, egységes, nyomtatott
+űrlapokon, magyarul.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Ez a kettősség szabja meg, **hol keressen**. 1895 utánra: állami anyakönyvek,
+levéltári és e-levéltári felületeken. 1895 előttre: egyházi anyakönyvek,
+felekezeti és mikrofilmes gyűjteményekben. Aki ezt nem tudja, ott keres, ahol
+nincs.
+:::
+
+## 1. A forráshierarchia
+
+![**1. ábra.** A családfakutatás három szintje. Csak a harmadik bizonyít – az első kettő odavezet.](images/csaladfakutatas/01-forrashierarchia.svg)
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ez a fejezet legfontosabb ábrája.** A családfakutatás jellegzetes hibája, hogy
+a kutató megáll az első szinten: talál egy adatot egy online családfán vagy egy
+indexben, és kész tényként kezeli.
+
+Az index azonban **valaki más olvasata**: egy önkéntes vagy egy gép fejtette meg
+a kézírást, és tévedhetett. Az online családfa **valaki más következtetése**:
+lehet, hogy jó, de az is lehet, hogy két azonos nevű embert vont össze – és ezt
+azóta ötven másik felhasználó átmásolta.
+
+**A szabály:** amit nem olvasott el a saját szemével az anyakönyvi képen, azt
+nem tudja, csak feltételezi.
+:::
+
+## 2. Levéltári és intézményi felületek
+
+Ezek a **források** – ide vezet a hierarchia.
+
+| Felület | Mit ad? |
+|---|---|
+| **[AdatbázisokOnline](#aol)** – Állami anyakönyvek | 1895 utáni állami anyakönyvek digitalizált képei és indexei |
+| **AOL – Állami anyakönyvek kézírásfelismeréssel** | gépi kézírás-felismeréssel keresővé tett anyakönyvi oldalak, állítható megbízhatósági küszöbbel |
+| **AOL – Mikrofilm anyakönyvek, Anyakönyvkereső** | a mikrofilmezett anyag nyilvántartása: mi hol érhető el |
+| **[ELP](#elp)** | egyéb digitalizált levéltári iratok |
+| **[Hungaricana](#hungaricana)** | közgyűjteményi anyag, köztük helytörténeti források |
+| **Egyházi anyakönyvi portálok** | 1895 előtti felekezeti anyakönyvek |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+A kutatás gyakorlati sorrendje szinte mindig ez: **először a mikrofilm- vagy
+anyakönyv-nyilvántartásban** nézze meg, hogy egyáltalán fennmaradt-e az adott
+település adott felekezetének adott évkörű anyakönyve. Sok kutatás azért fut
+zátonyra, mert a keresett kötet elpusztult – ezt jobb az elején megtudni.
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A kézírás-felismerés mint családtörténeti eszköz**
+
+Az [AdatbázisokOnline](#aol) fejezetben láttuk: az anyakönyvi HTR-adatbázisban
+állítható az **„MI magabiztosság küszöb"**. Családfakutatásnál ennek konkrét
+haszna van.
+
+Amikor egy **konkrét személyt** keres, érdemes a küszöböt **alacsonyra** venni:
+így több téves találatot kap, de kisebb az esélye, hogy a keresett bejegyzés
+kimarad, mert a gép bizonytalan volt a kézírásban. A téves találatokat úgyis
+kiszűri, amikor megnézi az oldalképet.
+
+Fordítva viszont: ha statisztikát készítene – például egy település
+halálozási arányairól –, akkor magas küszöb kell, és a maradék hibával is
+számolni kell.
+:::
+
+## 3. Közösségi adattárak: a MACSE
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: MACSE**
+
+A Magyar Családtörténet-kutató Egyesület honlapja, amely az amatőr
+családtörténet-kutatók által **önkéntesen felajánlott** adatokból épített
+adattárakat működtet. Nem intézményi forrásgyűjtemény, hanem közösségi
+indexelés eredménye.
+:::
+
+A MACSE adattárai több forrástípust fednek le. A legfontosabbak:
+
+- **Anyakönyvi indexek** – állami (polgári) és egyházi anyakönyvek indexelt
+  adatai, valamint az anyakönyvkereső (mikrofilm-nyilvántartás);
+- **Gyászjelentések** – a családtörténet egyik legjobb forrása, mert egyszerre
+  ad dátumot és rokoni kapcsolatrendszert;
+- **Névváltoztatások** – a magyarosított nevek kereséséhez nélkülözhetetlen;
+- **Sírkő és temető**, **Emlékművek**, **Tablóképek** – helyszíni felmérésekből;
+- **Gudenus-adattár** (Magyar Főnemességi Adattár) – 2026 augusztusában
+  **106 030** személy adatával;
+- **Helységnévtár**, **Erdélyi névtár**, **Ismert személyek** anyakönyvi adatai.
+
+A kereső helyettesítő karaktereket ismer: a `%` tetszőleges számú, a `_`
+pontosan egy karaktert helyettesít.
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**A névváltoztatási adattár a leginkább alulhasznált.** Ha egy felmenő
+„eltűnik" egy időpontban, gyakran nem meghalt vagy elköltözött, hanem
+**magyarosított**. A 19. század végi és a 20. század eleji névmagyarosítási
+hullámok után ugyanaz a család két néven szerepel a forrásokban.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A MACSE-adattár megtaláló eszköz, nem forrás.** Az adatokat önkéntesek vitték
+fel, és az egyesület maga is jelzi, hogy javítási és **törlési igény** küldhető
+a projektvezetőnek. Egy adattári tétel tehát: erős nyom arról, hogy hol keressen
+– de a bizonyíték az anyakönyvi bejegyzés.
+
+Ez nem a MACSE hibája, hanem a közösségi indexelés természete. Ugyanez érvényes
+minden hasonló gyűjteményre.
+:::
+
+## 4. Kereskedelmi szolgáltatások: a MyHeritage
+
+::: {.box .definicio}
+[Definíció]{.cimke}
+**Fogalom: MyHeritage**
+
+Kereskedelmi genealógiai szolgáltatás: családfa-építő felület, több milliárd
+történeti rekord kereshetősége, automatikus egyeztetések más felhasználók
+fáival, valamint **DNS-teszt**. Ingyenes próbaidőszakot kínál, azután
+előfizetéses.
+:::
+
+A szolgáltatás valóban hasznos lehet: nagy rekordállományt keres egyszerre, és
+az automatikus egyeztetések gyakran olyan kapcsolatra hívják fel a figyelmet,
+amelyre a kutató nem gondolt. **De három dolgot tisztán kell látni.**
+
+### 4.1 Az egyeztetés hipotézis
+
+Az automatikus „találat" azt mondja: *ez a személy valószínűleg azonos azzal*. Ez
+számítógépes valószínűségi becslés név-, hely- és dátumegyezés alapján. A
+19. századi magyar falvakban a névazonosság rendkívül gyakori: egyetlen
+településen tucatnyi azonos nevű, közeli születésű ember élhetett.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Az automatikus egyeztetés elfogadása nem kutatás, hanem döntés** – amelyet
+ugyanúgy meg kell indokolni, mint bármely más történészi állítást. Az elfogadott
+egyeztetés bekerül a fájába, onnan mások átveszik, és néhány lépés múlva egy
+téves összevonás tucatnyi családfában él tovább, mindenféle forrás nélkül.
+:::
+
+### 4.2 Amit felad cserébe
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A családfa élő emberek személyes adatait tartalmazza – olyanokét is, akik
+nem járultak hozzá.**
+
+Amikor felviszi a családfáját, nemcsak a saját adatait adja meg, hanem a
+szüleiét, testvéreiét, gyerekeiét, unokatestvéreiét: neveket, születési
+dátumokat, rokoni kapcsolatokat, néha fényképeket. Ők erről jellemzően nem
+tudnak.
+
+Ez az [Adatkezelés és adatvédelem](#adatvedelem) fejezet alapkérdése: **az élő
+személyek adatai személyes adatok**, és a kezelésükhöz jogalap kell. A saját
+családfánk „magánügy" jellege nem szünteti meg azt a tényt, hogy egy külföldi
+kereskedelmi szolgáltató szerverére kerülnek.
+
+**Gyakorlati javaslat:** élő személyeket a lehető legkevesebb adattal vegyen fel,
+és kérdezze meg őket. Sok szolgáltatás kínál „élő személyek elrejtése"
+beállítást – kapcsolja be.
+:::
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Kutatásmódszertani javaslat.** Ha kereskedelmi szolgáltatást használ,
+tekintse **keresőnek**: fogadja el, hogy hol érdemes megnézni, de az adatot
+mindig vezesse vissza az anyakönyvre, és a saját kutatási dokumentációját
+tartsa a szolgáltatáson kívül – saját fájlban, jelzetekkel. Így a kutatása
+akkor is megmarad és ellenőrizhető, ha az előfizetés lejár.
+:::
+
+## 5. Hogyan hivatkozzon rá?
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**A hivatkozás az anyakönyvi bejegyzésre mutat.**
+
+Egy szabályos anyakönyvi hivatkozás a következőket tartalmazza: a felekezet vagy
+az anyakönyvi kerület, a település, az anyakönyv típusa (születési, házassági,
+halotti), az év, a bejegyzés folyószáma vagy az oldalszám, végül az őrző
+intézmény és a jelzet.
+
+> [Település], [felekezet vagy anyakönyvi kerület], [típus] anyakönyv, [év],
+> [bejegyzés száma / oldal]. [Őrző intézmény], [jelzet]. Elérhető:
+> [a felület neve és URL-je] (elérve: ÉÉÉÉ. HH. NN.).
+
+Amit **nem** ír a hivatkozásba: hogy a MyHeritage vagy a MACSE találta meg. Az a
+megtalálás útja, nem a forrás. (Ha egy közösségi adattár adatát *átvette*
+ellenőrzés nélkül, azt viszont jelezni kell – de akkor nem forrásra, hanem
+másodlagos adatra hivatkozik.)
+:::
+
+::: {.szerkesztoi}
+## Esettanulmány
+
+[Szerkesztői megjegyzés]{.cimke}
+Ide egy végigvezetett eset kívánkozik: egy konkrét személy felkutatása
+indexből kiindulva, az anyakönyvi képig eljutva, a hivatkozás összeállításával –
+és lehetőleg egy olyan mozzanattal, ahol az index téves volt, és a kép
+helyesbítette.
+
+**A kidolgozás a fejezet szerzőjének feladata**, és külön mérlegelést kíván:
+valós személy szerepeltetése esetén ügyelni kell arra, hogy csak régen elhunyt
+személyekről legyen szó, és hogy az eset ne tegyen azonosíthatóvá ma élő
+rokonokat. Fiktív név nem alkalmas, mert a lényeg épp a valódi forrásokon
+végigvezetett lánc.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Index kontra kép (40 perc)**
+
+Válasszon egy 1895 utáni települést, amelynek anyakönyvei elérhetők az
+[AdatbázisokOnline](#aol) kézírásfelismeréses adatbázisában.
+
+a) Keressen rá egy gyakori családnévre, és válasszon ki öt találatot.
+b) Nyissa meg mindegyiknél az **oldalképet**, és olvassa el a bejegyzést.
+c) Hány esetben egyezik pontosan a gépi olvasat azzal, amit Ön lát? Hol tér el,
+   és miért (kézírás, tinta, rövidítés, sérülés)?
+d) Írjon három mondatot arról, mit tanult ebből az indexek megbízhatóságáról.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – A hivatkozási lánc (30 perc)**
+
+Válasszon egy tetszőleges anyakönyvi bejegyzést, és állítsa össze hozzá a
+teljes hivatkozást az 5. szakasz mintája szerint.
+
+a) Milyen adatot kellett külön megkeresnie (jelzet, őrző intézmény)?
+b) Melyik felület adta meg, és melyiket kellett Önnek hozzátennie?
+c) Ellenőrizze: a hivatkozás alapján egy másik kutató meg tudná találni
+   ugyanazt a bejegyzést? Ha nem, mi hiányzik?
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Adatvédelmi mérlegelés (írásbeli, 1 oldal)**
+
+Képzelje el, hogy elkezdi a saját családfáját egy kereskedelmi szolgáltatáson.
+
+a) Sorolja fel, mely **élő** személyek adatait vinné fel, és milyen adatokat.
+b) Melyiküket kérdezné meg előtte? Miért éppen őket?
+c) Mit tenne másképp, ha a kutatás eredményét publikálni is szeretné?
+d) Fogalmazzon meg három szabályt, amelyet magára nézve kötelezőnek tartana.
+
+A feladat nem az, hogy elutasítsa vagy elfogadja a szolgáltatást, hanem hogy
+**tudatos döntést** hozzon, és azt meg tudja indokolni.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**4. feladat – Névváltoztatás nyomában (25 perc)**
+
+Keressen a MACSE névváltoztatási adattárában egy olyan névpárt (eredeti és
+felvett név), amely az Ön szűkebb régiójához kötődik.
+
+a) Melyik évben történt a névváltoztatás?
+b) Milyen kutatási nehézséget okozna, ha valaki nem tudna róla?
+c) Milyen más forrásból lehetne még kideríteni ugyanezt?
+:::
+
+## Önellenőrző kérdések
+
+**1. Mi történt 1895-ben, és miért fontos ez a családfakutatásban?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>1895. október 1-jétől kötelező az állami anyakönyvezés. Ez ketté vágja a
+forrásbázist: az azutáni időszakra állami anyakönyveket keresünk (levéltári és
+e-levéltári felületeken), az azelőttire egyházi anyakönyveket (felekezeti és
+mikrofilmes gyűjteményekben).</p>
+</details>
+
+**2. Mi a különbség a megtaláló eszköz és a forrás között?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>A megtaláló eszköz (index, online családfa, kereskedelmi egyeztetés)
+hipotézist ad: hol érdemes keresni. A forrás az anyakönyvi bejegyzés – amit a
+kutató a saját szemével elolvas a képen vagy az eredetin. Amit nem olvasott el,
+azt nem tudja, csak feltételezi.</p>
+</details>
+
+**3. Miért kockázatos elfogadni egy automatikus egyeztetést?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert valószínűségi becslés név-, hely- és dátumegyezés alapján, a 19. századi
+magyar falvakban pedig a névazonosság rendkívül gyakori. Az elfogadott
+egyeztetés bekerül a családfába, mások átveszik, és a téves összevonás forrás
+nélkül él tovább tucatnyi fában.</p>
+</details>
+
+**4. Milyen adatvédelmi kérdést vet fel a saját családfa feltöltése?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Élő személyek – szülők, testvérek, gyerekek, unokatestvérek – személyes
+adatait viszi fel, akik erről jellemzően nem tudnak és nem járultak hozzá. Az
+élő személyek adatai személyes adatok, kezelésükhöz jogalap kell, és egy
+külföldi kereskedelmi szolgáltató szerverére kerülnek.</p>
+</details>
+
+**5. Miért különleges a genetikai adat?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Mert nem csak a tesztet elvégző személyről szól: információt hordoz a
+testvéreiről, szüleiről, gyermekeiről és távolabbi rokonairól is, akik nem adtak
+hozzájárulást. Nem lehet csak a sajátunkat megosztani.</p>
+</details>
+
+**6. Mennyire megbízható az etnikai becslés?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Nem tény, hanem statisztikai becslés a szolgáltató referenciamintáihoz
+képest. A referenciaminták változásával az eredmény is változik, ezért történeti
+következtetést nem lehet rá alapozni.</p>
+</details>
+
+**7. Mire hivatkozik egy anyakönyvi adat esetén?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az anyakönyvi bejegyzésre: település, felekezet vagy anyakönyvi kerület,
+anyakönyv típusa, év, bejegyzés száma vagy oldal, őrző intézmény és jelzet –
+kiegészítve az elérés felületével és dátumával. Azt, hogy melyik szolgáltatás
+találta meg, nem a forrás része.</p>
+</details>
+
+## Összefoglalás
+
+A családfakutatás ma három rétegben zajlik: megtaláló eszközök (kereskedelmi
+szolgáltatások, közösségi adattárak, gépi indexek), az anyakönyvek digitális
+képei, és az eredeti anyakönyvek a levéltárban. A fejezet fő állítása, hogy
+**csak a harmadik szint bizonyít**, a másik kettő odavezet – és hogy a
+leggyakoribb hiba az első szinten megállni.
+
+A magyar forrásbázist 1895 vágja ketté: azelőtt egyházi, azután állami
+anyakönyvezés. A MACSE adattárai és az AdatbázisokOnline kézírásfelismeréses
+adatbázisa a két legerősebb magyar belépési pont; a kereskedelmi
+szolgáltatások nagy rekordállományt kínálnak, de az egyeztetéseik hipotézisek.
+
+Végül, ami ezt a fejezetet minden más adatbázis-fejezettől megkülönbözteti: itt
+**élő emberek adataival** dolgozunk. A saját családfa nem csak a sajátunk. Ez
+nem jogi formalitás, hanem annak a kutatói
+felelősségnek a része, amelyről a
+[Hogyan épül fel egy történeti kutatás?](#tortenetikutatas) fejezet szólt.
+
+## Kulcsfogalmak
+
+**állami anyakönyvezés** – 1895. október 1-jétől kötelező, állami
+anyakönyvvezetők által, egységes űrlapokon vezetett nyilvántartás.
+
+**egyházi anyakönyv** – 1895 előtt a felekezetek által vezetett keresztelési,
+házassági és temetési nyilvántartás; nyelve gyakran latin vagy német.
+
+**index** – Egy forrás adatainak kereshetővé tett kivonata; megtaláló eszköz,
+nem forrás.
+
+**MACSE** – Magyar Családtörténet-kutató Egyesület; amatőr kutatók önkéntes
+adatfelajánlásaiból épített adattárakat működtet.
+
+**névváltoztatás (névmagyarosítás)** – Hivatalos családnév-változtatás; ha a
+kutató nem tud róla, ugyanaz a család két néven, egymástól elszakadva jelenik
+meg a forrásokban.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- MACSE – Magyar Családtörténet-kutató Egyesület: adattárak és a Gudenus-adattár
+  ismertetője – elérve: 2026. 08. 21.
+- AdatbázisokOnline – anyakönyvi adatbázisok – elérve: 2026. 08. 21.
+- MyHeritage – a szolgáltatás nyilvános ismertetője (előfizetés nélkül) –
+  elérve: 2026. 08. 21.
+
+### Ajánlott irodalom {-}
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+Ide a magyar családtörténet-kutatás módszertani szakirodalma kívánkozik
+(kézikönyvek, a *Turul* vonatkozó tanulmányai). A tételek összeállítása a
+fejezet szerzőjének feladata; a szerkesztő nem kíván ellenőrizetlen
+hivatkozásokat beírni.
+:::
+
+## Linkek és eszközök
+
+- MACSE – Magyar Családtörténet-kutató Egyesület – <https://macse.hu/> – elérve: 2026. 08. 21.
+- MACSE – Adattárak – <https://macse.hu/society/adattarak.php> – elérve: 2026. 08. 21.
+- AdatbázisokOnline – <https://adatbazisokonline.mnl.gov.hu/> – elérve: 2026. 08. 21.
+- MyHeritage – <https://www.myheritage.hu/> – elérve: 2026. 08. 21.

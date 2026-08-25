@@ -1,0 +1,540 @@
+# Kutatási eredmények vizualizálása {#vizualizacio}
+
+| | |
+|---|---|
+| **Szerző(k)** | Ring Orsolya |
+| **Becsült feldolgozási idő** | 90 perc |
+| **Előfeltétel** | [Adat a történettudományban](#adat) |
+| **Verzió / dátum** | v0.1 / 2026. augusztus |
+
+::: {.szerkesztoi}
+[Szerkesztői megjegyzés]{.cimke}
+A tartalomjegyzék VII. tételéhez sem a projektmappában, sem a Canvas-exportban
+nem volt anyag. A fejezet a szerkesztő másik online tankönyvéből származik:
+
+> Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+> Segédtudományai Tanszék, 2026. 14. fejezet („Adatvizualizáció — Flourish,
+> Datawrapper és interpretáció”).
+> <https://ringorsolya.github.io/adat_tortenettudomany/>
+
+A forrásfejezet részletes, kattintásszintű munkameneteket ad mindkét eszközhöz,
+és a kötet saját prozopográfiai mintaadatára épül. A jelen, BA-szintű változat a
+**döntési logikát és a kritikai szempontokat** emeli ki, a lépésenkénti
+munkameneteket pedig a forráskötetre hagyja.
+
+**Kiegészítendő:** képernyőképek a két felületről; egy magyar történeti adatsoron
+végigvezetett esettanulmány; a fejezet illesztése a
+[Budapest Időgép](#idogep) térképes anyagához.
+
+**Szemléltetés (v0.1).** Ez a fejezet ábrákról szól, ezért itt a gyenge
+szemléltetés önmagát cáfolná. Két ábrát és egy kattintható gyakorlót kapott.
+**Az ábrákon szereplő minden adat fiktív**, kizárólag a hiba bemutatására szolgál
+– ezt az ábrák aláírásában is jelezzük, hogy senki ne hivatkozzon rájuk tényként.
+A 3. szakasz esettanulmánya továbbra is hiányzik: oda **valódi magyar történeti
+adatsor** kívánkozik, amelyen a helyes ábraválasztás végigvezethető. Ha ez
+elkészül, a fiktív példák egy része lecserélhető rá.
+
+Két hibatípus (**szín-szemantika** és **3D-s oszlopdiagram**) egyelőre csak a
+táblázatban szerepel, ábra nélkül – a 3D-hez olyan ábrát kellene rajzolni, amely
+maga is rossz gyakorlat, ezt szándékosan halasztottuk a szerzői döntésig.
+:::
+
+## Az eszközök alapadatai
+
+| | |
+|---|---|
+| **Eszköz neve** | Datawrapper |
+| **URL** | <https://www.datawrapper.de/> |
+| **Üzemeltető** | Datawrapper GmbH |
+| **Hozzáférés** | Ingyenes alapverzió; böngészőben fut, programozás nem kell |
+| **Regisztráció** | Nem kötelező a kipróbáláshoz („no account needed”); a mentéshez igen |
+| **Tartalomtípus** | Statikus és interaktív diagramok, táblázatok, térképek – publikációra kész kimenettel |
+| **Munkamenet** | **Az adattal indul:** feltöltés → ellenőrzés → ábratípus kiválasztása |
+
+| | |
+|---|---|
+| **Eszköz neve** | Flourish |
+| **URL** | <https://flourish.studio/> |
+| **Üzemeltető** | Canva UK Operations Ltd (a Flourish-t 2018-ban alapították, 2022 óta a Canva tulajdona) |
+| **Hozzáférés** | Ingyenes alapverzió, fizetős csomagokkal; böngészőben fut |
+| **Regisztráció** | Szükséges |
+| **Tartalomtípus** | Interaktív és animált vizualizációk: idősorok, hálózatok, mozgó ábrák, „story” formátum |
+| **Munkamenet** | **A sablonnal indul:** sablonválasztás → az adat behelyettesítése |
+
+## Miről szól ez a fejezet?
+
+Az adat önmagában nem érv. Akkor válik azzá, ha úgy mutatjuk meg, hogy az olvasó
+lássa benne az összefüggést. Ez a fejezet arról szól, hogyan válasszon
+ábratípust a kutatási kérdéséhez, milyen eszközzel készítse el, és milyen
+hibákat kerüljön el – mert a vizualizáció ugyanúgy állítás, mint egy mondat, és
+ugyanúgy lehet félrevezető.
+
+## Tanulási célok
+
+::: {.box .celok}
+[Tanulási célok]{.cimke}
+A fejezet végére Ön képes lesz arra, hogy…
+
+1. egy kutatási kérdés típusából levezeti a megfelelő ábratípust;
+2. felismeri és megnevezi a hat leggyakoribb félrevezető vizualizációs mintát;
+3. eldönti, hogy egy adott feladathoz a Datawrapper vagy a Flourish az alkalmas
+   eszköz, és indokolja a választást;
+4. elvégzi a „30 másodperces tesztet” egy saját ábrán, és a visszajelzés alapján
+   javítja azt;
+5. publikálás előtt végigmegy a vizualizáció-etikai ellenőrző listán.
+:::
+
+## Bevezetés
+
+> „Minden vizualizáció narratíva.”
+
+Ez a mondat az [Adat a történettudományban](#adat) fejezet negyedik
+életciklus-fázisára utal: a *bemutatásra*. Ott azt írtuk, hogy minden kutatási
+prezentáció egy narratíva szerint strukturált, és még a legegyszerűbb ábra is
+döntéseket testesít meg arról, mi a fontos és mi nem, mit kell felfedni és mit
+elrejteni.
+
+A történeti kutatás vizualizációs igényei két nagy csoportra oszlanak.
+
+**Publikációs grafika** – tanulmány, szakdolgozat, monográfia figurája.
+Nyomtatásban is olvasható, fekete-fehérben is értelmezhető, egyértelmű, statikus,
+reprodukálható.
+
+**Interaktív, beágyazott felület** – online kiegészítő, honlap,
+konferencia-előadás képernyője. A felhasználó maga szűrhet; van animáció, mozgó
+idősor, kattintható adatpont.
+
+A kettő nem egymás versenytársa, hanem kiegészítője: ugyanabból az adatból
+mindkettő elkészíthető, más célra.
+
+## 1. Az ábraválasztás logikája
+
+Mielőtt bármit feltöltenénk bármelyik platformra, **tisztáznunk kell, mi a
+vizualizáció kérdése**. Ugyanarra az adatra többféle jó ábra készülhet – de rossz
+ábraválasztás mellett még a leggondosabb finomítás sem segít.
+
+### 1.1 Kérdéstípus → ábratípus
+
+| A kutatási kérdés típusa | Ajánlott ábra |
+|---|---|
+| *Megoszlás* néhány (3–7) kategórián | vízszintes sávdiagram (bar chart) |
+| *Megoszlás* sok (8+) kategórián | vízszintes sávdiagram vagy treemap |
+| *Időbeli változás* egy számon | vonaldiagram (line chart) |
+| *Időbeli változás* több kategórián | halmozott területdiagram |
+| *Rangsor* időben mozogva | „bar chart race” |
+| *Két változó kapcsolata* | pontdiagram (scatter plot) |
+| *Egyváltozós eloszlás* | hisztogram |
+| *Földrajzi koncentráció* | choropleth (területszínezéses) térkép |
+| *Pont jellegű földrajzi adat* | szimbólumtérkép |
+| *Entitások közötti hálózat* | hálózati ábra (force-directed) |
+| *Áramlás A-ból B-be* | Sankey-diagram |
+| *Hierarchikus kategóriák* | treemap vagy sunburst |
+
+::: {.box .pelda}
+[Példa]{.cimke}
+**Ugyanaz az adat, két kérdés, két ábra**
+
+Vegyük az [Állambiztonsági archontológia](#archontologia) esettanulmányát: a BM
+III. Főcsoportfőnökség hat vezetőjét.
+
+*Kérdés 1:* „Milyen végzettséggel rendelkeztek?” – Ez **megoszlás** néhány
+kategórián: vízszintes sávdiagram.
+
+*Kérdés 2:* „Hogyan követték egymást a pozícióban?” – Ez **időbeli** kérdés:
+idővonal vagy Gantt-jellegű sávábra, ahol minden vezető egy vízszintes sáv a
+hivatali ideje szerint.
+
+A második ábra ugyanabból az adatból egészen mást mutat meg: az átfedéseket, a
+hivatali idők hosszát, a rendszer stabilitását vagy instabilitását.
+:::
+
+![**1. ábra.** Ugyanaz az öt szám két ábrán. A bal oldali a tengely csonkolásával drámaivá tesz egy hétszázalékos különbséget.](images/vizualizacio/02-csonkolt-tengely.svg)
+
+### 1.2 Mit kerüljünk?
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Négy ábratípus, amit szinte soha ne használjon**
+
+- **Kördiagram háromnál több szeleten.** Az arányokat az emberi szem rosszul
+  becsli szögből. Ha megoszlásról van szó: sávdiagram.
+- **3D-s oszlop vagy torta.** Kozmetikai torzítás, semmi előnyt nem ad – a
+  háttérben lévő oszlopok optikailag kisebbnek tűnnek.
+- **Kettős y-tengely két különböző skálán.** Ritkán indokolt, és majdnem mindig
+  megtévesztő.
+- **Szófelhő kvantitatív kérdésre.** Nemcsak a szám, hanem a betűhossz is
+  befolyásolja a megjelenő méretet.
+:::
+
+### 1.3 A 30 másodperces teszt
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+Készítse el az ábrát, majd tegye le, és egy csoporttársa nézze meg **harminc
+másodpercig**. Utána tegyen fel neki három kérdést:
+
+1. Mit ábrázol?
+2. Mi a figura egy fő állítása?
+3. Melyik adatpont vagy kategória a legfontosabb?
+
+Ha a válaszok eltérnek attól, amit Ön gondolt, akkor vagy az ábratípus nem jó,
+vagy a finomításon múlik. Ez az eljárás sokkal olcsóbb, mint utólag kicserélni a
+figurát egy már leadott dolgozatban.
+:::
+
+## 2. Két eszköz: Datawrapper és Flourish
+
+Mindkettő böngészőben fut, és **nem igényel programozást**. Ingyenes
+alapverziójuk akadémiai használatra elegendő.
+
+| Szempont | Datawrapper | Flourish |
+|---|---|---|
+| Fő profil | hírlapi, tudományos grafika | interaktív „story”, adatújságírás |
+| Regisztráció | ingyenes, e-maillel | ingyenes alapverzió + fizetős |
+| Export | PNG; SVG és PDF fizetős csomagban | PNG, beágyazott iframe |
+| Interaktivitás | mérsékelt (tooltip, szűrő) | erős (animáció, lapozás, scrollytelling) |
+| Sablonok | kb. 20, konzervatív | 40+, gazdag (hálózat, Sankey, bar chart race) |
+| Térkép | choropleth, szimbólum, lokátor | choropleth, pont, projektált, 3D |
+| Tanulási görbe | enyhe | közepes |
+| Ideális használat | cikkábra, statikus ábrázolás | online kiegészítő, prezentáció |
+
+::: {.box .tipp}
+[Tipp]{.cimke}
+**Melyikkel kezdje?**
+
+A legtöbb esetben a **Datawrapper az első próba**: gyors, egyszerű, publikációra
+alkalmas kimenetet ad. Ha az adatnak animációt, történetvezetést, komplex
+hálózatot vagy mozgást szánna, akkor érdemes a **Flourish-ra váltani**.
+
+Fontos különbség a két felület logikájában: a Datawrapper **az adattal** indít
+(feltöltés → ellenőrzés → ábratípus), a Flourish viszont **a sablonnal** (sablon
+kiválasztása → adat betöltése → oszlopok hozzárendelése).
+:::
+
+::: {.box .melyebben}
+[Mélyebben]{.cimke}
+**A lépésenkénti munkamenet**
+
+Mindkét eszköz teljes, kattintásszintű munkamenete – regisztrációtól a
+publikálásig, egy magyar prozopográfiai mintaadaton – megtalálható a
+forráskötetben: Ring Orsolya: *Adat a történettudományban*, 14.4. és 14.5.
+alfejezet.
+
+Ott olvasható a Datawrapper négy lapjának (Upload data → Check & describe →
+Visualize → Publish & embed) végigjátszása, valamint a Flourish hálózati
+ábrájának felépítése két CSV-ből (`nodes.csv` és `edges.csv`).
+:::
+
+### 2.1 Amit soha ne hagyjon ki: a címkézés
+
+Az akadémiai figuránál mind a négy mezőt érdemes kitölteni:
+
+- **Cím** – ne az adat leírása, hanem az **állítás**. Nem „Felekezeti megoszlás”,
+  hanem „A tagság kétharmada római katolikus volt”.
+- **Leírás** – egy mondatos magyarázat, például a harmonizálási döntésekről.
+- **Forrás** – a felhasznált adat eredete.
+- **Jegyzet** – az elemszám (*n*), az adatgyűjtés időpontja, módszertani
+  megjegyzés.
+
+## 3. Vizualizáció-etika
+
+A jó eszköz nem véd meg a rossz vizualizációtól.
+
+| Probléma | Miért baj? |
+|---|---|
+| **Csonkolt y-tengely** | apró különbségek drámainak látszanak |
+| **Kategóriák ábécésorrendben** | elfedi a nagyság szerinti rangsort |
+| **3D-s oszlopdiagram** | a háttérben lévő oszlopok optikailag kisebbnek tűnnek |
+| **Aránytalan ikonméret** | ha a sugár kétszeres, a terület négyszeres – négyszeres számérzet |
+| **Szín-szemantika figyelmen kívül hagyása** | piros = „rossz”, zöld = „jó”; felekezeti vagy politikai ábrán komoly félreolvasáshoz vezet |
+| **Hiányzó forrás és elemszám** | az olvasó nem tudja, mennyire bízhat a figurában |
+
+![**2. ábra.** Hat félrevezető ábra. A hibák sorrendje megegyezik a fenti táblázatéval.](images/vizualizacio/03-felrevezeto-abrak.svg)
+
+A Datawrapper több ilyet **alapból kizár** (nem enged 3D-t, a forrássort
+kötelezően kitölteti); a Flourish szabadabb, ezért a kutatóra nagyobb
+felelősséget hárít.
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+**Ellenőrző kérdések publikálás előtt**
+
+- Egyértelmű-e a grafikon címéből, **mire kell figyelni**?
+- Szerepel-e a *forrás*, az *n* (elemszám) és az *adatgyűjtés időpontja*?
+- Fekete-fehér fénymásolatban is értelmes marad-e?
+- Egy olvasó, aki az adatot nem ismeri, mi alapján **félreértené**?
+- Mi az, amit a vizualizáció **elfed** – időbeli változás egy pillanatkép mögött,
+  nemi aránytalanság, regionális eltérés?
+:::
+
+## Gyakorlás: mi a baj ezzel az ábrával? {#abra-gyakorlo}
+
+Hat ábra, mindegyikkel egy baj. A hibák a fenti táblázatból valók. Nézze meg az
+ábrát, döntse el, mi a probléma – utána megnézheti, hogyan javítható.
+
+<!-- INTERAKTIV KEZDET -->
+<div class="gyakorlo" id="abraGyakorlo">
+<div class="gyakorlo-allapot"><span id="vgHaladas">1 / 6</span> · helyes: <span id="vgPont">0</span></div>
+<div class="gyakorlo-abra" id="vgAbra"></div>
+<div class="gyakorlo-gombok" id="vgGombok"></div>
+<div class="gyakorlo-valasz" id="vgValasz" hidden></div>
+<div class="gyakorlo-lab">
+<button type="button" class="gyakorlo-tovabb" id="vgTovabb" hidden>Következő ábra &#8594;</button>
+<button type="button" class="gyakorlo-ujra" id="vgUjra" hidden>Újrakezdem</button>
+</div>
+</div>
+<script>
+(function(){
+var abrak={"csonkolt":"<svg viewBox=\"0 0 360 195\" width=\"100%\" font-family=\"Georgia, serif\" role=\"img\"><text x=\"12\" y=\"22\" font-size=\"12\" font-weight=\"bold\" fill=\"#1f2933\">Az öt egység eredménye</text> <rect x=\"54.0\" y=\"116.4\" width=\"36.0\" height=\"23.6\" fill=\"#2b6cb0\"/> <text x=\"72.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">A</text> <rect x=\"114.0\" y=\"92.9\" width=\"36.0\" height=\"47.1\" fill=\"#2b6cb0\"/> <text x=\"132.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">B</text> <rect x=\"174.0\" y=\"128.2\" width=\"36.0\" height=\"11.8\" fill=\"#2b6cb0\"/> <text x=\"192.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">C</text> <rect x=\"234.0\" y=\"45.8\" width=\"36.0\" height=\"94.2\" fill=\"#2b6cb0\"/> <text x=\"252.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">D</text> <rect x=\"294.0\" y=\"104.7\" width=\"36.0\" height=\"35.3\" fill=\"#2b6cb0\"/> <text x=\"312.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">E</text> <line x1=\"42.0\" y1=\"34.0\" x2=\"42.0\" y2=\"140.0\" stroke=\"#4a5568\"/> <line x1=\"42.0\" y1=\"140.0\" x2=\"342.0\" y2=\"140.0\" stroke=\"#4a5568\"/> <text x=\"37.0\" y=\"144.0\" text-anchor=\"end\" font-size=\"10\" fill=\"#5c6b7a\">100</text> <text x=\"37.0\" y=\"39.0\" text-anchor=\"end\" font-size=\"10\" fill=\"#5c6b7a\">109</text></svg>","abc":"<svg viewBox=\"0 0 360 195\" width=\"100%\" font-family=\"Georgia, serif\" role=\"img\"><text x=\"12\" y=\"22\" font-size=\"12\" font-weight=\"bold\" fill=\"#1f2933\">Esetszám megyénként</text> <rect x=\"54.0\" y=\"96.5\" width=\"36.0\" height=\"43.5\" fill=\"#2b6cb0\"/> <text x=\"72.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">Baranya</text> <rect x=\"114.0\" y=\"73.2\" width=\"36.0\" height=\"66.8\" fill=\"#2b6cb0\"/> <text x=\"132.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">Csongrád</text> <rect x=\"174.0\" y=\"113.5\" width=\"36.0\" height=\"26.5\" fill=\"#2b6cb0\"/> <text x=\"192.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">Fejér</text> <rect x=\"234.0\" y=\"61.6\" width=\"36.0\" height=\"78.4\" fill=\"#2b6cb0\"/> <text x=\"252.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">Győr</text> <rect x=\"294.0\" y=\"46.7\" width=\"36.0\" height=\"93.3\" fill=\"#2b6cb0\"/> <text x=\"312.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">Zala</text> <line x1=\"42.0\" y1=\"34.0\" x2=\"42.0\" y2=\"140.0\" stroke=\"#4a5568\"/> <line x1=\"42.0\" y1=\"140.0\" x2=\"342.0\" y2=\"140.0\" stroke=\"#4a5568\"/> <text x=\"37.0\" y=\"144.0\" text-anchor=\"end\" font-size=\"10\" fill=\"#5c6b7a\">0</text> <text x=\"37.0\" y=\"39.0\" text-anchor=\"end\" font-size=\"10\" fill=\"#5c6b7a\">100</text></svg>","ikon":"<svg viewBox=\"0 0 360 195\" width=\"100%\" font-family=\"Georgia, serif\" role=\"img\"><text x=\"10\" y=\"20\" font-size=\"12\" font-weight=\"bold\" fill=\"#1f2933\">Két időszak összehasonlítása</text> <circle cx=\"100\" cy=\"110\" r=\"26\" fill=\"#2b6cb0\"/> <text x=\"100\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1f2933\">1900: 50</text> <circle cx=\"255\" cy=\"110\" r=\"52\" fill=\"#2b6cb0\"/> <text x=\"255\" y=\"180\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1f2933\">1910: 100</text></svg>","forras":"<svg viewBox=\"0 0 360 195\" width=\"100%\" font-family=\"Georgia, serif\" role=\"img\"><text x=\"12\" y=\"22\" font-size=\"12\" font-weight=\"bold\" fill=\"#1f2933\">Megoszlás kategóriánként</text> <rect x=\"62.0\" y=\"79.4\" width=\"60.0\" height=\"60.6\" fill=\"#2b6cb0\"/> <text x=\"92.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">A</text> <rect x=\"162.0\" y=\"46.1\" width=\"60.0\" height=\"93.9\" fill=\"#2b6cb0\"/> <text x=\"192.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">B</text> <rect x=\"262.0\" y=\"93.1\" width=\"60.0\" height=\"46.9\" fill=\"#2b6cb0\"/> <text x=\"292.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">C</text> <line x1=\"42.0\" y1=\"34.0\" x2=\"42.0\" y2=\"140.0\" stroke=\"#4a5568\"/> <line x1=\"42.0\" y1=\"140.0\" x2=\"342.0\" y2=\"140.0\" stroke=\"#4a5568\"/> <text x=\"37.0\" y=\"144.0\" text-anchor=\"end\" font-size=\"10\" fill=\"#5c6b7a\">0</text> <text x=\"37.0\" y=\"39.0\" text-anchor=\"end\" font-size=\"10\" fill=\"#5c6b7a\">70</text></svg>","torta":"<svg viewBox=\"0 0 360 195\" width=\"100%\" font-family=\"Georgia, serif\" role=\"img\"><text x=\"10\" y=\"20\" font-size=\"12\" font-weight=\"bold\" fill=\"#1f2933\">Megoszlás nyolc kategórián</text> <path d=\"M180.0,108.0 L180.0,46.0 A62.0,62.0 0 0 1 236.1,81.6 Z\" fill=\"#2b6cb0\" stroke=\"#fff\"/> <path d=\"M180.0,108.0 L236.1,81.6 A62.0,62.0 0 0 1 232.3,141.2 Z\" fill=\"#2f855a\" stroke=\"#fff\"/> <path d=\"M180.0,108.0 L232.3,141.2 A62.0,62.0 0 0 1 183.9,169.9 Z\" fill=\"#b7791f\" stroke=\"#fff\"/> <path d=\"M180.0,108.0 L183.9,169.9 A62.0,62.0 0 0 1 137.6,153.2 Z\" fill=\"#6b46c1\" stroke=\"#fff\"/> <path d=\"M180.0,108.0 L137.6,153.2 A62.0,62.0 0 0 1 118.1,111.9 Z\" fill=\"#c05621\" stroke=\"#fff\"/> <path d=\"M180.0,108.0 L118.1,111.9 A62.0,62.0 0 0 1 127.7,74.8 Z\" fill=\"#2c7a7b\" stroke=\"#fff\"/> <path d=\"M180.0,108.0 L127.7,74.8 A62.0,62.0 0 0 1 153.6,51.9 Z\" fill=\"#4a5568\" stroke=\"#fff\"/> <path d=\"M180.0,108.0 L153.6,51.9 A62.0,62.0 0 0 1 180.0,46.0 Z\" fill=\"#805ad5\" stroke=\"#fff\"/> <text x=\"180\" y=\"188\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">A · B · C · D · E · F · G · H</text></svg>","kettos":"<svg viewBox=\"0 0 360 195\" width=\"100%\" font-family=\"Georgia, serif\" role=\"img\"><text x=\"10\" y=\"20\" font-size=\"12\" font-weight=\"bold\" fill=\"#1f2933\">Két mutató együtt</text> <line x1=\"46\" y1=\"36\" x2=\"46\" y2=\"150\" stroke=\"#2b6cb0\" stroke-width=\"1.6\"/> <line x1=\"316\" y1=\"36\" x2=\"316\" y2=\"150\" stroke=\"#c05621\" stroke-width=\"1.6\"/> <line x1=\"46\" y1=\"150\" x2=\"316\" y2=\"150\" stroke=\"#4a5568\"/> <polyline points=\"60,132 116,120 172,104 228,86 300,60\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"2.2\"/> <polyline points=\"60,64 116,78 172,72 228,110 300,126\" fill=\"none\" stroke=\"#c05621\" stroke-width=\"2.2\"/> <text x=\"30\" y=\"42\" text-anchor=\"end\" font-size=\"10\" fill=\"#2b6cb0\">200</text> <text x=\"30\" y=\"154\" text-anchor=\"end\" font-size=\"10\" fill=\"#2b6cb0\">0</text> <text x=\"330\" y=\"42\" font-size=\"10\" fill=\"#c05621\">14</text> <text x=\"330\" y=\"154\" font-size=\"10\" fill=\"#c05621\">6</text> <text x=\"180\" y=\"176\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#5c6b7a\">1890 · 1900 · 1910 · 1920 · 1930</text></svg>"};
+var esetek=[
+{a:"csonkolt",h:"csonkolt",m:"Az y-tengely 100-nál kezdődik, ezért a D oszlop nagyjából kétszer olyan magas, mint a C – pedig a különbség hét százalék. Az oszlopdiagram <em>hossza</em> mennyiséget jelöl; ha a tengely nem nullánál kezdődik, a hossz hazudik.",j:"Kezdje a tengelyt nullánál. Ha a különbség tényleg kicsi, akkor a becsületes ábra azt fogja mutatni – és lehet, hogy nem is oszlopdiagram kell, hanem egy mondat."},
+{a:"abc",h:"abc",m:"A megyék ábécésorrendben állnak, ezért a rangsor nem látszik: a szem sorra ugrál, hogy megtalálja a legnagyobbat. Az ábécésorrend az adatközlés sorrendje, nem az olvasásé.",j:"Rendezze az oszlopokat nagyság szerint, és fordítsa vízszintesre – így a hosszú megyenevek is elférnek."},
+{a:"ikon",h:"ikon",m:"Az érték kétszereződött, de a kör <em>sugara</em> lett kétszeres – így a terület négyszeres. A szem a területet olvassa, tehát négyszeres növekedést érzékel a kétszeres helyett.",j:"Ha mégis körrel dolgozik, a területet skálázza, ne a sugarat. Egyszerűbb: használjon oszlopdiagramot."},
+{a:"forras",h:"forras",m:"Az ábra önmagában rendben van – de nem derül ki, honnan való az adat, hány esetről szól, és mikor gyűjtötték. Az olvasó így nem tudja eldönteni, mennyire bízhat benne.",j:"Minden publikált ábrához tartozzon forrás, elemszám (n) és az adatgyűjtés időpontja. A Datawrapper ezt kötelezően kitölteti."},
+{a:"torta",h:"torta",m:"Nyolc szelet: az emberi szem a szögekből rosszul becsli az arányokat, és a hasonló méretű szeleteket nem tudja rangsorolni. Három szelet fölött a kördiagram már nem működik.",j:"Vízszintes sávdiagram, nagyság szerint rendezve. Ha nagyon sok a kategória: treemap."},
+{a:"kettos",h:"kettos",m:"Két különböző skálájú mutató egy ábrán. A metszéspont, ahol a két vonal keresztezi egymást, semmit nem jelent – pusztán a két tengely beosztásából adódik. Ugyanez az ábra a tengelyek átskálázásával ellenkező benyomást kelthet.",j:"Két külön ábra egymás alatt, közös x-tengellyel. Ha a kapcsolat érdekli, pontdiagram a kettő között."}
+];
+var cimkek={csonkolt:"Csonkolt y-tengely",abc:"Kategóriák ábécésorrendben",ikon:"Aránytalan ikonméret",forras:"Hiányzó forrás és elemszám",torta:"Kördiagram sok szeleten",kettos:"Kettős y-tengely"};
+var i=0,pont=0,valaszolt=false;
+var el=function(x){return document.getElementById(x);};
+var abraE=el("vgAbra"),gombokE=el("vgGombok"),valaszE=el("vgValasz");
+var tovabbE=el("vgTovabb"),ujraE=el("vgUjra"),haladasE=el("vgHaladas"),pontE=el("vgPont");
+function rajzol(){
+var e=esetek[i];
+valaszolt=false;
+abraE.innerHTML=abrak[e.a];
+haladasE.textContent=(i+1)+" / "+esetek.length;
+pontE.textContent=pont;
+valaszE.hidden=true;
+tovabbE.hidden=true;
+ujraE.hidden=true;
+gombokE.innerHTML="";
+Object.keys(cimkek).forEach(function(kulcs){
+var b=document.createElement("button");
+b.type="button";
+b.className="gyakorlo-gomb";
+b.textContent=cimkek[kulcs];
+b.addEventListener("click",function(){ellenoriz(kulcs,b);});
+gombokE.appendChild(b);
+});
+}
+function ellenoriz(valasztott,gomb){
+if(valaszolt){return;}
+valaszolt=true;
+var e=esetek[i],jo=(valasztott===e.h);
+if(jo){pont++;}
+pontE.textContent=pont;
+Array.prototype.forEach.call(gombokE.children,function(b){
+b.disabled=true;
+if(b.textContent===cimkek[e.h]){b.classList.add("jo");}
+});
+if(!jo){gomb.classList.add("rossz");}
+valaszE.className="gyakorlo-valasz "+(jo?"talalat":"hiba");
+valaszE.innerHTML="<strong>"+(jo?"Helyes.":"Nem ez.")+" A hiba: "+cimkek[e.h]+".</strong> "+e.m+
+"<p class='gyakorlo-elesitve'><span class='gyakorlo-elesitve-cimke'>HOGYAN JAVÍTHATÓ</span>"+e.j+"</p>";
+if(i<esetek.length-1){tovabbE.hidden=false;}
+else{
+valaszE.innerHTML+="<p class='gyakorlo-zaras'>Végeztünk: "+pont+" / "+esetek.length+". Most nézze meg a saját legutóbbi ábráját: melyik hibát követte el?</p>";
+ujraE.hidden=false;
+}
+valaszE.hidden=false;
+}
+tovabbE.addEventListener("click",function(){i++;rajzol();});
+ujraE.addEventListener("click",function(){i=0;pont=0;rajzol();});
+rajzol();
+})();
+</script>
+<!-- INTERAKTIV VEG -->
+
+::: {.statikus}
+::: {.box .feladat}
+[Feladat]{.cimke}
+**Mi a baj ezekkel az ábrákkal?**
+
+A 3. ábra hat diagramot mutat. Mindegyikhez rendelje hozzá a hibát a fenti
+táblázatból, majd írja le egy mondatban, hogyan javítaná. 
+:::
+:::
+
+## 4. A vizualizáció mint kutatási munkafolyamat
+
+A vizualizáció nem csak a kutatás **végén** hasznos. Tipikus projektmenet:
+
+**1. Feltáró szakasz.** A kutató gyorsan készít 5–10 vázlatgrafikont ugyanarról
+az adatról, más-más nézőpontból (felekezet, foglalkozás, évtized, régió). Ezek
+nem publikálásra készülnek, hanem **a kutatási kérdés finomítására**.
+
+**2. Publikációs szakasz.** Kiválasztjuk azt a 2–3 figurát, amely a dolgozatban
+szerepelni fog, és ezeket végigvisszük a fenti etikai ellenőrző listán. Ha
+interaktív online kiegészítőt is szeretnénk, egy-két kulcsfigurát átviszünk
+Flourish-ba.
+
+Ez a folyamat iteratív – hasonlóan ahhoz, ahogy a
+[Hogyan épül fel egy történeti kutatás?](#tortenetikutatas) fejezetben a kutatás
+tervezéséről mondtuk.
+
+::: {.szerkesztoi}
+## Esettanulmány
+
+[Szerkesztői megjegyzés]{.cimke}
+A forráskötet az MTA első nemzedékének prozopográfiai mintaadatán vezeti végig a
+példát. Ehhez a tankönyvhöz jobban illene egy olyan esettanulmány, amely a
+könyvben már bemutatott adatbázisok egyikére épül – például az
+[Állambiztonsági archontológia](#archontologia) hat főcsoportfőnökének
+életpálya-adataira, vagy a [Budapest Időgép](#idogep) egy helyrajzi számához
+kapcsolódó forrásokra. A kidolgozás a fejezet szerzőjére vár.
+:::
+
+## Gyakorlati feladatok
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**1. feladat – Ábratípus-választás**
+
+Az alábbi öt kutatási kérdéshez válasszon ábratípust, és **egy mondattal
+indokolja** a választást. Mindegyiknél nevezze meg azt is, melyik ábratípus lenne
+rossz választás, és miért.
+
+1. Hogyan oszlott meg az ELTE BTK hallgatóinak létszáma szakonként 2020-ban?
+2. Hogyan változott ugyanez 2000 és 2020 között?
+3. Hol születtek a magyar akadémikusok a 19. században?
+4. Ki kivel levelezett egy szerzői körben?
+5. Van-e kapcsolat a születési év és az első publikáció éve között?
+
+*Elvárt formátum:* ötsoros táblázat (kérdés – ajánlott ábra – indoklás – kerülendő
+ábra).
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**2. feladat – Saját ábra és 30 másodperces teszt**
+
+a) Válasszon egy kis adatsort a könyv korábbi fejezeteinek valamelyik
+   adatbázisából (például az [MTMT](#mtmt)-ből egy szerző publikációinak évenkénti
+   száma, vagy az [archontológiából](#archontologia) a főcsoportfőnökök
+   hivatali ideje).
+
+b) Készítsen belőle ábrát Datawrapperben. Töltse ki mind a négy címkemezőt
+   (cím, leírás, forrás, jegyzet).
+
+c) Végezze el a 30 másodperces tesztet egy csoporttársával. Jegyezze fel a három
+   kérdésre adott válaszát.
+
+d) Javítsa az ábrát a visszajelzés alapján, és írja le egy bekezdésben, mit
+   változtatott és miért.
+
+*Elvárt formátum:* a két ábra (javítás előtt és után) PNG-ben, plusz kb. 200
+szavas reflexió.
+:::
+
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Félrevezető ábra elemzése**
+
+Keressen a sajtóban vagy a közösségi médiában egy olyan grafikont, amely a
+fejezet 3. szakaszában felsorolt hibák valamelyikét elköveti.
+
+a) Csatolja az ábrát (képernyőkép), a forrás megjelölésével.
+
+b) Nevezze meg, melyik hibatípusról van szó.
+
+c) Írja le, mit sugall az ábra, és mit mutatna, ha a hibát kijavítanánk.
+
+*Elvárt formátum:* kb. 200 szavas elemzés a képernyőképpel.
+:::
+
+## Önellenőrző kérdések
+
+**1. Milyen ábrát választana, ha nyolc kategória megoszlását kell bemutatnia?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Vízszintes sávdiagramot vagy treemapet – kördiagramot semmiképp, mert három
+szeletnél többnél az arányokat a szem rosszul becsli.</p>
+</details>
+
+**2. Mi a baj a csonkolt y-tengellyel?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az apró különbségeket drámainak mutatja, mert a nullától eltérő
+tengelykezdéssel a sávok vagy oszlopok arányai félrevezetővé válnak.</p>
+</details>
+
+**3. Mikor válasszunk Flourish-t Datawrapper helyett?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Ha animációra, történetvezetésre (scrollytelling), komplex hálózati ábrára vagy
+mozgó rangsorra van szükség – tehát interaktív online kiegészítőhöz vagy
+prezentációhoz. Publikációs, statikus figurához a Datawrapper az egyszerűbb és
+szigorúbb választás.</p>
+</details>
+
+**4. Mit ellenőriz a 30 másodperces teszt?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Azt, hogy az ábra magától beszél-e: egy külső szemlélő fél perc alatt
+felismeri-e, mit ábrázol, mi a fő állítása, és melyik adatpont a legfontosabb.</p>
+</details>
+
+**5. Mi legyen a figura címe?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Lehetőleg maga az állítás, ne csak az adat leírása – például „A tagság
+kétharmada római katolikus volt” a „Felekezeti megoszlás” helyett. Emellett
+kötelező a forrás, az elemszám és az adatgyűjtés időpontja.</p>
+</details>
+
+## Összefoglalás
+
+Ebben a fejezetben azt láttuk, hogy a vizualizáció nem díszítés, hanem állítás –
+és mint minden állítás, lehet pontos vagy félrevezető. Először az ábraválasztás
+logikáját vettük végig: a kutatási kérdés típusa határozza meg az ábratípust.
+Aztán megismertük a két legelterjedtebb, kódolást nem igénylő eszközt, és azt,
+mikor melyiket érdemes választani. Végül hat félrevezető mintát azonosítottunk, és
+összeállítottuk a publikálás előtti ellenőrző listát.
+
+A legfontosabb tanulság a 30 másodperces teszt: ha egy külső szemlélő fél perc
+alatt nem azt olvassa ki az ábrából, amit Ön mondani akart, akkor nem az olvasóval
+van a baj.
+
+## Kulcsfogalmak
+
+**choropleth térkép** – Területszínezéses térkép, amely egy mennyiséget
+földrajzi egységenként színárnyalattal jelenít meg.
+
+**csonkolt tengely** – Nem nullától induló értéktengely; a különbségeket
+felnagyítja, ezért gyakori félrevezetési forma.
+
+**data-ink ratio** – Tufte fogalma: a valódi adatot hordozó és az összes
+felhasznált grafikai elem aránya; minél magasabb, annál tisztább az ábra.
+
+**Sankey-diagram** – Áramlást ábrázoló ábratípus: azt mutatja, hogy egy
+kategóriából mennyi kerül át egy másikba.
+
+**scrollytelling** – Görgetéssel vezetett, lépésenként épülő vizuális narratíva.
+
+## Felhasznált és ajánlott irodalom
+
+### Felhasznált irodalom {-}
+
+- Ring Orsolya: *Adat a történettudományban.* ELTE BTK Történelem
+  Segédtudományai Tanszék, 2026. 14. fejezet.
+  <https://ringorsolya.github.io/adat_tortenettudomany/>
+
+### Ajánlott irodalom {-}
+
+- Tufte, Edward R.: *The Visual Display of Quantitative Information.* 2. kiadás.
+  Cheshire, CT, Graphics Press, 2001. (A klasszikus: minimalizmus, *data-ink
+  ratio*.)
+- Cairo, Alberto: *The Truthful Art.* Berkeley, New Riders, 2016. (Az
+  adatújságírás módszertanának alapkönyve.)
+- Knaflic, Cole Nussbaumer: *Storytelling with Data.* Hoboken, Wiley, 2015.
+  (Pragmatikus, üzleti fókuszú, de akadémiai figurára is átültethető.)
+
+## Linkek és eszközök
+
+- Datawrapper – <https://app.datawrapper.de> – elérve: 2026. 08. 20.
+- Datawrapper Academy (tutoriálok) – <https://academy.datawrapper.de/> – elérve: 2026. 08. 20.
+- Datawrapper Blog – <https://blog.datawrapper.de/> – elérve: 2026. 08. 20.
+- Flourish – <https://app.flourish.studio> – elérve: 2026. 08. 20.
+- Flourish Help – <https://help.flourish.studio/> – elérve: 2026. 08. 20.
+- Ring Orsolya: *Adat a történettudományban* (online tankönyv) – <https://ringorsolya.github.io/adat_tortenettudomany/> – elérve: 2026. 08. 20.
