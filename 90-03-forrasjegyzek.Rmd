@@ -1310,6 +1310,20 @@ repository" gombja is használja. A DOI az első kiadás (release) után jön l�
 minden verzió kap sajátot, és van egy „concept DOI", amely mindig a legfrissebb
 változatra mutat. A tantárgyleírásba ez utóbbi való.
 
+## Az első CI-futás hibája (2026. 08. 25.)
+
+Az első GitHub Actions-futás a „Fordítás és ellenőrzés" lépésnél megállt. Az ok
+a böngészős tesztben volt: az `eszkozok/konyv_qa.mjs` a vizsgálandó fájl
+útvonalát **beégetve** tartalmazta (a fejlesztői gép `_preview` mappájára
+mutatott), és a parancssori argumentumot figyelmen kívül hagyta. Helyben ez nem
+tűnt fel – a szkript látszólag lefutott, valójában viszont mindig ugyanazt a
+régi fájlt vizsgálta, nem azt, amit kapott.
+
+Javítva: mindkét tesztszkript (`konyv_qa.mjs`, `qa.mjs`) az első argumentumból
+veszi a fájlt, abszolút útvonalra oldja, `pathToFileURL`-lel nyitja meg, és
+azonnal, érthető hibaüzenettel leáll, ha a fájl nem létezik. Ellenőrizve: nem
+létező fájlra hibát ad, a `_site/index.html`-t pedig ténylegesen az vizsgálja.
+
 ## Mi hiányzik a v0.1-ből?
 
 **Teljes fejezetek:** AdatbázisokOnline, Arcanum Digitális Tudománytár,

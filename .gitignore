@@ -4,6 +4,10 @@ _publikalas/
 _book/
 _bookdown_files/
 
+# A böngészős teszt függőségei (a CI telepíti, nem verziókövetjük)
+node_modules/
+package-lock.json
+
 # Python
 __pycache__/
 *.pyc

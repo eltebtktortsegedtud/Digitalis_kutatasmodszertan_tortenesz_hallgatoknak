@@ -3,6 +3,16 @@
 // Futtatás:  node eszkozok/konyv_qa.mjs _site/index.html
 import { chromium } from 'playwright';
 import fs from 'node:fs';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+// A vizsgálandó fájl az első argumentum; alapértelmezés a helyi előnézet.
+const fajl = path.resolve(process.argv[2]
+  || '_preview/digitalis-kutatasmodszertan-konyv.html');
+if (!fs.existsSync(fajl)) {
+  console.error('konyv_qa: nincs ilyen fájl: ' + fajl);
+  process.exit(1);
+}
 // A böngésző helye: a CI a saját letöltését használja, a helyi
 // konténerben viszont előre telepített Chromium van. A PW_CHROMIUM
 // környezeti változóval bármikor felülírható.
@@ -11,7 +21,7 @@ const bongeszo = process.env.PW_CHROMIUM
 const b = await chromium.launch(bongeszo ? { executablePath: bongeszo } : {});
 const p = await b.newPage({ viewport: { width: 1400, height: 950 } });
 const hibak=[]; p.on('pageerror', e=>hibak.push(String(e)));
-await p.goto('file:///mnt/user-data/working/konyv/_preview/digitalis-kutatasmodszertan-konyv.html');
+await p.goto(pathToFileURL(fajl).href, { waitUntil: 'load', timeout: 120000 });
 await p.addStyleTag({content:'html{scroll-behavior:auto!important}*{animation:none!important}'});
 await p.waitForTimeout(1200);
 await p.screenshot({ path: '/tmp/kv-cimoldal.png' });
@@ -61,4 +71,4 @@ if (!kovetkezo) bajok.push('a lapozás nem működik');
 if (!talalat.length) bajok.push('a tartalomjegyzék-kereső nem ad találatot');
 await b.close();
 if (bajok.length) { console.error('konyv_qa: ' + bajok.join('; ')); process.exit(1); }
-console.log('konyv_qa: rendben');
+console.log('konyv_qa: rendben – ' + path.basename(fajl));

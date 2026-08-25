@@ -1,6 +1,9 @@
 import {chromium} from 'playwright';
 import fs from 'node:fs';
-const fajl = process.argv[2] || '/mnt/user-data/working/konyv/_preview/digitalis-kutatasmodszertan.html';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+const fajl = path.resolve(process.argv[2] || '_preview/digitalis-kutatasmodszertan.html');
+if (!fs.existsSync(fajl)) { console.error('qa: nincs ilyen fájl: ' + fajl); process.exit(1); }
 // A böngésző helye: a CI a saját letöltését használja, a helyi
 // konténerben viszont előre telepített Chromium van. A PW_CHROMIUM
 // környezeti változóval bármikor felülírható.
@@ -9,7 +12,7 @@ const bongeszo = process.env.PW_CHROMIUM
 const b = await chromium.launch(bongeszo ? { executablePath: bongeszo } : {});
 const p=await b.newPage();
 const errs=[]; p.on('pageerror',e=>errs.push(String(e)));
-await p.goto('file://'+fajl,{waitUntil:'load',timeout:120000});
+await p.goto(pathToFileURL(fajl).href,{waitUntil:'load',timeout:120000});
 await p.waitForTimeout(2500);
 const r=await p.evaluate(()=>{
  const ids=new Set([...document.querySelectorAll('[id]')].map(e=>e.id));
