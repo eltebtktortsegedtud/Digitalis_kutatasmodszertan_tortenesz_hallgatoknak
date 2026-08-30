@@ -192,27 +192,35 @@ tartalék. A könnyű HTML-ben és a bookdown-kimenetben lejátszható.
 
 ## Közzététel: GitHub Pages és DOI
 
-### 1. Az első feltöltés – GitHub Desktoppal
+### 1. A repó otthona és az első feltöltés
 
-A repó a GitHubon már létrejött, és **üres**:
-<https://github.com/ringorsolya/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak_BA_OT>
+A kötet hivatalos otthona a tanszéki fiók:
+<https://github.com/eltebtktortsegedtud/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak>
 
-A helyi mappa is kész: `git init`, első commit és a távoli cím (`origin`) be van
-állítva. Innen a Desktopban egyetlen dolog maradt:
+A `eltebtktortsegedtud` **egyéni GitHub-fiók**, nem szervezet. Ebből következik,
+hogy egy repót nem lehet oda „átdobni": a másik fióknak előbb írási jogot kell
+adnia. A menet:
 
-1. **File → Add local repository…**, és válassza ki ezt a mappát. A Desktop
-   felismeri, hogy ez már git-repó, és nem kérdez semmit.
-2. Fent a **Push origin** gombra kattintva feltölti a `main` ágat.
+1. **Belépve a tanszéki fiókkal** hozzon létre egy **üres** repót
+   `Digitalis_kutatasmodszertan_tortenesz_hallgatoknak` néven – README,
+   `.gitignore` és licenc **nélkül**, mert ezek a projektben már megvannak.
+2. Ugyanott: **Settings → Collaborators → Add people**, és vegye fel a saját
+   fiókját (`ringorsolya`) írási joggal. E nélkül a GitHub Desktop nem tud
+   feltölteni, mert az a személyes fiókjával van bejelentkezve.
+3. A meghívót fogadja el a személyes fiókjából (e-mailben vagy a GitHubon).
+4. A GitHub Desktopban, a helyi repónál: **Repository → Repository settings… →
+   Remote**, és írja át a címet a fenti újra. Utána **Push origin**.
 
-Ennyi. Nem kell *Publish repository* – az új repót hozna létre, és a név már
-foglalt.
+Ezzel a teljes előzmény átkerül. A személyes repó ettől még megmarad; ha
+elavultként ott hagyja, érdemes a README-jét egy soros átirányítássá alakítani,
+mert a GitHub Pages **nem** irányít át automatikusan az új címre.
 
-> **Ha a feltöltés elhasal** ezzel az üzenettel: *„refusing to allow an OAuth
-> App to create or update workflow `.github/workflows/pages.yml` without
-> `workflow` scope”* – akkor a Desktop bejelentkezési jogosultsága még nem
-> tartalmazza a munkafolyamatok írását. Megoldás: **File → Options → Accounts →
-> Sign out**, majd újra **Sign in** (böngészőn keresztül). Az új bejelentkezés
-> már megkapja a jogot, és a push másodszorra átmegy.
+> **Ha a tanszéki fiókból később szervezet lesz.** Intézményi tananyagnál a
+> GitHub *Organization* tartósabb megoldás, mint egy egyéni fiók: több
+> tulajdonosa lehet, és nem egyetlen ember jelszavához kötődik. A GitHub egyéni
+> fiókot szervezetté tud alakítani, de ez a fiókot megszünteti mint
+> bejelentkezési lehetőséget – ezért a döntést a DOI kiadása **előtt** érdemes
+> meghozni.
 
 **A további körökben** ugyanez a menet, csak rövidebb: a Desktop magától
 észreveszi a módosított fájlokat → összefoglaló → **Commit to main** → **Push
@@ -232,7 +240,7 @@ minden `main`-ági változtatás automatikusan újrafordul és kikerül; a munk�
 4. böngészős füstteszt (`eszkozok/konyv_qa.mjs`) – ha ez elbukik, nem publikál,
 5. közzététel.
 
-A kész cím – <https://ringorsolya.github.io/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak_BA_OT/> –
+A kész cím – <https://eltebtktortsegedtud.github.io/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak/> –
 már be van írva a [README](README.md) tetejére, a `CITATION.cff` `url` mezőjébe
 és a kötet kolofonjába.
 

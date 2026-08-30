@@ -5,7 +5,7 @@ Online tankönyv történelem alapszakos hallgatóknak.
 **ELTE BTK, Történelem Segédtudományai Tanszék** · kurzuskód: **BBN-DIG-001/TÖR**
 · verzió: **v0.1 (2026. augusztus)**
 
-📖 **A könyv itt olvasható:** <https://ringorsolya.github.io/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak_BA_OT/>
+📖 **A könyv itt olvasható:** <https://eltebtktortsegedtud.github.io/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak/>
 
 _(Az oldal a Pages bekapcsolása után, az első feltöltést követően jelenik meg.)_
 

@@ -47,8 +47,8 @@ abstract: >-
   korlátai. A kötet magyar történeti példákon és ingyenesen elérhető
   alkalmazásokon keresztül mutatja be a kutatási folyamat öt szakaszát. Az ELTE
   BTK BBN-DIG-001/TÖR kurzusának tananyaga.
-repository-code: 'https://github.com/ringorsolya/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak_BA_OT'
-url: 'https://ringorsolya.github.io/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak_BA_OT/'
+repository-code: 'https://github.com/eltebtktortsegedtud/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak'
+url: 'https://eltebtktortsegedtud.github.io/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak/'
 # A DOI-t a Zenodo az első kiadás (release) után adja meg. Ide a concept DOI
 # kerüljön, mert az mindig a legfrissebb változatra mutat:
 #   doi: 10.5281/zenodo.XXXXXXX
