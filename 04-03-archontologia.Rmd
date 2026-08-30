@@ -126,7 +126,7 @@ az állományból az interneten bárki által szabadon kutatható archontológia
 adatbázist hozzon létre a levéltár.
 :::
 
-[^arch1]: 2003. évi III. törvény az elmúlt rendszer titkosszolgálati tevékenységének feltárásáról és az Állambiztonsági Szolgálatok Történeti Levéltára létrehozásáról. 5. § (4) c.
+[^arch1]: 2003\. évi III. törvény az elmúlt rendszer titkosszolgálati tevékenységének feltárásáról és az Állambiztonsági Szolgálatok Történeti Levéltára létrehozásáról. 5. § (4) c.
 
 Az adatbázisban kereshető szervek esetében az Államvédelmi Hatóság (1949–1953) és
 annak szervezeti egységei, a BM ÁVH (1948–1949) és annak osztályai, valamint a
@@ -152,7 +152,7 @@ viszonyban állt, ideértve a „titkos” és a „szigorúan titkos” állom�
 munkatársakat is.[^arch2]
 :::
 
-[^arch2]: 2003. évi III. törvény 1. § (2) 4.
+[^arch2]: 2003\. évi III. törvény 1. § (2) 4.
 
 ::: {.box .definicio}
 [Definíció]{.cimke}
@@ -163,7 +163,7 @@ fedőnévvel jelentést adott, vagy ilyen jellegű beszervezési nyilatkozatot �
 alá, vagy ilyen tevékenységért előnyben részesült.[^arch3]
 :::
 
-[^arch3]: 2003. évi III. törvény 1. § (2) 5.
+[^arch3]: 2003\. évi III. törvény 1. § (2) 5.
 
 ::: {.box .definicio}
 [Definíció]{.cimke}
@@ -173,7 +173,7 @@ Az a személy, akit az állambiztonsági szervezetek „társadalmi kapcsolatké
 „alkalmi kapcsolatként” tartottak nyilván.[^arch4]
 :::
 
-[^arch4]: 2003. évi III. törvény 1. § (2) 6.
+[^arch4]: 2003\. évi III. törvény 1. § (2) 6.
 
 ## 2. A felület felépítése
 
@@ -557,7 +557,7 @@ változását vizsgáló tudományterület.
 
 ### Felhasznált irodalom {-}
 
-- 2003. évi III. törvény az elmúlt rendszer titkosszolgálati tevékenységének
+- 2003\. évi III. törvény az elmúlt rendszer titkosszolgálati tevékenységének
   feltárásáról és az Állambiztonsági Szolgálatok Történeti Levéltára
   létrehozásáról. <https://net.jogtar.hu/jogszabaly?docid=a0300003.tv>
   (utolsó elérés: 2026. 06. 10.)

@@ -536,7 +536,7 @@ mindegyikhez javasoljon egy ellenlépést.
 **1. Mikor indult el a LIR, és mit váltott ki?**
 
 <details class="valasz"><summary>Válasz megjelenítése</summary>
-<p>2024. július 30-án indult el. A korábbi, Drupal 7 alapú e-kutatás felületét és
+<p>2024\. július 30-án indult el. A korábbi, Drupal 7 alapú e-kutatás felületét és
 a SpyOne adatbázist váltotta ki, egyben ide költözött az ÁBTL honlapjáról az élő
 fond- és állagjegyzék is.</p>
 </details>
@@ -610,11 +610,11 @@ szerint a sorozat-, tétel- és iktatószámot.
 
 - Havasi-Mészáros Dániel: Levéltári Információs Rendszer – Az Állambiztonsági
   Szolgálatok Történeti Levéltárának új online adatbázisa. *Levéltári Szemle*
-  75. (2025) 2. sz. 43–61.
-- 2003. évi III. törvény az elmúlt rendszer titkosszolgálati tevékenységének
+  75\. (2025) 2. sz. 43–61.
+- 2003\. évi III. törvény az elmúlt rendszer titkosszolgálati tevékenységének
   feltárásáról és az Állambiztonsági Szolgálatok Történeti Levéltára
   létrehozásáról. <https://net.jogtar.hu/jogszabaly?docid=a0300003.tv>
-- 2017. évi XCIV. törvény (a 2003. évi III. törvény módosításáról).
+- 2017\. évi XCIV. törvény (a 2003. évi III. törvény módosításáról).
   <https://mkogy.jogtar.hu/jogszabaly?docid=A1700094.TV>
 
 ### Ajánlott irodalom {-}

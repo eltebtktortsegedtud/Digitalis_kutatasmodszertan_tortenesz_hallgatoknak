@@ -509,7 +509,7 @@ közzétételére szolgáló szolgáltatás (pl. Zenodo, Dataverse, CLARIN).
   management and stewardship. *Scientific Data* 3. (2016) 160018.
   <https://doi.org/10.1038/sdata.2016.18>
 - Az Európai Parlament és a Tanács (EU) 2016/679 rendelete (GDPR), 6., 9. és
-  89. cikk, valamint 27. preambulumbekezdés.
+  89\. cikk, valamint 27. preambulumbekezdés.
 
 ## Linkek és eszközök
 

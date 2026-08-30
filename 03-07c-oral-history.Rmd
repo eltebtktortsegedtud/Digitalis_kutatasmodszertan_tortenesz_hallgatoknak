@@ -360,7 +360,7 @@ otthonról** használni tud – és amelyben szó szerinti szövegre lehet keres
 [Figyelem]{.cimke}
 **A találatszám még nem válasz**
 
-2026. augusztus 24-én a `Corvin köz` keresés hat találatot adott. Ebből három
+2026\. augusztus 24-én a `Corvin köz` keresés hat találatot adott. Ebből három
 1956. október 20-ról és 22-ről származik – vagyis **a Corvin köznél vívott harcok
 előttről**. Ha valaki csak a találatszámot nézi, könnyen arra jut, hogy a Szabad
 Európa már október 20-án beszélt a Corvin közről.
@@ -984,9 +984,9 @@ formált szöveg, amely nem azonos a szó szerinti átirattal; a szerkesztés ma
 
 ## Linkek és eszközök
 
-- 20. Század Hangja Archívum és Kutatóműhely (bemutatkozó oldal) – <https://20szazadhangja.tk.hu/kutathato-gyujtemenyek-uj> – elérve: 2026. 08. 24.
-- 20. Század Hangja – letölthető nyilatkozatok – <https://20szazadhangja.tk.hu/letoltheto-dokumentumok> – elérve: 2026. 08. 24.
-- 20. Század Hangja adattár (böngészés, metaadatlapok) – <https://voices.tk.mta.hu/> – elérve: 2026. 08. 24.
+- 20\. Század Hangja Archívum és Kutatóműhely (bemutatkozó oldal) – <https://20szazadhangja.tk.hu/kutathato-gyujtemenyek-uj> – elérve: 2026. 08. 24.
+- 20\. Század Hangja – letölthető nyilatkozatok – <https://20szazadhangja.tk.hu/letoltheto-dokumentumok> – elérve: 2026. 08. 24.
+- 20\. Század Hangja adattár (böngészés, metaadatlapok) – <https://voices.tk.mta.hu/> – elérve: 2026. 08. 24.
 - OSZK – audiovizuális dokumentumok – <https://oszk.hu/av_dokumentumok> – elérve: 2026. 08. 24.
 - Magyar Október – az 1956-os forradalom online adatbázisa – <https://www.magyaroktober.hu/> – elérve: 2026. 08. 24.
 - Szabad Európa Rádió 1956-os műsorai, leirattal – <https://szer.oszk.hu/> – elérve: 2026. 08. 24.

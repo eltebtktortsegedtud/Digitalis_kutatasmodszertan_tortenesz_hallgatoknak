@@ -306,7 +306,7 @@ Az alábbi felvétel egy hordozható szkenner működését és a valós idejű 
 karakterfelismerés folyamatát mutatja be.
 
 <video controls width="100%" preload="metadata" style="border:1px solid #d7dee5;border-radius:3px;">
-<source src="media/portable_scanner_ocr.webm" type="video/webm">
+<source src="media/portable_scanner_ocr.webm" type="video/webm" />
 <p>Az Ön böngészője nem tudja lejátszani a videót. <a href="https://commons.wikimedia.org/wiki/File:Portable_scanner_and_OCR_(video).webm">Megtekintés a Wikimedia Commonson</a></p>
 </video>
 

@@ -110,7 +110,7 @@ oldalán való regisztrációval. Ezzel létrejön egy alkotói profil, nyilván
 elérhető publikációs listával (amely részben automatikusan is frissül), illetve a
 létrejövő ORCID-azonosító feltüntethető a saját publikációkon.
 
-![**2. ábra.** Az ORCID kezdőoldala. *(Forrás: <https://orcid.org/> – elérve: 2026. 08. 06.)*](images/orcid/image3.jpg)
+![**2. ábra.** Az ORCID kezdőoldala. *(Forrás: <https://orcid.org/> – elérve: 2026. 08. 06.)*](images/orcid/image5.jpg)
 
 Hogy mindennek hasznosságát megértsük, menjünk fel az ORCID főoldalára, és
 futtassunk le egy egyszerű keresést a „Juhász Balázs” keresőszóval. Láthatjuk,
@@ -130,14 +130,14 @@ keresett szerzőt. Egy kutató neve ugyanis változhat az évek során (példáu
 házasságkötés útján felveszi a házastársa nevét), az ORCID-kódja azonban ekkor is
 változatlan marad, végigkíséri a kutatót az egész életpályáján.
 
-![**3. ábra.** A „Juhász Balázs” keresőszó találati listája az ORCID oldalán. *(Forrás: [ORCID keresés](https://orcid.org/orcid-search/search?searchQuery=Juh%C3%A1sz%20Bal%C3%A1zs) – elérve: 2026. 08. 06.)*](images/orcid/image4.jpg)
+![**3. ábra.** A „Juhász Balázs” keresőszó találati listája az ORCID oldalán. *(Forrás: [ORCID keresés](https://orcid.org/orcid-search/search?searchQuery=Juh%C3%A1sz%20Bal%C3%A1zs) – elérve: 2026. 08. 06.)*](images/orcid/image6.jpg)
 
 Az ORCID oldalán az azonosítóhoz tartozó személyes adatok is megtekinthetők: a
 munkahelyek, a tanulmányokkal kapcsolatos adatok, illetve a szerzőhöz tartozó
 bibliográfiai lista is. Más típusú szerzői azonosítók is feltüntetésre
 kerülhetnek (pl. Scopus Author ID).
 
-![**4. ábra.** Juhász Balázs (ELTE BTK) adatlapja az ORCID oldalán. *(Forrás: <https://orcid.org/0000-0002-2515-4773> – elérve: 2026. 08. 06.)*](images/orcid/image5.jpg)
+![**4. ábra.** Juhász Balázs (ELTE BTK) adatlapja az ORCID oldalán. *(Forrás: <https://orcid.org/0000-0002-2515-4773> – elérve: 2026. 08. 06.)*](images/orcid/image3.jpg)
 
 ## 2. Dokumentumazonosító – a DOI
 
@@ -174,7 +174,7 @@ jelent, amely mögött egy központi adatbázis folyamatosan frissíti, hogy ép
 hol található meg az adott cikk az interneten. Ha rákattint egy DOI-ra, mindig a
 cikk aktuális, hivatalos oldalára jut.
 
-![**5. ábra.** Juhász Balázs egyik tanulmányának bevezetője. A szerző neve, affiliációja és elérhetősége mellett fel van tüntetve a szerzői azonosító (ORCID) is; a jobb felső sarokban pedig magának az írásműnek a DOI-azonosítója. *(Forrás: <https://ojs.elte.hu/otkontinens/article/view/11874/9877> – elérve: 2026. 08. 06.)*](images/orcid/image6.jpg)
+![**5. ábra.** Juhász Balázs egyik tanulmányának bevezetője. A szerző neve, affiliációja és elérhetősége mellett fel van tüntetve a szerzői azonosító (ORCID) is; a jobb felső sarokban pedig magának az írásműnek a DOI-azonosítója. *(Forrás: <https://ojs.elte.hu/otkontinens/article/view/11874/9877> – elérve: 2026. 08. 06.)*](images/orcid/image4.jpg)
 
 ::: {.box .tipp}
 [Tipp]{.cimke}

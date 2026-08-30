@@ -221,7 +221,7 @@ Jelen esetben például a „Trianon” címszóra kerestünk rá, így azokat a
 találatokat kaptuk, amelyek valamelyik adatmezejében szerepel ez a szó – de
 magával a történelmi eseménnyel kapcsolatban olyan találatok is relevánsak
 lehetnek, amelyek (akár a címükben) expliciten a békeszerződésre és annak
-helyszínére utalnak. Hasznos lehet az MTMT részletes keresőfunkciójában a
+helyszínére **nem** utalnak. Hasznos lehet az MTMT részletes keresőfunkciójában a
 *Kulcsszó* mező is, amellyel azokat a találatokat is megkapjuk, ahol az adott
 tételnél a „Trianon” szó lett megadva kulcskifejezésként.
 :::
@@ -470,7 +470,7 @@ intézmények és kiadványok tudományos tevékenységét.
 - Kovács Zoltán – Nagy Andrea Magda: Gaál Zoltán publikációs munkásságának
   bibliometriai elemzése. *Vezetéstudomány* 56. (2025) 4. sz. 57–73.
   <https://real.mtak.hu/217774/>
-- 1994. évi XL. törvény a Magyar Tudományos Akadémiáról, 19/A. §.
+- 1994\. évi XL. törvény a Magyar Tudományos Akadémiáról, 19/A. §.
 
 ## Linkek és eszközök
 

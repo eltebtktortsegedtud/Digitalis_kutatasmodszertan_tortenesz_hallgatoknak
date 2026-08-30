@@ -714,7 +714,7 @@ adatintegritást.
 ### Ajánlott irodalom {-}
 
 - Wickham, Hadley: Tidy Data. *Journal of Statistical Software* 59. (2014)
-  10. sz. 1–23. <https://doi.org/10.18637/jss.v059.i10> (a „rendezett adat”
+  10\. sz. 1–23. <https://doi.org/10.18637/jss.v059.i10> (a „rendezett adat”
   elveinek klasszikus összefoglalása: egy oszlop = egy változó, egy sor = egy
   megfigyelés)
 

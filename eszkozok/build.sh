@@ -40,9 +40,13 @@ pandoc _preview/konyv.md --from="$FMT" --to=html5 --standalone --toc --toc-depth
   --include-after-body=eszkozok/preview.js \
   --output=_preview/digitalis-kutatasmodszertan$SUF-konnyu.html
 
+# 1b) álszámozott listák: a sortöréskor sor elejére került évszám/lapszám a
+#     bekezdés közepén listát nyitna. A forrásból nem látszik, a kimenetből igen.
+python3 eszkozok/lista_ellenoriz.py _preview/digitalis-kutatasmodszertan$SUF-konnyu.html
+
 # 2) önmagában megnyitható HTML – minden kép base64-ben beágyazva.
 #    A videó NEM kerül bele (15 MB), helyette a Wikimedia Commons-link marad.
-sed 's|<source src="media/portable_scanner_ocr.webm" type="video/webm">||' \
+sed 's|<source src="media/portable_scanner_ocr.webm" type="video/webm" />||' \
   _preview/konyv.md > _preview/konyv-embed.md
 pandoc _preview/konyv-embed.md --from="$FMT" --to=html5 --standalone --toc --toc-depth=4 \
   --css=style.css --css=eszkozok/preview.css \

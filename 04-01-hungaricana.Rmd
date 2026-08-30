@@ -173,7 +173,7 @@ egymás után végignézni.
 - **Könyvek** – monográfiák, évkönyvek, statisztikai kiadványok, levéltári
   segédletek, törvénytárak. Akkor érdemes itt keresni, ha egy adott témáról
   összefoglaló munkára vagy korabeli kiadványra van szüksége (például egy
-  19. századi vármegyei monográfiára).
+  19\. századi vármegyei monográfiára).
 - **Sajtó** – a 18. század végétől a 20. század közepéig megjelent magyar
   újságok, folyóiratok, hetilapok digitalizált lapszámai. A magyar helytörténeti,
   esemény- és közvélemény-történeti kutatás egyik legfontosabb forrása. Itt

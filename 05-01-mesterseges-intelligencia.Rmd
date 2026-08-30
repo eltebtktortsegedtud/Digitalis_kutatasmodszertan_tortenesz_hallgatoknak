@@ -845,7 +845,7 @@ figyelmeztetnek – éppen arra a hibatípusra, amelyről a 2. szakasz szólt.
 [Figyelem]{.cimke}
 **A Magyar Nemzeti Levéltár Kutatószolgálatának közleménye**
 
-2026. augusztus 19-én az MNL Kutatószolgálata közleményt adott ki, amelyben
+2026\. augusztus 19-én az MNL Kutatószolgálata közleményt adott ki, amelyben
 felhívja a kutatók figyelmét arra, hogy a mesterséges intelligencia „gyakran
 szolgáltat téves vagy valótlan információkat, ezért az általa adott válaszok
 **nem tekinthetőek önmagukban hiteles forrásnak**".

@@ -48,7 +48,7 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 
 **adatvalidáció**
 
-: A bevihető értékek előzetes korlátozása (legördülő lista, értéktartomány, típuskényszer), amely megelőzi az elgépelést és a következetlen kódolást. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+: A bevihető értékek előzetes korlátozása (legördülő lista, értéktartomány, típuskényszer), amely megelőzi az elgépelést és a következetlen kódolást. *(→ [A táblázattól az adatbázisig: Excel és Access (haladó)](#tablazattol-adatbazisig))*
 
 **aggregátor**
 
@@ -60,7 +60,7 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 
 **állami anyakönyvezés**
 
-: 1895. október 1-jétől kötelező, állami anyakönyvvezetők által, egységes űrlapokon vezetett nyilvántartás. *(→ [Családfakutatás: felületek és forráskritika](#csaladfakutatas))*
+: 1895\. október 1-jétől kötelező, állami anyakönyvvezetők által, egységes űrlapokon vezetett nyilvántartás. *(→ [Családfakutatás: felületek és forráskritika](#csaladfakutatas))*
 
 **álnevesítés (pszeudonimizálás)**
 
@@ -293,7 +293,7 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 
 **FKERES (VLOOKUP)**
 
-: Táblázatkezelő függvény, amely egy azonosító alapján egy másik tartományból hoz be értéket; két munkalap összekapcsolására használják, de oszlopbeszúrásra törékeny. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+: Táblázatkezelő függvény, amely egy azonosító alapján egy másik tartományból hoz be értéket; két munkalap összekapcsolására használják, de oszlopbeszúrásra törékeny. *(→ [A táblázattól az adatbázisig: Excel és Access (haladó)](#tablazattol-adatbazisig))*
 
 **fond**
 
@@ -475,7 +475,7 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 
 **JOIN (összekapcsolás)**
 
-: Adatbázis-művelet, amely két táblát a közös kulcsmező mentén kapcsol össze; az FKERES tartós, karbantartást nem igénylő megfelelője. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+: Adatbázis-művelet, amely két táblát a közös kulcsmező mentén kapcsol össze; az FKERES tartós, karbantartást nem igénylő megfelelője. *(→ [A táblázattól az adatbázisig: Excel és Access (haladó)](#tablazattol-adatbazisig))*
 
 
 ## K {-}
@@ -656,7 +656,7 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 
 **munkafüzet és munkalap**
 
-: A táblázatkezelő fájlja (munkafüzet) és annak egy-egy lapja (munkalap); ökölszabály: egy munkalap egy jól körülhatárolt téma. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+: A táblázatkezelő fájlja (munkafüzet) és annak egy-egy lapja (munkalap); ökölszabály: egy munkalap egy jól körülhatárolt téma. *(→ [A táblázattól az adatbázisig: Excel és Access (haladó)](#tablazattol-adatbazisig))*
 
 
 ## N {-}
@@ -820,7 +820,7 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 
 **referenciatábla (segédtábla)**
 
-: A kódolt értékek külön tárolt listája, amelyből a legördülő menü és a hivatkozás dolgozik. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+: A kódolt értékek külön tárolt listája, amelyből a legördülő menü és a hivatkozás dolgozik. *(→ [A táblázattól az adatbázisig: Excel és Access (haladó)](#tablazattol-adatbazisig))*
 
 **regeszta**
 
@@ -920,7 +920,7 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 
 **táblázatkezelő**
 
-: Számolásra, elemzésre és vizualizációra tervezett program (Excel, Google Sheets, LibreOffice Calc); rugalmas, de nem kényszeríti ki az adatintegritást. *(→ [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig))*
+: Számolásra, elemzésre és vizualizációra tervezett program (Excel, Google Sheets, LibreOffice Calc); rugalmas, de nem kényszeríti ki az adatintegritást. *(→ [A táblázattól az adatbázisig: Excel és Access (haladó)](#tablazattol-adatbazisig))*
 
 **takedown notice**
 

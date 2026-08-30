@@ -378,7 +378,7 @@ c) Milyen más forrásból lehetne még kideríteni ugyanezt?
 **1. Mi történt 1895-ben, és miért fontos ez a családfakutatásban?**
 
 <details class="valasz"><summary>Válasz megjelenítése</summary>
-<p>1895. október 1-jétől kötelező az állami anyakönyvezés. Ez ketté vágja a
+<p>1895\. október 1-jétől kötelező az állami anyakönyvezés. Ez ketté vágja a
 forrásbázist: az azutáni időszakra állami anyakönyveket keresünk (levéltári és
 e-levéltári felületeken), az azelőttire egyházi anyakönyveket (felekezeti és
 mikrofilmes gyűjteményekben).</p>
@@ -457,7 +457,7 @@ felelősségnek a része, amelyről a
 
 ## Kulcsfogalmak
 
-**állami anyakönyvezés** – 1895. október 1-jétől kötelező, állami
+**állami anyakönyvezés** – 1895\. október 1-jétől kötelező, állami
 anyakönyvvezetők által, egységes űrlapokon vezetett nyilvántartás.
 
 **egyházi anyakönyv** – 1895 előtt a felekezetek által vezetett keresztelési,

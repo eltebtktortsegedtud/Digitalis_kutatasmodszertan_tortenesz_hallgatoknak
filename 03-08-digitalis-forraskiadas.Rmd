@@ -763,6 +763,75 @@ c) Döntse el, milyen formátumban adná ki ezt a dokumentumot (PDF, XML/TEI,
 *Elvárt formátum:* két kitöltött táblázat + kb. 150 szavas indoklás.
 :::
 
+::: {.box .feladat}
+[Feladat]{.cimke}
+**3. feladat – Kézirat, gépi átirat, kritikai kiadás: hármas összevetés**
+
+Ebben a feladatban ugyanannak a levélnek három állapotát veti össze: az eredeti
+kéziratot, egy gépi kézírás-felismerő (HTR) átiratát és a dHUplán elérhető
+kritikai kiadás szövegét. A cél nem az, hogy „megbuktassa” a gépet, hanem hogy
+pontosan megnevezze, mit tud és mit nem tud egy HTR-eszköz – és mit tesz hozzá
+mindehhez a szerkesztő. A kézírás-felismerésről a fejezet 3.4 szakaszának
+*Mélyebben* doboza szól.
+
+**a) A forrás kiválasztása.** Nyissa meg a *Móricz Zsigmond levelezése
+(1892–1913)* kiadást a dHUplán
+(<https://dhupla.hu/collection/moricz-zsigmond-levelezes>), és válasszon ki egy
+olyan levelet, amelyhez fakszimile, vagyis a kézirat képe is tartozik. Példa:
+Móricz Zsigmond levele Osvát Ernőhöz, kelt 1908. november 10-én
+(<https://dhupla.hu/text/o:mzs-lev.tei.910>). Mentse el a kézirat képét a lehető
+legnagyobb méretben, és jegyezze föl a levél azonosítóját, keltezését, valamint
+a kiadás verziószámát – ez utóbbi a hivatkozáshoz kell.
+
+**b) Gépi átirat készítése.** Regisztráljon a Transkribusra
+(<https://www.transkribus.org/>). Az ingyenes csomag havi 50 kreditet ad, és egy
+oldal felismerése 1 kreditbe kerül, tehát a feladathoz bőven elég; bankkártya
+nem szükséges hozzá. Hozzon létre egy kollekciót, töltse fel a képet, válasszon
+a nyilvános modellek közül a magyar nyelvű kézíráshoz illőt, futtassa le a
+felismerést, majd mentse ki az átiratot.
+
+**c) Hármas összevetés.** Készítsen az alábbi minta szerint táblázatot, és
+gyűjtsön össze legalább tíz olyan helyet, ahol a három változat eltér egymástól
+(az utolsó oszlopot a d) pont alapján töltse ki):
+
+| Hely (sor) | Amit Ön kiolvas a képről | A Transkribus átirata | A kritikai kiadás szövege | Eltérés típusa |
+|---|---|---|---|---|
+| … | … | … | … | … |
+
+**d) Az eltérések osztályozása.** Sorolja be a talált eltéréseket az alábbi
+típusokba, és adja meg, melyikből hányat talált: betűtévesztés; szóhatár-hiba
+(egybeírás vagy szétírás); központozás; rövidítés feloldása; áthúzás, beszúrás
+vagy lapszéli bejegyzés kezelése; olvashatatlan vagy kihagyott szövegrész;
+a sorok és a szövegblokkok sorrendje.
+
+**e) Mit tesz hozzá a szerkesztő?** Nevezzen meg legalább három olyan
+információt, amely a kritikai kiadásban ott van, de sem a képen, sem a gépi
+átiratban nem szerepel (például tárgyi jegyzet, a szövegben említett személyek
+azonosítása, a keltezés feloldása, szövegkritikai megjegyzés).
+
+**f) Következtetés.** Kb. 200 szóban válaszoljon: milyen munkafázisban éri meg
+HTR-eszközt használni egy forráskiadási projektben, és milyen munkát nem vált
+ki? Támaszkodjon a d) pontban kapott saját számadataira.
+
+*Csoportos változat:* három-négy fős csoportokban mindenki más levelet dolgozzon
+fel, majd a d) pont statisztikáit összesítsék. A nagyobb mintán látszik igazán,
+hogy a hibatípusok nem egyenletesen oszlanak el – és hogy melyiken segítene a
+modell betanítása, melyiken nem.
+
+*Elvárt formátum:* kitöltött táblázat + a hibatípusok összesítése + kb. 200 szavas
+következtetés. Mellékelje a mentett kéziratképet és a Transkribusból exportált
+átiratot is.
+:::
+
+::: {.box .figyelem}
+[Figyelem]{.cimke}
+Móricz Zsigmond művei 2012 óta közkincsek, a **kritikai kiadás** jegyzetanyaga
+és a **fakszimilék** azonban nem: ezek a kiadást gondozó műhelyt, illetve az
+őrzőintézményt illetik. A feladat során keletkező fájlokat ezért kizárólag saját
+tanulmányi célra használja, ne tegye közzé őket. A Transkribusra feltöltött kép
+az Ön saját, zárt kollekciójába kerül – a feladat végeztével törölje.
+:::
+
 ## Önellenőrző kérdések
 
 **1. Mi a különbség a fakszimile és a teljes szövegű kiadás között?**
@@ -806,6 +875,18 @@ strukturáltan kezelhető, kereshető és más rendszerekkel átjárható.</p>
 kerültek be és milyen elvek alapján, továbbá milyen átírási és jegyzetelési
 szabályokat követtek. Enélkül nem tudjuk értékelni, mit reprezentál az
 anyag.</p>
+</details>
+
+**6. Miben más a HTR, mint az OCR, és miért nem helyettesíti a szerkesztői munkát?**
+
+<details class="valasz"><summary>Válasz megjelenítése</summary>
+<p>Az OCR nyomtatott betűkre készült, a HTR kézírásra; utóbbihoz az algoritmust
+az adott íráskép mintáin be kell tanítani, ezért teljesítménye erősen függ a
+rendelkezésre álló tanítóanyagtól (magyar nyelven ez ma kevesebb, mint angolul
+vagy németül). A HTR a szöveg betűsorát adja vissza, a kritikai kiadás viszont
+ennél többet tartalmaz: a rövidítések feloldását, az áthúzások és beszúrások
+jelölését, a keltezés és a személyek azonosítását, valamint a tárgyi
+jegyzeteket. Ezeket nem felismerés, hanem szerkesztői döntés hozza létre.</p>
 </details>
 
 ## Összefoglalás
@@ -896,12 +977,12 @@ történeti és irodalmi szövegek digitális kiadásához.
 - Kenyeres István (szerk.): A történeti források kiadásának módszertani
   kérdései. *FONS* 7. (2000) 1. sz.
 - Kóta Péter: Digitális forráskiadás. Gondolatok alapvető kérdésekről. *Turul*
-  88. (2015) 4. sz. 130–143.
+  88\. (2015) 4. sz. 130–143.
 - Maróthy Szilvia: A tudományos elektronikus szövegkiadások feldolgozása. In:
   Kiszl Péter – Csík Tibor (szerk.): *Valóságos könyvtár – könyvtári valóság.*
   Budapest, ELTE BTK, 2018. 351–356. <https://doi.org/10.21862/vkkv2018.351>
 - Nagy Sándor: Adatbázisépítés és forráskiadás. *Levéltári Közlemények* 78.
-  (2007) 1. sz. 173–176.
+  \(2007) 1. sz. 173–176.
 - Reisz T. Csaba: Történelem egy kattintásra? *Századok* 152. (2018) 685–694.
 - Ress Imre: Digitális forráskiadás vagy elektronikus mutatózás? *Levéltári
   Közlemények* 77. (2006) 1. sz. 13–31.

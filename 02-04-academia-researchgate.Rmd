@@ -49,8 +49,10 @@ A fejezet végére Ön képes lesz arra, hogy…
 3. négy szempont (fenntartói jelleg, hosszú távú megőrzés, átjárhatóság, Open
    Access) mentén megindokolja, miért nem tekinthetők ezek valódi
    repozitóriumnak;
-4. eldönti egy saját publikációról, hogy jogszerűen feltölthető-e ezekre a
-   platformokra.
+4. egy konkrét tanulmány esetében a kiadó szabályzata alapján eldönti, hogy
+   melyik változata (elfogadott szerzői kézirat vagy kiadói változat) tölthető
+   fel jogszerűen ezekre a platformokra, és megnevezi a fájlfeltöltésnél
+   biztonságosabb megoldást.
 :::
 
 ## Bevezetés
@@ -87,7 +89,7 @@ tudósoknak”: célja, hogy a világ minden tájáról összekösse az azonos t
 dolgozó embereket, és megkönnyítse a tudományos publikációkhoz való hozzáférést.
 Emellett segíthet abban is, hogy a kutatások nagyobb közönséghez jussanak el.
 
-![**1. ábra.** A fejezet szerzőjének kezdőlapja az Academia.edu felületén, bejelentkezés után. *(Forrás: <https://elte.academia.edu/P%C3%A9terSelmeczi> – elérve: 2026. 08. 12.)*](images/academia/image1.jpg)
+![**1. ábra.** A fejezet szerzőjének kezdőlapja az Academia.edu felületén, bejelentkezés után. *(Forrás: <https://elte.academia.edu/P%C3%A9terSelmeczi> – elérve: 2026. 08. 12.)*](images/academia/image3.jpg)
 
 A felület használatához regisztrálni kell, ez azonban teljes mértékben ingyenes.
 Bárki feltöltheti kutatásait és hozzáférhet mások munkáihoz. Vannak azonban
@@ -137,7 +139,7 @@ legtöbbjét. Az oldal nem rendelkezik olyan fizetős prémium szolgáltatásokk
 mint az Academia.edu, így általában minden felhasználó számára az összes
 alapvető funkció nyitottnak számít.
 
-![**3. ábra.** A fejezet szerzőjének kezdőlapja a ResearchGate felületén, bejelentkezés után. *(Forrás: <https://www.researchgate.net/> – elérve: 2026. 08. 12.)*](images/academia/image3.jpg)
+![**3. ábra.** A fejezet szerzőjének kezdőlapja a ResearchGate felületén, bejelentkezés után. *(Forrás: <https://www.researchgate.net/> – elérve: 2026. 08. 12.)*](images/academia/image1.jpg)
 
 ## 3. Tekinthető-e online repozitóriumnak az Academia.edu?
 
@@ -355,14 +357,14 @@ tartalom eltávolítására.
 - Fitzpatrick, Kathleen: Academia, Not Edu. <https://kfitz.info/academia-not-edu/>
   (elérve: 2026. 08. 13.)
 - Bond, Sarah: Dear Scholars, Delete Your Account At Academia.Edu. *Forbes*,
-  2017. jan. 23. <https://www.forbes.com/sites/drsarahbond/2017/01/23/dear-scholars-delete-your-account-at-academia-edu/>
+  2017\. jan. 23. <https://www.forbes.com/sites/drsarahbond/2017/01/23/dear-scholars-delete-your-account-at-academia-edu/>
   (elérve: 2026. 08. 13.)
 - Ruff, Corinne: Scholars Criticize Academia.edu Proposal to Charge Authors for
   Recommendations. *The Chronicle of Higher Education*.
   <https://www.chronicle.com/article/scholars-criticize-academia-edu-proposal-to-charge-authors-for-recommendations/>
   (elérve: 2026. 08. 13.)
 - Sasvári Péter – Urbanovics Anna: *A tudományos publikálás alapjai.* Budapest,
-  2019.
+  2019\.
 
 ## Linkek és eszközök
 

@@ -171,7 +171,7 @@ kivétel.
 **Hol találkozik vele mégis?** Két jellegzetes helyen:
 
 - **Középkori oklevelek.** A Magyar Nemzeti Levéltár *Diplomatikai Levéltár*
-  (DL) gyűjteménye nem iratképzők szerint áll, hanem egyetlen, folyamatosan
+  \(DL) gyűjteménye nem iratképzők szerint áll, hanem egyetlen, folyamatosan
   számozott oklevélsorozat – mert az oklevelek az évszázadok során elszakadtak
   az eredeti őrzőjüktől. Itt tehát **darabszinten**, tárgy szerint keres.
 - **Építészeti és műszaki tervek.** A tervtárak anyagát rendszerint az

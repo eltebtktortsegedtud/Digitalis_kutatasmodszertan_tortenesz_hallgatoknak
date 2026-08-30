@@ -394,7 +394,7 @@ valamint az adatból levonható, az érintettre vonatkozó következtetés.
 
 - Magyarország Alaptörvénye, VI. cikk (3) bekezdés.
   <https://net.jogtar.hu/jogszabaly?docid=a1100425.atv>
-- 2011. évi CXII. törvény az információs önrendelkezési jogról és az
+- 2011\. évi CXII. törvény az információs önrendelkezési jogról és az
   információszabadságról. <https://net.jogtar.hu/jogszabaly?docid=a1100112.tv>
 - 4/2025. (X. 28.) rektori utasítás a mesterséges intelligencia oktatásban
   történő használatáról az Eötvös Loránd Tudományegyetemen, 4.3. és 6.4. pont.

@@ -644,7 +644,7 @@ mennyire tükrözik a vizsgált jelenség egészét.
 
 - Kerepeszki Róbert – Schrek Katalin (szerk.): *Bevezetés a
   történelemtudományba és a történelemkutatás módszereibe.* Pécs, Kronosz Kiadó,
-  2023. (Különösen: *Történelem és történettudomány* c. fejezet.)
+  2023\. (Különösen: *Történelem és történettudomány* c. fejezet.)
 
 ### Ajánlott irodalom {-}
 
@@ -654,7 +654,7 @@ mennyire tükrözik a vizsgált jelenség egészét.
   [Szaktárs](#szaktars) felületén teljes szöveggel olvasható.
 - Kerepeszki Róbert – Schrek Katalin (szerk.): *Bevezetés a
   történelemtudományba és a történelemkutatás módszereibe.* Pécs, Kronosz Kiadó,
-  2023. – a kötet egésze a félév során kiegészítő irodalomként ajánlott.
+  2023\. – a kötet egésze a félév során kiegészítő irodalomként ajánlott.
 
 ## Linkek és eszközök
 
