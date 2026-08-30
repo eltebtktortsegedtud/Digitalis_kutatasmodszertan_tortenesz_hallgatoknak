@@ -26,10 +26,11 @@ szerepelnek bennük, és más a tipikus terjedelmi súlypont.
 
 - **Egy fejezet ≈ egy szemináriumnyi anyag** (kb. 90 perc feldolgozás), nagyjából
   3000–5000 szó, plusz a callout-dobozok és az esettanulmány.
-- **Célközönség:** a képzés első felében járó történelem szakos hallgatók
-  (alapszak és osztatlan tanárképzés), akik már elvégezték a
+- **Célközönség:** történelem szakos hallgatók, akik már elvégezték a
   *Bevezetés a történeti kutatás módszereibe és segédleteibe* című tárgyat. Erre
-  lehet építeni, de **ne feltételezzünk előzetes digitális készségeket.**
+  lehet építeni, de **ne feltételezzünk előzetes digitális készségeket.** A
+  kötetet mesterszakos hallgatók is használhatják, ezért a szöveg ne kösse magát
+  egyetlen képzési szinthez.
 - **Hangvétel:** magázás, tárgyilagos, de barátságos. Az olvasó a hallgató.
   Az olvasónak szóló utasítást **mindig neki címezve** írjuk: „a záró sort **Ön**
   tölti ki”, nem „a záró sort *a hallgató* tölti ki”. Harmadik személy csak ott

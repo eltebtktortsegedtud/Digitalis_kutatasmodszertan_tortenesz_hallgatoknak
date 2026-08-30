@@ -23,9 +23,8 @@ módszerekkel történő megválaszolására. Az új módszerek és eszközök a
 kutatásokban, de egyben megkövetelik, hogy a történész módszertani eszköztárának
 részévé váljon a forráskritika mellett az **eszközkritika** is.
 
-Ennek a tankönyvnek az a célja, hogy történelem szakos – alapszakos és
-osztatlan tanárszakos – hallgatóknak áttekintést adjon a történeti kutatásokban
-leggyakrabban használt digitális módszerekről. A könyv minden esetben
+Ennek a tankönyvnek az a célja, hogy történelem szakos hallgatóknak áttekintést
+adjon a történeti kutatásokban leggyakrabban használt digitális módszerekről. A könyv minden esetben
 történettudományi példákon keresztül mutatja be az adott témát, és
 gyakorlatorientált: a lehető legtöbb helyen olyan
 feladatokat ad, amelyekben Ön ki is próbálhatja a megtanultakat. Éppen ezért
@@ -38,10 +37,10 @@ készségeket.
 
 ## Kinek szól ez a könyv? {-}
 
-Elsősorban a képzés első felében járó történelem szakos hallgatóknak – az
-alapszakon és az osztatlan tanárképzésben egyaránt –, akik most kezdik el
-önállóan használni a digitális kutatási eszközöket. Haszonnal forgathatja
-azonban mindenki, aki magyar történeti forrásokkal és szakirodalommal dolgozik.
+Elsősorban azoknak a történelem szakos hallgatóknak, akik most kezdik el
+önállóan használni a digitális kutatási eszközöket – függetlenül attól, a képzés
+melyik szakaszában járnak. Haszonnal forgathatja azonban mindenki, aki magyar
+történeti forrásokkal és szakirodalommal dolgozik.
 
 ## Hogyan épül fel a könyv? {-}
 
