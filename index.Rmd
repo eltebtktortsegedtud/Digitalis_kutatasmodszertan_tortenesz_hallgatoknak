@@ -1,6 +1,6 @@
 ---
 title: "Digitális kutatásmódszertan történészeknek"
-subtitle: "Online tankönyv történelem alapszakos hallgatóknak"
+subtitle: "Online tankönyv történelem szakos hallgatóknak"
 author: "Szerkesztette: Ring Orsolya"
 date: "v0.1 – 2026. augusztus"
 site: bookdown::bookdown_site
@@ -8,7 +8,7 @@ documentclass: book
 lang: hu
 description: |
   Digitális kutatásmódszertan történészeknek – online tankönyv az ELTE BTK
-  történelem alapszakos hallgatói számára.
+  történelem szakos hallgatói számára.
 link-citations: true
 github-repo: ""
 ---
@@ -23,10 +23,11 @@ módszerekkel történő megválaszolására. Az új módszerek és eszközök a
 kutatásokban, de egyben megkövetelik, hogy a történész módszertani eszköztárának
 részévé váljon a forráskritika mellett az **eszközkritika** is.
 
-Ennek a tankönyvnek az a célja, hogy történelem alapszakos (BA) hallgatóknak
-áttekintést adjon a történeti kutatásokban leggyakrabban használt digitális
-módszerekről. A könyv minden esetben történettudományi példákon keresztül mutatja
-be az adott témát, és gyakorlatorientált: a lehető legtöbb helyen olyan
+Ennek a tankönyvnek az a célja, hogy történelem szakos – alapszakos és
+osztatlan tanárszakos – hallgatóknak áttekintést adjon a történeti kutatásokban
+leggyakrabban használt digitális módszerekről. A könyv minden esetben
+történettudományi példákon keresztül mutatja be az adott témát, és
+gyakorlatorientált: a lehető legtöbb helyen olyan
 feladatokat ad, amelyekben Ön ki is próbálhatja a megtanultakat. Éppen ezért
 kizárólag olyan alkalmazásokkal dolgozunk, amelyek legalább próbaverzióban
 ingyenesen bárki számára elérhetők.
@@ -37,7 +38,8 @@ készségeket.
 
 ## Kinek szól ez a könyv? {-}
 
-Elsősorban történelem alapszakos, 1–2. éves hallgatóknak, akik most kezdik el
+Elsősorban a képzés első felében járó történelem szakos hallgatóknak – az
+alapszakon és az osztatlan tanárképzésben egyaránt –, akik most kezdik el
 önállóan használni a digitális kutatási eszközöket. Haszonnal forgathatja
 azonban mindenki, aki magyar történeti forrásokkal és szakirodalommal dolgozik.
 

@@ -1,6 +1,6 @@
 # Digitális kutatásmódszertan történészeknek
 
-Online tankönyv történelem alapszakos hallgatóknak.
+Online tankönyv történelem szakos hallgatóknak.
 
 **ELTE BTK, Történelem Segédtudományai Tanszék** · kurzuskód: **BBN-DIG-001/TÖR**
 · verzió: **v0.1 (2026. augusztus)**

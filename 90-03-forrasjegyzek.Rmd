@@ -1348,6 +1348,23 @@ látszottak a törzsszövegnél, vagyis éppen az arány borult fel. Az ábrák
 mostantól a hasáb szélességét követik; az olvashatóságról a nagyobb
 gyökér-betűméret és az ábrákon korábban megnövelt feliratok gondoskodnak.
 
+## A célközönség megnevezése és az intézményi otthon (2026. 08. 28.)
+
+**„Alapszakos" helyett „szakos".** A kötet alcíme és leírásai eddig „történelem
+alapszakos hallgatóknak" szóltak, ami kizárta az osztatlan tanárszakos
+hallgatókat – pedig a kurzus nekik is szól (a repó neve is BA/OT). A megnevezés
+minden helyen „történelem szakos hallgatóknak" alakra változott: alcím, kolofon,
+Előszó, README, `CITATION.cff`, `.zenodo.json` és a Szerzőkalauz célközönség-pontja.
+Két helyen a szöveg ki is mondja, hogy ez az alapszakot és az osztatlan
+tanárképzést egyaránt jelenti.
+
+**Új otthon.** A kötet a szerkesztő személyes GitHub-fiókjából a tanszéki fiókba
+került: `eltebtktortsegedtud/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak`.
+A repó neve is rövidült (a `_BA_OT` toldalék elmaradt). A Pages-cím ezzel
+megváltozott, ezért a README, a `CITATION.cff`, a kolofon és a fejlesztői
+útmutató is az új címre mutat. A DOI-t szándékosan csak ezután kérjük a
+Zenodótól, hogy rögtön a végleges helyre mutasson.
+
 ## Mi hiányzik a v0.1-ből?
 
 **Teljes fejezetek:** AdatbázisokOnline, Arcanum Digitális Tudománytár,
