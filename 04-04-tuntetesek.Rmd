@@ -63,16 +63,6 @@ A fejezet végére Ön képes lesz arra, hogy…
    beágyazott videóra.
 :::
 
-::: {.box .melyebben}
-[Mélyebben]{.cimke}
-A kézirat eredeti tanulási céljai a rendszerváltás eseménytörténetére vonatkoztak
-(a nagyobb tömegtüntetések felsorolása, a kulcsfigurák azonosítása fotók alapján,
-kapcsolódó oldalak – Arcanum, Fortepan, Hungaricana, NAVA – megismerése). Ezek
-inkább a fejezethez kapcsolódó *tartalmi* célok; a gyakorlati sablon szerint a
-tanulási céloknak az eszközhasználatra kell vonatkozniuk. A szerkesztés során
-ezért átfogalmaztuk őket – a döntés a fejezet szerzőjével egyeztetendő.
-:::
-
 ## Bevezetés
 
 A könyv eddigi adatbázis-fejezetei kereshető rendszereket mutattak be:
@@ -374,11 +364,20 @@ döntése.
 
 ## Felhasznált és ajánlott irodalom
 
+### Ajánlott irodalom {-}
+
+- Pap Péter István: Az ellenzéki március tizenötödike 1989-ben – Egy tüntetés
+  anatómiája. *Betekintő* 13. (2019) 3. sz. 30–49.
+  <https://www.betekinto.hu/sites/default/files/betekinto-szamok/2019_3_pap.pdf>
+  – elérve: 2026. 09. 02. (A fejezet 4. szakaszában tárgyalt 1989. március 15-i
+  tüntetés részletes feldolgozása.)
+
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}
-A kéziratban ez a szekció kitöltetlen sablonszöveg maradt. Pótlása szükséges: az
-eszköz dokumentációja mellett legalább egy módszertani vagy korszaktörténeti
-tétel.
+A kéziratban ez a szekció kitöltetlen sablonszöveg maradt. A szerző 2026
+szeptemberében megadta az első tételt (Pap Péter István). **Kiegészítendő:** az
+eszköz saját dokumentációja, és lehetőleg még egy módszertani tétel a
+forrásközlő oldalak használatáról.
 :::
 
 ## Linkek és eszközök

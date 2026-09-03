@@ -12,7 +12,7 @@
 | | |
 |---|---|
 | **Eszköz neve** | Levéltári Információs Rendszer (LIR) |
-| **URL** | <https://lir.abtl.hu/ords/abtl/r/liron/home> |
+| **URL** | <https://lir.abtl.hu/ords/r/abtl/liron/home> |
 | **Üzemeltető** | Állambiztonsági Szolgálatok Történeti Levéltára (ÁBTL) |
 | **Hozzáférés** | Ingyenes; a publikus tartalom bejelentkezés nélkül is elérhető, bővebb tartalom bejelentkezést követően |
 | **Regisztráció** | A kutatási kérelem pozitív elbírálását követően az intézmény végzi el a kutató regisztrációját és felhasználói profiljának elkészítését |
@@ -36,10 +36,15 @@ tanulmányából** állítottuk össze:
 > 75. (2025) 2. sz. 43–61.
 
 Minden állítás erre a tanulmányra vezethető vissza; a hivatkozásokat
-lábjegyzetben jelöltük. **Kiegészítendő:** képernyőképek a LIR felületéről;
-lépésről lépésre haladó keresési útmutató; esettanulmány; gyakorlati feladat
-véglegesítése. A tanulmány szövege szakmai közönségnek íródott, ezért a
+lábjegyzetben jelöltük. A tanulmány szövege szakmai közönségnek íródott, ezért a
 tankönyvi változat rövidített és hallgatói szempontból átrendezett.
+
+**2026. szeptember:** a szerző leadta a 12 képernyőképet (e-kutatás,
+bejelentkezés, jogosultsági szintek, a négy keresési mód, hivatkozás), ezeket
+beillesztettük, és átvezettük a szerzői észrevételeket is (jelzetpélda,
+kulcsfogalmak, a jövőbeli fejlesztésekről szóló szakasz elhagyása, a LIR helyes
+URL-je). **Még kiegészítendő:** esettanulmány; lépésről lépésre haladó keresési
+útmutató.
 :::
 
 ## Miről szól ez a fejezet?
@@ -162,9 +167,9 @@ is), illetve eldönti, hogy az beletartozik-e az adott kutatás tematikájába.[
 [Figyelem]{.cimke}
 **Az online kutatás nem csak nyereség**
 
-A tanulmány külön kitér arra, hogy az e-kutatás bevezetése a levéltár számára
-kockázatokkal is jár: lazul vagy megszűnik a kutató és a referens kapcsolata, így
-a levéltár elveszíti az „iratanyagok hasznosulásának nyomon követését”; a kutatók
+Az e-kutatás bevezetése a levéltár számára kockázatokkal is jár: lazul vagy
+megszűnik a kutató és a referens kapcsolata, így a levéltár elveszíti az
+„iratanyagok hasznosulásának nyomon követését”; a kutatók
 számára nem áll rendelkezésre helyszíni levéltárosi segítség; és felmerül annak
 veszélye, hogy egyes kutatók **csupán azon iratokat felhasználva** írják meg
 értekezéseiket, amelyekre az adatbázisok alapján rábukkannak – ami szükségképpen
@@ -188,6 +193,16 @@ volna egy esetleges hackertámadás esetén, és ezt az információbiztonsági
 kockázatot nem vállalhatta az intézmény.[^lir9]
 
 [^lir9]: Havasi-Mészáros 2025: 48.
+
+![**1. ábra.** Bejelentkezés az ÁBTL e-kutatás oldalára. A felület egyfaktoros azonosítást használt: felhasználónév, jelszó és CAPTCHA. *(Forrás: ÁBTL e-kutatás – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/01-ekutatas-bejelentkezes.jpg)
+
+Az e-kutatás felületén a kutató a számára jóváhagyott iratanyag **digitális
+kutatói példányát** olvashatta: azt a másolatot, amelyet a referens előolvasás
+és – ahol szükséges volt – anonimizálás után engedett ki. A képen látható
+lapozó a dosszié 643 oldalát mutatja, a vízjel pedig magán a képen jelzi a
+példány eredetét.
+
+![**2. ábra.** Digitális kutatói példány olvasása az e-kutatás oldalon. A fejlécben a kutatási engedély száma és a megrendelőlap, alatta az iratanyag jelzete és a lapozható oldalkép. *(Forrás: ÁBTL e-kutatás – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/02-ekutatas-kutatoi-peldany.jpg)
 
 2024 nyaráig az átlag állampolgár az ÁBTL őrzésében lévő iratokról csak a
 honlapon elérhető fond- és állagjegyzék, illetve az oda feltöltött PDF-ek alapján
@@ -272,6 +287,8 @@ szintjére lefordítva ez KAÜ-integrációt vagy kétfaktoros azonosítás hasz
 
 [^lir17]: Havasi-Mészáros 2025: 53–54.
 
+![**3. ábra.** A bejelentkezés két módja a LIR-ben: saját e-mail-címmel és jelszóval (LIR Online azonosítás), illetve a Központi Azonosítási Ügynökön keresztül. *(Forrás: LIR – <https://lir.abtl.hu/ords/r/abtl/liron/home> – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/03-bejelentkezes-modjai.jpg)
+
 ### 5.1 Ki mit lát?
 
 A **tudományos kutatói jogkörrel** rendelkező felhasználók a bejelentkezést
@@ -299,6 +316,16 @@ elhaláloztak; illetve – ha a halálozási dátum nem volt ismert – akiknek 
 születési évétől már több mint 120 év telt el.[^lir20]
 
 [^lir20]: Havasi-Mészáros 2025: 55.
+
+Mit jelent ez a gyakorlatban? A következő két képen ugyanaz a fond – az
+*Állambiztonsági munkához készült háttéranyagok (A-anyag)* – szerepel, egyszer
+bejelentkezés nélkül, egyszer tudományos kutatói jogkörrel. A publikus nézetben
+a fond neve látszik, de alatta nem nyílik tovább a fa; a kutatói nézetben
+megnyílnak az alatta álló leírási egységek a jelzetükkel és tárgyukkal együtt.
+
+![**4. ábra.** A 4.1. fond a levéltári struktúrában, bejelentkezés nélkül. A fond kiválasztható, de a szintje alatt nincs böngészhető tartalom. *(Forrás: LIR – <https://lir.abtl.hu/ords/r/abtl/liron/home> – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/04-fond-publikus.jpg)
+
+![**5. ábra.** Ugyanaz a 4.1. fond tudományos kutatói hozzáféréssel: a fond alatt megjelennek az egyes leírási egységek. *(Forrás: LIR – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/05-fond-kutatoi.jpg)
 
 ::: {.box .figyelem}
 [Figyelem]{.cimke}
@@ -329,6 +356,8 @@ a leírási egységek következő metaadatai között keres: „jelzet”, „t�
 „kivonat”, „irat évköre” és „téma évköre” mezők.[^lir23]
 
 [^lir23]: Havasi-Mészáros 2025: 56.
+
+![**6. ábra.** A LIR kezdőoldala az egyszerű kereséssel. A keresőmező alatt közvetlenül elérhető a másik három működésmód is. *(Forrás: LIR – <https://lir.abtl.hu/ords/r/abtl/liron/home> – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/06-egyszeru-kereses.jpg)
 
 ::: {.box .tipp}
 [Tipp]{.cimke}
@@ -363,6 +392,8 @@ kutatást.[^lir25]
 
 [^lir25]: Havasi-Mészáros 2025: 56.
 
+![**7. ábra.** Az összetett keresés űrlapja tudományos kutatói nézetben. A mezők egy része szabad szavas, más része választólistás; legfelül a keresés a levéltári struktúra kijelölt részére is szűkíthető. *(Forrás: LIR – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/07-osszetett-kereses.jpg)
+
 ### 6.3 A találati lista kezelése
 
 A kapott találati listán szerepelnek a keresési eredményeink, amelyeket a bal
@@ -374,6 +405,8 @@ találati listánkban van olyan leírási egység, amelyben szerepel település
 metaadatként Budapest.[^lir26]
 
 [^lir26]: Havasi-Mészáros 2025: 56.
+
+![**8. ábra.** Találati lista a bal oldali dinamikus szűrőkkel. A „település” szűrő csak azokat a helyneveket kínálja fel, amelyek ebben a 180 elemű találathalmazban ténylegesen előfordulnak. *(Forrás: LIR – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/08-talalati-lista-szurok.jpg)
 
 A találati listát kétféle módon tudjuk böngészni: **táblázatos**, illetve
 **részletes** megjelenítési módban. Emellett letölthetjük az aktuálisan
@@ -391,18 +424,32 @@ neve”, „születési név”, „a születés helye és ideje”, „foglalko
 
 [^lir28]: Havasi-Mészáros 2025: 56.
 
+![**9. ábra.** A publikus személykereső találati listája a „Nagy Imre” keresésre. A lista fölött az a tájékoztató szöveg áll, amely megmondja, kik szerepelhetnek egyáltalán ebben a nézetben. *(Forrás: LIR – <https://lir.abtl.hu/ords/r/abtl/liron/home> – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/09-szemelykereso-publikus.jpg)
+
 Ha egy adott személyrekord részletes nézetét egy tudományos kutató nyitja meg,
 akkor ő a részletes adatokon túl azt is látja, hogy az adott illető mely leírási
 egységekhez kapcsolódik.[^lir29]
 
 [^lir29]: Havasi-Mészáros 2025: 57.
 
+![**10. ábra.** Nagy Imre miniszterelnök személyrekordja tudományos kutatói nézetben. A személyes adatok alatt a *Kapcsolódó leírási egységek* táblázat sorolja fel, mely iratokban fordul elő a neve – jelzettel és tárggyal. *(Forrás: LIR – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/10-szemelyrekord-kutatoi.jpg)
+
 ::: {.box .melyebben}
 [Mélyebben]{.cimke}
-A tanulmány szerint a személykeresőt azért is tették mindenki számára elérhetővé,
-mert a levéltár abban bízik: ha valaki megtalálja saját magát vagy egy felmenőjét,
-akkor nagyobb valószínűséggel keresi meg a levéltárat iratbetekintési kéréssel,
-hiszen már tudja, hogy megkeresése pozitív eredménnyel jár.[^lir30]
+A személykereső azért is lett mindenki számára elérhető, mert a levéltár abban
+bízik: ha valaki megtalálja saját magát vagy egy felmenőjét, akkor nagyobb
+valószínűséggel keresi meg az intézményt iratbetekintési – vagy akár kutatási –
+kéréssel, hiszen már tudja, hogy megkeresése pozitív eredménnyel jár.[^lir30]
+
+A publikus felületen csak azoknak a személyeknek a rekordjai jelennek meg,
+akiknek az adatai kívül esnek a védendő adatok körén. A bejelentkezés nélküli
+felületen a személykereső modulban erre emlékeztet az alábbi szöveg is:
+
+> „A publikus keresőben azon személyek nevei találhatók, akik az 1990 előtti
+> állambiztonsági szervek irataiban szerepelnek, és a személyes adataikat a
+> Történeti Levéltár munkatársai a feldolgozó munka során rögzítették. A
+> szolgáltatás kizárólag azokat jeleníti meg, akikre vonatkozóan a hatályos
+> adatvédelmi jogszabályokban foglalt védelmi idő már igazolhatóan lejárt.”
 :::
 
 [^lir30]: Havasi-Mészáros 2025: 57.
@@ -418,14 +465,17 @@ segédleteket.[^lir31]
 
 [^lir31]: Havasi-Mészáros 2025: 55.
 
+![**11. ábra.** Böngészés a levéltári struktúrában. A fa a levéltári intézménytől a szekción és az állagon át a tételekig vezet – ez az a kontextus, amelyet a találati lista önmagában nem mutat meg. *(Forrás: LIR – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/11-hierarchia-bongeszes.jpg)
+
 ## 7. Az ÁBTL többi online felülete
 
-A LIR az ÁBTL **nyilvántartása**: azt mondja meg, milyen leírási egységek és
-személyrekordok vannak a levéltárban. Emellett a levéltár több **tematikus
-segédadatbázist** is üzemeltet, amelyek egy-egy korszakot, eseményt vagy
-kérdéskört dolgoznak fel. Ezek nem a nyilvántartás részei, hanem annak
-feldolgozásai – ezért ugyanaz vonatkozik rájuk, mint minden segédadatbázisra:
-odavezetnek a jelzethez, de nem helyettesítik.
+A LIR az ÁBTL **nyilvántartása**: azt mondja meg, milyen leírási egységekről és
+személyrekordokról van információja a levéltárnak. Emellett az ÁBTL több olyan
+**tematikus segédadatbázist** is üzemeltet, amely egy-egy korszakot, eseményt
+vagy kérdéskört dolgoz fel – ezekkel ebben a könyvben külön fejezetekben is
+foglalkozunk. Ezek nem a nyilvántartás részei, hanem annak feldolgozásai – ezért
+ugyanaz vonatkozik rájuk, mint minden segédadatbázisra: odavezetnek a jelzethez,
+de nem helyettesítik.
 
 | Felület | Mit ad? | Hol tárgyaljuk? |
 |---|---|---|
@@ -441,27 +491,10 @@ LIR-ben talált leírási egység nem feltétlenül szerepel a segédadatbáziso
 végignézni.
 :::
 
-## 8. Mi várható a jövőben?
-
-A közeljövőben több új funkcióval bővül a LIR rendszere: minden regisztrált,
-aktív kutató láthatja majd aktuális és minden korábbi ÁBTL-es kutatását, korábbi
-iratkéréseit, új iratkéréseket adhat le és másolatokat rendelhet meg. Az iratkérés
-és iratmegtekintés funkciója az e-kutatás felületéről költözik át a LIR-be, ahol
-azonban már nemcsak dosszié/ügyirat szintű leírási egységeket lehet majd kikérni,
-hanem tétel- és annál alacsonyabb szintű iratanyagokat is.[^lir32]
-
-[^lir32]: Havasi-Mészáros 2025: 57–58.
-
-Tervben van továbbá a védendő adatokat nem tartalmazó iratok LIR-en történő
-megjelenítése, valamint a publikus leírási egységek számának folyamatos
-bővítése.[^lir33]
-
-[^lir33]: Havasi-Mészáros 2025: 52., 55.
-
-## 9. Hogyan hivatkozzon erre a forrásra?
+## 8. Hogyan hivatkozzon erre a forrásra?
 
 Az ÁBTL-iratokra a rajtuk feltüntetett **levéltári jelzet** megadásával
-hivatkozunk. A teljes jelzet minden esetben tartalmazza az országkódot (HU), az
+hivatkozunk. A jelzet minden esetben tartalmazza az országkódot (HU), az
 intézmény azonosítóját (ÁBTL), az adott levéltári törzsszámot, alsóbb leírási
 egységeknél pedig tartalmazhatja a sorozat- és/vagy tételszámot és azok
 rövidített jelét (s./t.), valamint az irat iktatószámát.[^lir34]
@@ -470,8 +503,14 @@ rövidített jelét (s./t.), valamint az irat iktatószámát.[^lir34]
 
 Példa lábjegyzetben:
 
-> ÁBTL 2.7.1. – 45-78/3-13/1989. Az iratanyag adatait a Levéltári Információs
-> Rendszerben azonosítottam: <https://lir.abtl.hu>, elérve: 2026. 08. 20.
+> HU – ÁBTL – I. – 2.1. – XII/7. tétel
+
+A jelzet elemei balról jobbra: az ország (HU), az intézmény (ÁBTL), a levéltár
+(I.), az állag (2.1.) és a tétel (XII/7.). A LIR minden leírási egység
+részletes nézetében kiírja a teljes jelzetet, fölötte pedig megmutatja az egység
+helyét a levéltári struktúrában – innen másolható ki pontosan.
+
+![**12. ábra.** Egy leírási egység részletes nézete a LIR-ben. Felül az egység helye a levéltári hierarchiában, alatta a teljes jelzet és a leíró metaadatok. *(Forrás: LIR – <https://lir.abtl.hu/ords/r/abtl/liron/home> – a fejezet szerzőjének képernyőképe, elérve: 2026. 09. 02.)*](images/lir/12-hivatkozas-leirasi-egyseg.jpg)
 
 ::: {.box .figyelem}
 [Figyelem]{.cimke}
@@ -498,7 +537,7 @@ a LIR személykeresője és az
 [Feladat]{.cimke}
 **1. feladat – Publikus és nem publikus adatok**
 
-a) Nyissa meg a LIR-t bejelentkezés nélkül (<https://lir.abtl.hu>).
+a) Nyissa meg a LIR-t bejelentkezés nélkül (<https://lir.abtl.hu/ords/r/abtl/liron/home>).
 
 b) Futtasson le egy egyszerű keresést egy Önt érdeklő tárgyszóra vagy
    eseménynévre. Jegyezze fel a találatszámot.
@@ -536,19 +575,18 @@ mindegyikhez javasoljon egy ellenlépést.
 **1. Mikor indult el a LIR, és mit váltott ki?**
 
 <details class="valasz"><summary>Válasz megjelenítése</summary>
-<p>2024\. július 30-án indult el. A korábbi, Drupal 7 alapú e-kutatás felületét és
-a SpyOne adatbázist váltotta ki, egyben ide költözött az ÁBTL honlapjáról az élő
-fond- és állagjegyzék is.</p>
+<p>2024\. július 30-án indult el, és a SpyOne adatbázist váltotta ki. Az ÁBTL
+honlapjáról az élő fond- és állagjegyzék is ekkor költözött át a LIR
+felületére.</p>
 </details>
 
 **2. Miért nem teheti közzé az ÁBTL az iratait úgy, ahogyan az egyházi levéltárak
 az anyakönyveket?**
 
 <details class="valasz"><summary>Válasz megjelenítése</summary>
-<p>Mert az iratanyag kétharmadát dossziék teszik ki, amelyek a legkülönbözőbb
-témákra vonatkozó, sok személyes és szenzitív adatot tartalmaznak. Ezek védelmi
-ideje nem állapítható meg egységesen, és kiadás előtt referensi előolvasás,
-szükség esetén anonimizálás kell.</p>
+<p>Mert az ÁBTL iratanyaga rengeteg személyes és szenzitív adatot tartalmaz.
+Ezek védelmi ideje nem állapítható meg egységesen: kiadás előtt referensi
+előolvasást, szükség esetén anonimizálást kell végezni.</p>
 </details>
 
 **3. Melyik négy keresési mód érhető el a LIR-ben?**
@@ -593,16 +631,67 @@ találathalmazban ténylegesen előforduló szűrési feltételeket ajánlja fel
 hivatásos szolgálati viszonyban állt, ideértve a „titkos” és a „szigorúan titkos”
 állományú munkatársakat is (2003. évi III. törvény 1. § (2) 4.).
 
-**leírási egység** – A levéltári nyilvántartás egy rekordja, amely egy adott
-szintű iratanyagot ír le (fond, állag, sorozat, tétel, darab).
+**leírási egység** – A levéltári (leírási) egység önálló entitásként kezelt
+digitális megfelelője. Az ÁBTL-ben – az ISAD(G) leírástól eltérően – nemcsak a
+jelenleg fizikai formában létező dokumentumokat vagy dokumentumegyütteseket
+jelenti, hanem azoknak az iratoknak a digitális leképezését is magában
+foglalhatja, amelyek egykor (más iratok által bizonyíthatóan) léteztek, és
+metaadataik segítségével részben rekonstruálhatók.
+([ISAD(G)](https://archivportal.hu/wp-content/uploads/2022/06/ISAD-G.pdf) fogalomtár)
+
+**leírás szintje** – „A leírási egység helye a fond hierarchiájában.” ([ISAD(G)](https://archivportal.hu/wp-content/uploads/2022/06/ISAD-G.pdf) fogalomtár)
+
+**levéltári egység** – „A levéltári anyag levéltári vertikális tagolódása
+(rendszerezés, rendezés) során keletkező része, amelynek a rendszerbeli helyét
+levéltári szintnek nevezzük.” Megkülönböztetünk felső szintű (levéltári
+intézmény anyaga, fondfőcsoport, szekció, levéltár, fondcsoport, fond, állag),
+középszintű (fősorozat, sorozat, alsorozat, kútfő, tétel, altétel) és alsó
+szintű (ügyirat, ügyiratdarab, egyes irat) levéltári egységeket. ([Levéltári fogalomtár](https://fogalomtar.archivportal.hu/fogalom/161))
+
+**levéltári jelzet** – „Levéltári egység egyedi azonosítására alkalmas kód,
+amely számok, betűk, írásjelek és szóközök rendszeréből áll”, és a legmagasabb
+levéltári szintből kiindulva tartalmazza mindazon levéltári egységek jelzeteit,
+amelyekbe az adott egység beletartozik. Nemzetközi adatcseréhez
+nélkülözhetetlen, ezért célszerű, ha tartalmazza az országot és a levéltári
+intézményt azonosító kódot, valamint a leírási egység egyedi azonosítóját
+is. ([Levéltári fogalomtár](https://fogalomtar.archivportal.hu/fogalom/164))
+
+**(levéltári) kutatás** – „A levéltári anyag tanulmányozása, abból adatok
+kigyűjtése tudományos vagy más cél érdekében.” A levéltár a levéltári anyagot
+nyilvántartása, tudományos igényű rendszerezése és tájékoztatási célú segédletek
+(vagy segédadatbázisok) készítése útján teszi kutatásra alkalmassá, és így
+bocsátja a kutatók rendelkezésére. ([Levéltári fogalomtár](https://fogalomtar.archivportal.hu/fogalom/165) alapján)
+
+**kutató** – „A levéltárban érvényes látogatói jeggyel rendelkező, a levéltár
+által őrzött levéltári anyagban kutatást végző személy.” ([Levéltári fogalomtár](https://fogalomtar.archivportal.hu/fogalom/153))
+
+**(adatbázis-)rekord** – Az adatbázis önálló, egyedi azonosítóval ellátott
+információs egysége, amely egy adott személyre, partnerre vagy leírási egységre
+vonatkozó strukturált adatokat és metaadatokat tartalmaz. Nem tévesztendő össze
+az ISAD(G) szabvány **irat** (*record*) fogalmával. ([ISAD(G)](https://archivportal.hu/wp-content/uploads/2022/06/ISAD-G.pdf) fogalomtár)
+
+**metaadat** – Az iratokhoz vagy leírási egységekhez kapcsolódó strukturált
+információ, amely segíti azok azonosítását, kezelését, visszakeresését,
+értelmezését és hosszú távú megőrzését. ([Levéltári fogalomtár](https://fogalomtar.archivportal.hu/fogalom/178) alapján)
+
+**digitális kutatói példány** – Az ÁBTL-ben használt kifejezés: az iratok azon
+digitális másolati példánya, amelyet kutatók számára készítettek elő. Az egyik
+fajtáját magánkutatók részére állítják össze – ebben nemcsak a védendő
+különleges adatokat, hanem a védelem alá eső személyes adatokat is
+anonimizálják. A másik a **tudományos kutatói példány**, amelyben csak a védendő
+különleges (egészségi állapotra, kóros szenvedélyre és szexuális életre
+vonatkozó) információkat takarják ki.
+
+**autentikáció (azonosítás)** – Olyan biztonsági folyamat, amelynek során
+ellenőrzik, hogy egy entitás valóban az-e, akinek vagy aminek mondja magát.
+Célja, hogy a rendszerekhez és szolgáltatásokhoz csak az arra feljogosítottak
+férhessenek hozzá. Leggyakoribb formája az **egyfaktoros** azonosítás
+(felhasználónév és jelszó); a **kétfaktoros** azonosításnál egy további
+hitelesítési elem is belép. ([NKI fogalomtár](https://cert.hu/fogalomtar/a#/fogalomtar/autentikacio-hitelesitesazonositas))
 
 **publikus rekord** – A LIR-ben olyan leírási egység vagy személyrekord, amelyet
 a levéltár bejelentkezés nélküli felhasználók számára is megjeleníthetőnek
 minősített.
-
-**teljes jelzet** – Az iratanyag szabványos azonosítója, amely tartalmazza az
-országkódot, az intézmény azonosítóját, a levéltári törzsszámot, és szükség
-szerint a sorozat-, tétel- és iktatószámot.
 
 ## Felhasznált és ajánlott irodalom
 
@@ -626,6 +715,9 @@ szerint a sorozat-, tétel- és iktatószámot.
 
 ## Linkek és eszközök
 
-- Levéltári Információs Rendszer (LIR) – <https://lir.abtl.hu/ords/abtl/r/liron/home> – elérve: 2026. 08. 20.
+- Levéltári Információs Rendszer (LIR) – <https://lir.abtl.hu/ords/r/abtl/liron/home> – elérve: 2026. 09. 02.
 - Állambiztonsági Szolgálatok Történeti Levéltára – <https://www.abtl.hu/> – elérve: 2026. 08. 20.
-- AdatbázisokOnline – <https://adatbazisokonline.mnl.gov.hu/> – elérve: 2026. 08. 20.
+- AdatbázisokOnline – <https://adatbazisokonline.mnl.gov.hu/> – elérve: 2026. 09. 02.
+- Hungaricana – <https://www.hungaricana.hu/hu/> – elérve: 2026. 09. 02.
+- Magyarországi Evangélikus Egyház – Őskereső – <https://matricula.hu/mee> – elérve: 2026. 09. 02.
+- Levéltári fogalomtár – <https://fogalomtar.archivportal.hu/> – elérve: 2026. 09. 02.

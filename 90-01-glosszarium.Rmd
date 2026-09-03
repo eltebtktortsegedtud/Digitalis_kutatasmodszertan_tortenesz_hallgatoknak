@@ -8,6 +8,17 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 :::
 
 
+## ( {-}
+
+**(adatbázis-)rekord**
+
+: Az adatbázis önálló, egyedi azonosítóval ellátott információs egysége, amely egy adott személyre, partnerre vagy leírási egységre vonatkozó strukturált adatokat és metaadatokat tartalmaz. Nem tévesztendő össze az ISAD(G) szabvány **irat** (*record*) fogalmával. ([ISAD(G)](https://archivportal.hu/wp-content/uploads/2022/06/ISAD-G.pdf) fogalomtár) *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
+
+**(levéltári) kutatás**
+
+: „A levéltári anyag tanulmányozása, abból adatok kigyűjtése tudományos vagy más cél érdekében.” A levéltár a levéltári anyagot nyilvántartása, tudományos igényű rendszerezése és tájékoztatási célú segédletek (vagy segédadatbázisok) készítése útján teszi kutatásra alkalmassá, és így bocsátja a kutatók rendelkezésére. ([Levéltári fogalomtár](https://fogalomtar.archivportal.hu/fogalom/165) alapján) *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
+
+
 ## A {-}
 
 **a pontosság látszata**
@@ -91,6 +102,10 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 **attribútum**
 
 : Egy entitás jellemzője, az adatbázis egy mezője (például születési év). *(→ [Adatbázisépítés saját adatokon (haladó)](#adatbazisepites))*
+
+**autentikáció (azonosítás)**
+
+: Olyan biztonsági folyamat, amelynek során ellenőrzik, hogy egy entitás valóban az-e, akinek vagy aminek mondja magát. Célja, hogy a rendszerekhez és szolgáltatásokhoz csak az arra feljogosítottak férhessenek hozzá. Leggyakoribb formája az **egyfaktoros** azonosítás (felhasználónév és jelszó); a **kétfaktoros** azonosításnál egy további hitelesítési elem is belép. ([NKI fogalomtár](https://cert.hu/fogalomtar/a#/fogalomtar/autentikacio-hitelesitesazonositas)) *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
 
 **autopszia**
 
@@ -184,6 +199,10 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 **digitális kulturális örökség**
 
 : A kulturális örökség digitális formában megőrzött és hozzáférhetővé tett része, illetve az ezt célzó tevékenység. *(→ [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet))*
+
+**digitális kutatói példány**
+
+: Az ÁBTL-ben használt kifejezés: az iratok azon digitális másolati példánya, amelyet kutatók számára készítettek elő. Az egyik fajtáját magánkutatók részére állítják össze – ebben nemcsak a védendő különleges adatokat, hanem a védelem alá eső személyes adatokat is anonimizálják. A másik a **tudományos kutatói példány**, amelyben csak a védendő különleges (egészségi állapotra, kóros szenvedélyre és szexuális életre vonatkozó) információkat takarják ki. *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
 
 **digitális történettudomány**
 
@@ -572,6 +591,10 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 
 : A kutatás vezérkérdése, amely időben és térben behatárolt, a források alapján megválaszolható, releváns és elemzésre ösztönző. *(→ [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas))*
 
+**kutató**
+
+: „A levéltárban érvényes látogatói jeggyel rendelkező, a levéltár által őrzött levéltári anyagban kutatást végző személy.” ([Levéltári fogalomtár](https://fogalomtar.archivportal.hu/fogalom/153)) *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
+
 
 ## L {-}
 
@@ -579,21 +602,31 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 
 : Egyetlen táblából álló adatbázis kapcsolatok nélkül; kis, egyszerű listákhoz alkalmas. *(→ [Mi az adatbázis?](#mi-az-adatbazis))*
 
+**leírás szintje**
+
+: „A leírási egység helye a fond hierarchiájában.” ([ISAD(G)](https://archivportal.hu/wp-content/uploads/2022/06/ISAD-G.pdf) fogalomtár) *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
+
 **leírási egység**
 
 : A levéltári nyilvántartás egy rekordja, amely egy adott szintű iratanyagot (fond, állag, sorozat, tétel, darab) ír le. *(→ [Elektronikus Levéltári Portál (ELP)](#elp))*
 
-: A levéltári nyilvántartás egy rekordja, amely egy adott szintű iratanyagot ír le (fond, állag, sorozat, tétel, darab). *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
+: A levéltári (leírási) egység önálló entitásként kezelt digitális megfelelője. Az ÁBTL-ben – az ISAD(G) leírástól eltérően – nemcsak a jelenleg fizikai formában létező dokumentumokat vagy dokumentumegyütteseket jelenti, hanem azoknak az iratoknak a digitális leképezését is magában foglalhatja, amelyek egykor (más iratok által bizonyíthatóan) léteztek, és metaadataik segítségével részben rekonstruálhatók. ([ISAD(G)](https://archivportal.hu/wp-content/uploads/2022/06/ISAD-G.pdf) fogalomtár) *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
 
 **levéltári anyag**
 
 : Az irattári anyagnak, továbbá a természetes személyek iratainak levéltárban őrzött maradandó értékű része, valamint a védetté nyilvánított maradandó értékű magánirat. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
+
+**levéltári egység**
+
+: „A levéltári anyag levéltári vertikális tagolódása (rendszerezés, rendezés) során keletkező része, amelynek a rendszerbeli helyét levéltári szintnek nevezzük.” Megkülönböztetünk felső szintű (levéltári intézmény anyaga, fondfőcsoport, szekció, levéltár, fondcsoport, fond, állag), középszintű (fősorozat, sorozat, alsorozat, kútfő, tétel, altétel) és alsó szintű (ügyirat, ügyiratdarab, egyes irat) levéltári egységeket. ([Levéltári fogalomtár](https://fogalomtar.archivportal.hu/fogalom/161)) *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
 
 **levéltári jelzet**
 
 : Az iratanyag szabványos azonosítója, amely az országkódot, az intézmény azonosítóját és a hierarchia szintjeit tartalmazza; levéltári forrásra ezzel kell hivatkozni. *(→ [A magyar levéltári rendszer és a levéltári források](#leveltari-rendszer))*
 
 : Az iratanyag szabványos azonosítója, amely az országkódot, az intézmény azonosítóját és a hierarchia szintjeit tartalmazza. *(→ [Elektronikus Levéltári Portál (ELP)](#elp))*
+
+: „Levéltári egység egyedi azonosítására alkalmas kód, amely számok, betűk, írásjelek és szóközök rendszeréből áll”, és a legmagasabb levéltári szintből kiindulva tartalmazza mindazon levéltári egységek jelzeteit, amelyekbe az adott egység beletartozik. Nemzetközi adatcseréhez nélkülözhetetlen, ezért célszerű, ha tartalmazza az országot és a levéltári intézményt azonosító kódot, valamint a leírási egység egyedi azonosítóját is. ([Levéltári fogalomtár](https://fogalomtar.archivportal.hu/fogalom/164)) *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
 
 **levéltári struktúra**
 
@@ -639,6 +672,8 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 : Az a jelszó, amellyel a jelszókezelő tartalmához hozzáférünk. *(→ [Adatkezelés és adatvédelem](#adatvedelem))*
 
 **metaadat**
+
+: Az iratokhoz vagy leírási egységekhez kapcsolódó strukturált információ, amely segíti azok azonosítását, kezelését, visszakeresését, értelmezését és hosszú távú megőrzését. ([Levéltári fogalomtár](https://fogalomtar.archivportal.hu/fogalom/178) alapján) *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
 
 : A digitális dokumentumot leíró, rendszerező és kontextusba helyező információ; lehet deskriptív vagy technikai. *(→ [Digitális forráskiadás](#forraskiadas))*
 
@@ -939,10 +974,6 @@ A szószedet a v0.1-ben a fejezetek kulcsfogalom-listáiból generált gyűjtés
 **TEI (Text Encoding Initiative)**
 
 : Nemzetközi, XML-alapú kódolási szabvány történeti és irodalmi szövegek digitális kiadásához. *(→ [Digitális forráskiadás](#forraskiadas))*
-
-**teljes jelzet**
-
-: Az iratanyag szabványos azonosítója, amely tartalmazza az országkódot, az intézmény azonosítóját, a levéltári törzsszámot, és szükség szerint a sorozat-, tétel- és iktatószámot. *(→ [Levéltári Információs Rendszer (LIR)](#lir))*
 
 **teljes szöveges keresés**
 

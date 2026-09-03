@@ -65,7 +65,7 @@ A könyvben hivatkozott online eszközök és felületek gyűjteménye, a fejeze
 | Hungaricana Közgyűjteményi Portál | <https://www.hungaricana.hu/hu/> | [Digitális bölcsészet és digitális történettudomány](#digitalis-bolcseszet), [Mi a forrás?](#mi-a-forras) | 2026. 08. 20. |
 | JSTOR | <https://www.jstor.org/> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
 | JSTOR súgó (angol) | <https://guides.jstor.org/c.php?g=1227490&p=9885780> | [Könyvtári keresőfelületek: katalógusok és közös keresők](#szakirodalomkereses) | 2026. 08. 20. |
-| Levéltári Információs Rendszer (LIR) | <https://lir.abtl.hu/ords/abtl/r/liron/home> | [Levéltári Információs Rendszer (LIR)](#lir) | 2026. 08. 20. |
+| Levéltári Információs Rendszer (LIR) | <https://lir.abtl.hu/ords/r/abtl/liron/home> | [Levéltári Információs Rendszer (LIR)](#lir) | 2026. 08. 20. |
 | LibreOffice (ingyenes táblázatkezelő és adatbázis-kezelő) | <https://hu.libreoffice.org/> | [A táblázattól az adatbázisig: Excel és Access](#tablazattol-adatbazisig) | 2026. 08. 20. |
 | MACSE | <https://macse.hu/> | [Családfakutatás: felületek és forráskritika](#csaladfakutatas) | 2026. 08. 21. |
 | MACSE | <https://macse.hu/society/adattarak.php> | [Családfakutatás: felületek és forráskritika](#csaladfakutatas) | 2026. 08. 21. |
