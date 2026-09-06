@@ -11,11 +11,11 @@
     { "name": "Gyulai, Katalin" },
     { "name": "Havasi-Mészáros, Dániel" },
     { "name": "Kulcsár, Anna" },
-    { "name": "Ring, Orsolya", "affiliation": "Eötvös Loránd Tudományegyetem, Bölcsészettudományi Kar, Történelem Segédtudományai Tanszék" },
+    { "name": "Ring, Orsolya", "orcid": "0000-0002-3710-1118", "affiliation": "Eötvös Loránd Tudományegyetem, Bölcsészettudományi Kar, Történelem Segédtudományai Tanszék" },
     { "name": "Selmeczi, Péter" }
   ],
   "contributors": [
-    { "name": "Ring, Orsolya", "type": "Editor", "affiliation": "Eötvös Loránd Tudományegyetem, Bölcsészettudományi Kar, Történelem Segédtudományai Tanszék" }
+    { "name": "Ring, Orsolya", "type": "Editor", "orcid": "0000-0002-3710-1118", "affiliation": "Eötvös Loránd Tudományegyetem, Bölcsészettudományi Kar, Történelem Segédtudományai Tanszék" }
   ],
   "keywords": [
     "digitális bölcsészet",
