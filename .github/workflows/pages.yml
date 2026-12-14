@@ -34,6 +34,11 @@ jobs:
           sudo dpkg -i "pandoc-${PANDOC_VERZIO}-1-amd64.deb"
           pandoc --version | head -1
 
+      # Az e-könyvhöz kell: az epub_prep.py ezzel kicsinyíti a képeket
+      # (17 MB helyett ~7 MB), az epub_borito.py ezzel rajzolja a borítót.
+      - name: Pillow telepítése
+        run: python3 -m pip install --quiet --break-system-packages pillow
+
       - name: Fordítás (olvasói kiadás, csak HTML)
         run: bash eszkozok/build.sh --web
 
