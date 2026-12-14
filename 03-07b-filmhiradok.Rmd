@@ -6,7 +6,7 @@
 | **Becsült feldolgozási idő** | 75 perc |
 | **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [Fortepan](#fortepan) |
 | **Ajánlott utána** | [Digitális forráskiadás](#forraskiadas) – a hivatkozásról |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

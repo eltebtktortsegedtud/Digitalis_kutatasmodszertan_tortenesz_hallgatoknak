@@ -6,7 +6,7 @@
 | **Becsült feldolgozási idő** | 60 perc |
 | **Előfeltétel** | [Szakirodalomkeresés](#szakirodalomkereses) |
 | **Ajánlott utána** | [Mi a forrás?](#mi-a-forras) – a forrás és a szakirodalom megkülönböztetéséhez |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

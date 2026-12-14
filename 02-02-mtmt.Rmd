@@ -5,7 +5,7 @@
 | **Szerző(k)** | Selmeczi Péter |
 | **Becsült feldolgozási idő** | 45 perc |
 | **Előfeltétel** | [Szakirodalomkeresés](#szakirodalomkereses) |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ## Az eszköz alapadatai
 

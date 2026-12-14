@@ -6,7 +6,7 @@
 | **Becsült feldolgozási idő** | 90 perc |
 | **Előfeltétel** | [Hogyan épül fel egy történeti kutatás?](#tortenetikutatas) |
 | **Folytatás** | [Cikkszintű és nemzetközi keresés](#cikkszintu-kereses) |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

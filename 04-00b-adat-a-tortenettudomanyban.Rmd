@@ -5,7 +5,7 @@
 | **Szerző(k)** | Ring Orsolya |
 | **Becsült feldolgozási idő** | 90 perc |
 | **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [Digitális bölcsészet](#digitalis-bolcseszet) |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

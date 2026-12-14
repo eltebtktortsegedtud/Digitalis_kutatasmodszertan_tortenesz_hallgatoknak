@@ -5,7 +5,7 @@
 | **Szerző(k)** | Ring Orsolya |
 | **Becsült feldolgozási idő** | 60 perc |
 | **Előfeltétel** | [Adat a történettudományban](#adat) |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

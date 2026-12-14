@@ -6,7 +6,7 @@
 | **Becsült feldolgozási idő** | 90 perc |
 | **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [A magyar levéltári rendszer](#leveltari-rendszer), [AdatbázisokOnline](#aol) |
 | **Ajánlott utána** | [Adatkezelés és adatvédelem](#adatvedelem) – az élő személyek adatainak kezeléséhez |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

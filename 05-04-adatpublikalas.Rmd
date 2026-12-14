@@ -6,7 +6,7 @@
 | **Becsült feldolgozási idő** | 90 perc |
 | **Előfeltétel** | [Adatkezelés és adatvédelem](#adatvedelem), [A táblázattól az adatbázisig](#tablazattol-adatbazisig) |
 | **Ajánlott hozzá** | [Adatbázisépítés saját adatokon](#adatbazisepites) – haladó |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

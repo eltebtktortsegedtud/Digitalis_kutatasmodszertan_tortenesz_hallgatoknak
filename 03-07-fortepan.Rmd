@@ -6,7 +6,7 @@
 | **Becsült feldolgozási idő** | 60 perc |
 | **Előfeltétel** | [Mi a forrás?](#mi-a-forras), [Europeana](#europeana) |
 | **Ajánlott utána** | [Filmhíradók Online](#filmhiradok) – ugyanez a kérdés mozgóképen |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

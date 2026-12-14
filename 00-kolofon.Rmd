@@ -10,7 +10,7 @@
 | **Szerkesztő, tárgyfelelős** | Ring Orsolya |
 | **Szerzők** | Bakó Zsigmond, Gyulai Katalin, Havasi-Mészáros Dániel, Kulcsár Anna, Ring Orsolya, Selmeczi Péter |
 | **Online** | <https://eltebtktortsegedtud.github.io/Digitalis_kutatasmodszertan_tortenesz_hallgatoknak/> |
-| **Verzió / dátum** | v0.1 – 2026. augusztus |
+| **Verzió / dátum** | v2 – 2026. december 14. |
 | **Licenc** | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.hu) – a kötet szövegére és a hozzá készült ábrákra |
 
 ::: {.szerkesztoi}

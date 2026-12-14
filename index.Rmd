@@ -2,7 +2,7 @@
 title: "Digitális kutatásmódszertan történészeknek"
 subtitle: "Online tankönyv történelem szakos hallgatóknak"
 author: "Szerkesztette: Ring Orsolya"
-date: "v0.1 – 2026. augusztus"
+date: "v2 – 2026. december 14."
 site: bookdown::bookdown_site
 documentclass: book
 lang: hu

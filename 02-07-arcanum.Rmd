@@ -6,7 +6,7 @@
 | **Becsült feldolgozási idő** | 60 perc |
 | **Előfeltétel** | [Szaktárs](#szaktars) |
 | **Folytatás** | [Digitalizált sajtó és térkép: az Arcanum forrásgyűjteményei](#arcanum-forras) – a III. részben |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

@@ -5,7 +5,7 @@
 | **Szerző(k)** | Gyulai Katalin |
 | **Becsült feldolgozási idő** | 90 perc |
 | **Előfeltétel** | [Az Arcanum tudományos gyűjteményei](#arcanum), [Mi a forrás?](#mi-a-forras), [Digitalizálás és OCR](#ocr) |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

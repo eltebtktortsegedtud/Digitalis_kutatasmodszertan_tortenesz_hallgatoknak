@@ -5,7 +5,7 @@
 | **Szerző(k)** | Ring Orsolya |
 | **Becsült feldolgozási idő** | 75 perc |
 | **Előfeltétel** | [Hungaricana](#hungaricana), [Mi a forrás?](#mi-a-forras), [Mi az adatbázis?](#mi-az-adatbazis) |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}

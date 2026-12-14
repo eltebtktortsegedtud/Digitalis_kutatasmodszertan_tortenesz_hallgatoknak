@@ -6,7 +6,7 @@
 | **Becsült feldolgozási idő** | 90 perc |
 | **Előfeltétel** | [Mi az adatbázis?](#mi-az-adatbazis), [Budapest Időgép](#idogep) |
 | **Ajánlott utána** | [Kutatási eredmények vizualizálása](#vizualizacio) – a térképes ábrázolásról |
-| **Verzió / dátum** | v0.1 / 2026. augusztus |
+| **Verzió / dátum** | v2 / 2026. december 14. |
 
 ::: {.szerkesztoi}
 [Szerkesztői megjegyzés]{.cimke}
