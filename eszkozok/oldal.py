@@ -7,6 +7,7 @@ Amit előállít:
 
     index.html    a könyv alakú nézet (külső képekkel)
     egyben.html   az egyhasábos, egybefüggő változat
+    digitalis-kutatasmodszertan.epub   a letölthető e-könyv
     images/  media/  style.css  preview.css
 
 Csak az OLVASÓI kiadás kerül bele – a szerkesztői változat nem publikus.
@@ -23,7 +24,23 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ELONEZET = os.path.join(HERE, '_preview')
 
 
-def masol_html(be, ki):
+EPUB_FAJL = 'digitalis-kutatasmodszertan.epub'
+
+
+def letoltes_blokk(meret_bajt):
+    """A címoldalra kerülő letöltési sáv. A méret azért van kiírva, mert
+    telefonos hálózaton nem mindegy, mibe kezd bele az olvasó."""
+    return (
+        '<p class="letoltes">'
+        '<a href="%s" download>E-könyv letöltése (EPUB, %.1f MB)</a>'
+        '<span class="letoltes-magyarazat">Offline olvasáshoz – telefonra, '
+        'táblagépre, e-könyvolvasóra. A fájl EPUB formátumú: Apple Books, '
+        'Google Play Könyvek, Calibre, Thorium nyitja, és a Kindle „Send to '
+        'Kindle” szolgáltatása is elfogadja.</span></p>'
+        % (EPUB_FAJL, meret_bajt / 1e6))
+
+
+def masol_html(be, ki, letoltes=''):
     """Átmásolja a HTML-t, és a stíluslapok útvonalát az oldal gyökeréhez
     igazítja (a _preview mappából ezek `../` kezdetűek)."""
     t = io.open(be, encoding='utf-8').read()
@@ -42,6 +59,24 @@ def masol_html(be, ki):
     t = t.replace('href="../style.css"', 'href="style.css"')
     t = t.replace('href="../eszkozok/preview.css"', 'href="preview.css"')
     t = re.sub(r'href="\.\./eszkozok/([\w.-]+)"', r'href="\1"', t)
+
+    # A letöltési sáv a címoldal aljára kerül. Kétféle címoldal van: a könyv
+    # alakú nézeté (`#cimoldal`) és a pandoc egyhasábos fejléce.
+    if letoltes:
+        uj, db = re.subn(r'(<p class="verzio">.*?</p>)',
+                         r'\1\n      ' + letoltes.replace('\\', '\\\\'),
+                         t, count=1, flags=re.S)
+        if not db:
+            uj, db = re.subn(r'(<p class="date">.*?</p>)',
+                             r'\1\n' + letoltes.replace('\\', '\\\\'),
+                             t, count=1, flags=re.S)
+        if not db:
+            sys.stderr.write(
+                'oldal.py: a(z) %s címoldalán nem találtam helyet a letöltési '
+                'linknek – az e-könyv kikerül, de link nélkül.\n'
+                % os.path.basename(ki))
+        t = uj
+
     io.open(ki, 'w', encoding='utf-8').write(t)
 
 
@@ -61,8 +96,16 @@ def main():
         shutil.rmtree(cel)
     os.makedirs(cel)
 
-    masol_html(konyv, os.path.join(cel, 'index.html'))
-    masol_html(egyben, os.path.join(cel, 'egyben.html'))
+    epub = os.path.join(ELONEZET, EPUB_FAJL)
+    letoltes = letoltes_blokk(os.path.getsize(epub)) if os.path.exists(epub) else ''
+    if not letoltes:
+        sys.stderr.write('oldal.py: nincs meg %s – az oldal e-könyv nélkül '
+                         'készül el.\n' % epub)
+
+    masol_html(konyv, os.path.join(cel, 'index.html'), letoltes)
+    masol_html(egyben, os.path.join(cel, 'egyben.html'), letoltes)
+    if letoltes:
+        shutil.copy(epub, os.path.join(cel, EPUB_FAJL))
 
     for mappa in ('images', 'media'):
         forras = os.path.join(HERE, mappa)

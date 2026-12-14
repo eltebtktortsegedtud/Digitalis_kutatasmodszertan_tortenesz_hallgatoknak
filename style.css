@@ -315,3 +315,37 @@ figcaption {
 }
 
 .gyakorlo-abra svg { display: block; max-width: 420px; margin: 0 auto; height: auto; }
+
+/* ---------- e-könyv letöltése (a címoldal alján) ---------- */
+
+/* A könyv alakú nézet a style.css-t ágyazza be, az egyhasábos változat
+   hivatkozza – ezért ide kerül, és nem a preview.css-be. */
+
+p.letoltes {
+  max-width: 34rem;
+  margin: 2.6rem auto 0 auto;
+  padding: 1rem 1.15rem;
+  border: 1px solid #d7dee5;
+  border-left: 5px solid #2b6cb0;
+  border-radius: 4px;
+  background: #f7f9fb;
+  text-align: left;
+}
+
+p.letoltes > a {
+  display: inline-block;
+  font-weight: 600;
+  font-size: 1.02rem;
+  color: #2b6cb0;
+  text-decoration: none;
+}
+p.letoltes > a:hover { text-decoration: underline; }
+p.letoltes > a::before { content: "⤓ "; }
+
+.letoltes-magyarazat {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #5c6b7a;
+}

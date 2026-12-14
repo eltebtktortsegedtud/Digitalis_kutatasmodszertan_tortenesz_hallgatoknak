@@ -1173,7 +1173,7 @@ használtuk, és hogyan ellenőriztük az eredményt.</p>
 hallgatóra, és melyik az irányadó, ha eltérnek?**
 
 <details class="valasz"><summary>Válasz megjelenítése</summary>
-<p>(1) a 4/2025. (X. 28.) rektori utasítás az egész egyetemre, (2) a
+<p>&#40;1&#41; a 4/2025. (X. 28.) rektori utasítás az egész egyetemre, (2) a
 II/2025 (XII. 12.) dékáni utasítás a BTK-ra, (3) az ELTE BTK Történeti Intézet
 MI használati szabályzata a történelem szakos képzésekre. Mindig a szűkebb,
 szigorúbb szabály az irányadó – és a kurzus tematikája ennél is szigorúbb

@@ -1,0 +1,110 @@
+/* ------------------------------------------------------------------
+   Digitális kutatásmódszertan történészeknek – EPUB-kiegészítések
+
+   A pandoc a style.css UTÁN fűzi be ezt a fájlt, tehát itt csak az
+   e-könyvre jellemző eltérések állnak.
+
+   Két dolgot old meg:
+
+   1. A `.statikus` blokkokat láthatóvá teszi. A weben rejtve vannak, mert
+      ott az interaktív widget fut helyettük; e-könyvben viszont nincs
+      JavaScript, ezért az epub_prep.py a widgetet kiszedi, és ezek a
+      statikus ábrák/felfedett válaszok lépnek a helyükre.
+
+   2. A dobozok színeit szó szerinti értékkel is kiírja. A style.css
+      `var(--…)` változókat használ, amelyeket a régebbi olvasók (Kobo,
+      a Kindle EPUB-átalakítója) nem ismernek – ott a hétféle doboz
+      egyformán, szín nélkül jelenne meg. Az értékek a style.css `:root`
+      blokkjából valók, nem újak.
+   ------------------------------------------------------------------ */
+
+/* ---------- a statikus pótlások láthatóvá tétele ---------- */
+
+.statikus { display: block; }
+
+/* ---------- alapszöveg ---------- */
+
+body { line-height: 1.6; }
+
+h1, h2, h3, h4 { font-weight: 600; page-break-after: avoid; }
+
+/* ---------- dobozok: szó szerinti színek a var() helyett ---------- */
+
+.box {
+  border: 1px solid #d7dee5;
+  border-left-width: 5px;
+  border-radius: 4px;
+  padding: 0.9em 1.15em 0.6em 1.15em;
+  margin: 1.6em 0;
+  font-size: 0.97em;
+  page-break-inside: avoid;
+}
+
+.box .cimke {
+  display: block;
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin-bottom: 0.45em;
+}
+
+.definicio      { border-left-color: #2b6cb0; background: #ebf4fb; }
+.definicio .cimke { color: #2b6cb0; }
+.tipp           { border-left-color: #2f855a; background: #ecf7f0; }
+.tipp .cimke    { color: #2f855a; }
+.figyelem       { border-left-color: #b7791f; background: #fdf6e7; }
+.figyelem .cimke{ color: #b7791f; }
+.melyebben      { border-left-color: #6b46c1; background: #f3eefc; }
+.melyebben .cimke { color: #6b46c1; }
+.pelda          { border-left-color: #4a5568; background: #f2f4f7; }
+.pelda .cimke   { color: #4a5568; }
+.esettanulmany  { border-left-color: #2c7a7b; background: #e9f5f5; }
+.esettanulmany .cimke { color: #2c7a7b; }
+.feladat        { border-left-color: #c05621; background: #fdf0e7; }
+.feladat .cimke { color: #c05621; }
+.celok          { border-left-color: #2d3748; background: #eef1f5; }
+.celok .cimke   { color: #2d3748; }
+
+/* ---------- önellenőrző kérdések lenyílói ---------- */
+
+/* Marad lenyíló. Ahol az olvasó nem ismeri a <details>-t, ott a tartalma
+   egyszerűen kinyitva látszik – a válasz nem vész el. */
+details.valasz {
+  margin: 0.35em 0 1.1em 0;
+  border-left: 3px solid #d7dee5;
+  padding-left: 0.9em;
+}
+
+details.valasz > summary {
+  color: #2b6cb0;
+  font-size: 0.92em;
+  font-weight: 600;
+}
+
+/* ---------- ábrák ---------- */
+
+img {
+  max-width: 100%;
+  border: 1px solid #d7dee5;
+  border-radius: 3px;
+}
+
+img.nokeret { border: none; }
+
+p.abra-alairas, p.caption, figcaption {
+  font-size: 0.88em;
+  color: #5c6b7a;
+  text-align: left;
+  margin-top: 0.4em;
+}
+
+/* ---------- táblázatok ---------- */
+
+table { font-size: 0.9em; border-collapse: collapse; }
+th, td { border: 1px solid #d7dee5; padding: 0.35em 0.5em; text-align: left; }
+th { background: #f2f4f7; }
+
+/* ---------- lábjegyzet ---------- */
+
+.footnotes { font-size: 0.9em; color: #5c6b7a; }
